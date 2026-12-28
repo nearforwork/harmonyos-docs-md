@@ -21,7 +21,7 @@
 
 设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QarJ3NfMTBWEpJqEpULzJQ/zh-cn_image_0000002810651712.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BF502B6BFD19C368EBC5BE59A9E60F15B65B131AB7B1D1B35237FCA22498276)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/U1DKfovPSuyCYAxBn7mByQ/en-us_image_0000003600081741.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D12F5D3DE21E2ACF030277A4CA25F47DF5235180382AA1C04E478FD47BA315)
 
 ## 工程管理
 
@@ -35,7 +35,7 @@
 
 应用采用推荐的分层架构，代码工程按 products、features、common 三个层级组织。各层级设计如下：
 
-* products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过"一多"[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)适配，为此创建名为"default"的包作为这些设备的应用入口。
+* products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过"一多"[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)适配，为此创建名为"default"的包作为这些设备的应用入口。
 
 * features层：包含一个核心业务模块------网络连接（multisettinglink）。模块对应创建HAR包，供products层按需引用。
 
@@ -101,7 +101,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Z_r2_XXUTK2LZPk3qctyxQ/zh-cn_image_0000002838651631.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC7CC5253257C3BA9CF23D35CE2A7B17D3D755DECD53C5CDF071C6B696A55DDD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/k9_QxgMuS5uYkG_-YyVFtw/zh-cn_image_0000002838771653.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80FCF04A0DFBBB82DF9C2F3C69A5B4FC58AC72B9500A361C54C7F9F11305817)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mCBuibpWQLuXla_oGEPUWQ/zh-cn_image_0000002810491722.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=62242AAF88141576BE3C3F8FA5E83EB2120137E71DDFA8174751477A2FB893CA)|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/D7CbfLr_SiyJjDtt4pFMgA/en-us_image_0000003600141688.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89388951452ACFA36BEA5DD2D40479D68993A7990F1C4E048D833AFF8C96C17)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/C6kQxR1USDS8BcG66QYSSg/en-us_image_0000003600201230.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C451E98C0DA27F8941E2A4AEF1E38D1578ED2F238732C88B309287939BD353)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CyHoHARSQ0-02-tY_Rnqtg/en-us_image_0000003600081742.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB42B0C084A761C1124CE29E5E9CABB00D77CD9E2894EC3A1E1F543FA421EC8)|
 
 **界面开发**
 
@@ -136,7 +136,7 @@
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TH6cRtf2Q5S2PCaw7M1qJQ/zh-cn_image_0000002810651714.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E0561EA93071CFE9EEC46644D62E602622E8980934A6A8AC7424F0C2F502AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CEzUzOyYRSGeeHMD6x8lCA/en-us_image_0000003600141692.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C0A81E437A23626982DAAC8C8A924F77CFB25AB83047BA2000DD87F39C4B7D)
 
 **界面开发**
 

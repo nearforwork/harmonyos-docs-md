@@ -78,7 +78,7 @@ build() {
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1noEaxY0QSejCbU6M9p-eA/zh-cn_image_0000002810552702.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FF30509D10EBCEB77BCC45AB539F5841C2BECB4CAF03212829E017BC91A6F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6kzuh9NRS1CK5NSeoCz-aA/en-us_image_0000003600142057.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA40F9FB261E811454A0104BA30A741D4EB830F44EF2093990317ABFD4EFB44)
 
 示例如下：
 
@@ -128,7 +128,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TjRlWlIBQs-bxGbUZPQGjQ/zh-cn_image_0000002838672629.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B4EB8CC799BAA7FCC74AE8CEA91AC4D2C6A40786B375DB328DF7354506EEBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/2Jy5Zv5EQLuv-kqQS6oibg/en-us_image_0000003600201599.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF361198A263C67FC637841122915E5BEDFB46630D8B14B80DBEDFD5A441F7B)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 * 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -155,7 +155,7 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9fFYyMBKQY2V4SYAJ_tSgg/zh-cn_image_0000002838552615.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA1629528F310644FDAB5B24663C1771B3847F33A074CEDF6E68C3B1D1F2B801)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/y9n75pFERMGOtRorxPOetg/en-us_image_0000003600082111.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE4DBDDA82455B0417D5E37E2A6D94C539326A5B6D6EF6E91D18986BEE05EAD)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 

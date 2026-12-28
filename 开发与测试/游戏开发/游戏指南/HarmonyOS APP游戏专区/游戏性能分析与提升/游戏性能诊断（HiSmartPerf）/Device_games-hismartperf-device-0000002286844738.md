@@ -5,15 +5,15 @@
 ## 采集性能数据
 
 1. 在手机/平板端点击桌面SmartPerf应用图标打开HiSmartPerf-Device工具。
-2. 设置采集要求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/grCtQ5qOQGC3P4SLhYMsrg/zh-cn_image_0000002382055129.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD530CB990FB7F709EEF6886FC6C73E4615FC82D94A7B3AC521BCB79A67555AD)
+2. 设置采集要求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/grCtQ5qOQGC3P4SLhYMsrg/zh-cn_image_0000002382055129.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E56FC22EF597DE7ABEDD377A6DB1BB13E7AE9C84584B7E3C41F8058ECB162BC)
 
-3. 采集性能数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/xEnZ3BJ3QaWqwolEWl0bAA/zh-cn_image_0000002382174837.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC5FCD55F04DBA64D2EFA1D04A65CB920C444266DA7848FD4D8B64C4A1B91CD3)
+3. 采集性能数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/xEnZ3BJ3QaWqwolEWl0bAA/zh-cn_image_0000002382174837.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A453FB50072CB3B44D70F1A288064F1332C3CF86D60CBCA77328A08EDB9C0A68)
 
 ## 查看测试报告
 
 测试报告生成后，您可以在测试报告列表中，点击报告并在详情页查看性能数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/9mAcTd0TS0uRsKK07gusxw/zh-cn_image_0000002382174829.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=221A8769DDA3E774DE640B0A56A8224CB43FB30B94C2400AD43D5F44CEE535C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/9mAcTd0TS0uRsKK07gusxw/zh-cn_image_0000002382174829.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95F0C8F8D9E9ECB32372D7AD9FE7A3583D829B118B05FFF7EEA5EF5F0C75C13)
 
 ## 手动上传测试报告
 
@@ -24,7 +24,7 @@
 
 首次使用上传测试报告功能，您需先登录华为开发者账号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/0NxOFwwIRpOcV2jF8F5d_g/zh-cn_image_0000002348294640.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F4AD1EFD742749675DD1B8D8A686FD2673081F58C56E3731D8FAEB1A6CE036)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/0NxOFwwIRpOcV2jF8F5d_g/zh-cn_image_0000002348294640.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2632FFBC5A15071E6FD48BF9A7ECF0ABD0A25C2D674992CED33B24C16D72921)
 
 ## 分享测试报告
 
@@ -34,17 +34,17 @@
 >
 > 测试报告必须上传云端后才能分享。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EMUD7hVJTpiPB-3hn_WEaw/zh-cn_image_0000002382174845.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=13A263D6BBF9C01AFD93C76D07A41D34CCF8133BE3E676BF80768AEEC74D0743)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EMUD7hVJTpiPB-3hn_WEaw/zh-cn_image_0000002382174845.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=306FEDD0BF9D592E0B11873E46E84322E0C697232CBCF164E6AABE08533175A7)
 
 您可以通过复制网址链接或扫描二维码图片，在浏览器打开，查看其他用户分享的测试报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WwbKE1jQSEqnLabWEtQHZQ/zh-cn_image_0000002348454416.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3925B85B80009A5E66B84AEB22F4CFCB1FAFD2AD362E6C2FFDE30FD8316698C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WwbKE1jQSEqnLabWEtQHZQ/zh-cn_image_0000002348454416.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E428B4AFE7BB3A2AFAC4718D61E2775325A5AE69A9F9B1B6000AD076CA52235)
 
 ## 解析性能数据
 
 ### 概览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/URIwNFIhRSGm2w7eNtEI2g/zh-cn_image_0000002382174841.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A0D6524464731B8D7684A28B7A4975A9E5315D9019FAE0EADE48CB7E7DE421)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/URIwNFIhRSGm2w7eNtEI2g/zh-cn_image_0000002382174841.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DB9D07BC5F8ADABCA5DD25175D121839EA2061781858BF6A4175628D3C3313)
 
 |数据指标|单位|含义|说明|
 |:----------------|:--|:---------------------------------------|:-----------|
@@ -68,7 +68,7 @@
 
 ### 性能
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/N_YAfMGPTVWCt-uE-JLkQQ/zh-cn_image_0000002382174853.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4CBF4DB66C214F5425AFD5D35E4BBED37AAB77B08ADCC954E8122E0459AE8CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/N_YAfMGPTVWCt-uE-JLkQQ/zh-cn_image_0000002382174853.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD6BE67BEE79661D4C6AD66F8AA78D607728F7E409486F30EC7B1BC1A3D1EB6F)
 
 |数据指标|单位|含义|说明|
 |:----------|:---|:-------------------|:------|
@@ -80,7 +80,7 @@
 
 ### 负载
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ABqMlC6-Rgevd7Lw0epfIQ/zh-cn_image_0000002382055133.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D07F59C58812992484A91844625797CD8ACF868CD841C0CD884AD3A624B82AEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ABqMlC6-Rgevd7Lw0epfIQ/zh-cn_image_0000002382055133.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C960A31AC2C42DBBCBC85B6E02D3E8473C9BB3ACD954A4B3D00F3E133B077AB5)
 
 |数据指标|单位|含义|
 |:------------|:--|:-------|
@@ -92,7 +92,7 @@
 
 ### 内存
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VlWXHNY6SvmPBHJ3K8PC5A/zh-cn_image_0000002348294636.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=40A6FD750F260726344F4E1AC773224C4DAE1EEA90D739ABA904C9280FCC4EF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VlWXHNY6SvmPBHJ3K8PC5A/zh-cn_image_0000002348294636.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EEC044E2E356A8C8C034EDD4A0331BC980BC83AD65CF75A6A52CA4F2546B30C)
 
 |数据指标|单位|含义|
 |:------------|:-|:-----------|
@@ -102,7 +102,7 @@
 
 ### 功耗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/94y3V7vITG2X6GsB8PFCtg/zh-cn_image_0000002348294656.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE629ADFFE56E7EC3865A2D9D1651894B15EFDA7F26124B3B10CB43FEFBD6530)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/94y3V7vITG2X6GsB8PFCtg/zh-cn_image_0000002348294656.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=708093FEA22AAEE1069685258F6AAF5C14339F45B2628FA369F64251D7FD1091)
 
 |数据指标|单位|含义|
 |:----|:-|:--------------------------------|
@@ -113,7 +113,7 @@
 
 ### 热
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ofsu6qAcRT6xzypeF4vzaw/zh-cn_image_0000002348454408.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAFBC4B9930D0C8BB9819418C935536B829AC101259C26B0F34B1139068BEDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ofsu6qAcRT6xzypeF4vzaw/zh-cn_image_0000002348454408.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C3FCB91BDCC55AC26A0092A20E8618638CD45E32C8A9975B353BD6C70812C9)
 
 |数据指标|单位|含义|说明|
 |:-------------|:-|:----------------|:----|
@@ -133,7 +133,7 @@ HiSmartPerf-Device 支持下载单独的安装包，您可以通过命令行形�
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"开发者管理 > ID、证书和Profile > 项目管理"，在项目列表中找到需要获取游戏参数的游戏所在的项目。
 2. 在"项目管理"页面下记录**Client ID、Client Secret** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/m4zanHhbRYWJycsVqruz3Q/zh-cn_image_0000002766184066.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D10C04D7FD4FE5A107E70A0814F91E26A03619D3D91EDB95A9A6E36EAD0D8E6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/m4zanHhbRYWJycsVqruz3Q/zh-cn_image_0000002766184066.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BBA7B8FBED6A386708443192FD868046854DFD0F8707DC10D2B0982A0D1FB58)
 
 ### 操作步骤
 
@@ -154,7 +154,7 @@ HiSmartPerf-Device 支持下载单独的安装包，您可以通过命令行形�
      > 确保手机和电脑必须处于同一 Wi-Fi 下。
      1. 打开手机的"设置"应用，进入"关于手机"页面。
      2. 快速、连续、多次点击"软件版本"，直到提示"您正处于开发者模式！"或"您已处于开发者模式，无需进行此操作"，表示您已进入当前手机设备的开发者模式。
-     3. 在"开发者选项"页面点击"无线调试"，查看IP地址和端口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4xaNXR1WTHW8lTPyyqGnkg/zh-cn_image_0000002382174833.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A3D26DFFAF48D9E5790572C934EEDDB47993FF77E0FC1C45C3F91938374E57)
+     3. 在"开发者选项"页面点击"无线调试"，查看IP地址和端口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4xaNXR1WTHW8lTPyyqGnkg/zh-cn_image_0000002382174833.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD70BDDCE2C7558D42B761AEE47216DA462A40D4D0BE7A0CBEECEB2F853BB63)
 
      4. 在电脑端执行以下命令
 
@@ -195,7 +195,7 @@ HiSmartPerf-Device 支持下载单独的安装包，您可以通过命令行形�
      python %~dp0AutoTest.py init %clientId% %clientSecret%
      ```
 
-   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/WULis0kfR8Gg3EB-cwnTtg/zh-cn_image_0000002382055137.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=046886E7F9ABA36904E01F74A471EEC054D4E02E7C4E26A10A294D93EBD06A39)
+   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/WULis0kfR8Gg3EB-cwnTtg/zh-cn_image_0000002382055137.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=44978BD505D143B09A37B3E9E553435E386CDC35018F6E2E0376DF5B67814BBB)
 
 2. 开始采集
    * 参数
@@ -215,7 +215,7 @@ HiSmartPerf-Device 支持下载单独的安装包，您可以通过命令行形�
      python %~dp0AutoTest.py start %bundleName%
      ```
 
-   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yGnEcX2FTHmc5Nr5CsMd0Q/zh-cn_image_0000002382055145.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E06231CA4923B258583CC6CA1EC609625B1BA2C928F37E9F4490E9E1D4B878)
+   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yGnEcX2FTHmc5Nr5CsMd0Q/zh-cn_image_0000002382055145.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3AE7FDE9B2F1AC9B375215C0A5BA8A07E180B82A25A012A9BBAC21F0C07F106)
 
 3. 结束采集
    * 参数
@@ -234,5 +234,5 @@ HiSmartPerf-Device 支持下载单独的安装包，您可以通过命令行形�
      python %~dp0AutoTest.py stop %savePath%
      ```
 
-   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Ye-hiZ1wSF6Z4-LCSWVjwg/zh-cn_image_0000002348454412.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D5B809541A6902805488A89D40200582D5D71B1E0EDB1FF7A7BE2A2CA121B2)
+   * 回调显示 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Ye-hiZ1wSF6Z4-LCSWVjwg/zh-cn_image_0000002348454412.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CBF5EA30DCB0B9F6D445EE4C40E6DB441E7BFB857793599B50AD8BBA6E8AA17)
 

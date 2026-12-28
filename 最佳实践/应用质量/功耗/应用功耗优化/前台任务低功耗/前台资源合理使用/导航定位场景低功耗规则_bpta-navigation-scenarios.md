@@ -3,13 +3,14 @@
 ## 规则
 
 * 导航类应用需设置正确的应用类型，并使用系统自带的导航场景音效算法，避免冗余处理。
+
 * 在导航类应用无语音播报等语音输出时，禁止持续向系统写入音频空数据。
 
 ## 开发步骤
 
 为了避免导航类应用无法使用系统低功耗方案，确保正确设置usage类型。配置音频渲染参数并创建AudioRenderer实例时，设置usage类型为audio.StreamUsage.STREAM_USAGE_NAVIGATION。
 
-```typescript
+```TypeScript
 import { audio } from '@kit.AudioKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -47,12 +48,16 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
   hilog | grep usage
   ```
 
-* 执行效果如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ht_I7OGmTdOrkzsaYpYJ4w/zh-cn_image_0000002810551306.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCDE3D073DF9427BB137E676C4AA2018152D9C691EB338B8DCD248D9A5448D6E "单击放大")
+* 执行效果如下图：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/9VUI4DpqR6KiyR083prHgw/en-us_image_0000003600082194.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD20747DF6319A1CE4AC85618755062D478DEF056720C64AD6547AB18CF5BCC)
 
 ## 结果对比
 
-* 优化前： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ixYU6mGtT7yJYBIJLI5FBw/zh-cn_image_0000002838671241.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A163F442DB61076FA9A84C5DD8BD2D362C4E49E0177FCCB3CC6D3A1CFC7416E "单击放大")
+* 优化前：
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GvUP9__XQ3SMrJvIGS0DeA/en-us_image_0000003600142141.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1EE1CC3C06C5E2F9A2E42F30B88F1AC511996BB4163674371D5E0821BCEAB1)
+* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）：
 
-* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/IYCkcTsnQU-Lt_0X6OBSPg/zh-cn_image_0000002810391300.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB90D99244A60F90C853899FB851212AB35CF8A70D6865166016A1F810CC1B0C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/TvHVFFLrQw6rObnrUE7cSg/en-us_image_0000003600201683.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A2C48F85EE6CBBBBBE3587B6BD631E7DF8377FF4CC50BDCFD22625BCA13BFE)
 

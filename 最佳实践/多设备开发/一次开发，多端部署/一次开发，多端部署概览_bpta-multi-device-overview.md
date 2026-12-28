@@ -3,7 +3,7 @@
 本文介绍了"一次开发，多端部署"（后文中简称为"一多"）的定义、目标等，同时从体验设计、页面开发、功能开发等角度，端到端的给出了指导，帮助开发者快速开发出适配多种类型设备的应用。在应用开发前，开发者应尽可能全面考虑应用支持多设备的情况，避免在后期加入新的类型设备时对应用架构进行大幅调整。
 > 说明
 >
-> 本系列文章聚焦于多设备适配的通用基础指导。若需深入了解特定设备的硬件参数与体验提升设计，请参考"[多端设备体验提升](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cell-phone)"专题。
+> 本系列文章聚焦于多设备适配的通用基础指导。若需深入了解特定设备的硬件参数与体验提升设计，请参考多端设备体验进阶专题（详细请见[手机](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cell-phone)）。
 
 ## 背景
 
@@ -11,7 +11,7 @@
 
 而作为应用开发者，广泛的设备类型也能为应用带来广大的潜在用户群体。但是如果一个应用需要在多个设备上提供同样的内容，则需要适配不同的屏幕尺寸和硬件，开发成本较高。HarmonyOS系统面向多终端提供了"一次开发，多端部署"（后文中简称为"一多"）的能力，让开发者可以基于一套设计，高效构建多端可运行的应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VWGTkWBiRmCFK7lEe3RRgA/zh-cn_image_0000002810491660.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=649604C84E7D39F102FD086A4DB17CFB1C7184612C7AB2DB73D9B7843EFF3A7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pH7vdZEqRSyhkcv2qj7Mbg/en-us_image_0000003600200009.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9CB9A653715491795480F3B3E08BED2DC4C0D0F454C38CF8FA137E57371371)
 
 ## 章节概要
 
@@ -41,13 +41,13 @@
 
 针对上述三个问题，HarmonyOS从页面适配、功能兼容和代码部署三个方面提供了相应的解决方案：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/SYtKD0uZR4mc1c_LLltRrA/zh-cn_image_0000002810651652.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDC4B243B63563D06A09CEBE440D548B1E510BC1BD7BD9A103FDCDB0CED0AC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/VI6SGa_WRSKInzLQLJHoCg/en-us_image_0000003600081521.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3ED6D829774B91BC47A07C152445F53E6196D7FDF637F3742BACF880553A9DD)
 
 * 工程级一多：应用采用三层架构设计，结合工程管理与包管理能力，实现工程代码的统一管理与多设备按需部署。
 
 * 功能级一多：在工程级一多的基础上，通过API Capability绑定机制，提升功能模块的灵活性与代码复用率。
 
-* 界面级一多：在功能级一多的支撑下，依托UI一多能力，包括典型布局、响应式与自适应布局，以及统一的视觉与交互设计，实现界面在多设备上的自适应展示与一致体验。
+* 界面级一多：在功能级一多的支撑下，依托UI一多能力，包括典型布局、响应式与适应性布局，以及统一的视觉与交互设计，实现界面在多设备上的适应性展示与一致体验。
 
 **说明**
 
@@ -55,10 +55,10 @@
 
 * 多数场景下，页面复杂度过高，通过界面级一多能力使用一套代码直接实现页面的成本较高，且代码可读性较差。因此，需要单独设计UX，并使用if-else断点单独实现一套布局或创建设备的hap包（工程级多层架构）。如下图所示，以手表为例，单独创建HAP包以实现手表布局。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/In0kxY5kRaWdLAys_5sXjA/zh-cn_image_0000002838651571.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA42FC1A1F885A48F71CFC63EAA5A5E28FED22BE05049EB213163EDB64E506CF)
-* 少数场景下，使用自适应与响应式能力，通过UX设计图进行说明。以Pura X外屏为例，整体采用栅格布局实现，具体组件内的细节差异通过响应式能力的断点进行判断。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VGwWMksiSOamWOJ4mNEKnQ/en-us_image_0000003600141468.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D449B98F7CFB14F5BD9BB6118C6BA19129AA84E7B97EFC28BF56E4BF2F22F53)
+* 少数场景下，使用适应性与响应式能力，通过UX设计图进行说明。以Pura X外屏为例，整体采用栅格布局实现，具体组件内的细节差异通过响应式能力的断点进行判断。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PTEGs41IT1-dryO9p-AF2g/zh-cn_image_0000002838771593.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA064EC7BB41B2EBCDE5967107B11F114A0E0B01ED77A566E6FF48EA47E66D8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/-z8JB8r7TKCQEhkYYSS1_A/en-us_image_0000003600200010.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E985AE0934AEA323C4BEDC97184C91FDE9D8AEB668EE9B6E12FF57FC7DF65FE)
 
 ## 开发路径
 
@@ -74,9 +74,9 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
 
 ### 架构设计
 
-为了实现"一次开发，多端部署"的开发理念，HarmonyOS应用需要基于一套代码工程，一次编译构建支持华为手机、PC/2in1等1+8全场景设备，所以良好的应用架构设计至关重要。为了解决这些问题，开发者应关注分层和模块化的架构设计，通过分层和模块化，理清业务逻辑，减少代码耦合，实现灵活部署和模块级复用，满足手机、折叠屏、平板和PC等多设备部署。
+为了实现"一次开发，多端部署"的开发理念，HarmonyOS应用需要基于一套代码工程，一次编译构建支持直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑等1+8全场景设备，所以良好的应用架构设计至关重要。为了解决这些问题，开发者应关注分层和模块化的架构设计，通过分层和模块化，理清业务逻辑，减少代码耦合，实现灵活部署和模块级复用，满足直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑等多设备部署。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/X0gXqLr8TJ6tP9Ch4dXNZg/zh-cn_image_0000002810491662.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3720314B2FB67E6E05C30B1460F02C7AA3BCF63D3840F7540A98042E2BD6D2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/HTasHKshSRupduRk-9lUvA/en-us_image_0000003600081522.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=955B2535B90627481B88CBAEA825E8E60829F1360368F67187FDDE387C6C753E)
 
 * 产品定制层
 
@@ -97,16 +97,16 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
   在一多开发过程中，开发者需要适配多种不同窗口类型，并关注同一窗口类型在不同设备上的差异化属性，如尺寸规格、系统区域限制、是否支持沉浸式显示、自由窗口是否包含标题栏等。为确保应用在多设备上的良好兼容性，需重点关注以下几个方面：
   * 横竖屏切换策略与实现方案：根据不同设备的使用场景和用户习惯，制定合理的屏幕旋转控制逻辑，并实现适配。
   * 窗口沉浸式页面的适配方式：针对沉浸式体验需求，合理配置状态栏、导航栏的隐藏与交互逻辑，提升视觉完整性。
-  * PC/2in1设备中的自由窗口适配：包括窗口化布局、标题栏显示控制、全屏沉浸式体验的实现，以保障桌面级交互的流畅性和一致性。
+  * 电脑设备中的自由窗口适配：包括窗口化布局、标题栏显示控制、全屏沉浸式体验的实现，以保障桌面级交互的流畅性和一致性。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Jig57HmsRLqlno9jIXvH2g/zh-cn_image_0000002810651654.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A77B513D4791E7B79CB2DA9FDEA26769949287F42AF03F519EA12959EFF1912F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lC33CurmTveBXuBWG6ahPQ/en-us_image_0000003600141469.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=799DD257B1ED4DE2B92870DFB14B66F3D2B42A48166F0A65C5BCC26020BAEE70)
 
   在本文的[多设备窗口形态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window)章节，有详细的开发实践原理和步骤。
 * 断点和响应式布局
 
   响应式布局是指页面内的元素能够根据窗口尺寸自动调整。响应式布局中最常使用的特征是窗口宽度，因此系统侧将窗口宽度划分为不同的范围（称为断点）。当窗口宽度从一个断点变化到另一个断点时，改变页面布局（如将页面内容从单列排布调整为双列排布甚至三列排布等）以获得更好的显示效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/GWpuK3ilSciisUMloXiM8g/zh-cn_image_0000002838651573.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=21149E40B221E3C5A58D7B72FA264DA618A31E84E70BF8195A96EDDB16857EE7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/upp_n4UDQwS5AZsZyNtvnQ/en-us_image_0000003600200011.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DD5542172819BF7CACE864AA7CAD4E0FB423748CBA9B0A9B8AC2503959D1A9)
 
   在本文的[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)章节，详细介绍了如何实现界面响应式布局变化。
 * 交互归一
@@ -115,7 +115,7 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
 
   交互归一是一种适配多设备输入的交互响应框架，将各类输入行为统一为标准化事件，确保界面在不同设备上保持一致的交互体验。开发者只需调用统一接口，无需为每种设备单独适配，从而简化开发流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/OXoXe_r2RsOJa9EaN79Fmw/zh-cn_image_0000002838771595.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B704F4E0AE9A8D95FFA712EBACEC502DC31A3C59F31AD7EF297683C1F2F14C1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-JXhb15bRDy477PyHk9yJA/en-us_image_0000003600081523.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=847E0CC7557D505F1D83F0D58AD6AE905E3B0CF644B8DC05B9A8E58CB521D81B)
 
   在本文的[多设备交互](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction)章节，将详细介绍交互事件的开发实践。
 
@@ -129,7 +129,7 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
 
 ## 场景案例
 
-依托HarmonyOS提供的"一次开发，多端部署"能力，开发者可基于一套代码体系高效适配多个垂直业务场景，实现跨设备、跨形态的应用部署。通过灵活运用该系统级特性，不仅能够覆盖手机、平板、智能穿戴等多种终端形态，还可快速响应金融、医疗、教育、交通等不同行业的多样化需求，全面提升应用开发效率与落地质量。
+依托HarmonyOS提供的"一次开发，多端部署"能力，开发者可基于一套代码体系高效适配多个垂直业务场景，实现跨设备、跨形态的应用部署。通过灵活运用该系统级特性，不仅能够覆盖直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、智能穿戴等多种终端形态，还可快速响应金融、医疗、教育、交通等不同行业的多样化需求，全面提升应用开发效率与落地质量。
 
 ### 业务场景案例
 
@@ -139,74 +139,74 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
 
   长视频、短视频、直播、音乐等类型的应用或业务场景很常见。这类场景的核心都是沉浸式的视频播放和互动，围绕此核心场景，此类应用有如下特点：海量视频内容资源（一目十行）；沉浸式视频播放状态（持续粘性）；简单的信息架构，层级扁平（适合做特殊设计优化）；快捷的手势交互，易学，沉浸感强（操作流）；注重作者与观赏者的互动（社交因素）；探索延展相关业务：多方同台直播、视频内商品推广（商业机会）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cIAAGEy5RAmJte4I2y4sFg/zh-cn_image_0000002810491664.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19B0A8969F31CC6D1F34FCA97364DB9E30F16B2C937B57C391311A2A05BFE58)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/7pR6D1YNT4CIsOaTHHQX8g/en-us_image_0000003600141470.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B44802B544A8E4CE574DE1B12EA41AE7F28E7BCF5DE97236295C54BA42F07B2)
 
   场景案例最佳实践：[多设备长视频界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-video-app)。
 * 社交通讯类
 
-  社交通讯类场景主要包括社交动态、IM 对话、通话、会议等类型的应用和场景。此类场景旨在让用户享受高效的浏览和互动交互。需要避免因为部分元素显示过大，导致大屏幕上交互效率降低。建议重点关注首页、详情页、对话页、通话页等，有针对性地适配以提高用户体验。
+  社交通讯类场景主要包括社交动态、IM对话、通话、会议等类型的应用和场景。此类场景旨在让用户享受高效的浏览和互动交互。需要避免因为部分元素显示过大，导致大屏幕上交互效率降低。建议重点关注首页、详情页、对话页、通话页等，有针对性地适配以提高用户体验。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/oixDAjgUT3a6DdPoUATbCg/zh-cn_image_0000002810651656.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C581CBAB43EEF10EBCA7D53C24B948B2B51CA738929DD7355B4FA7CD072F52)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/g4Q10P_6Rz6tWA8RWjtx-A/en-us_image_0000003600200012.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B8C1BE8B06C2E136E3A83DB487924D8FF85BA84BB657E79B983EA8487C6410)
 
   场景案例最佳实践：[多设备即时通讯界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-communication-app)。
 * 新闻阅读类
 
   新闻阅读类应用，本质是信息的聚合。首页和详情页是此类应用的典型核心场景。在宽屏设备中，首页需要进行延伸布局、重复布局等适配，以确保浏览效率更高；详情页使用左右布局往往能获得更舒适的阅读方式，达到边看边评的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ctsqaa1fSHugqEBYY5E8Fw/zh-cn_image_0000002838651575.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3ADBCEE9C8561F26D0046125272265427AF8DED2BECA45ABA080E6940886B0D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bJgcAcIiTPCR7QrjaCMpOg/en-us_image_0000003600081524.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0A94F7B8FF441631A6DE99D81DAE6B3DC7370012C56906BDD7A58140EB7552)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gS0lGGBvRHWi2S4SiqqZbA/zh-cn_image_0000002838771597.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=36DA331443B2B177ABF46F3CE9388445129549F58E8CB1E9F1A8BDC79BCAFF0D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Kjtv1_FoTbeCDuR6UQm5GQ/en-us_image_0000003600141471.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=920EDD9512311A77FFAA14B2692FB7AC32194E46EB462FF12F77DA0811C10BE7)
 
   场景案例最佳实践：[多设备新闻阅读界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-news-read)。
 * 电商购物类
 
   购物、买菜等服务类型的应用或业务场景，旨在让用户享受高效的浏览和互动。这类场景的核心是浏览商品、商品比价、直播购，因此，在大屏设备上可以向用户展示更多的商品选择，提供更轻便高效的交互体验。此类应用有如下特点：界面布局舒适美观、展示更多的商品信息、高效的详情对比、快捷流畅的界面交互、关键信息无干扰。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/oioJHULcQNW7ahAoQsnFew/zh-cn_image_0000002810491666.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=455786AD55DB0CE7B7195AFEC71562A41D684D19DFD806C061DC06B03FA6C66C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/XUDGQGcdTya1qg1ARAmbLw/en-us_image_0000003600200013.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC5EE3B97201950D77FA59FED9509823CB9A405B421E5038C67D5329D8F6AA9)
 
   场景案例最佳实践：[多设备购物比价界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-shopping-price-comparison)。
 * 便捷生活类
 
   便捷生活类场景主要包括点餐、观影、看攻略等。此类场景在宽屏上可以让用户拥有更高效和流畅的使用体验。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Qnv5inhuTOyPNo7Z7oEjfQ/zh-cn_image_0000002810651658.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B8EB6C16B6A3947EBEA7FA8758CA8A2AB005F15E3E68FC4F11831F02FEF60B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TUTyvQS4SGOFxkxOpoWpvQ/en-us_image_0000003600081525.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE2283165AB50D1ACB68D1474C09E07A36932D721F8396A13452770A567F2F0)
 
   场景案例最佳实践：[多设备便捷生活界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-convenient-life)。
 * 旅游住宿类
 
   旅游住宿、订票类场景通常包含火车/飞机订票、订酒店、查询票务信息等核心功能，围绕此核心功能，此类场景旨在让用户拥有流畅沉浸的用户体验，提供更轻便高效的交互体验。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/6ZNZUvuvSw2QTIThU_5XKQ/zh-cn_image_0000002838651577.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D21EBB942717AEDBE197DE17ABBE53615B367D143687D906DB0D1E01C5D5440)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/PmnsZni_R0K3wKDTYCICUA/en-us_image_0000003600141472.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B8DE61B0BEF9F5F0052B1D0F9A8B8F9DDBE3465D802CD880A83F0492A9DDDC)
 
   场景案例最佳实践：[多设备旅行订票界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-travel-accommodation)。
 * 出行导航类
 
-  出行导航类场景通常包含查询地点信息、路线建议、导航、打车等核心功能，用户可以通过悬浮面板体验到面板与底层地图间的交互，围绕此核心场景，此类应用有如下特点：手机使用底部半模态面板，其他设备上使用侧边半模态面板；面板支持多档位高度滑动调节；面板默认高度，需要依据屏幕尺寸的不同而有所区分，充分发挥屏幕尺寸优势；折叠屏&平板上侧边的半模态面板支持用户自行拖拽至左侧或右侧位置；建议折叠屏和平板等宽屏设备上，Tab放置在半模态面板内。
+  出行导航类场景通常包含查询地点信息、路线建议、导航、打车等核心功能，用户可以通过悬浮面板体验到面板与底层地图间的交互，围绕此核心场景，此类应用有如下特点：直板机、双折叠（Mate X系列）、三折叠、阔折叠使用底部半模态面板，其他设备上使用侧边半模态面板；面板支持多档位高度滑动调节；面板默认高度，需要依据屏幕尺寸的不同而有所区分，充分发挥屏幕尺寸优势；折叠屏&平板上侧边的半模态面板支持用户自行拖拽至左侧或右侧位置；建议折叠屏和平板等宽屏设备上，Tab放置在半模态面板内。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2winHQ43RVq-E1fxu50oSw/zh-cn_image_0000002838771599.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8D47E9F2BB4D82BFDE33ED0F942F3791E19A820F0E2392BC245AED2327E939)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/QtBTWEiBSiu1mRLjVs237A/en-us_image_0000003600200014.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=695834686662DD3CC4998179D12084D65651686F1C16DEDA6331694358B09A14)
 
   场景案例最佳实践：[多设备地图导航界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-travel-navigation)。
 
 ### 设备场景案例
 
-对于不同的设备，一多适配可以有效利用他们的硬件特性带来更好的体验，例如折叠屏的悬停、平板和PC/2in1的大屏等。
+对于不同的设备，一多适配可以有效利用他们的硬件特性带来更好的体验，例如折叠屏的悬停、平板和电脑的大屏等。
 
 * 折叠屏适配
 
   折叠屏产品具有独特的悬停态，即用户可以将产品半折后立在桌面上，实现免手持的体验。悬停态场景非常适合不需要频繁进行交互的任务，例如视频通话、播放视频、拍照、听歌等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/auCKFugMTNudlUkyADN19g/zh-cn_image_0000002810491668.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C35555511AB0083B8652374135ECC81519AD976F36D5AACDFEC34C2453C8EA7)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/dCcnf13WSeCcR8bGoKvhLg/zh-cn_image_0000002810651660.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA840D8FE116CD6D61684B2A1E3EDCAE46EF07541A3BE3083D13FF817EF3164)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NXPeF7eYT1-meXtYzsho_g/en-us_image_0000003600081526.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=711E814F6F7321123A8F8A775B9C9FBBCA56A18F59AEC18A88DDF06C17A0A100)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uGC59PwyT22AT8johwoHIQ/en-us_image_0000003600141473.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3C90F5B936C9880A0B9A6208CB14291E1753DE1A44BB52AEC116AC1DA78F6D3)
 
   展开态不应出现页面跳转、操作步骤增加、操作更复杂等体验下降的情况；不应破坏应用内原有的沉浸式体验，避免仅仅为了扩充内容，或强制应用分屏而过度改变用户体验和用户习惯；在折叠态和展开态之间切换时，需要保证当前任务的连续性。切换之前的任务和相关状态能保存、延续，或能够快速恢复，给用户提供连续的体验。不发生闪退、重启等异常。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hNnjjSKKQEaEDetoYTtwKw/zh-cn_image_0000002838651579.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD4B6FFF524160979A29378AB0FA99DD385B60127C78A175F9B00193F8F6A79)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/N3oN8eLGT2WPq48z7V7cuw/en-us_image_0000003600200015.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FA21C78BF90BBC1A47ED9CBEBF5DDD58029D809DBFDB154F672796E508AE530)
 
   折叠屏适配的详细开发步骤，请参见[折叠屏悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover)和设备场景[双折叠应用开发](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-foldable-guide)。
 * 多端设备支持
 
   针对不同设备的特性，在开发过程中需充分考虑其硬件能力与使用场景，从而进行有针对性的设计与适配。
 
-  以平板和PC为例，作为HarmonyOS"1+8"全场景生态中的重要终端，它们在学习、办公和娱乐等日常场景中发挥着关键作用。要开发体验更优的应用，开发者需首先了解这些设备的独特特性：
+  以平板和电脑为例，作为HarmonyOS"1+8"全场景生态中的重要终端，它们在学习、办公和娱乐等日常场景中发挥着关键作用。要开发体验更优的应用，开发者需首先了解这些设备的独特特性：
   * 大屏高分辨率：相比手机，屏幕更大、分辨率更高，可承载更丰富的内容展示与信息布局。
   * 横竖屏支持：可根据用户习惯自由切换横向或纵向显示。
   * 多窗口模式：支持全屏显示或自由窗口布局，提升多任务处理效率
@@ -241,9 +241,9 @@ UX设计原则应该考虑多设备的"差异性"、"一致性"、"灵活性"和
 
 ### 工程结构
 
-HarmonyOS应用的分层架构设计基于一套代码工程，支持华为手机、PC/2in1等1+8全场景设备，实现了"一次开发，多端部署"的开发理念，包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。"一多"推荐在应用开发过程中使用如下的"三层工程结构"。
+HarmonyOS应用的分层架构设计基于一套代码工程，支持直板机、双折叠（Mate X系列）、三折叠、阔折叠、电脑等1+8全场景设备，实现了"一次开发，多端部署"的开发理念，包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。"一多"推荐在应用开发过程中使用如下的"三层工程结构"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SiVShtmUQTihPx9Ol4gqsA/zh-cn_image_0000002838771601.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=599038A51D2869BF352B9A451ED35C3CC7129786439129101D09BFCD5767E1CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7X6hJ6g4RROudf0eKI3p7A/en-us_image_0000003600081527.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EFE5176F31E2307834A7BECDAEC1996CAF649E731495E8B589304EDC9CD415A)
 
 * common（公共能力层）
 
@@ -288,7 +288,7 @@ HarmonyOS应用的分层架构设计基于一套代码工程，支持华为手�
 >
 > * 开发阶段应考虑**不同类型设备间最大程度的复用代码**，以减少开发及后续维护的工作量。
 >
-> * 整个代码工程最终构建出一个[应用程序包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-package-overview)，发布到应用市场中。
+> * 整个代码工程最终构建出一个应用程序包（详情请参考[应用程序包概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-package-overview)），发布到应用市场中。
 >
 > * 参考链接：[分层架构设计](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-layered-architecture-design)。
 

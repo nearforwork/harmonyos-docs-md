@@ -64,7 +64,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F3rucKcLQKSJyFOJmIwO0A/zh-cn_image_0000002838551433.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79C2A3FA1338C4E5CC3696375566221ABE11164BC29C87BA09B2FD91D27BB69)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/elzeCpJVTeyo5l9TmpR9Ig/en-us_image_0000003600142214.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BD489460707FB366C461D013D608D8558D2848A337BD772D7ACC25317A1537B)
 
    ubsanTest.cpp第75行代码触发异常，结合代码确认为执行*pointer=42时触发的异常。对异常代码逐行解析如下：
 
@@ -80,7 +80,7 @@
 
 **修复建议**
 
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
 
 ## 成员指针未对齐访问
 
@@ -99,7 +99,7 @@
 
 问题分析步骤如下：
 
-1. 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x' 字段获取访问对象类型，其中 x 表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
+1. 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x'字段获取访问对象类型，其中x表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
 2. 根据UBSan输出的调用栈信息，分析报错栈，确认触发异常位置，并通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，即可定位到触发异常的代码位置，分析对象指针来源。
 
 ### 关键字
@@ -137,7 +137,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZRsCOBwSTpOoJOUZxEp5Kg/zh-cn_image_0000002810391504.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA465E3CCF97BB9C076A2F47EF4FE526CB8B49BE629A7A7A7A16582A8595F38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/11V7iP67Q5O0c7Y2iM9JNg/en-us_image_0000003600201756.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0769FE3ADEDF51C2874BB1E5D69F056D7A8E9CE6CFB4E7DD744E2EE3845892D)
 
    ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
 
@@ -155,7 +155,7 @@
 
 **修复建议**
 
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
 
 ## 数据类型转换异常
 
@@ -213,7 +213,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qutd9YIJQHeAzUXen4L6DA/zh-cn_image_0000002810391502.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=35871274732C58FAD518219A50E2778A76E3831E6C170769CC59BCEAEDCFDA13)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Rhd-w3XJQzq5bji7SNhKYw/en-us_image_0000003600082268.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC2E375CD903992C188381A8FCC151780EB053FCC470D713B18A3779B572064)
 
    ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
 
@@ -289,7 +289,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1yGmeCmLQA-fMtiUShL1cQ/zh-cn_image_0000002838551431.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=367B5F09B77FA9B6D0A729B9D12C6C4D82ABE5F5D4DEF67B67017AE067D37B83)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/SU3bJwNQR9iZomqLWaPQYA/en-us_image_0000003600142215.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9BEBDEB28CFB69CD66E40BFEAAB1C86FC02092D58FCE2DAC3709806337ECB2)
 
    ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32_t result=a+b时触发的异常。对异常代码逐行解析如下：
 
@@ -299,7 +299,7 @@
 
 **问题结论与总结**
 
-程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发 signed integer overflow 未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
+程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发signed integer overflow未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
 
 **修复建议**
 
@@ -340,27 +340,27 @@
 
 1. 查看日志内容，确认故障类型。
 
-   证据1：日志中明确给出异常为：outside the range （数值超出了表示的范围）。
+证据1：日志中明确给出异常为outside the range（数值超出了表示的范围）。
 
-   ```screen
-   Module name:com.example.dfx_test
-   Version:1.0.1
-   Pid:43896
-   Uid:20020227
-   Reason:UBSAN
-   D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30: runtime error: 1e+51 is outside the range of representable values of type 'int'
-       #0 0x5bb04d20fc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xa120fc) (BuildId: 34c5b8971bd527fc753fc7de411e5e022390de79)
-       #1 0x5a9164fad0  (/system/lib64/platformsdk/libace_napi.z.so+0x4fad0) (BuildId: 69af531e347ee63c838c4f14d23380da)
-       #2 0x7e483ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
-       #3 0x7e479dfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
+```screen
+Module name:com.example.dfx_test
+Version:1.0.1
+Pid:43896
+Uid:20020227
+Reason:UBSAN
+D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30: runtime error: 1e+51 is outside the range of representable values of type 'int'
+    #0 0x5bb04d20fc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xa120fc) (BuildId: 34c5b8971bd527fc753fc7de411e5e022390de79)
+    #1 0x5a9164fad0  (/system/lib64/platformsdk/libace_napi.z.so+0x4fad0) (BuildId: 69af531e347ee63c838c4f14d23380da)
+    #2 0x7e483ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
+    #3 0x7e479dfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
-   ==com.example.dfx_test==43896==Process memory map follows:
-   ```
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
+==com.example.dfx_test==43896==Process memory map follows:
+```
 
-2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
+1. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eilWhQjtTza9MR7cbeDDjA/zh-cn_image_0000002810391500.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=775A757334472A2627E314BC8D554CD03DEA3EA259BA2F054FBA144DE30261ED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/e5bQqdI9QzG8_CDZc1IxVA/en-us_image_0000003600201757.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD116C7C8E227D63A40FC3D053D2C6961440E8ABFCCD9C30B7A5AD7DA9D8650)
 
    ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
 
@@ -433,7 +433,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9HIm4YnMTG61M1z7MKPAxA/zh-cn_image_0000002838551429.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=67DAC3A6EC84D81433B15E0415E7DC3C524F1BA2CD5F548BBF616AF409EBF3F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/MNzyNV4CTnCvtOhSC32M3w/en-us_image_0000003600082269.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7A1452748A2FB96B1166690DBC376EF2C96DDC30F928D1AC3563224D78EEA2)
 
    ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
 

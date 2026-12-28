@@ -82,15 +82,15 @@ smaps维测关键字：LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO。
   * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
   * 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Llb7uzKmT4ivmowLmI6DGQ/zh-cn_image_0000002838672277.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=13A9A4567F37625846542FF7804CA51CE649FA8D8D32317E46303BBED7F6D99E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XqAoVn6-Rcmsx2ot1Gtrvg/en-us_image_0000003600082287.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2406A484D037DBAEA824FC9B724C27774E6187BE44573A1AD7A052114B77077C)
 * 分析内存栈指向的代码段，可以得出单次点击"mmap"按钮，会通过Native层MmapMemoryLeak()函数，申请一次超大匿名页内存且未释放：
 
   * ArkTS层函数如下图所示：响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LVvf3IFqTb-4ljajVHYPZQ/zh-cn_image_0000002810552344.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF92D8B8BDDBCA4BFA82C9F3FB8E9F6D9D821AD7A8FFCB0A90E0DE33FCF266E)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/fluLX2PrSkStxloS-P9d3A/en-us_image_0000003600142234.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E985F31619DF516F70FBC1F69982A931157B58D2096B1A9E957CB0D9871C5398)
   * Native层函数实现如下图所示：每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DxxjvM2ZRRWlUjH6H9M0IQ/zh-cn_image_0000002810392336.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B68591B53626F0382093134EA23EFDBCC689CCE3C50FB91B02333C1B7D94FB9)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/qgFkPI2wTC-uoZBU2F1QZw/en-us_image_0000003600201776.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D93F88A2FF203BCDC01D32B9A3478DA0294448412A839940E0A250E69B5BE5F)
 
 **开发态问题分析思路：**
 
@@ -98,18 +98,18 @@ smaps维测关键字：LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO。
 
 * 完成录制后，在下图①处Memory的options按钮中选择下图②处AnonPage Other复选框，观察下图③处AnonPage Other内存增长趋势，发现AnonPage Other内存的增长趋势最明显：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PWadu9_lQfeoezPvsNdjaA/zh-cn_image_0000002838672275.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=57586BACE42C93DE4B86D3127A732AA940C4185902A3587D89487B21018E5312)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/-HUmxtHiQqqN_qKE1oKXqA/en-us_image_0000003600082288.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43AAB64DC0732C424DCA9E726B95481267A2AD352295BF764F80A51C8F4D6AD)
 * 选择①处ALL Anonymous VM中的VM:others泳道如②处，单击③处Call Trees查看内存申请调用栈，单击④处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图⑤、⑥处框中所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PibuuLfgSpW_VrFGSuIuDA/zh-cn_image_0000002838552259.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E70FE3FF3A676017E8957C80318CF84A660B5575BEC77D512C05D782260840A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/53iV2F-wROm1O19a9RUTBA/en-us_image_0000003600142235.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7B092837E61DC2804F1BDF7A651BC1C22BC5577D9F8D1D3D0D89C73D9C5937)
 * 根据调用栈能够找到具体的代码行，通过分析代码功能，发现每次点击按钮"mmap"，ArkTS层会响应点击动作，并调用Native层的MmapMemoryLeak()函数去通过mmap申请500MB匿名页内存，连续点击多次按钮后，最终发生了RSS内存泄漏。
 
   * ArkTS层函数如下图所示，响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4xRXPZt7QSqR6u8ooo_-2A/zh-cn_image_0000002810552344.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=64547942C9657B1F77439AC6D81AF58C03813FF5C8ACE2EAD94D3BD827F380B8)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mpwmPqesTl-yiZHWqVwPrw/en-us_image_0000003600142234.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=168D8F69CCDBA60129B895E9CF7823749CDAB305F59F0AB0492FD0336E7FC8EF)
   * Native层函数实现如下图所示，每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7GAHhTfCRDKn6QULaMxbvg/zh-cn_image_0000002810392336.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3CB1F1327BB52DB88D2C64B15CCE5F113F44D8F45D359E5329D46CB8133C68C)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/CS1EYQ76RC6ClozoKN-UCw/en-us_image_0000003600201776.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92C7433FEDA817D973A7E7DFB8F58A50D0976C187DD362D9CD4B10FE81E478B)
 
 ### 预防建议
 

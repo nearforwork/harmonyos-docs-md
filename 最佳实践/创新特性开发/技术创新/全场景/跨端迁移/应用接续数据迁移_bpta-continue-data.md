@@ -11,7 +11,7 @@
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0724B224A0B38CB50615B75CDEE98899037663E5F81B088DB8CCC981ED3F2326)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qDprszbYQ6yCa6mg8C1Q8A/en-us_image_0000003600081945.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E9688E5D106032B52FD92ACDC3E835D2BF09F56049803FD7F3C17503B12A6BF)
 
 实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#运作机制)。
 
@@ -19,7 +19,7 @@
 
 接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#启用应用接续能力)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#配置应用启动模式类型)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#源端保存迁移数据)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#对端恢复数据)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2EF2675C4297166C697A8B4787FC12EF648BAF31B68BFC9823AFB8B1121BD9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RWxeSNkpQuiRUo882sFPWA/en-us_image_0000003600141892.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=52862CFD209148FE73E8346E973B0E80A9D322EBD3D8F1F3FEFFDE3927D88F7A)
 
 ## 使用want.param数据迁移
 
@@ -240,7 +240,7 @@
   对于图片、文档等文件类数据，需要先将其转换为资产commonType.Asset类型，再封装到分布式数据对象中进行迁移。迁移实现方式与普通的分布式数据对象类似，下面仅针对差异部分进行说明。
   * 在源端，将需要迁移的文件资产保存到分布式数据对象DataObject中，执行流程如下：
 
-  1. 将文件资产拷贝到分布式文件目录下，相关接口与用法详见基础文件接口。
+  1. 将文件资产拷贝到分布式文件目录下。
 
      ```TypeScript
      async writeDistributedFile(buf: ArrayBuffer, displayName: string): Promise<void> {

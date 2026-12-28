@@ -2,7 +2,7 @@
 
 ## 概述
 
-自动化测试框架（[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkxtest-guidelines)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor)）构建系统，整合了UI测试（[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest)）、单元测试（[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
+自动化测试框架（[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkxtest-guidelines)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor)）构建系统，整合了UI测试（[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest)）、单元测试（[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
 
 该框架涵盖单元测试框架（[单元测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines)）、UI测试框架（[UI测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uitest-guidelines)）和白盒性能测试框架（[白盒性能测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/perftest-guideline)）。
 
@@ -14,7 +14,7 @@
 
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CCLQ_ODJSbagvUGWyDxFqw/zh-cn_image_0000002838672041.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5BAD35F5A65C23EAAF2C943ACB132EB909FFC05234CC18D3495F3CF70539B26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g6DHM7mOQl-J-kNUlT564A/en-us_image_0000003600082484.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA6CCA47510AE364E098E1368BCD68589A0B4C54C973EE842B7A73785F2FDC5)
 
 ## 场景案例
 
@@ -29,9 +29,9 @@
   使用单元测试框架通过Mock隔离被测代码与外部依赖，在无需启动完整应用的前提下，对应用逻辑（如工具函数、业务服务等）进行快速、隔离、可重复的验证。本文采用该框架的以下特性来实现单元测试：
 
   |特性|使用说明|使用场景|
-  |:-------------------------------------------------------------------------------------------------|:----------------------------------------------------|:-----------------------------------------------------|
-  |[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)|通过describe、it等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。|定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。|
-  |[断言能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)|使用如assertEqual等断言接口判断检验实际值是否等于预期值。|检验函数功能是否正常。|
+  |:-------------------------------------------------------------------------------------------------|:--------------------------------------------------------|:-----------------------------------------------------|
+  |[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)|通过describe()、it()等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。|定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。|
+  |[断言能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)|使用如assertEqual()等断言接口判断检验实际值是否等于预期值。|检验函数功能是否正常。|
   |[Mock能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#mock能力)|使用Mock能力，Mock自定义对象的函数。|函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。|
   |[数据驱动](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#数据驱动)|使用数据驱动能力，对测试套或者测试用例执行若干次。|多个测试用例或测试套有相同类型参数，如：进行压力测试。|
 
@@ -43,13 +43,13 @@
   |:--------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   |查找组件|创建[On](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#on9)对象，通过[id](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#id9)或[type](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#type9)描述目标控件，然后使用[findComponent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#findcomponent9)根据目标控件的属性要求查找该控件。|
   |模拟输入|通过[inputText()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#inputtext9)模拟文本输入。|
-  |模拟点击|通过[Component](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#driver9)中的click属性模拟点击。|
+  |模拟点击|通过[Component](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#driver9)中的click()属性模拟点击。|
   |模拟触摸屏手指滑动|通过[swipe()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#swipe9)方法模拟对轮播图的滑动。|
   |等待页面加载|使用[waitForIdle()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest#waitforidle9)等待当前界面的所有控件空闲后，再进行下一步操作。|
 
   UI测试流程图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rkmz2jw5SviVnNUtqx3g_A/zh-cn_image_0000002838552027.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5493808EDAB8FB654DA831EA6F525646E988D85B0B44587444E71A912E97A8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YmpgkCVET-aorBcsGd9bAg/en-us_image_0000003600142431.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC905E0F630A7AB5F5CED7AC4B1DF98FD53B035DBA54D1E965361C0855A893E)
 
 ### 开发步骤
 
@@ -61,7 +61,7 @@
    Hypium是OpenHarmony上的测试框架，提供测试用例的编写、执行及结果显示功能，用于OpenHarmony系统应用接口和应用界面的测试。使用DevEco Studio打开测试项目，并按以下方案进行配置。
    > 说明
    >
-   > 本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
+   > 本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
    * 方案一：通过ohpm命令下载@ohos/hypium。
 
      ```screen
@@ -70,14 +70,14 @@
 
    * 方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的"Sync Now"同步工程，即可使用对应版本的框架功能。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/omWLCKBsSJuzAbAMZl92RQ/zh-cn_image_0000002810392102.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE640BAE0DBFA6D0BFADA0FB1C91AA7981D2705800A48D69716B9FDA5D64750)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7rLYjhpYQfK8Rlh2pMIznA/en-us_image_0000003600201973.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=53459CE0012D6E15B547C9BEDEDF8576056E418E5E6FC876496D8984BFF82FE0)
 3. 新建测试脚本
 
    参考[创建ArkTS测试用例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#编写单元测试脚本)。
 
    启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Av0Nc10RRsuYXECezGTcYA/zh-cn_image_0000002810552108.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=91214082A9A2BF39447B3EB5D13A6DA43352E0680555F8832C520B5A20158B87)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/zxgk9hFjTHKCipnHZ3ytWg/en-us_image_0000003600082485.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3762E60BCE6563903948F3EDCD08C02F47E9255647A251E68AE49A6E86CC5828)
 
    在自动化测试中，常用[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)的it定义测试用例，其参数如下：
 
@@ -87,7 +87,7 @@
    |attribute|TestType | Size | Level|是|测试类型，用于标记测试用例的类型。|
    |func|Function|是|异步函数（async），包含测试用例的具体逻辑。|
 
-   使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry(AbilityDelegatorRegistry)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitydelegatorregistry)获取应用包名，构造want启动对象、调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)）和assertEqual()（[断言能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)）断言当前页面是否为预期启动页面。
+   使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry (AbilityDelegatorRegistry)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitydelegatorregistry)获取应用包名，构造want启动对象、调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)）和assertEqual()（[断言能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)）断言当前页面是否为预期启动页面。
 
    ```TypeScript
    const delegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
@@ -211,7 +211,7 @@
 
      数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hI6ujTPWTyqqlhaRDP0xNA/zh-cn_image_0000002838672049.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164268860A387255754DF86D916BF7A310318B46527734CAFA59E419AD972B2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XVcSoyh8Qh2_AoevQ3iNCg/en-us_image_0000003600142432.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C827C67BFCACE35C0A39737EC4F0C142A22835BFF6F9E6967A7F07383C0F7785)
 
      定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)。
 
@@ -415,7 +415,7 @@
 
 自动化测试实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1BL9sAqPQdajyXeyzJEspg/zh-cn_image_0000002810552112.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3324DC5A07CAEE9A0E606FB35F886249B40EB8F1B609CBCF1F237AAE50A0E783)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/0GVuows8R_yU0PqsIhtplA/en-us_image_0000003600201974.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7CA52343C11F21E4874B504CB2931E72F06928DA1DB30868D877ABC64B15FF)
 
 ## 常见问题
 
@@ -425,7 +425,7 @@
 
 使用[assertInstanceOf()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)检验自定义数据类型，脚本运行时报错"Error in getFirstGridData, [object Object] is [object Object]not ItemData"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vYZef_jMToyBLe6JX8ZBwA/zh-cn_image_0000002838552021.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE3882CB9BF87DCDF898B0ACA3DAF3262BCB441D58273C13F2BAA1F7692E74F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q9unJdxWSY26A8XmbPYQOA/en-us_image_0000003600082486.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F503738953B6C60E6DAAE533EAB20C3F47D8186F16004570AC05E6BCF707C00)
 
 **可能原因**
 

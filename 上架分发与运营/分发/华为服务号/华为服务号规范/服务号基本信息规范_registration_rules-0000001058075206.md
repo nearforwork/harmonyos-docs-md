@@ -32,7 +32,7 @@
 
 您上传的Logo图片将会被展示在服务号主页等任何使用到服务号LOGO的区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/e1Ctpm_QR4WLRXaAreGJtA/zh-cn_image_0000002558665172.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=37281B14E8CD54136244BD5695F59C04FACC42523B358BB1ABE97C24943F9E28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AnyATbYQQ7WDDW5OUxfbfA/zh-cn_image_0000002558665172.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E12DCD1C1A01CD453DF3C5907F55C87E8E1897BA4267362AF894DEBEA49D20E0 "单击放大")
 
 尺寸： 240*240（1:1）
 
@@ -47,7 +47,7 @@
 5. 图片切图为直角，系统会自动切圆角，不要再单独添加圆角；
 6. 图片不能有透明度，会导致深色主题显示异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0q5xChnRQQurr0n_0QdU1w/zh-cn_image_0000002558505520.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=20DBC9977804E2E98BD5500CE664CD5543E092EB03D7DBF531E0AA85583DAEF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/qA8n124XTBaoRSxjhn5MLA/zh-cn_image_0000002809934368.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CEC96739AB95F3EB6FB0128B5F6BBA6B0462F50DC5AA7898C3CBD492C06FBDD "单击放大")
 
 ## 宣传图片
 
@@ -55,7 +55,7 @@
 
 您上传的宣传图将会被展示在欢迎消息卡片等区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/MRfy7fDhQoG4iTvh4Q55nA/zh-cn_image_0000002589065063.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=344F38357E33186057C5B52474E8516B7D90B58F03F5EFAA762D564732BEA17A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PRDNfq6hSo2frAjcbK0a2g/zh-cn_image_0000002589065063.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD8679226E034A3D86D6A17A803F7A3964CDEB5F1001DE34B43F364C08AA6433 "单击放大")
 
 **图片规范**
 
@@ -77,7 +77,7 @@
 
 您上传的宣传语将会被展示在欢迎消息卡片、一键关注组件等区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/xnKBixCtR9mf90xbF1h2Iw/zh-cn_image_0000002589145003.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=15074140DCD98B5628A96CCC449FDFEB549C989EAA9C8F5AB02B75F934DDAD4F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tBCimFyZQ8-50m1stjI1MQ/zh-cn_image_0000002589145003.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C99660DA15A0FACBEECDB79C9EE877AD55C741D697282A250DA6D367A429B7F "单击放大")
 
 **标题规范**
 
@@ -97,7 +97,7 @@
 
 服务号简介将展示在服务号主页等区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/tIpw985VTeau5myqpxfqqQ/zh-cn_image_0000002558665180.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=4094A2C94EBA99A77E61E961DE8934FFBD82086E2A118C535760DBC57A394301 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/j0-HMqn-QJys8ccIaMrm2A/zh-cn_image_0000002558665180.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=997E750329D28C600B86EC1070F264972E9BCD34CA020258119CE772B186AACE "单击放大")
 
 **简介规范**
 
@@ -133,7 +133,7 @@
 
 服务号客服信息将展示在服务号档案页等区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/No9e_BsfSJmsNnvQI6HQkg/zh-cn_image_0000002558505526.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=354802867E6464E8C9762910F847821CFDBB58F9E672F55DA4E8D8DFA1961ADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4JIAo7AJSmmrOcfGJKZoyw/zh-cn_image_0000002558505526.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D01AE304F8DEE46F9A4F417D91DE509F490373B427F13275EEAD6192DAA7987)
 
 1. 企业客服电话仅支持录入固定电话、企业短号、400的企业电话，不允许填写个人手机号。
 2. 企业客服电话需有效且正常提供用户客服服务，信息审核期间平台可能会拨打该电话进行确认。

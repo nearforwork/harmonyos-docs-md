@@ -14,11 +14,11 @@ CPU使用率表示进程在CPU上的运行时间占总时间的百分比，计�
 
 1. 连接设备，打开命令行窗口，输入hdc shell进入设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wKDDv9veSKi1Ju9MkXap3Q/zh-cn_image_0000002810551214.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3587ED4080F68D075CD7B909017E1F9BB069155DC13E6062620DA9F0F01D8D5B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/NDTzPKFrQKqS4YkUi_KnhQ/en-us_image_0000003600201693.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE82F577638CECC7622833AF1725A4D40FCD8A4993B3447903FDF59BE8966FB9)
 2. 输入ps -ef | grep bundleName，查询应用使用率的进程号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tAQ-Cab6S0yJnvz4MaeYTg/zh-cn_image_0000002810391208.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9F01D4DA0C74835A3C69803A81B3D89D7737C6E5354250A647DE53454F181F)
-3. 输入：top -p xxx，查看对应进程的使用率。查询结果中，CPU列显示进程的实时使用率。其中，xxx是进程ID(PID)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/vGOk_5K5SRK4A2Ngse7KHA/en-us_image_0000003600082205.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC344118ECED17B818E17A32C0D17680D2DC41C7B6BEEA6C4AE937CF1210F3F9)
+3. 输入：top -p xxx，查看对应进程的使用率。查询结果中，CPU列显示进程的实时使用率。其中，xxx是进程ID（PID）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cZ5AClsxQ8qodHvxHE18vA/zh-cn_image_0000002838551129.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=17AD75BFA270FD1549598CE4DD8979E5848F26FC88644780A1D5156C7786EF9A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/6sqtXpySR6yqPaLKipAOIQ/en-us_image_0000003600142152.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=05FCE67357D9B9D6770CA19E6D1FC69EE34C529E8877499689863A7FA1E250FB)
 

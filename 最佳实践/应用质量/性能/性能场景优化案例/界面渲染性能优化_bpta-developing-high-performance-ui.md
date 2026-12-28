@@ -7,7 +7,7 @@
 * **[高负载场景分帧渲染](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dispose-highly-loaded-component-render)**   
 * **[长列表加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list)**   
 * **[瀑布流加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-performance-optimization)**   
-* **[Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-improve_grid_performance)**   
-* **[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper_high_performance_development_guide)**   
+* **[Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-improve-grid-performance)**   
+* **[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper-high-performance-development-guide)**   
 * **[组件冗余刷新解决方案](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-redundancy-refresh-guide)**   
 * **[马良GPU渲染优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-maleoon-gpu-best-practices)**   

@@ -26,5 +26,5 @@
 
    > 说明
    >
-   > 需导入ohos.hidebug模块，该API从API version 12开始支持
+   > 需导入ohos.hidebug模块，该API从API version 12开始支持。
 

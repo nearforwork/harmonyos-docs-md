@@ -6,7 +6,7 @@
 
 音频渲染流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/LfTHeGDaTkWrNRqoBYdnZA/zh-cn_image_0000002811166832.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B9996EF2EA1ADC2B14B1C3F10E11C8D4981F647D7964DAF4BF3B6051E515CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qT9_rTlSVaUne72fpS6wA/en-us_image_0000003600201389.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D10DFEFFA00F63690232A85479AAADE655C4C2C007986A3533FB07CBD2F161EE)
 
 * 应用（Application）：用户或上层软件发起音频播放请求的起点。
 
@@ -232,7 +232,7 @@ pause
 
 3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bXbQP4oLSTuS22IkCERECA/zh-cn_image_0000002811166832.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8461514DECC3DA19F199B265F5C7C25517422AFBAEC3C5BC653D6FC12FD4715B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SnZ06TIHSni2L-fSlSOcdw/en-us_image_0000003600201389.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0DBF19D540FC05F808A24779A0EF012615CC392303C15B57AEBFCE58E0FE2DC)
 
 ### AudioRenderer异常释放导致播放无声
 
@@ -259,7 +259,7 @@ pause
 
 2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5e7eYDS1Spyw0CYbf1VArA/zh-cn_image_0000002839206753.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=792184C0EC478750948C64D45FE2C7820B0694912F22D539C6A6A1AE9E7E9DB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ktK8XbrUTEC2c55p9hHgVg/en-us_image_0000003600081901.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5316FE935DA0B48DF93281E16A3FABE653B16A375D2B3D9133C46BBB75371688)
 
 ### 焦点冲突导致设备切换后无声
 

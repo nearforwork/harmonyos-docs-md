@@ -107,18 +107,18 @@ NativeHeap过大、匿名映射过大、文件映射过大等单类问题各自�
 
   * 参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)选中Native Heap泳道并找到内存申请异常的内存及其调用栈如下图所示。从图中可以看出这份内存栈共申请了12次402653184字节大小的内存块，总共申请了4.5GB内存，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6OBKjbIbSEuhj0u3hT1_ww/zh-cn_image_0000002838671339.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C6293D4B8EEE3442035BC64717FCE827CE39D9D5827FB687D907DB6F103D4E)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/oLn6LaiiTcuDwP4g1VPrdg/en-us_image_0000003600201779.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0232BE983609B3847BBABF8F7AD09FFE7B4248633D8EADE2C6CB08104B41FD8)
   * 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存但是未释放，最终导致NativeHeap内存占用过大。内存调用栈指向的代码段如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/vlH9lDcFS-STZZT5kR_WYA/zh-cn_image_0000002810551406.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBCB5ABAE7BFFF4AEE60455B4BC78C108DDCB762AD4028EC42F1FBBB4379838)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-ZCCpGxoSQO8E7IcxQta3A/en-us_image_0000003600082291.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=311605C4DC84E486207F27304F00D1F5D35BF633D93ACAF8EC955E3043C5C9DF)
 * 再分析占用第二大的匿名页内存，并找到匿名映射过大的原因，具体步骤如下：
 
   * 参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)选中VM:others泳道并按Bytes列从大到小排序，找到内存申请异常的内存及其调用栈如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/8SQVzMwSSLy7FmuRR1IonQ/zh-cn_image_0000002810551408.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F94BC18BC49FF8ACD0222FB08DE553520F7030F06B4F1DB11C14BCF8DBE666)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EtFdFEHfSsWjxQuBTPyktw/en-us_image_0000003600142238.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=397A1DD66B0E6A6313668CD09F1202D781E331E3E128BDBED27A735BA9744CBA)
   * 分析内存调用栈指向的代码段，发现应用通过Native层MmapMemoryLeak()函数申请一次超大匿名页内存且未释放。累计申请过多导致匿名页内存过大。内存调用栈指向的代码段如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/YfBoNYFXTceiu1fgYkyBbA/zh-cn_image_0000002838551325.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=169B916A029A6BED4C3BC4705AFF02151BEC65450BF924562EC6F1C3E48E31FB)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ZX7dgK9CQMuXK8lEPJVp0Q/en-us_image_0000003600201780.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C71CEFC70E1CAA8F1946C9FD6A0290D614814AD9C74F78F71936A4D4A15C47E)
 
 **开发态分析思路**
 
@@ -126,24 +126,24 @@ NativeHeap过大、匿名映射过大、文件映射过大等单类问题各自�
 
 * 完成录制后，单击下图1处Memory的options按钮展开观察内存类型，并在下图2处选择除了GL、Graph外的所有内存复选框。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/KJRzx7ilSSiMzMdjicGWCQ/zh-cn_image_0000002810391396.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AD1BFD1D03CDDF807F572750DF3D6E7B2BAAB249FF29C3C272D4A92D3E09BA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/jy438tL3SN2phEKN5pjVvw/en-us_image_0000003600082292.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D170085B8764A13338CA03E72F81E9FEF7EA8035519EF8750CFA8C9B9FD9535)
 * 展开Memory泳道，观察每个时刻各子类型内存占比与增长趋势如下图：Native Heap和AnonPage Other两个泳道存在明显增长趋势，应该优先排查这两处内存是否存在泄漏。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/vnMABYeiQ_uWyzLW5wLffw/zh-cn_image_0000002838671337.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC76DD39ACE2B3B167A8B3654392C84CC02D57E2BD8A5C89C2BE227BF5E8ABC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mwZVvSsHQHyVqIVhX_WnvA/en-us_image_0000003600142239.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A527A49E3BA9A3FAFFFE0AB52948A23EE951C128EA48F4B138AB84349DD32E4F)
 
 
 * 选中Native Heap泳道并找到内存申请异常的内存及其调用栈如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GntTBTR_RA6mMaAIuGdcgA/zh-cn_image_0000002838671339.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF0C2ED7714FFE17164848387F8179E9DA451EA5ABE7D58789F34C13160CC93B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/XjEB0IsST9eV_Jgt2Oayyg/en-us_image_0000003600201779.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B447645848C223E71B6DFAAA55222361A1DC3DB3DF2AC7F62D14285DDF6700)
 * 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存但是未释放，最终导致NativeHeap内存占用过大。内存调用栈指向的代码段如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/M5OexMLeSfm3uzb_YCT32g/zh-cn_image_0000002810551406.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4790D3A7B11F6412D4F8D58F59DAF75A32D1340DFB72FBD5B92ADA7DD9A768B3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HG981-z8QoK1AVcPP7J_Eg/en-us_image_0000003600082291.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C466705EB7245B730CCC97B86032C841942A3DA7905F404A2F58459DEEC5175F)
 * 选中VM:others泳道并按Sizes列从大到小排序，找到内存申请异常的内存及其调用栈如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bNgsSr4cTH2gs92MLEsrhw/zh-cn_image_0000002810551408.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7073766AF6DE68B54E06C2759A40C8482705D9C48E9703C78915F94896305D62)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/-dsa4RMfTuaWMHH8DuLHSg/en-us_image_0000003600142238.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D01C8B2A9FCBD778E4B39D71531F60962DCC0D2C9CCF47EF03A2568B9034FD8)
 * 分析内存调用栈指向的代码段，发现应用通过Native层MmapMemoryLeak()函数申请一次超大匿名页内存且未释放。累计申请过多导致匿名页内存过大。内存调用栈指向的代码段如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7d1TZvQ0RxK1KHlbHinOvQ/zh-cn_image_0000002838551325.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9ED254A616BF1950909617EDE99C674F0257453B5036952FBC3AD326FD84987)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/LACdaKHvQpuCwawdC-8LPA/en-us_image_0000003600201780.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=433DA5187C8BB8871C059B8649607C38F89DF6C59439F5257BF4A76D9907C787)
 
 **修复建议**
 

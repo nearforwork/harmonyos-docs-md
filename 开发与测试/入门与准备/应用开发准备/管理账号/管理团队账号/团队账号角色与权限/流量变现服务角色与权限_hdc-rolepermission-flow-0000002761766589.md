@@ -6,7 +6,7 @@
 * App管理员：查看、管理流量变现服务媒体展示相关操作，查看相应报表信息。
 * 数据运营：查看流量变现服务数据和报表信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LC5S5qiSQYquUq7gey9zPw/zh-cn_image_0000002732287398.png?HW-CC-KV=V1&HW-CC-Date=20261221T093631Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E14DD341211DC1A610C641DB1A9126E74285BA996EC77BA77063C48FA11A25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LC5S5qiSQYquUq7gey9zPw/zh-cn_image_0000002732287398.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1F106D558E326539109695E19115CBBB7BDA06E55BEB9BF52D54C9363976A8)
 
 各角色的权限明细如下：
 

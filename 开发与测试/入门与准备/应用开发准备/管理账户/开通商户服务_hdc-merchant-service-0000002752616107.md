@@ -2,7 +2,7 @@
 
 当您希望分发付费应用/主题、提供应用内付费内容（如会员、游戏内购、付费课程等）或开通鲸鸿动能流量变现服务等时，您需要开通商户服务后才可以正常接入使用。开通商户服务是您分发付费内容（付费应用/主题、应用内付费、流量变现等）的前提。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jkurHGQ6SGOqHlxgXl8Eow/zh-cn_image_0000002793455853.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A912C76B81FCA07D57D936AAE1E213812ABB9A31ED905EDA8B07CE50840C6463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jkurHGQ6SGOqHlxgXl8Eow/zh-cn_image_0000002793455853.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F39286B6EBE12DC488FFFA13F0347E93EC0741103953759AF2276DF19D906BB)
 
 开通商户服务后，您在商户服务里维护的银行卡账户、币种信息，将被用于接受华为分成收益。
 
@@ -16,19 +16,19 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，进入"开发者管理"页面。左侧导航栏选择"财务结算 > 收入 > 商户服务"，进入商户服务页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SAF9TVUfTbipqj-W2FtPFA/zh-cn_image_0000002793375603.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B82956304294480F5A361BF8AD1A31738C5690528740F472EF69235C4F2ACD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SAF9TVUfTbipqj-W2FtPFA/zh-cn_image_0000002793375603.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=123867340395FBF2619BBDB59AC2E0268E41601D152A519DDF9513D258FCF9E8)
 
 ### 完善银行信息
 
 点击右上角"编辑"，在"境内收款账户信息"栏，按界面指引填写银行信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/HTQ5csbZRDCu1LJ1BkzLqg/zh-cn_image_0000002763977056.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A96CA7BBBB1E123EBC9B934B77CE3DB34D7825DFD5462CB97CBF52C66BEB53)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/1SvdKFU9QXeeRS7TVTJe_g/zh-cn_image_0000002764136956.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C73674460BE396E713215AF28325E5824FEA76AE17070E2121A30E8DBC1259B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/HTQ5csbZRDCu1LJ1BkzLqg/zh-cn_image_0000002763977056.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3716E9EB0781C2712CDDCBAFD20A17CEF4C98D919AD23C3B9A9EC07D027FE1)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/1SvdKFU9QXeeRS7TVTJe_g/zh-cn_image_0000002764136956.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB173619C2ADB72AED2AFA718096337747860F14994E33E6C321A0222C70A095)
 
 **如果您的分发区域是以下国家或地区，请在"账号信息"的"业务区域"处勾选"跨境"，并填写跨境收款账户信息，如下图。**
 
 阿尔及利亚、阿根廷、阿拉伯联合酋长国、阿曼、埃及、爱尔兰、爱沙尼亚、奥地利、巴基斯坦、巴拉圭、巴林、比利时、波兰、丹麦、德国、俄罗斯、法国、菲律宾、芬兰、哥伦比亚、哥斯达黎加、荷兰、捷克、卡塔尔、肯尼亚、拉脱维亚、立陶宛、罗马尼亚、马来西亚、秘鲁、缅甸、墨西哥、南非、挪威、葡萄牙、瑞典、瑞士、斯里兰卡、斯洛伐克、突尼斯、土耳其、乌克兰、西班牙、希腊、香港（中国）、新加坡、匈牙利、伊拉克、伊朗、意大利、印度尼西亚、英国、约旦、越南及智利
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1Ycda9gHQzqsbyUoEKNl6A/zh-cn_image_0000002793375595.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F15F06C48C2AD33D10EC0EC5D3A42AF8C4AAFB336740F4438F1C28EC4F3464F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1Ycda9gHQzqsbyUoEKNl6A/zh-cn_image_0000002793375595.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4132CF6EB68689027A8C64B53EBCB804FCD2D9D40E9580EEB799E187772D2C)
 
 **温馨提示：**
 
@@ -40,7 +40,7 @@
 
 在"税务信息"栏，按界面指引填写税务信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/lboObytkTJ2WEW0p02sJqg/zh-cn_image_0000002793455847.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=78598D5D5E68DE73F90F3BC72D29E882A66CB5F14A1E148CDA904A6AA1E32AC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/lboObytkTJ2WEW0p02sJqg/zh-cn_image_0000002793455847.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F18F35F20C525BBAF41BF0C1E59E79FEDFFCDE5FD082047867DA38D478073E27)
 
 如果您不确定自己的纳税人身份（如一般纳税人、小规模纳税人、自然人），建议您咨询公司财务人员或联系当地税务局确认，若填写错误将影响与我司的正常结算。
 
@@ -53,7 +53,7 @@
 
 **注意：**如您在此处选择"增值税专用发票6%"，则开具发票的时候也需给我司开具6%的增值税专用发票，参考样例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/asi7W8a-QmulI-9KDW90dA/zh-cn_image_0000002793455817.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CB58E27E56AE7DFB9C1712AAE16A4567B577238E5541850B450AFC7E7BC14B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/asi7W8a-QmulI-9KDW90dA/zh-cn_image_0000002793455817.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8CD2C357216C6E77D824246728983D4F234D63CB4BD9B01033F58D265AF95C0)
 
 **温馨提示：**
 
@@ -63,7 +63,7 @@
 
 在"联系人信息"栏，根据自身情况添加联系人信息。点击"管理联系人"，可增加、修改或者删除联系人。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/CkTWnAI8RgOZssIWG9JV_Q/zh-cn_image_0000002764136980.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED477E627B26D50ED1E58B10EA3324CF6F180A0FC730C1B11C0F26AB97E7A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/CkTWnAI8RgOZssIWG9JV_Q/zh-cn_image_0000002764136980.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F632F842162F127C5AE9679A1F5828C400D709B9DF037C579624D3962A060C)
 
 ### 完善受益人信息
 
@@ -82,9 +82,9 @@
 
 了解受益人定义后，在"受益人信息"栏，添加受益人信息：
 
-* 当受益人为法人时：选择"是"，系统将自动同步法人信息至受益人信息一栏，无需再次填写。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/hpq7nSJES_i6ddpBuYOv0A/zh-cn_image_0000002764136986.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2342233140D1B935F2B1FDFD3875C49BD9A7233B450BD0E6F1C428B01B400750)
+* 当受益人为法人时：选择"是"，系统将自动同步法人信息至受益人信息一栏，无需再次填写。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/hpq7nSJES_i6ddpBuYOv0A/zh-cn_image_0000002764136986.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=88293F5B4BEF8AAE2B0E321101FE57B26B2E4A40A0361591AADA43FA7BB610C0)
 
-* 当受益人为非法人时：选择"否"，然后填写受益人信息，包含姓名、身份证照片（涵盖人像面+国徽面）、身份证号码、身份证有效期、地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rnOQ5I0CSTibVOk9up43WQ/zh-cn_image_0000002793455859.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF2FCD31D0D03567EA2CBCD0353325B596FE77B0D9AFA236FAFDE6A40C997CA)
+* 当受益人为非法人时：选择"否"，然后填写受益人信息，包含姓名、身份证照片（涵盖人像面+国徽面）、身份证号码、身份证有效期、地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rnOQ5I0CSTibVOk9up43WQ/zh-cn_image_0000002793455859.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D24067CB8A5A23026F27EE6E495E78F04ABB0AD95FCA04F1746FBBBF8B8A7B9)
 
 ### 补充经营信息
 
@@ -96,12 +96,12 @@
 
 经营场景是开发者实际经营的业务场景，例如APP开发、PC网站经营或其他线下的业务。在选择经营场景时，根据实际经营场景选择填写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/25TnGQW6Toap9Q1wm3xyXQ/zh-cn_image_0000002764136964.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D97B6C687362ED6A00F59C715526FA0EAD8F177CEB34E3B905BEDDE450498A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/25TnGQW6Toap9Q1wm3xyXQ/zh-cn_image_0000002764136964.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35A30C0063937E1EEA8337603EEE744D9AFBEB85EC34CBBABCA291209713E17)
 
 温馨提示：
 
 * 若您通过APP经营产品或服务，且APP已上架，请勾选"APP"：
-  1. APP截图：提供App访问首页（含有应用图标/应用名称等关键信息）或App关于页/隐私协议页（展示App开发者信息），隐私页示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Slt1ww31S9O8X2w-wp3Rmw/zh-cn_image_0000002793455809.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C89D66B1E393CB81F198C83B077637BE4E8B1E397FF56FD225BF0897324132A)
+  1. APP截图：提供App访问首页（含有应用图标/应用名称等关键信息）或App关于页/隐私协议页（展示App开发者信息），隐私页示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Slt1ww31S9O8X2w-wp3Rmw/zh-cn_image_0000002793455809.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC57A9D29296A3AB069ECD2475B4F5F56EFECFEA26664D6FF70F8B50E401543)
 
   2. APP下载链接：包括但不限于华为应用市场、应用宝和其他主流应用市场已上架的可联网下载的APP链接。 说明
      >
@@ -119,7 +119,7 @@
   2. 补充说明：文字阐述与华为合作的具体业务场景。
 * 若您的合作场景为华为主题/小艺输入法，请勾选"其他"，经营类目请勾选"网络媒体/计算机服务/游戏------网络推广/网络广告"：
   * 华为主题（已上架或已有作品）：
-    1. 补充材料：请上传华为主题首页+已上架/预上架的主题作品截图，补充材料示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LjLh1YsbSQaK8U7y18mmEg/zh-cn_image_0000002763977114.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC735337C4D406B5B7D07848E6D3EDFE467C81130A4FDCA0CB7A71BB4681922D "点击放大")
+    1. 补充材料：请上传华为主题首页+已上架/预上架的主题作品截图，补充材料示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LjLh1YsbSQaK8U7y18mmEg/zh-cn_image_0000002763977114.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCF546E7A8895A7D6D4E13B4F804708473F05D14222E4CFDEE7F42FB9EEEBC5 "点击放大")
 
     2. 补充信息：请文字补充说明"华为主题合作"。
   * 华为主题（暂无作品）：
@@ -172,23 +172,23 @@
 
    1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，进入"开发者管理"页面。
    2. 左侧导航栏选择"财务结算 > 收入 > 商户服务"，进入商户服务页面。
-   3. 点击"去验证"，将跳转至"华为支付商户平台"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/m64lfUVcQ3qeuoVGUFhPiw/zh-cn_image_0000002763977098.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C2D7EAF45EAD6AA45FC96274200F3C1BBD62C220DD5AB21BCC7A5D0796EE3F)
+   3. 点击"去验证"，将跳转至"华为支付商户平台"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/m64lfUVcQ3qeuoVGUFhPiw/zh-cn_image_0000002763977098.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=03682032F19CAC4CB25C2402F2B301520D2706A355453CCD1B19AD5495EECB87)
 
-   4. 点击授权华为账号登录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wXBu8rJlRN-rPHc3q87NZw/zh-cn_image_0000002763977070.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4FFB2D669DDF078D9B3A3DCA9EB570A8D9212EB46FE39D7106DF8F832896D0 "点击放大")
+   4. 点击授权华为账号登录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wXBu8rJlRN-rPHc3q87NZw/zh-cn_image_0000002763977070.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D600286AAD5301FF7E117F66373D9E30BCC4F4ADD254E7C45C09A5004E532512 "点击放大")
 
-   5. 进入华为支付商户平台的二级商户激活页面，输入管理员身份证后6位后，勾选同意协议，点击"确认信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/INdUnoOGRSyH7UWVUj5Svw/zh-cn_image_0000002763977084.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F795E8653FD744B9A75BC829601E51135AAEFCE5E647DD67E098BB91CF4EEC7C "点击放大")
+   5. 进入华为支付商户平台的二级商户激活页面，输入管理员身份证后6位后，勾选同意协议，点击"确认信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/INdUnoOGRSyH7UWVUj5Svw/zh-cn_image_0000002763977084.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=293C3BD49770BCEB41DA51D168FD8A802ABB45604683A9259E17FFC2FF6D8EE2 "点击放大")
 
-   6. 输入短信验证码，点击"立即激活"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Cju155CFQz6hSnACCEAdbw/zh-cn_image_0000002793455823.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=578917E5FF259FFD4F48B2577FDEFC810105857EA303CFDC1AE50A55AD5F5534 "点击放大")管理员激活成功。
+   6. 输入短信验证码，点击"立即激活"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Cju155CFQz6hSnACCEAdbw/zh-cn_image_0000002793455823.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F84B79300AD6C4EE9D369A7EB2BD4326DDD7A08598F3B19734D749380C6AD4C9 "点击放大")管理员激活成功。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_Y63C2FjTEGHqyifNUDQGg/zh-cn_image_0000002793455845.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=939E63516816A2925FF7D40FB4EE2ECB097CB68F8490FA4201987AFD4E987546 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_Y63C2FjTEGHqyifNUDQGg/zh-cn_image_0000002793455845.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=33C1DE5DDC00B2781304B5684AA891B273EA6B8730007AA1FAB4C8274C799ACD "点击放大")
 
 
 2. 验证银行账户。
-   1. 管理员激活成功后，点击"下一步"，进入验证银行账户页面，点击"输入金额验证账户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/mXkWVXKSTremBzo-d90-ew/zh-cn_image_0000002793375629.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC391685EDC6B57419983737ED454F6872ECB1122DFD9942534980B25DC6D2EE "点击放大")
+   1. 管理员激活成功后，点击"下一步"，进入验证银行账户页面，点击"输入金额验证账户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/mXkWVXKSTremBzo-d90-ew/zh-cn_image_0000002793375629.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9AA4D431541784804B5CECFC5935D267EB35A4E63B53E7E5C62BB2511F9529 "点击放大")
 
    2. 输入华为支付（账户名：花瓣支付（深圳）有限公司）打款金额（精确到小数点后两位），金额一致，即可完成验证。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Ad-H0cxUQ6OEoTbpOEuoSw/zh-cn_image_0000002793455863.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F072BB905F31E77D6FF4E92724AC826710FC3DDE9DFBBE1C7ABBE9628B81BD7E)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Ad-H0cxUQ6OEoTbpOEuoSw/zh-cn_image_0000002793455863.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=891E452587D82414091003FFFC2FA4314BB5C96259073820A1275AAFBC4E87F1)
 
    **温馨提示：**
    * 若您的企业证件为"事业单位法人证书"，则无需进行银行账户验证。
@@ -197,7 +197,7 @@
    * 账户验证申请次数有限，为不影响入网，请勿多次发起。
    * 若账户验证时，页面提示打款失败，请在HarmonyOS 开发者中心"财务结算 > 收入> 商户服务"页面核对并修改银行账户信息提交，以便再次触发打款认证。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-TTPTkGRQu-kUKsTJTVNmw/zh-cn_image_0000002793375647.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7D2138F2D66C036689FD4DC409DCA8CE81C88950BE1D793412DB1FF1BD8F1C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-TTPTkGRQu-kUKsTJTVNmw/zh-cn_image_0000002793375647.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F2A78CBEEA5F33B329739C92D1B86E1463FEE1434955A30FFC2558DAD7E956)
 
 ## **开通商户服务（个人开发者）**
 
@@ -207,19 +207,19 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，进入"开发者管理"页面。左侧导航栏选择"财务结算 > 收入 > 商户服务"，进入商户服务页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Nfre9b6sSI6LpkW6pDke4A/zh-cn_image_0000002793375639.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=724248FE4E1B6FBF25E10F5F968AE5E4B4F4D999BFC6BFC7488632390EDBAFDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Nfre9b6sSI6LpkW6pDke4A/zh-cn_image_0000002793375639.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6EFABC96DAE1E0503F231634FF7025EE4FE3DFB56B9746E56BC3F5146124D3E)
 
 ### 完善银行信息
 
 点击右上角"编辑"，在"境内收款账户信息"栏，按界面指引填写银行信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/X1uEOb7MTVuz_Hi-RiBxYw/zh-cn_image_0000002763977090.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA4C30332038C2ACF07D2334D0A124369A1A638A194B7C4D1D0E02366CF3D4C)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Q_NPw6ntQ4uDtdVMqyxt9A/zh-cn_image_0000002763977100.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8E4E1F17FC9518F8C8E565D01E782853019746C6BD7273B5EF84860C9D1EE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/X1uEOb7MTVuz_Hi-RiBxYw/zh-cn_image_0000002763977090.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4E72DC9D2E98D813C859B4F0936CCC29A187FC278E8EDD65DD3FD799F1126DB)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Q_NPw6ntQ4uDtdVMqyxt9A/zh-cn_image_0000002763977100.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=846F0DA9997731FF221648805CA04AF658517BFDB7FA6BDA312ED5DB76E30A0F)
 
 **如果您的分发区域是以下国家或地区，请在"账号信息"的"业务区域"处勾选"跨境"，并填写跨境收款账户信息，如下图。**
 
 阿尔及利亚、阿根廷、阿拉伯联合酋长国、阿曼、埃及、爱尔兰、爱沙尼亚、奥地利、巴基斯坦、巴拉圭、巴林、比利时、波兰、丹麦、德国、俄罗斯、法国、菲律宾、芬兰、哥伦比亚、哥斯达黎加、荷兰、捷克、卡塔尔、肯尼亚、拉脱维亚、立陶宛、罗马尼亚、马来西亚、秘鲁、缅甸、墨西哥、南非、挪威、葡萄牙、瑞典、瑞士、斯里兰卡、斯洛伐克、突尼斯、土耳其、乌克兰、西班牙、希腊、香港（中国）、新加坡、匈牙利、伊拉克、伊朗、意大利、印度尼西亚、英国、约旦、越南及智利
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/iSqtX4DFSPax4cI0tPCwWg/zh-cn_image_0000002764136992.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B472FA990CCD228645E98C3CA4668A4F3D3EB0F8009A04237393682D0AB7944)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/iSqtX4DFSPax4cI0tPCwWg/zh-cn_image_0000002764136992.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=96AA96B5D51DDF7F6C148971433743F2DB280E9A82AD3E30705621401F1225EE)
 
 **温馨提示：**
 
@@ -231,7 +231,7 @@
 
 在"税务信息"栏，按界面指引填写税务信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/3j0TicBtRWebcWNbwDYm7Q/zh-cn_image_0000002793375587.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4539D84720CE1B1E8BAEEF60064C7A2343EC28BB5209C50C128B0A4A49CDF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/3j0TicBtRWebcWNbwDYm7Q/zh-cn_image_0000002793375587.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67DDCF66D8E229131D35B609A632C794D8372F750B414853096BF4454A5002A)
 
 如果您不确定自己的纳税人身份，建议您联系当地税务局确认，若填写错误将影响与我司的正常结算。
 
@@ -245,7 +245,7 @@
 
 如发票类型为 "**电子发票（普通发票）**"，无论其 "税率/征收率" 为1% 或其他数值，"发票类型及税率"中均需选择"增值税普通发票"，示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/DMHrRGWNTAGpcXfNeElWPQ/zh-cn_image_0000002793455801.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FA2DE535737956A94EAE69DE9459C033772E4839966A29F3601ADD7590D933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/DMHrRGWNTAGpcXfNeElWPQ/zh-cn_image_0000002793455801.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E24807AC81B914ADD3626C3A1A857CF52EA0D14DF95CCDD90F67985BDAA2CB7)
 
 **温馨提示：**
 
@@ -255,7 +255,7 @@
 
 在"联系人信息"栏，根据自身情况添加联系人信息。点击"管理联系人"，可增加、修改或者删除联系人。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ogz_fBPySTeZ22v4pFfrng/zh-cn_image_0000002764137022.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F853B1667834C2E65DC2AC64F0279F778A6A1EF9542C16EC244CA2DC5D4459B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ogz_fBPySTeZ22v4pFfrng/zh-cn_image_0000002764137022.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2692CFE4F9E228A74D09321AB89E64DF8F3A8A0A1E18B9A8B91A82768ECBC4)
 
 ### 补充证件信息
 
@@ -276,12 +276,12 @@
 
 经营场景是开发者实际经营的业务场景，例如APP开发、PC网站经营或其他线下的业务。在选择经营场景时，根据实际经营场景选择填写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fZUmTiX6TF27cXvUBAApDA/zh-cn_image_0000002793375611.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CC1317C3BE65E20E14C86E36EBFF0F835B69B32E67CD0B40EF18D72B4E7C9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fZUmTiX6TF27cXvUBAApDA/zh-cn_image_0000002793375611.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC98720FC2D1FC7F24C8BEE3D239F6E10D951D7CAA137823D4FCC192B09CB078)
 
 温馨提示：
 
 * 若您通过APP经营产品或服务，且APP已上架，请勾选"APP"：
-  1. APP截图：提供App访问首页（含有应用图标/应用名称等关键信息）或App关于页/隐私协议页（展示App开发者信息），隐私页示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5dZYPFLGSwKarGhZ6ynftg/zh-cn_image_0000002793375617.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F76CD2582EE3888E1F1536C8CBFD26F1377221DBC09D589678186C4456DBF23)
+  1. APP截图：提供App访问首页（含有应用图标/应用名称等关键信息）或App关于页/隐私协议页（展示App开发者信息），隐私页示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5dZYPFLGSwKarGhZ6ynftg/zh-cn_image_0000002793375617.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FF17484F8EA65E4D76E3FB2A31D739F2430566B746B2DB82080362600D82B7)
 
   2. APP下载链接：包括但不限于华为应用市场、应用宝和其他主流应用市场已上架的可联网下载的APP链接。 说明
      >
@@ -299,7 +299,7 @@
   2. 补充说明：文字阐述与华为合作的具体业务场景。
 * 若您的合作场景为华为主题/小艺输入法，请勾选"其他"，经营类目请勾选"网络媒体/计算机服务/游戏------网络推广/网络广告"：
   * 华为主题（已上架或已有作品）：
-    1. 补充材料：请上传华为主题首页+已上架/预上架的主题作品截图，补充材料示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/iqK_0OgsQ0SmssEhmsun-w/zh-cn_image_0000002763977062.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EB91656CB622AD9099E2B4134EC90BDE150E124EE41232E32F55A19E9D7233E "点击放大")
+    1. 补充材料：请上传华为主题首页+已上架/预上架的主题作品截图，补充材料示例： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/iqK_0OgsQ0SmssEhmsun-w/zh-cn_image_0000002763977062.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0392A2C349F101F4F74D20FA1E16B1218B794640A875A2BA0AE23D2078FCF48C "点击放大")
 
     2. 补充信息：请文字补充说明"华为主题合作"。
   * 华为主题（暂无作品）：
@@ -339,23 +339,23 @@
 
    1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，进入"开发者管理"页面。
    2. 左侧导航栏选择"财务结算 > 收入 > 商户服务"，进入商户服务页面。
-   3. 点击"去验证"，将跳转至"华为支付商户平台"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/H6gJq89tTQuVFcbFPnAPLw/zh-cn_image_0000002764137006.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED88A906EBDF53E0F2606F967482250F854F37D85C53CEF75364B1009024AD5)
+   3. 点击"去验证"，将跳转至"华为支付商户平台"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/H6gJq89tTQuVFcbFPnAPLw/zh-cn_image_0000002764137006.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6A3338DE71B5DB2EDB0C14ED22631EFF584BE0C48E48C4F72517638A4702505)
 
-   4. 点击授权华为账号登录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0om3b5D4Th2T2h7207SFGg/zh-cn_image_0000002793455837.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=537A77250461741E465D53DAD5A7C850723A6FFCC4C84A06B0F15F2F7F288D34 "点击放大")
+   4. 点击授权华为账号登录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0om3b5D4Th2T2h7207SFGg/zh-cn_image_0000002793455837.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=446F807B8E77EBA41CBFDDD3B1E8B20E31EE9DD30A55D69C06698F733A791306 "点击放大")
 
-   5. 进入华为支付商户平台的二级商户激活页面，输入管理员身份证后6位后，勾选同意协议，点击"确认信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/gHkPYDy2QfCzw5Yro2HznQ/zh-cn_image_0000002793375623.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6A6D206878E25DC2FBB16E5CCA084E9E14B0DACE94F8C2F9AA60AABEB051FA "点击放大")
+   5. 进入华为支付商户平台的二级商户激活页面，输入管理员身份证后6位后，勾选同意协议，点击"确认信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/gHkPYDy2QfCzw5Yro2HznQ/zh-cn_image_0000002793375623.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A8FF974F9703920EA840D1C945A1BE5DAF1826E91C94888EC10672D1D094E6 "点击放大")
 
-   6. 输入短信验证码，点击"立即激活"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-I0tErdPQlGuKS9SU9FCuw/zh-cn_image_0000002764137008.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=847EE9ADA1A501155324306FA0C9C2828A7D7BDE13B9132E2A4D882BDFA0B329 "点击放大")管理员激活成功。
+   6. 输入短信验证码，点击"立即激活"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-I0tErdPQlGuKS9SU9FCuw/zh-cn_image_0000002764137008.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7965C23BFF1299374EA29FA57F59510CB7FB1C11F586760806FB027C3EB89EC6 "点击放大")管理员激活成功。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/6cDakYRkQJWct8OCZbqmJg/zh-cn_image_0000002763977078.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B148C0E2676AB4098E179B0611C4B1ADAA38C72CDD002D6567ED9E0542E0A51 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/6cDakYRkQJWct8OCZbqmJg/zh-cn_image_0000002763977078.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=809020638B6852536D4ECAD5DF3DEE42E5B960E1DE8D9EC6DAA31874ADCCADF0 "点击放大")
 
 
 2. 验证银行账户。
-   1. 管理员激活成功后，点击"下一步"，进入验证银行账户页面，点击"输入金额验证账户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/K4ml10HwSn-CQxcvxwz8aA/zh-cn_image_0000002793455829.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=68443E2AF0C8F69465ADC516367E23F3765E420FB6EF466A3D41267DAB4D3FB4 "点击放大")
+   1. 管理员激活成功后，点击"下一步"，进入验证银行账户页面，点击"输入金额验证账户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/K4ml10HwSn-CQxcvxwz8aA/zh-cn_image_0000002793455829.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD0A270940787E5109271E830827E58D29693F07761208A86FE932084B76F92 "点击放大")
 
    2. 输入华为支付（账户名：花瓣支付（深圳）有限公司）打款金额（精确到小数点后两位），金额一致，即可完成验证。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/04plEN_OT6SsbuNX8-_P4w/zh-cn_image_0000002793375631.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB43FCC7E020783199DC016AA72A3205B3E52431E8B4CE7B9168580848B2024)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/04plEN_OT6SsbuNX8-_P4w/zh-cn_image_0000002793375631.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4FA41F76DF00F967158673D44CB51B0A103756450FEA5F8BEBF3D2544311BC)
 
    **温馨提示：**
    * 每笔账户验证申请，金额有效期为72小时，且仅有2次输入金额的机会，请谨慎输入。
@@ -363,7 +363,7 @@
    * 账户验证申请次数有限，为不影响入网，请勿多次发起。
    * 若账户验证时，页面提示打款失败，请在HarmonyOS 开发者中心"财务结算 > 收入> 商户服务"页面核对并修改银行账户信息提交，以便再次触发打款认证。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Rj_Li6zpQLyTTkh2DifSgQ/zh-cn_image_0000002763977120.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AEF5A8B59C5E0AA90D9BF657512600E5A1E58D7867781B8E0B312613C4C74F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Rj_Li6zpQLyTTkh2DifSgQ/zh-cn_image_0000002763977120.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ADCA10D085B8EC0C9B52A62D1610A72DBA3ED11F88F92EB0162C0B259E71EF3)
 
 ## 税务信息修改
 
@@ -371,7 +371,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，进入"开发者管理"页面。
 2. 左侧导航栏选择"用户与访问 > 开发者信息"，进入开发者信息页面。
-3. 点击"编辑"，在"所在地区"栏选择新的省份和城市，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/XeB6AItiQnyrMkdJnKev9Q/zh-cn_image_0000002764137016.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=05173B6BB7F76BF791F015A9A12AA9E0E59C0DF398AB6C7CA08D5F123539EBC7 "点击放大")
+3. 点击"编辑"，在"所在地区"栏选择新的省份和城市，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/XeB6AItiQnyrMkdJnKev9Q/zh-cn_image_0000002764137016.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC47895BA2DCCB74C76D85B1CB13AFBD91109D8A919A985FD6AA6048B5F36226 "点击放大")
 
 ### 修改其他信息
 
@@ -395,7 +395,7 @@
 
 请您等待开发者信息页面的开发者账号认证状态变更为"已认证"后，再提交商户服务申请，否则可能会导致商户服务申请中的地址未更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/DYCodW9hRViXNKR6uIUaJg/zh-cn_image_0000002764136972.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=87AD63B79A77D55F5E0E59C67C012BA492FD3BA8BDEC1A0F64B256F6E0D628CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/DYCodW9hRViXNKR6uIUaJg/zh-cn_image_0000002764136972.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8463A01BDC244ED092E09B93F3B50653BFC89591E531410B48F54B3523423D3F)
 
 ### 为什么会出现打款失败？
 

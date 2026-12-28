@@ -250,7 +250,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 |large json|52.06MB/s|9.51MB/s|44.36MB/s|
 |huge json|86.40MB/s|18.90MB/s|116.10MB/s|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZpVk0-46QdWKFarntqcBDg/zh-cn_image_0000002838671663.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBF0E87B79BD78030EEC727B8DA4017AC55BFCDE3AD560AD35F4B3FAFDDDFBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-D8JuYMySuWu5_B1h6y_mw/en-us_image_0000003600142109.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=83546915773DB858B43BCCD45004F779E383B4116AD4A1F357715763D5F201B8)
 
 **反序列化性能对比**
 
@@ -261,7 +261,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 |large json|82.39MB/s|57.49MB/s|68.81MB/s|
 |huge json|170.10MB/s|140.40MB/s|207.90MB/s|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PLTqmdujTPqmFWZi8OoOAw/zh-cn_image_0000002838551649.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=238486600702A9F0AD2FD903480B0DEA6784637A94EFEE420A23C0BF14E064D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iNG3QZlmQ8m99DJJSOI6Xg/en-us_image_0000003600201651.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6A28010D6514A595557266B07C42C2C1F595CFFB6147E45F1B4E26549F0C73)
 
 通过上述比对数据发现：
 

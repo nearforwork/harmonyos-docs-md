@@ -16,7 +16,7 @@ HarmonyOS提供了一些内存管理的工具和接口，帮助开发者有效�
 
 5. 图片加载和渲染：调整图片尺寸，使其与组件大小一致，避免显示问题，提高用户体验。
 
-本文介绍五个方面优化应用内存占用问题。
+本文介绍五个方面的应用内存占用优化方法。
 
 ## 使用onMemoryLevel()监听内存变化
 
@@ -60,11 +60,11 @@ LRUCache通过LinkedHashMap来实现LRU。LinkedHashMap继承于HashMap，HashMa
 
 **图1** LRUCache的LinkedHashMap数据结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kUfaNqemQquTCh4fBoTvbg/zh-cn_image_0000002838671329.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A4A3C31E0A92D77A78C545C39FB93B219BB7A10C829228E1176BA182AAFF96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/x1eQBWIHQeSpg0jsbfvE2w/en-us_image_0000003600142090.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF711E4AF9A3393FBDF80CBD43D7E271BD2A672E2A2CDE38303E75D1A5D1550D)
 
 LruCache中将LinkedHashMap的顺序设置为LRU顺序，链表头部的对象为近期最少用到的对象。常用的方法及其说明如下所示：
 
-* 调用get()方法：根据key查询对应，如果没有查到则返回undefined。查询到对应对象后，将该对象移到链表的尾端，并返回查询的对象。
+* 调用get()方法：根据key查询对应的值，如果没有查到则返回undefined。查询到对应对象后，将该对象移到链表的尾端，并返回查询的对象。
 
 * 调用put()方法：将key-value对添加到缓存中，同时将新对象存储在链表尾端。当内存缓存达到最大值时，移除链表头部的对象。如果key已存在，则更新其对应的value。
 
@@ -411,13 +411,13 @@ struct Index {
 
 **图2** Purgeable内存访问流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Y5Ppw8V8R8KSwK8sXei_Sw/zh-cn_image_0000002838551319.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27779C224C3736DEA633DA8AFAC1D3010CA926428475B10A66068BE6023E782)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/MlYDQQEnR_O9VnRIz-UJDg/en-us_image_0000003600201632.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A41C0F3D30880EC093AB9D2C558A523A9D7924DFF3AAE4CB7A64E945BC402FDD)
 
 Purgeable内存回收流程图如下所示。当引用计数为0时，丢弃Purgeable内存中的数据，并标记为已回收。
 
 **图3** Purgeable内存回收流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5RQr18PrSUicMFNQ2UGznA/zh-cn_image_0000002810551394.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4A1B76CBFF88581B530B29CDCD237BA209C02C61F6CB513A76FBAFC05C6A43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xcvRfAyXTvC0sIJwsuzWjA/en-us_image_0000003600082144.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C011269955732793AD6EA84D0C9DCFCCDBD68B51033F1E1B10ED257217F8BFE)
 
 ### 参考案例
 
@@ -529,7 +529,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 
 一张全屏的图片，不同分辨率的内存占用大小如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5Oa_YfQYSaqG1XC-amwZiQ/zh-cn_image_0000002810551392.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82024711ABBBC5AA9C630877D6BBD9CDED0C9692CE49F077271164F10F720DED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/aGyhoRVBTdmniNsO6L2QOg/en-us_image_0000003600142091.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5196F361CB163ADAEB056D7E52B7240E25FE77CDC699F0AE78B15A037FF7552)
 
 由上图可以看出，对于页面多、图片多、效果丰富的资源密集型应用，内存容易达到较高水平。当应用的内存占用超过系统设定的阈值（例如4GB，不同系统的阈值可能不同）时，系统可能会认为应用存在严重的内存问题，并可能强制终止该应用进程，以保证设备系统的稳定性和性能。为了避免应用被系统终止，开发者可以考虑以下两点：
 
@@ -555,7 +555,7 @@ Column() {
 
 组件实际需要的尺寸为500*500，所需内存约为1M。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BhaTz1lfSgCpWWmtaGIYHg/zh-cn_image_0000002810391388.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8EA68CBB694E4EE8E90AEC8E12CE01A84590F6496E642123E2A6BDA87F2267C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/oK-Lb9VfQOebK5P5VflVyA/en-us_image_0000003600201633.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=261C33A30838428D4B8FD4D012802399FC01C2CF3671D8069457E2182A13360F)
 
 当图片尺寸超过控件显示区域时，图片会被裁剪或缩放。频繁的裁剪和缩放不仅会降低视图效果，还会浪费内存，增加功耗。为了节省内存，开发者可以手动调整源文件的尺寸，使其与组件大小一致。这样可以避免不必要的内存浪费，并提高应用程序的性能和效率。开发者可以使用图像处理工具来调整图像尺寸，进一步节省内存空间。
 

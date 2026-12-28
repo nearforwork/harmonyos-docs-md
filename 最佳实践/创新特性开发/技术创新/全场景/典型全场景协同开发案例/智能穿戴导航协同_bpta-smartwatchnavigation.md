@@ -24,8 +24,8 @@
 
 |手机侧页面|效果图（手机）|效果图（智能穿戴设备）|
 |:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bGIljq6FQEKTohljOleO6g/zh-cn_image_0000002838707045.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABBA6FD67C8D071783DADECDF665DE4AD0889A81E7FD70DA966ABDC6811A2F4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Siyf-gaPRoG73eNDdQBHDw/zh-cn_image_0000002810427118.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF42926BC1D1A6A1C2133E47A5B5B1AFEB4B4B4F44A9CB2B1FF10B481D97ECF)|
-|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5io90HFTQ1CuaFIAnkx3KQ/zh-cn_image_0000002838587031.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C377DBE035442B8CCCE4DE91EB10EF3E8C50302B82FE1593B323CC56FD53F33)|
+|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/fzDvP2QpTei6L6oHXAaW1g/en-us_image_0000003600141925.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=15761802C93787BD872545F30C14F6701423D57D8F7688983B226226FEDAB2B7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VLLcT9GLRVWNvK7E9En9VA/en-us_image_0000003600201467.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A759B64F9BEE30D34437492A84807A79F348EAC44ABD216FC94595C9C39A961)|
+|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v1tS2BsHSDWHatvOrOgAdQ/en-us_image_0000003600081979.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7E9B956B9B453B50C885B0331EC7DA9168109B245CD96EB12D0F5083CA69F6)|
 
 ### UI交互
 
@@ -45,7 +45,7 @@
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE6C2F6CF9E25ACF507D4AE7E1617D9506965BC454274B7D1BA8B380441A174)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/X8quu62yR5-5BpIzjaomfw/en-us_image_0000003600141926.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0CC3ACE7EFB555776835484F8EA3628765F2CC106DF40913058085484487D6)
 
 ## 界面开发
 
@@ -83,15 +83,15 @@
 
 ### 地图操作
 
-地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.ditamap)。
+地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-presenting)。
 
-智能穿戴设备协同导航的地图绘制功能通过[Class (MapComponentController)](https://developer.huawei.ditamap)实现，具体包含以下核心操作：
+智能穿戴设备协同导航的地图绘制功能通过[Class(MapComponentController)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)实现，具体包含以下核心操作：
 
 **地图点击（目的地标记）：**
 
 **图1** 地图点击操作时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEAECCC3C1C0896FEF9A60EAC5637887DDD9C2E1B025D49F3066DCCBC94FB56F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/G9X4on5zQK-jqfeQSKBowg/en-us_image_0000003600201468.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADAB63D62122C1712E25321E4F5E78199768CFFCD3552E64B89A543FA7E7139B)
 
 开发步骤如下：
 
@@ -139,7 +139,7 @@
    }
    ```
 
-2. 监听destination_Position变化，调用[addMarker()](https://developer.huawei.ditamap)动态更新目的地地图标记。
+2. 监听destination_Position变化，调用[addMarker()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addmarker)接口动态更新目的地地图标记。
 
    ```TypeScript
    // Destination location information obtained based on the map click event.
@@ -204,7 +204,7 @@
      })
    ```
 
-2. 通过调用[addPolyline()](https://developer.huawei.ditamap)接口，结合导航路线信息，绘制可视化路径。
+2. 通过调用[addPolyline()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addpolyline)接口，结合导航路线信息，绘制可视化路径。
 
 ```TypeScript
   /*
@@ -254,7 +254,7 @@
 
 > 说明
 >
-> 地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.ditamap)。
+> 地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-config-agc)。
 
 ### 互联通信
 

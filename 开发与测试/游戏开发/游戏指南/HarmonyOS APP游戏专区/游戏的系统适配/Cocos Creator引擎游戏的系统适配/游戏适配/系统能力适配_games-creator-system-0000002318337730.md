@@ -11,7 +11,7 @@
 
 游戏业务逻辑调用HarmonyOS 5.0及以上系统接口的原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/c24njUIGS06bx062faR-oQ/zh-cn_image_0000002652773352.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D4AD2BC644F55431733F8E5ED8C03C306ED5F0982AB1C49C78A0E072214EA90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/c24njUIGS06bx062faR-oQ/zh-cn_image_0000002652773352.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2F6DD6FDA455A5B0A59250FDC8B6F657582A6D42030D99554B31E75E8E5F520)
 
 * HarmonyOS ArkTS接口：游戏替换对应能力时，您可以通过[Node-API框架](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-napi-interaction-with-cpp)使用C++/JS调用系统接口，ArkTS API参考请参见[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ability-arkts) 。
   * [JavaScript直接调用ArkTS方法](#section13136172212208)。

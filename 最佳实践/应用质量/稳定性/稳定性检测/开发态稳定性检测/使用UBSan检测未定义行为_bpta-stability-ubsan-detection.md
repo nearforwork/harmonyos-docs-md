@@ -20,7 +20,7 @@ ASan、TSan、UBSan和HWASan不能同时开启，只能启用其中一个。
 
 点击**Run > Edit Configurations > Diagnostics** ，勾选**UndefinedBehaviorSanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lzcKnSmIQIGIMysW4wCPPA/zh-cn_image_0000002838551819.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12FAC6BFB28881C9DCF78A52B66A8FEE533C6C1D7526C41272DB282907251AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XKK-PfaKR_SGGAqZGUHyEw/en-us_image_0000003600201740.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=428DE5E7925BADD7CC0E70E9F623F642D3A959483418DB64B5CED2C64E6778CC)
 
 **流水线场景**
 
@@ -40,7 +40,7 @@ hvigorw [taskNames...] ohos-enable-ubsan=true  <options>
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EnOCZHyITXGD_cr5rVvTYg/zh-cn_image_0000002810551900.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D617D5FA8446D83CA66F64DEF228238D116B67EA1B11B2BE29C9D594F94D2F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lj6ELcz2SW6VzoWc-WZ39A/en-us_image_0000003600082252.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40C80CA0A3AD8195E1AE9352FB0A00DA490F1FBD75AB75942E47B309662E3ED)
 
 **流水线场景**
 
@@ -272,7 +272,7 @@ int m = (int)n;
 
 **定位思路**
 
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息为：runtime error: 1e+51 超出 'int' 类型的表示范围。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。通过日志分析得到1e+51超出'int'类型的表示范围。
 
 ```screen
 Reason:UBSAN
@@ -314,11 +314,11 @@ for (int i = 0; i < 64; ++i) {
 
 程序存在安全漏洞，并有崩溃的风险。
 
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，字段：runtime error: division by zero。
+开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息：runtime error: division by zero。
 
 **定位思路**
 
-如果工程包含代码，直接启用UBSAN检测，以Debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
 
 ```screen
 Reason:UBSAN

@@ -8,16 +8,25 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 本文主要介绍以下场景的实现：
 
-* [基础播控](#section42611837143314)
-* [视频首帧显示](#section144531238153517)
-* [横竖屏切换和旋转感知](#section1047075173619)
-* [跳转播放](#section15644530123614)
-* [前台小窗播放](#section1141713610409)
-* [点击按钮选择倍速](#section738062610377)
-* [长按视频倍速](#section107981344143717)
-* [循环播放](#section1024864191117)
-* [音量设置](#section131242023153813)
-* [接入播控中心](#section156851949193813)
+* [基础播控](#基础播控)
+
+* [视频首帧显示](#视频首帧显示)
+
+* [横竖屏切换和旋转感知](#横竖屏切换和旋转感知)
+
+* [跳转播放](#跳转播放)
+
+* [前台小窗播放](#前台小窗播放)
+
+* [点击按钮选择倍速](#点击按钮选择倍速)
+
+* [长按视频倍速](#长按视频倍速)
+
+* [循环播放](#循环播放)
+
+* [音量设置](#音量设置)
+
+* [接入播控中心](#接入播控中心)
 
 ## 基础播控
 
@@ -25,7 +34,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/A0VGrTIeT-eoaIheIX0Stw/zh-cn_image_0000002810551772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=43173E600FC44CEC580640D886DF0B030678C0E272CBD32E1E45668F9EBB7BBD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ztHqXrwbQTihyUOx5QM-9g/en-us_image_0000003600141452.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=724B50B7A2A39DA6CBC7BE9BA16FCDF091F80E1AD65C6D653963F94960130E5B "Click to enlarge")
 
 ### 实现原理
 
@@ -33,15 +42,20 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 Video组件的接口和状态变化关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/F1pztLTSQOOl6t6QRkr6xg/zh-cn_image_0000002810551778.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FE03BA342F75F7E999296804C6BAAEC15EEB22236A2E21A4C92278F4ED64FB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ARRXTzAjSAO8xbiRM0Zw0w/en-us_image_0000003600199994.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F584609A283F074E6629AD8E916A38B1E5FE38159F053AB47F410D1DE5C29151)
 
 ### 开发步骤
 
 1. 创建Video视频组件。
+
 2. 加载视频资源：设置Video的src参数，配置视频的数据源。
+
 3. 准备视频：通过[onPrepared()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-media-components-video#onprepared)事件，监听视频完成加载。
+
 4. 创建Video控制器[VideoController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-media-components-video#videocontroller)。
+
 5. 播放视频：调用VideoController的start()方法进行视频播放。
+
 6. 暂停播放：调用VideoController的pause()方法暂停视频播放。
 
 Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-components-video-player)。
@@ -52,7 +66,7 @@ Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](ht
 
 长视频未播放时，显示视频资源的首帧画面或特定画面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gi9hOUCeSwa6lwbTsP16oA/zh-cn_image_0000002838551701.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB4013157FCC17C3F247EAB509580FD4A0E65E15082DD641154787909D192042 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ZHJD_4gBT7GVD3qXOSoznQ/en-us_image_0000003600081506.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA1538CB32C83AB2F3B572CE31FE1A389455F74937C762C692B844F402CAD71)
 
 ### 实现原理
 
@@ -74,7 +88,7 @@ Video组件要实现视频未播放时显示预览画面，设置方式有如下
 
 本场景以showFirstFrame为例，设置视频未播放时显示视频首帧画面：
 
-```typescript
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -93,14 +107,17 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 播放视频时，可通过点击全屏图标按钮实现全屏播放，或通过旋转设备进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/2O9eg6LURVSzjGpQk3dqXw/zh-cn_image_0000002810551780.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30154912ABF5588D795BAAD2A9260143251E2CFD74B83B06BF91AB9A457E260 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jUbkYWF4TLqMIXBHcKf2Bg/en-us_image_0000003600141453.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E47784C25018A24410D77EAEA19C9433D956DA40F2374F41F02EA6FD02C8BE8)
 
 ### 实现原理
 
-* 自动旋转：在设备控制面板中取消旋转锁定，并将orientation设置为AUTO_ROTATION_RESTRICTED时，应用会跟随传感器自动旋转。 说明
+* 自动旋转：在设备控制面板中取消旋转锁定，并将orientation设置为AUTO_ROTATION_RESTRICTED时，应用会跟随传感器自动旋转。
+
+  > 说明
   >
   > 须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
 * 手动切换：通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置应用的主窗口显示方向：
+
   * USER_ROTATION_LANDSCAPE：旋转到横屏。
   * USER_ROTATION_PORTRAIT：旋转到竖屏。
 
@@ -110,7 +127,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 1. 在模块级配置文件module.json5中，设置窗口显示方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)的字段值为AUTO_ROTATION_RESTRICTED。
 
-   ```json
+   ```JSON5
    "orientation": "auto_rotation_restricted",
    ```
 
@@ -118,7 +135,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 1. 通过setPreferredOrientation()方法，设置主窗口的显示方向。
 
-   ```typescript
+   ```TypeScript
    public setMainWindowOrientation(orientation: window.Orientation) {
      if (!this.mainWindowClass) {
        return;
@@ -135,7 +152,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 2. 通过[setWindowSystemBarEnable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowsystembarenable9)方法，设置主窗口状态栏、底部导航的可见模式。
 
-   ```typescript
+   ```TypeScript
    // Display the status bar of the main window and the bottom navigation.
    public enableWindowSystemBar(): void {
      if (!this.mainWindowClass) {
@@ -148,7 +165,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // Disable the status bar and bottom navigation of the main window.
    public disableWindowSystemBar(): void {
      if (!this.mainWindowClass) {
@@ -163,14 +180,14 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 3. 点击全屏按钮，设置window.Orientation为USER_ROTATION_LANDSCAPE，并设置状态栏和底部导航区域不可见。
 
-   ```typescript
+   ```TypeScript
    this.windowUtil.disableWindowSystemBar();
    this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_LANDSCAPE);
    ```
 
 4. 点击缩放按钮，设置window.Orientation为USER_ROTATION_PORTRAIT，并设置显示状态栏和底部导航区域。
 
-   ```typescript
+   ```TypeScript
    this.windowUtil.enableWindowSystemBar();
    this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_PORTRAIT);
    ```
@@ -181,7 +198,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 通过点击或拖动自定义进度条，实现视频跳转至指定时间进行播放功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hgTyLR5HSgiuAgqmipItlQ/zh-cn_image_0000002810551776.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB4AE505BFAA6FF1B0FE3224CE2EEA23350A15E7088801447EA968DE5A1B3F5E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lc2pc5w4Rt2rgp9gm6tRFQ/en-us_image_0000003600199995.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=229C498D1EBF09C71DF9CF04D5387B9100E19178D594235AADD3B13458F8EEF2)
 
 ### 实现原理
 
@@ -191,7 +208,7 @@ Video组件自带的控制栏由[controls](https://developer.huawei.com/consumer
 
 1. controls属性设置为false，禁用Video控制栏。
 
-   ```typescript
+   ```TypeScript
    Video({
      src: this.videoSrc,
      controller: this.videoController,
@@ -206,7 +223,7 @@ Video组件自带的控制栏由[controls](https://developer.huawei.com/consumer
 
 2. 在Slider组件的[onChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider#onchange)事件中，调用VideoController的setCurrentTime()方法传入Slider组件进度值，并设置SeekMode（参考[SeekMode枚举说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-media-components-video#seekmode8枚举说明)）跳转模式为Accurate精准跳转，实现视频跳转播放。
 
-   ```typescript
+   ```TypeScript
    Slider({
      value: this.currentTime,
      max: this.durationTime,
@@ -224,7 +241,7 @@ Video组件自带的控制栏由[controls](https://developer.huawei.com/consumer
 
 播放视频时，向下滑动视频列表，Video组件从页面消失后，视频以小窗口模式进行播放，同时用户可以进行其它操作，提升使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/gULkcZaGS6WZy28BAJMNTQ/zh-cn_image_0000002810391772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E4DEA28F6EBB1217F80FCEAFD81C75DC34353B04E1223EF6B66B9C111F22AD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8FAT9pojSEa1gfEmppIYFA/en-us_image_0000003600081507.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8452D08B98DD3F3F5F9AD1C83E3084FD7899A93B5514EF2EFBDB5EA0F973355)
 
 ### 实现原理
 
@@ -237,7 +254,7 @@ Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](h
 
 1. 自定义SmallWindowVideo组件，用于小窗播放视频。
 
-   ```typescript
+   ```TypeScript
    @Component
    export struct SmallWindowVideo {
      // ...
@@ -274,7 +291,7 @@ Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](h
 
 2. 在Scroll组件的onWillScroll()事件中，计算偏移量，通过偏移量判断是否显示小窗。
 
-   ```typescript
+   ```TypeScript
    Scroll() {
      // ...
    }
@@ -284,7 +301,7 @@ Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](h
    })
    ```
 
-   ```typescript
+   ```TypeScript
    // Play in a small window.
    if (this.scrollVal >= 240 && this.isPlaying && !this.isFullScreen) {
      SmallWindowVideo({
@@ -302,9 +319,9 @@ Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](h
 
 ### 场景描述
 
-视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0速度）播放。
+视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0倍速）播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zMST8Uv_Ta2pSnkgFGGqfQ/zh-cn_image_0000002838671715.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD029F3632EC2ADCA1B9D143C2269AF9E1A69A377D294A7FD9D3D5843EA9BE83 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EoP_9ucqR3ektI_12xTPrA/en-us_image_0000003600141454.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=118472BA10FC2B77A90E1A5C5C611EC2A73190161FE1B95C72A553434727A705)
 
 ### 实现原理
 
@@ -314,11 +331,11 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 1. 在Menu中，预设视频播放速度，并在点击事件中修改播放倍速的值。
 
-   ```typescript
+   ```TypeScript
    @State curRate: PlaybackSpeed = PlaybackSpeed.Speed_Forward_1_00_X; // Playback speed.
    ```
 
-   ```typescript
+   ```TypeScript
    // Playback speed setting.
    @Builder
    SpeedMenu() {
@@ -354,7 +371,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 2. 为Video组件配置currentProgressRate参数，并赋值为预设的播放倍速。
 
-   ```typescript
+   ```TypeScript
    Video({
      src: this.videoSrc,
      controller: this.videoController,
@@ -371,7 +388,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频横屏时，长按屏幕可实现2倍速播放，离手后视频恢复至默认1倍速播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xiqAxVNeRsSGYqnDcUhxOQ/zh-cn_image_0000002838671713.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A712C0D1838FDAB2A163E7F0E5C27F336B634E881BB83BCBDB37CBF023E41B7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QtlhAzO7T3-fEK_N00ubZA/en-us_image_0000003600199996.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3F73546C27D8833843EB075F9216EC1C47F57CE119CA39989419FD23117E8C)
 
 ### 实现原理
 
@@ -381,7 +398,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 1. 绑定LongPressGesture长按手势事件，在[onAction()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture#onaction)方法中设置预设倍速值，在[onActionEnd()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture#onactionend)方法中，恢复初始播放速度。
 
-   ```typescript
+   ```TypeScript
    LongPressGesture({ repeat: true })
      .onAction(() => {
        this.playbackSpeed = '2.0X';
@@ -395,7 +412,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 2. 为Video组件配置currentProgressRate参数，并重新赋值。
 
-   ```typescript
+   ```TypeScript
    Video({
      src: this.videoSrc,
      controller: this.videoController,
@@ -412,7 +429,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频播放结束后，立即重新开始播放，以实现无缝循环播放的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/i2oeMRULTqW0IK_5b39Rcg/zh-cn_image_0000002838671711.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F729BE7599F6F61A4BFC8AF3C65CCFE58F8630B4AB7549047291E711AC5F9AC2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GJx8_rIqQFG9ijLi15RB1Q/en-us_image_0000003600081508.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1257E6B207F2FB2D89BD3DFD4237247426E3B6708F2182030E1B5BFB727CFF6)
 
 ### 实现原理
 
@@ -422,7 +439,7 @@ Video组件的[loop](https://developer.huawei.com/consumer/cn/doc/harmonyos-refe
 
 将Video组件的loop属性设置为true，即可实现视频无缝循环播放。
 
-```typescript
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -441,7 +458,7 @@ Video({
 
 滑动调节音量是视频应用中的常见交互：在播放界面左侧上下滑动，即可快速调节音量，无需中断观看，从而提升用户的观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IuHHoMzES92l4E9TT77-jg/zh-cn_image_0000002810391774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CADC7C198EF49C7712A75CC8C42CBE9A1A6C0B0346BFF0DD9DD4D81F1382908F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zb38U-Z3SP6NjTB1NdynyA/en-us_image_0000003600141455.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=101B4C8804A8A51B46338F228D7266383DFF55CF647CB209066CBD7A7826ADE3)
 
 ### 实现原理
 
@@ -451,7 +468,7 @@ Video({
 
 1. 创建AVVolumePanel，显示系统音量面板。
 
-   ```typescript
+   ```TypeScript
    AVVolumePanel({
      volumeLevel: this.volume,
      volumeParameter: {
@@ -465,7 +482,7 @@ Video({
 
 2. 为元素绑定PanGesture滑动手势事件，根据手势滑动距离计算并设置音量值volume。
 
-   ```typescript
+   ```TypeScript
    // Bind the swipe gesture event.
    PanGesture({ direction: PanDirection.Vertical })
      .onActionStart(() => {
@@ -496,7 +513,7 @@ Video({
 
 Video组件播放视频时，可以通过控制中心，实现视频的播放、暂停、切换视频、跳转播放、点击拉起应用等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-HOv7gH3SXaYj1rN1qj3zA/zh-cn_image_0000002810391764.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1DFD25B1E9D9F6A461B5C1305B4DD814DA46AEB6201097EB7BAD6CE21E11F2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/wCq6r2O7Q3-JdbU_OhRabw/en-us_image_0000003600199997.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F62CEC08643DFC2E52634A516F38ECC349E057C451304C9F80953453A789A10)
 
 ### 实现原理
 
@@ -506,7 +523,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 1. 通过[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession实例，并指定[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)为video类型。创建成功后，通过[activate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#activate10)方法激活会话。
 
-   ```typescript
+   ```TypeScript
    public initAVSession() {
      if (!this.context) {
        return;
@@ -520,7 +537,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
          // Activate session.
          this.avSession.activate()
            .then(() => {
-             Logger.info(TAG, `AVSession activate successed`);
+             Logger.info(TAG, `AVSession activate succeeded`);
            })
            .catch((err: BusinessError) => {
              BackgroundTaskManager.stopContinuousTask(this.context);
@@ -535,7 +552,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 2. 通过[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)设置会话元数据，如：媒体ID（assetId）、标题（title）、媒体时长（duration）等，从而在播控中心界面进行展示。
 
-   ```typescript
+   ```TypeScript
    public setAVMetadata(curSource: VideoInfo, duration: number) {
      if (!curSource) {
        return;
@@ -562,7 +579,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 3. 通过[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavplaybackstate10)设置会话播放状态。
 
-   ```typescript
+   ```TypeScript
    // Set session playback status.
    public setAVSessionPlayState(playbackState: avSession.AVPlaybackState) {
      if (!this.avSession) {
@@ -580,7 +597,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 4. 通过[wantAgent.getWantAgent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-wantagent#wantagentgetwantagent)创建WantAgent，并通过[setLaunchAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setlaunchability10)设置用于被播控中心拉起的UIAbility。
 
-   ```typescript
+   ```TypeScript
    public setLaunchAbility() {
      if (!this.context) {
        return;
@@ -615,7 +632,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 5. 注册播控命令事件监听，以响应用户通过播控中心触发的操作，如：播放[on('play')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplay10)、暂停[on('pause')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onpause10)、切换上一个视频[on('playPrevious')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplayprevious10)、切换下一个视频[on('playNext')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplaynext10)等。
 
-   ```typescript
+   ```TypeScript
    // Set AVSession to listen.
    public async setAVSessionListener() {
      if (!this.avSessionController) {
@@ -640,7 +657,7 @@ Video组件播放视频时，可以通过控制中心，实现视频的播放、
 
 6. 视频播放状态需要上报播控中心。当视频状态发生改变时，通过setAVPlaybackState()向播控中心上报视频状态，实现播控中心与应用的状态同步，包括播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等。
 
-   ```typescript
+   ```TypeScript
    // Update AVSession playback status.
    updateIsPlay() {
      this.avSessionController.setAVSessionPlayState({

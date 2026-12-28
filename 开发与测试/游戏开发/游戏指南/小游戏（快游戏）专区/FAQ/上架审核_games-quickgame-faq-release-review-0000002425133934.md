@@ -24,15 +24,15 @@
 
 在提交游戏时，出现如下提示信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/XgRgVEKKQWG0Ou1LTcc-Iw/zh-cn_image_0000002425135210.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAB712B1D347B974822EA99FC9A6F11BE8681B1BEAB916E42BE07A15DD410B8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qf8J4hcAShSlclpQioZEJQ/zh-cn_image_0000002425135210.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A9D79F1494C5ADC06A44EB171177CE584E9A2144ECFDAC3EA111D3D452A45D)
 
 返回应用信息又出现如下提示信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/AAeGd-LzQvGkkeK8FfgQnA/zh-cn_image_0000002425295078.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B453300D929D7A84DACD224D7DCAA1A684504EA2C47710FF0613BF2C00C5BDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/bZXeKf8eTEOhg12ZPwWPNw/zh-cn_image_0000002425295078.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=92FFCAD3DF5D68E36884EA730357F9EA5E065C5CAB90C8C556412DEE15F6CB97)
 
 一般对已有应用进行升级时，会出现此类问题。这是由于后台未能读取历史版本的"兼容设备"信息，所以进入应用信息页面，重新修改"兼容设备"信息后，再次保存，然后就能顺利提交了。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/VElDy8kHT0GOgBs470ytKQ/zh-cn_image_0000002458813789.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BC31AC12280D45EFB9788BF8A736CBA3D36519C544B7BDAAC8A2D42D049A0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RjLid7ajSPas5gj3klyuzw/zh-cn_image_0000002458813789.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA918652C013941B092008BBFA399DF65841848045B6E731242D48567EFD1190)
 
 ### 开发者联盟登录弹出需要开发者进行安全评估并提交报告，这个报告要在哪里提交？
 
@@ -43,7 +43,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要查看审核结果的快游戏。
 2. 点击"分发 > 应用上架 > 版本信息"下需要查看的版本信息，查看审核意见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jASfmSwLSD-Diogsglgz9g/zh-cn_image_0000002458773933.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAEA0ACB2D715BF0E32E832CA5575223753A711A707EDA88349BE58D3CD237C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/CTU2c1LlTFCXCfMcG-3SRw/zh-cn_image_0000002458773933.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED81E0908A95DFE38B0209EF5532D22F86732E720019D11C25505D549333D582)
 
 ### 提交审核时，提示存在同名应用，如何处理？
 
@@ -72,10 +72,10 @@
 
 1. 设计一个过渡场景，添加相应的label标签，写上对应的内容，如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/heE0a3QQSUO1n-CqpsrdHw/zh-cn_image_0000002425135222.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=256C33D7EFF2DF9F8991A338FC2C66A0A45178E0783A53F266CEE6E0918AF5B2)
-2. 根据游戏本身的设计宽高，来选择等高还是等宽，适配所有机型。如下图是选择等高适配，在设计尺寸的宽高比与手机宽高比不同时，除了需要设置文本水平居中外，有时还需要缩小字体来适配不同宽高比的手机。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7mf3H77vTVSDLsYHZoGDNQ/zh-cn_image_0000002425295086.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C177134BECAC40D8360654201D9299CE20ADE02648A644F36D14DBAC136097B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jA_aZeW4TSWvS1vUOReZ_g/zh-cn_image_0000002425135222.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=71206E50FB5A87222029ADE6D4D754359086C592A87F6A409054F322F8F7740D)
+2. 根据游戏本身的设计宽高，来选择等高还是等宽，适配所有机型。如下图是选择等高适配，在设计尺寸的宽高比与手机宽高比不同时，除了需要设置文本水平居中外，有时还需要缩小字体来适配不同宽高比的手机。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dhxgq80VSACW4DDI2ZKZRQ/zh-cn_image_0000002425295086.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ABBA1D9923E56C44F898F6AAA641ACB68E0182B29BFE9A0D9129F13E0F20E43)
 
-3. 除了上述步骤，有些元素还需要在对应的元素节点上添加 Widget 组件，使其相对于父容器（一般是canvas）间隔多少像素或者百分比。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/uKu32hl5TiGe9OJeVBSbgQ/zh-cn_image_0000002458813797.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34491702B107B6C25EDD9EC715E7940BF26C27E324D48C051C7D094507AB979)
+3. 除了上述步骤，有些元素还需要在对应的元素节点上添加 Widget 组件，使其相对于父容器（一般是canvas）间隔多少像素或者百分比。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Tp6bIi4vQ9-qpgDUk0reQw/zh-cn_image_0000002458813797.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC6EB034A08DE3142220BBBEC275FE0ED3544016D6AFB055103B3A897FA026CD)
 
 4. 布局设计完成后，在该过渡场景上添加定时器方法，展示2s~3s后跳转下一个场景。
 
@@ -178,7 +178,7 @@
 
 请登录HarmonyOS 开发者中心提交申请时，根据游戏实际情况在"应用内资费"区域勾选对应的应用内资费类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/npbsUGjtRHSBxgNzTSLUVw/zh-cn_image_0000002425135230.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC4B085DC9FAB5C1A3D4C5ABAB3BCC56DFCBB8D75EBE83D42FD55782EB9326F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/uO2ed7uxT_ak2ECAPQU-cw/zh-cn_image_0000002425135230.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B9BE379EDE8C2FB4F7C8C3EFACE1F86D47E70DBEC9FFD3EBFBD4B297D480E4)
 
 ### 快游戏驳回原因为：游戏在提审平台中的未提交隐私策略链接，需提交与隐私策略相关内容，如何处理？
 
@@ -335,7 +335,7 @@
 ```screen
 gamelogin() {
   console.log("Sign-in");
-  qg.gameLoginWithReal({
+  qg.gameLogin({
     forceLogin: 1,
     appid: applicationID,
     success: function (data) {

@@ -27,7 +27,7 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GhyBLDoTSsWVhuaDvrTevQ/zh-cn_image_0000002810391878.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF247FFA8C2A47FAC77FE79A229D2EEEACBC5559FD123F7688FD8CCC8FAF5C44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Kph0jsjtQDmVR0jhhVALAw/en-us_image_0000003600201714.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5263CEF546CB10360017BA1F578A0014DD4E8999ED05517B7E1B55800F10101)
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -60,11 +60,11 @@ llvm-readelf -SW libxxx.so | findstr debug
 
 有输出：带debug段，以libtest.so为例，命令输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/tNApWDwSTYOFpHTHBXj2RQ/zh-cn_image_0000002810391880.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CBBF9FBDB350FA4917B9C30329B3BA40F6F218B72EB0E6E2A8DCE906776435)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/N10NDev5SJ-ogCB847RTLw/en-us_image_0000003600082226.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99C3D9CA33881BA0AEF1C8567BC9EB50BAB12ED3808E73780694958F713D317)
 
 无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ML4m1vgPQn2dDWnQSMJgnA/zh-cn_image_0000002810551886.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3DD9C3FBE7160EC6D0B2EF13674838F1B9382EF796512D226967A45A1A7C84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6c2q3kTgRGCOp34QjU7CvA/en-us_image_0000003600142173.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DD07579E542AB109ABDE84FE8B0E7D92FB0D56D6D1D562552167DB40BDD75F)
 
 **带debug段**：用llvm-strip清除debug段。
 

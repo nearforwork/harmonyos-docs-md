@@ -1,4 +1,4 @@
-# 应用崩溃类问题分析
+# 应用崩溃问题分析
 
 * **[CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-cpp-way)**   
 * **[JS Crash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-js-way)**   

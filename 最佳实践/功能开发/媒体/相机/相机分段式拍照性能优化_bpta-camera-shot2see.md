@@ -12,17 +12,17 @@
 
 **图1** **分段式拍照流程示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gg_8HBLfSoW3ke0t84KJnA/zh-cn_image_0000002810445436.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD0BFBA9F16980D0CE6B2C564B9881DCD0945BADC27DCBD40D86DF301DB9E09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uSiIykzpT4uuBWkHhv1deA/en-us_image_0000003600141440.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2520FFA8A6BDFB07BD8DDC5ADED99EE2DFCE287F82106189DCFBEECC6C09593)
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KLge2m5cRsWsHHq7dThlXQ/zh-cn_image_0000002838605333.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDF30975885097625586FDBA2729DB8679C7337F654221D1DB2B1DE51487258)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1q4v6cpQRAOE0qS67-xDEw/en-us_image_0000003600199982.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DDC746D8CB369760549C0F70B4A3A24D62DCDC32185C6995B94525D8A9BE9C)
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uYy1bZXvQCiqoSmzlXgHCg/zh-cn_image_0000002838725339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC5FFACB9169C65132CB513F128B16E80A545092CD64D6C5C9462B58961C783)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mQGt4ZzKR2uoQfHCle0F9w/en-us_image_0000003600081494.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3190AF1664BBC3DF5C17ABCB61937326470F5B6AD65A899BBC3B49B0D7EA6969)
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -34,11 +34,11 @@
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cj0EkO6LT669Fo3qyXD1hA/zh-cn_image_0000002810605416.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=885501AE6A483EA53632C33CBB7C308B8D30A27F6EA3FDFC6090BC12536D3AEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WgWkCqm1Szu1BE7AK9bo9w/en-us_image_0000003600141441.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EC821D18CCB2D9EE9B04200D8D2EBAF5C6FD129CC5C262732FDE6679386612)
 
 **图5** **分段式拍照耗时数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KlbEpGiBT2GwlbJwYwq2yA/zh-cn_image_0000002810445438.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=603E8524C43BA38C1F6573153D4E73B078C483094BDF2BE232D75C676C3CA587)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/sA3KJYPKSwedUs5DOKeunw/en-us_image_0000003600199983.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B274F2E9B204C724461FC48031A61AEA4E109E219D15FE9CFE9E4F62EAFE41E)
 
 **性能对比分析表**
 

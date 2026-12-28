@@ -21,7 +21,7 @@
 
 应用的UX设计可参考[金融理财类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples6-0000001793536905)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7e71xazASZK6ZjX7kW4ARQ/zh-cn_image_0000002810651712.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9959A2D80CDEB11BAB7E70601409DED9AC4C2584EDAF7854DDF4A59770CF7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/O2sSJ7cAR6S-ekI-MDQt_w/en-us_image_0000003600081741.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4BAB7BAD39B48099182D0C2E9097FB717520581C4B2EAC2B4B2A10F2A72D5A)
 
 ## 工程管理
 
@@ -35,7 +35,7 @@
 
 银行理财应用采用推荐的分层架构，将代码工程按products、features、commons三个层级组织。各层级设计如下：
 
-* products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
+* products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过"一多"的[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
 
 * features层：包含四个核心业务模块------账户（account）、投资（investment）、理财产品（wealth）和推荐（recommend）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 
@@ -122,7 +122,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4URoNmFpQX-uwYA_CDZHXw/zh-cn_image_0000002838651631.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=89BE1DA9629E62827A66F85B47E878819B2CA3C445E29E3EDBDF3693DDE46357)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/DMm2xje5QOqrgtd562vrqw/zh-cn_image_0000002838771653.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB8465CCC94C5499118CD58ADFB28D21C5B6814568C5230F967928EEA07E6B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Om7rY6A-TAy3y1QJnQNDww/zh-cn_image_0000002810491722.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A927DF7385570F1A88E3E740DE238DA780654BB9C151B686424BD054386F545)|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/2Tl2pHbETZ2ivzzaHtGWfA/en-us_image_0000003600141688.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABDEFEA8F12F31814B3865EACC08A6E2CD986C4FB0788AE52C0DD685E730C87)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/L8eBDfXzTXiVJtTTymTFhQ/en-us_image_0000003600201230.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4146C0B9329DC22FEEC805525E564E4D4B31BA884A8FFE3662E5A42F906D8ED)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/g6W_ZvhpQfe621DaMGzs8Q/en-us_image_0000003600081742.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E5D5BAC723B066246CFCF0953D47ED39839A5DD715D952278E89183D764A0E)|
 
 **界面开发**
 
@@ -131,7 +131,7 @@
 |区域编号|简介|实现方案|
 |:---|:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|底部Tabs|使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现，通过[barfloatingstyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性为页签设置悬浮样式，确保移动端底部触达优先。|
-|2|顶部栏|展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。|
+|2|顶部栏|展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。|
 |3|主业务快捷区|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。|
 |4|业务宫格区|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。|
 |5|消息卡片、银行卡信息、个人养老金|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。通过监听断点变化，实现响应式排列。横向sm断点下，三个卡片纵向堆叠；md断点下，消息卡片独占一行，银行卡信息和养老金卡片并排；lg断点以上，三个卡片同行均分排列。|
@@ -143,7 +143,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/wyFZTrReREizFfi1hXfM8g/zh-cn_image_0000002810651776.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A05E6FF3651CE7A0B3079E418004F48A0C67D4536C2605148392483A84D32D0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UO4ZRl-eSk-fJuP1HicKAA/zh-cn_image_0000002838651695.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D26BD9064C216F09C1E65B633F07D51850F1F9D5EBE692CA1FD240CE6643BD8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-xLNpU3TSjmVcrxR_n7zPw/zh-cn_image_0000002838771717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=46933F23B34FAE97FABF82F79FE9AA0A08978B00FE54AA7CFB8AA997CF2E02A4)|
+|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rEWGvLQCR06jAnXa4ciPSg/en-us_image_0000003600141689.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=540ABE73DD5D4CB18AF7F02D7CA42F5EC1BFA70179BDC22AB9BADC5AF792BF5E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oY_XsRNyTMCIXFMhKFyBkA/en-us_image_0000003600201231.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9924FE7DD95CE14AA354A8A4B0E75D81FA0F8CFBDC606F29ADCCAD05111C8896)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/tSYPmnxRQ2K9hNClGb1TPQ/en-us_image_0000003600081743.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD98C6AE419BD4345911C2CDE62274A3DBA514174FDD7423B96D54840E2D2F0)|
 
 **界面开发**
 
@@ -164,7 +164,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/M_YaUOn8SZKnzAJheIRopg/zh-cn_image_0000002810491786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE22E2203AC3B1F5FCA55789C5EA91EBAB5942F698C54277F76F1809D4324E5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/N-m0NJrrS-uuiHHBeYeBgA/zh-cn_image_0000002810651778.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5719040F3B1943B8F50E87B9124EC488F3A4A4C75138D62102C2B12039595D2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mW0Ruh_yR8uYvE0vmZphNw/zh-cn_image_0000002838651697.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE875C3823F6BF7B9845268DFAE7731E81E2B4E9CF88F902971ED7AEB4A838CF)|
+|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ABHBMMO7SG-rXNhp1R9gOg/en-us_image_0000003600141690.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=52591F42C02C6AEA490C33A7428AAD0B2DFF7745A59E4E7C7FAB44D45FFF7E03)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CP-JVdJvSdyHvQgYlGS0oA/en-us_image_0000003600201232.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=38492714F6F45C9FC56D7D173DC02B4F577BE97A5137FBC31E0DA05D5723A1A7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/U31TqhiJSAaCj0p28HnvBA/en-us_image_0000003600081744.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6956E360278D2A08D078D1C029E3D8615DFF2402D95E9FD87498D7DEDEA30553)|
 
 **界面开发**
 
@@ -184,7 +184,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/lT4upqXSQ1SoM246kpqVZw/zh-cn_image_0000002838771719.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47C4EC5FA339AE472BDECC8F84C7F70568B503C053913917ED55E8C31401B2B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/i9ESC_sASSmkp5SGzD6MAw/zh-cn_image_0000002810491788.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F11104D9659C31B5745BC50D1DF40521F3BAA3A3B8A850D40AB67660A444638)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NsxKxXAtTU-mPDFoGBqjjw/zh-cn_image_0000002810651780.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0DD6C3656C5C546A37DCF99558FD6C6E5F21676ACD6C658109EC98D7DED0183)|
+|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yjHIfJZ7SeOWo7TmL76-xA/en-us_image_0000003600141691.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A300396C834DC7A5F3CE5387AA807B595A757B2F0CBD927231C8B1CE3649E1F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/i18T0Oa4SwSzRpoZ8RB85g/en-us_image_0000003600201233.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F52EBB4A2638D2B226DD4686A61B3B7C1387B70B61F563E360E742144AE1E2D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xNqzp7ZxTcW01DvofhYtLA/en-us_image_0000003600081745.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=10858111F2252A1FBCE180521D215B5BB32D98B9B79D632B6BABCF1B24FC5C70)|
 
 **界面开发**
 
@@ -207,7 +207,7 @@
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AGurOfl4SLukOOoBaKepoA/zh-cn_image_0000002810651714.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=63693207D6194579A0DFBC225D7CBBE68420B77D888091A9AA5247B21406527D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_6cTov4nSsCuZ18XMIDYNA/en-us_image_0000003600141692.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E04800CE0B761E386404464C183A2DC477C11B81D943599942ED427137C2D4)
 
 **界面开发**
 
@@ -216,7 +216,7 @@
 |区域编号|简介|实现方案|
 |:---|:---------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|侧边栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。|
-|2|顶部栏|展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。|
+|2|顶部栏|展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。|
 |3|主业务快捷区|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。|
 |4|业务宫格区|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。|
 |5|消息卡片、银行卡信息、个人养老金|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。消息卡片独占一行，银行卡信息和养老金卡片并排。|
@@ -226,7 +226,7 @@
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WwbY4HoZSXSrN52elxy1EQ/zh-cn_image_0000002838651699.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45D1E2351793DE3F1163919B5D26D34184F07238F3ED6F570F5B3751253CD3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/iu7QipvFTqGduqfpj3O71Q/en-us_image_0000003600201234.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C929F129D98D04773754852FA7B722063DCD7E4E12A23FB94D53311C1608A704)
 
 **界面开发**
 
@@ -245,7 +245,7 @@
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供"关注/买入"的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dWw6sRSFSnipbmn2FkyS1g/zh-cn_image_0000002838771721.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D12BBEFFEF10B1F90BF3842D7589898B6968228A1E3F5681C233609CE47F5E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/M2LstK5ITF65Tr4U27LEBw/en-us_image_0000003600081746.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C483484CEAAA0A5356977C47CDF7ED8EA340243DFF1ABA8017A6B2A5E16149)
 
 **界面开发**
 
@@ -263,7 +263,7 @@
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nlQkYRAAS0WaW5pokDvxLw/zh-cn_image_0000002810491790.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=427F333FF590B8C3E4E2B276EAAA0D073929A69061939425D81B42C0F74CC662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X1qBDjLlQE-wyCl1YRh9WQ/en-us_image_0000003600141693.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E0B8898999C1788D41E97DC1DB1DE942451A875D36E7EF6012DF231ACA5DD67)
 
 **界面开发**
 

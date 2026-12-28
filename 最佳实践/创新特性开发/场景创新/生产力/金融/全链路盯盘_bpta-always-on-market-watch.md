@@ -5,12 +5,12 @@
 在金融股票类应用中，用户需要实时跟踪股票行情变化，但传统金融应用仅在用户打开应用时才能查看行情，无法满足全天候盯盘需求。全链路盯盘通过闪控球、闪控窗、锁屏卡片和待机屏保卡片等多种系统级能力，覆盖用户在桌面、锁屏和待机等多种场景下的行情查看需求，并结合防窥保护能力保障用户隐私安全。
 
 |**闪控球**|**闪控窗**|**防窥保护**|**锁屏卡片**|**待机屏保**|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zA7UwyZMTmefGHiHxHrv2A/zh-cn_image_0000002838586995.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=05203263C187706E69B56F66AF0127AC651919C775880D5BEEE2155947365156)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ksnRWPAiTCiRyyfqEhpERQ/zh-cn_image_0000002810587076.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5DA96D01EA74F18EB3852DB49762FCDD329634D24B5718F5A0182E66197B605)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GaiJkJxiSv-k4qAKNAbDag/zh-cn_image_0000002838707011.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D45EFEF323CCF02B25FBBAA6F4C6D38C96BEDAFC92A4BD1498E8DFF446DEC19)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/N8KgybEfSkWu9ZB6SOxOPQ/zh-cn_image_0000002810427084.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9C50D2A1FE1F54C0180682FA641F21D70145594C4B210DE653980E7470A634)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/M3P61CVhTemBW7C-ll2sJA/zh-cn_image_0000002838586997.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D7C632FF364AB26DD169E88476D09E16B2A19B7BC4CE04E20399F4C13FC8BD)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/T4Z7Zl4kTrSHxVG7aKDqWg/en-us_image_0000003600081992.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=B58C19C8BF6A7BBED68C8683CA51AAB76B3B879D732EA16C331E2510314445BF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Vx7czGP8SAOvdsyI6Qv_Qw/en-us_image_0000003600141939.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB17E6A52CFC23DDFCDCAFF46FF3EC03EE284CA5BCC9C29DD5FE6F5CECA07BEA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/mQfmhXx-QOOldm_Vdg8oWA/en-us_image_0000003600201481.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BE7ADE630351617E2D85C3729667FA78BEF1F8AF35DB04EA83DE1FBD93FC14)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-te1TAfhSXW-zerDo-CADQ/en-us_image_0000003600081993.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCBDFA805B4F08B846CFEF71E69707CCDFD50C58DB3BD0C9783A4B9075BFCCCB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/4FGXFw9USFy1IYJRdaPmAA/en-us_image_0000003600141940.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C72E3CD3FB1EADBB075AA42732D95DF27E0E381D2B1138E1765E955A4572DDE)|
 
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/_k7fJ8RQS022Z4hi6uIIow/zh-cn_image_0000002810587078.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7D8B4C0DD80A50D92D6367E4C80EED4B04ED2EE1EE8A3C348C1FD8BDED2829)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0EylzloZTNC-mNNXuJXvJQ/en-us_image_0000003600201482.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBF270837CDE9475A6060BAEA4140BE397830B5AC1A98C3AA8A9B68AA9715159)
 
 本文主要内容如下：
 
@@ -25,9 +25,9 @@
 ## 涉及系统能力
 
 |系统能力|注意事项|
-|:--------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[@ohos.window.floatingBall (闪控球窗口)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball)|需申请ohos.permission.USE_FLOAT_BALL权限，并通过[floatingBall.isFloatingBallEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballisfloatingballenabled)判断设备是否支持。|
-|[@ohos.window.floatView (闪控窗)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview)|需申请ohos.permission.FLOAT_VIEW权限，并通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)判断设备是否支持。|
+|:-------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[@ohos.window.floatingBall（闪控球窗口）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball)|需申请ohos.permission.USE_FLOAT_BALL权限，并通过[floatingBall.isFloatingBallEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballisfloatingballenabled)判断设备是否支持。|
+|[@ohos.window.floatView（闪控窗）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview)|需申请ohos.permission.FLOAT_VIEW权限，并通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)判断设备是否支持。|
 |[防窥保护](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurity-dlpantipeep)|需要设备上存在防窥保护选项。开发者可通过在设备上选择"设置 > 隐私与安全 > 防窥保护"查看是否存在该选项。|
 |[ArkTS锁屏卡片](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-lockscreen-form-development)|需在HarmonyOS开发者中心申请锁屏卡片开放能力并审批通过。|
 |[ArkTS待机屏保卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-ui-standby-form-development)|需要设备上存在待机屏保设置选项。开发者可通过在设备上选择"设置 > 桌面和个性化 > 待机屏保设置"查看是否存在该选项。|
@@ -40,15 +40,15 @@
 
 **闪控球**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/eQOW1l4MSNCHRG_4wbCOXg/zh-cn_image_0000002838707013.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8EDC07ACA55782613E56D2CE5DD04515E3C01C94372C3FF33F483FB69F968B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ro3uPiEcQwuZx8ghE7ykDw/en-us_image_0000003600081994.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7A91D56E98BA4F6A1C6DBFA942060D3A4759CB98CD5D3E6604930D4E3AF47B2 "Click to enlarge")
 
 |**闪控窗正常态（直板机）**|**闪控窗正常态（双折叠展开态）**|**闪控窗正常态（平板）**|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/smxVWvxHT7-gjueI2_v14w/zh-cn_image_0000002810427086.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E45BD06805F47C4FA79DAA821C0FD51104A4DC17A37115653A5D4783A2351FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/uIF7JPbTQ1uvjffUWpekUw/zh-cn_image_0000002838586999.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C59CFE6BCF29F6779CD5CD0880673CA914A31593A579F47906F7D300E1E19B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/k41g5QUGSL2yv38YOQJKVQ/zh-cn_image_0000002810587080.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C5F9DDC3DBE9063D0DA76F451825E035F367F4BC765BDCA3CA8EF3D518D57C)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/z4lMA3g5SjCidGATtrpo4Q/en-us_image_0000003600141941.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=614DB8994363CD7AAAC589C782D50AC2F698A064E1B04852AC57270B7C580BAC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/HW3s4ceyToORC6x-EXooKg/en-us_image_0000003600201483.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADDD9275C0881D82B4499C60835C2A6D24E57496618EA52614BB67E1D26C8F5E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nNWZgGoCTIW-4Jk2vqY21w/en-us_image_0000003600081995.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC30E5C40D906900E15B56EF1007C5065C0988E31D67F16C0F632CA3F8612EBC)|
 
 |**闪控窗横幅态（直板机）**|**闪控窗横幅态（双折叠展开态）**|**闪控窗横幅态（平板）**|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Qd02I1oOR4OJNl0ejyARqw/zh-cn_image_0000002838707015.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EF2064B98C970F19D973EEB074B003816F87861FD7C8C474A499AAA2111612E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eJQ1Dxa5TW-6IfPIfsfcnQ/zh-cn_image_0000002810427088.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08A3FBFBFAFF9066401002D4FCDB5B1843A6737C7D1F2744749AF0359445A51)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/MC9ZEK66T1-awQbXsFaLKQ/zh-cn_image_0000002838587001.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C13D98444E8AC708A87A8E8C74C8A66370ADF7212BFF3A53E6692D83D35FDC1B)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7oXncCW-Tw6o1cLhuOrMvA/en-us_image_0000003600141942.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E61CF26BF9A23B52ED92DAC458DC3829DE0131DB0C8F03707CEBC07B30E4781)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rXZaIk0ySTqBrsvMuqHAcw/en-us_image_0000003600201484.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=333013BBC0FB5E5780C34E2DC2700EA449628C467AC1C01368AF7099E10C6974)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5mlVbKzHQ-ugp6woXagkJA/en-us_image_0000003600081996.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFB5CD5545BD1D80DC7706E4A7557F57274B8C4835630FFED4A6C2BE75FF625)|
 
 ### 实现原理
 
@@ -57,282 +57,282 @@
 >
 > 核心API说明如下：
 >
-> * **[floatingBall.create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#floatingballcreate)** ：创建闪控球控制器实例，传入context参数初始化。
+> * **[floatingBall.create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#floatingballcreate)**：创建闪控球控制器实例，传入context参数初始化。
 >
-> * **floatingBallController.[startFloatingBall()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#startfloatingball)** ：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
+> * **floatingBallController.[startFloatingBall()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#startfloatingball)**：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
 >
-> * **[floatView.create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewcreate)** ：创建闪控窗控制器实例，配置context和templateType参数。
+> * **[floatView.create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewcreate)**：创建闪控窗控制器实例，配置context和templateType参数。
 >
-> * **[floatView.bind()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewbind)** ：将闪控窗控制器与闪控球控制器绑定，实现联动。
+> * **[floatView.bind()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewbind)**：将闪控窗控制器与闪控球控制器绑定，实现联动。
 >
-> * **floatingBallController.[setWindowSize()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#setwindowsize)** ：设置闪控窗窗口大小。
+> * **floatingBallController.[setWindowSize()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#setwindowsize)**：设置闪控窗窗口大小。
 >
 > * **[switchTemplate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#switchtemplate)**：切换闪控窗的模板并改变其窗口尺寸。
 
 桌面盯盘的初始化流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/77j08s4pQi-hdwBvvhU2Dg/zh-cn_image_0000002810587082.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A5C827A7AE5DA37C3B786557C97D4AE85B0D907A1C6331C43221FAF5C9A733)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yeREarTRTuOJ2MnOuQo5-w/en-us_image_0000003600141943.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D51C5C77C47988EA489772E8866E7BA23B47AAEC08F06B093AD8C4B56F0B9CC)
 
 ### 开发步骤
 
 1. 申请闪控窗权限：使用[abilityAccessCtrl.createAtManager()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#abilityaccessctrlcreateatmanager)创建权限管理器，调用[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissionsfromuser9)方法请求ohos.permission.FLOAT_VIEW权限。
 
-```TypeScript
-const PERMISSION_ARRAY: Permissions[] = ['ohos.permission.FLOAT_VIEW'];
+   ```TypeScript
+   const PERMISSION_ARRAY: Permissions[] = ['ohos.permission.FLOAT_VIEW'];
 
-async function requestFloatViewPermission(context: Context): Promise<boolean> {
-  const atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
-  try {
-    const requestStatus =
-      await atManager.requestPermissionsFromUser(context, PERMISSION_ARRAY); //Request FLOAT_VIEW permission
-    const results = requestStatus?.authResults ?? [];
-    return results.length > 0 && results.every(item => item === 0);
-  } catch (error) {
-    Logger.error(
-      `Failed to requestPermissionsFromUser.` +
-      ` Code: ${error.code}, Message: ${error.message}`); //Failed to get FLOAT_VIEW permission
-  }
-  return false;
-}
-```
+   async function requestFloatViewPermission(context: Context): Promise<boolean> {
+     const atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
+     try {
+       const requestStatus =
+         await atManager.requestPermissionsFromUser(context, PERMISSION_ARRAY); //Request FLOAT_VIEW permission
+       const results = requestStatus?.authResults ?? [];
+       return results.length > 0 && results.every(item => item === 0);
+     } catch (error) {
+       Logger.error(
+         `Failed to requestPermissionsFromUser.` +
+         ` Code: ${error.code}, Message: ${error.message}`); //Failed to get FLOAT_VIEW permission
+     }
+     return false;
+   }
+   ```
 
-1. 创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#floatingballcontroller)实例，传入UIAbilityContext参数。
+2. 创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatingball#floatingballcontroller)实例，传入UIAbilityContext参数。
 
-```TypeScript
-public static async createFloatingBall(context: common.UIAbilityContext): Promise<void> {
-  let ballConfig: floatingBall.FloatingBallConfiguration = {
-    context: context
-  };
-  try {
-    FloatingBallController.floatingBallController = await floatingBall.create(ballConfig);
-    Logger.info('succeed in creating floatingBall');
-  } catch (error) {
-    Logger.error(`failed to create floatingBall: ${error.code}`);
-  }
-}
-```
+   ```TypeScript
+   public static async createFloatingBall(context: common.UIAbilityContext): Promise<void> {
+     let ballConfig: floatingBall.FloatingBallConfiguration = {
+       context: context
+     };
+     try {
+       FloatingBallController.floatingBallController = await floatingBall.create(ballConfig);
+       Logger.info('succeed in creating floatingBall');
+     } catch (error) {
+       Logger.error(`failed to create floatingBall: ${error.code}`);
+     }
+   }
+   ```
 
-1. 创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
+3. 创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-floatview#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
 
-```TypeScript
-public static async createFloatView(context: common.UIAbilityContext): Promise<void> {
-  if (!floatView.isFloatViewEnabled()) { //The device does not support Float view
-    Logger.error('Float view is not enabled on this device');
-    return;
-  }
-  let config: floatView.FloatViewConfiguration = {
-    context: context,
-    templateType: floatView.FloatViewTemplateType.ROUNDED_RECTANGLE//Floating window type
-  };
+   ```TypeScript
+     public static async createFloatView(context: common.UIAbilityContext): Promise<void> {
+     if (!floatView.isFloatViewEnabled()) { //The device does not support Float view
+       Logger.error('Float view is not enabled on this device');
+       return;
+     }
+     let config: floatView.FloatViewConfiguration = {
+       context: context,
+       templateType: floatView.FloatViewTemplateType.ROUNDED_RECTANGLE//Floating window type
+     };
 
-  try {
-    const controller: floatView.FloatViewController = await floatView.create(config);
-    FloatViewController.floatViewController = controller;
-    Logger.info('Succeeded in creating float view controller');
-  } catch (err) {
-    Logger.error(
-      `Failed to create. Code: ${(err as BusinessError).code}, Message: ${(err as BusinessError).message}`);
-  }
-}
-```
+     try {
+       const controller: floatView.FloatViewController = await floatView.create(config);
+       FloatViewController.floatViewController = controller;
+       Logger.info('Succeeded in creating float view controller');
+     } catch (err) {
+       Logger.error(
+         `Failed to create. Code: ${(err as BusinessError).code}, Message: ${(err as BusinessError).message}`);
+     }
+   }
+   ```
 
-1. 初始化闪控窗UI和尺寸：调用setUIContent设置闪控窗页面路径，通过DisPlayUtil获取设备屏幕断点信息，根据断点值设置闪控窗初始尺寸。
+4. 初始化闪控窗UI和尺寸：调用setUIContent设置闪控窗页面路径，通过DisplayUtil获取设备屏幕断点信息，根据断点值设置闪控窗初始尺寸。
 
-```TypeScript
-initFloatView() {
-  FloatViewController.setUIContent('pages/FloatView');
-  const disPlayUtilInstance: DisplayUtil = DisplayUtil.getInstance();
-  const uiContext = AppStorage.get('uiContext') as UIContext; //get UIContext
-  const initDisPlayWidthBp: number = disPlayUtilInstance.getInitialDisPlayWidthBp(uiContext);
-  const finalWatchList: WatchedStockInfo[] = AppStorage.get('finalWatchList') ?? [];
-  let initWindowSize: window.Size =
-    calculateFloatViewSize(initDisPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE, uiContext,
-      finalWatchList.length);
-  FloatViewController.setWindowSize(initWindowSize);
-  // ...
-}
-```
+   ```TypeScript
+   initFloatView() {
+     FloatViewController.setUIContent('pages/FloatView');
+     const disPlayUtilInstance: DisplayUtil = DisplayUtil.getInstance();
+     const uiContext = AppStorage.get('uiContext') as UIContext; //get UIContext
+     const initDisPlayWidthBp: number = disPlayUtilInstance.getInitialDisPlayWidthBp(uiContext);
+     const finalWatchList: WatchedStockInfo[] = AppStorage.get('finalWatchList') ?? [];
+     let initWindowSize: window.Size =
+       calculateFloatViewSize(initDisPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE, uiContext,
+         finalWatchList.length);
+     FloatViewController.setWindowSize(initWindowSize);
+     // ...
+   }
+   ```
 
-1. 在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
+5. 在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
 
-```TypeScript
-aboutToAppear(): void {
-  DisplayUtil.getInstance().subscribeDisplayChange(this.getUIContext(), (disPlayWidthBp) => {
-    let size: window.Size =
-      calculateFloatViewSize(disPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE, this.getUIContext(),
-        this.watchListCount);
-    FloatViewController.setWindowSize(size);
-  });
-}
-aboutToDisappear(): void {
-  DisplayUtil.getInstance().unsubscribeDisplayChange();
-}
-```
+   ```TypeScript
+   aboutToAppear(): void {
+     DisplayUtil.getInstance().subscribeDisplayChange(this.getUIContext(), (disPlayWidthBp) => {
+       let size: window.Size =
+         calculateFloatViewSize(disPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE, this.getUIContext(),
+           this.watchListCount);
+       FloatViewController.setWindowSize(size);
+     });
+   }
+   aboutToDisappear(): void {
+     DisplayUtil.getInstance().unsubscribeDisplayChange();
+   }
+   ```
 
-1. 在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
+6. 在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
 
-```TypeScript
-@Builder
-buildSwitchSymbolGlyph() {
-  Row() {
-    SymbolGlyph($r('sys.symbol.chevron_up'))
-      .fontColor([Color.White])
-      .fontSize(20)
-      .onClick(() => {
-        let limits: floatView.FloatViewLimits | null =
-          FloatViewController.getFloatViewLimits(floatView.FloatViewTemplateType.HORIZONTAL_BAR);
-        if (limits) {
-          //Capture values before setTimeout to avoid closure type narrowing issues
-          let maxSizeWidth: number = limits.maxSize.width;
-          let disPlayWidthBp: number = this.disPlayWidthBp;
-          let watchListCount: number = this.watchListCount;
-          //Fade in overlay before switching
-          this.overlayOpacity = 1;
-          setTimeout(() => {
-            let size: window.Size =
-              calculateFloatViewSize(disPlayWidthBp, floatView.FloatViewTemplateType.HORIZONTAL_BAR,
-                this.getUIContext(), watchListCount, maxSizeWidth);
-            let templateProperty: floatView.TemplateProperty = {
-              templateType: floatView.FloatViewTemplateType.HORIZONTAL_BAR,
-              size: size
-            };
-            FloatViewController.switchTemplate(templateProperty);
-            this.viewMode = 'banner';
-            Logger.info('FloatView switched to banner mode');
-            //Fade out overlay after layout stabilizes
-            setTimeout(() => {
-              this.overlayOpacity = 0;
-            }, 150);
-          }, 150);
-        }
-      });
-  }
-  .width('100%')
-  .height(20)
-  .justifyContent(FlexAlign.Center);
-}
-```
+   ```TypeScript
+   @Builder
+   buildSwitchSymbolGlyph() {
+     Row() {
+       SymbolGlyph($r('sys.symbol.chevron_up'))
+         .fontColor([Color.White])
+         .fontSize(20)
+         .onClick(() => {
+           let limits: floatView.FloatViewLimits | null =
+             FloatViewController.getFloatViewLimits(floatView.FloatViewTemplateType.HORIZONTAL_BAR);
+           if (limits) {
+             //Capture values before setTimeout to avoid closure type narrowing issues
+             let maxSizeWidth: number = limits.maxSize.width;
+             let disPlayWidthBp: number = this.disPlayWidthBp;
+             let watchListCount: number = this.watchListCount;
+             //Fade in overlay before switching
+             this.overlayOpacity = 1;
+             setTimeout(() => {
+               let size: window.Size =
+                 calculateFloatViewSize(disPlayWidthBp, floatView.FloatViewTemplateType.HORIZONTAL_BAR,
+                   this.getUIContext(), watchListCount, maxSizeWidth);
+               let templateProperty: floatView.TemplateProperty = {
+                 templateType: floatView.FloatViewTemplateType.HORIZONTAL_BAR,
+                 size: size
+               };
+               FloatViewController.switchTemplate(templateProperty);
+               this.viewMode = 'banner';
+               Logger.info('FloatView switched to banner mode');
+               //Fade out overlay after layout stabilizes
+               setTimeout(() => {
+                 this.overlayOpacity = 0;
+               }, 150);
+             }, 150);
+           }
+         });
+     }
+     .width('100%')
+     .height(20)
+     .justifyContent(FlexAlign.Center);
+   }
+   ```
 
-```TypeScript
-@Builder
-buildSwitchSymbolGlyph() {
-  SymbolGlyph($r('sys.symbol.chevron_down'))
-    .fontColor([Color.White])
-    .fontSize(20)
-    .onClick(() => {
-      let limits: floatView.FloatViewLimits | null =
-        FloatViewController.getFloatViewLimits(floatView.FloatViewTemplateType.HORIZONTAL_BAR);
-      if (limits) {
-        //Fade in overlay before switching
-        this.overlayOpacity = 1;
-        setTimeout(() => {
-          let size: window.Size =
-            calculateFloatViewSize(this.disPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE,
-              this.getUIContext(), this.finalWatchList.length);
-          let templateProperty: floatView.TemplateProperty = {
-            templateType: floatView.FloatViewTemplateType.ROUNDED_RECTANGLE,
-            size: size
-          };
-          FloatViewController.switchTemplate(templateProperty);
-          this.viewMode = 'list';
-          Logger.info('FloatView switched to list mode');
-          //Fade out overlay after layout stabilizes
-          setTimeout(() => {
-            this.overlayOpacity = 0;
-          }, 150);
-        }, 150);
-      }
-    });
-}
-```
+   ```TypeScript
+   @Builder
+   buildSwitchSymbolGlyph() {
+     SymbolGlyph($r('sys.symbol.chevron_down'))
+       .fontColor([Color.White])
+       .fontSize(20)
+       .onClick(() => {
+         let limits: floatView.FloatViewLimits | null =
+           FloatViewController.getFloatViewLimits(floatView.FloatViewTemplateType.HORIZONTAL_BAR);
+         if (limits) {
+           //Fade in overlay before switching
+           this.overlayOpacity = 1;
+           setTimeout(() => {
+             let size: window.Size =
+               calculateFloatViewSize(this.disPlayWidthBp, floatView.FloatViewTemplateType.ROUNDED_RECTANGLE,
+                 this.getUIContext(), this.finalWatchList.length);
+             let templateProperty: floatView.TemplateProperty = {
+               templateType: floatView.FloatViewTemplateType.ROUNDED_RECTANGLE,
+               size: size
+             };
+             FloatViewController.switchTemplate(templateProperty);
+             this.viewMode = 'list';
+             Logger.info('FloatView switched to list mode');
+             //Fade out overlay after layout stabilizes
+             setTimeout(() => {
+               this.overlayOpacity = 0;
+             }, 150);
+           }, 150);
+         }
+       });
+   }
+   ```
 
-1. 完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
+7. 完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
 
-```TypeScript
-@Builder
-buildStockRow() {
-  Row({ space: 16 }) {
-    ForEach(this.finalWatchList, (stock: StockInfo) => {
-      Row({ space: 4 }) {
-        Text(stock.name)
-          .textAlign(TextAlign.Center)
-          .fontSize(12)
-          .maxLines(1)
-          .textOverflow({ overflow: TextOverflow.Ellipsis })
-          .fontColor(Color.White)
-          .width(43);
-        Text(stock.rate)
-          .textAlign(TextAlign.Start)
-          .fontSize(12)
-          .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
-      }
-      .onClick(() => {
-        let parameters: Record<string, string> = {
-          'stockCode': stock.code
-        };
-        FloatViewController.restoreMainWindow(parameters);
-      });
-    }, (stock: StockInfo) => stock.code);
-    if (this.floatViewIsPlaying) {
-      // Render twice to achieve seamless looping.
-      ForEach(this.finalWatchList, (stock: StockInfo) => {
-        Row({ space: 4 }) {
-          Text(stock.name)
-            .textAlign(TextAlign.Center)
-            .fontSize(12)
-            .maxLines(1)
-            .textOverflow({ overflow: TextOverflow.Ellipsis })
-            .fontColor(Color.White)
-            .width(43);
-          Text(stock.rate)
-            .textAlign(TextAlign.Start)
-            .fontSize(12)
-            .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
-        }
-        .onClick(() => {
-          let parameters: Record<string, string> = {
-            'stockCode': stock.code
-          };
-          FloatViewController.restoreMainWindow(parameters);
-        });
-      }, (stock: StockInfo) => stock.code);
-    }
-  }
-  .offset({ x: -this.floatViewStockBannerScrollOffset })
-  .height(14)
-  .backgroundColor($r('app.color.ths_deep_grey'));
-}
-```
+   ```TypeScript
+   @Builder
+   buildStockRow() {
+     Row({ space: 16 }) {
+       ForEach(this.finalWatchList, (stock: StockInfo) => {
+         Row({ space: 4 }) {
+           Text(stock.name)
+             .textAlign(TextAlign.Center)
+             .fontSize(12)
+             .maxLines(1)
+             .textOverflow({ overflow: TextOverflow.Ellipsis })
+             .fontColor(Color.White)
+             .width(43);
+           Text(stock.rate)
+             .textAlign(TextAlign.Start)
+             .fontSize(12)
+             .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
+         }
+         .onClick(() => {
+           let parameters: Record<string, string> = {
+             'stockCode': stock.code
+           };
+           FloatViewController.restoreMainWindow(parameters);
+         });
+       }, (stock: StockInfo) => stock.code);
+       if (this.floatViewIsPlaying) {
+         // Render twice to achieve seamless looping.
+         ForEach(this.finalWatchList, (stock: StockInfo) => {
+           Row({ space: 4 }) {
+             Text(stock.name)
+               .textAlign(TextAlign.Center)
+               .fontSize(12)
+               .maxLines(1)
+               .textOverflow({ overflow: TextOverflow.Ellipsis })
+               .fontColor(Color.White)
+               .width(43);
+             Text(stock.rate)
+               .textAlign(TextAlign.Start)
+               .fontSize(12)
+               .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
+           }
+           .onClick(() => {
+             let parameters: Record<string, string> = {
+               'stockCode': stock.code
+             };
+             FloatViewController.restoreMainWindow(parameters);
+           });
+         }, (stock: StockInfo) => stock.code);
+       }
+     }
+     .offset({ x: -this.floatViewStockBannerScrollOffset })
+     .height(14)
+     .backgroundColor($r('app.color.ths_deep_grey'));
+   }
+   ```
 
-1. 绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
+8. 绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
 
-```TypeScript
-bindControllers(): Promise<void> {
-  let ballParams: floatingBall.FloatingBallParams =
-    StockFloatViewModel.getInstance().getFloatingBallParams(); //getFloatingBallParams
-  if (FloatViewController.floatViewController &&
-    FloatingBallController.floatingBallController) { //Ensure that both controllers exist.
-    Logger.info('floatViewController and floatingBallController are not null');
-    return floatView.bind(FloatViewController.floatViewController, FloatingBallController.floatingBallController,
-      ballParams)
-      .then(() => {
-        Logger.info('Succeeded in binding');
-      }).catch((err: BusinessError) => {
-        Logger.error(`Bind failed. Code: ${err.code}`);
-      });
-  } else {
-    Logger.error('Controller contains a null value.');
-    return Promise.resolve();
-  }
-}
-```
+   ```TypeScript
+   bindControllers(): Promise<void> {
+     let ballParams: floatingBall.FloatingBallParams =
+       StockFloatViewModel.getInstance().getFloatingBallParams(); //getFloatingBallParams
+     if (FloatViewController.floatViewController &&
+       FloatingBallController.floatingBallController) { //Ensure that both controllers exist.
+       Logger.info('floatViewController and floatingBallController are not null');
+       return floatView.bind(FloatViewController.floatViewController, FloatingBallController.floatingBallController,
+         ballParams)
+         .then(() => {
+           Logger.info('Succeeded in binding');
+         }).catch((err: BusinessError) => {
+           Logger.error(`Bind failed. Code: ${err.code}`);
+         });
+     } else {
+       Logger.error('Controller contains a null value.');
+       return Promise.resolve();
+     }
+   }
+   ```
 
-```TypeScript
-async startFloatPanel() {
-  let ballParams: floatingBall.FloatingBallParams = StockFloatViewModel.getInstance().getFloatingBallParams();
-  FloatingBallController.onClickCreateFloatingBall(ballParams.template, ballParams.title, ballParams.content);
-}
-```
+   ```TypeScript
+   async startFloatPanel() {
+     let ballParams: floatingBall.FloatingBallParams = StockFloatViewModel.getInstance().getFloatingBallParams();
+     FloatingBallController.onClickCreateFloatingBall(ballParams.template, ballParams.title, ballParams.content);
+   }
+   ```
 
 ## 防窥保护
 
@@ -342,7 +342,7 @@ async startFloatPanel() {
 
 **防窥保护**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/qO6ndvAUTTW482PKF8Uy9Q/zh-cn_image_0000002838707011.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0B217A7D5496EB396AD96A424A4436FEF7447EF2D610151649B56594CB69D1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4xhY18_pTt-_MjPuywWxPw/en-us_image_0000003600201481.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0E6D0FAA541589898E578C033DB6FCFF483A8B97E488FCE08DF835C95C4D75 "Click to enlarge")
 
 ### 实现原理
 
@@ -363,137 +363,137 @@ async startFloatPanel() {
 
 防窥保护的监听流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/0PXfiEmsReiWjZ_SXxkNGg/zh-cn_image_0000002838707017.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B770084D767F6FAD0C8A6554F1C3F55843128AFC52AC126A089A009EB92F41F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1WOULk-HRcewLinHJEGa0Q/en-us_image_0000003600201485.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0266041EE0F1A8B6F64EE4275FAEEA5332ED8FDB35340D284AC6F3B3B1398054)
 
 ### 开发步骤
 
 1. 封装防窥保护工具类：将防窥保护的核心操作封装为独立工具方法，包括canUseAntiPeep()检测当前设备是否支持防窥保护能力、isAntiPeepOn()查询防窥保护开关是否开启、getAntiPeepInfo()获取当前窥视状态的枚举。
 
-```TypeScript
-/**
- * can use screen privacy capability
- * */
-export function canUseAntiPeep(): boolean {
-  return canIUse('SystemCapability.Security.DlpAntiPeep');
-}
+   ```TypeScript
+   /**
+    * can use screen privacy capability
+    * */
+   export function canUseAntiPeep(): boolean {
+     return canIUse('SystemCapability.Security.DlpAntiPeep');
+   }
 
-/**
- * is screen privacy enabled
- * */
-export async function isAntiPeepOn(): Promise<boolean> {
-  try {
-    let result: boolean = await dlpAntiPeep.isDlpAntiPeepSwitchOn();
-    Logger.info('AntiPeepUtils', `[isAntiPeepOn] isDlpAntiPeepSwitchOn success. ${result}`)
-    return result;
-  } catch (err) {
-    Logger.error('AntiPeepUtils', `[isAntiPeepOn] isDlpAntiPeepSwitchOn failed.${JSON.stringify(err)}`);
-    return false;
-  }
-}
+   /**
+    * is screen privacy enabled
+    * */
+   export async function isAntiPeepOn(): Promise<boolean> {
+     try {
+       let result: boolean = await dlpAntiPeep.isDlpAntiPeepSwitchOn();
+       Logger.info('AntiPeepUtils', `[isAntiPeepOn] isDlpAntiPeepSwitchOn success. ${result}`)
+       return result;
+     } catch (err) {
+       Logger.error('AntiPeepUtils', `[isAntiPeepOn] isDlpAntiPeepSwitchOn failed.${JSON.stringify(err)}`);
+       return false;
+     }
+   }
 
-/**
- * get current screen privacy status
- * */
-export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
-  try {
-    let dlpAntiPeepStatus = dlpAntiPeep.getDlpAntiPeepInfo();
-    Logger.info('AntiPeepUtils', `getDlpHideInfo success. ${JSON.stringify(dlpAntiPeepStatus)}`);
-    return dlpAntiPeepStatus;
-  } catch (err) {
-    Logger.info('AntiPeepUtils', `getDlpHideInfo failed. ${JSON.stringify(err)}`);
-    return -1;
-  }
-}
-```
+   /**
+    * get current screen privacy status
+    * */
+   export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
+     try {
+       let dlpAntiPeepStatus = dlpAntiPeep.getDlpAntiPeepInfo();
+       Logger.info('AntiPeepUtils', `getDlpHideInfo success. ${JSON.stringify(dlpAntiPeepStatus)}`);
+       return dlpAntiPeepStatus;
+     } catch (err) {
+       Logger.info('AntiPeepUtils', `getDlpHideInfo failed. ${JSON.stringify(err)}`);
+       return -1;
+     }
+   }
+   ```
 
-1. 注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
+2. 注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
 
-```TypeScript
-/**
- * listen on screen privacy
- * */
-export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
-  try {
-    Logger.info('AntiPeepUtils', `start on('dlpAntiPeep')`);
-    dlpAntiPeep.on('dlpAntiPeep', (dlpAntiPeepStatus: dlpAntiPeep.DlpAntiPeepStatus) => {
-      Logger.info('AntiPeepUtils', `dlpAntiPeep callback: ${JSON.stringify(dlpAntiPeepStatus)}`);
-      if (antiPeepCB) {
-        antiPeepCB.onStatusChanged(dlpAntiPeepStatus);
-      } else {
-        Logger.warn('AntiPeepUtils', `antiPeepCB is empty`);
-      }
-    });
-    Logger.info('AntiPeepUtils', `on('dlpAntiPeep') ok`);
-    return true;
-  } catch (err) {
-    Logger.error('AntiPeepUtils', `dlpAntiPeep.on failed. ${JSON.stringify(err)}`);
-    return false;
-  }
-}
-```
+   ```TypeScript
+   /**
+    * listen on screen privacy
+    * */
+   export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
+     try {
+       Logger.info('AntiPeepUtils', `start on('dlpAntiPeep')`);
+       dlpAntiPeep.on('dlpAntiPeep', (dlpAntiPeepStatus: dlpAntiPeep.DlpAntiPeepStatus) => {
+         Logger.info('AntiPeepUtils', `dlpAntiPeep callback: ${JSON.stringify(dlpAntiPeepStatus)}`);
+         if (antiPeepCB) {
+           antiPeepCB.onStatusChanged(dlpAntiPeepStatus);
+         } else {
+           Logger.warn('AntiPeepUtils', `antiPeepCB is empty`);
+         }
+       });
+       Logger.info('AntiPeepUtils', `on('dlpAntiPeep') ok`);
+       return true;
+     } catch (err) {
+       Logger.error('AntiPeepUtils', `dlpAntiPeep.on failed. ${JSON.stringify(err)}`);
+       return false;
+     }
+   }
+   ```
 
-1. 在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
+3. 在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
 
-```TypeScript
-private initAntiPeepStatus() {
-  if (canUseAntiPeep()) { //Check if the device canUseAntiPeep
-    isAntiPeepOn().then((opened) => {
-      if (opened) {
-        let info = getAntiPeepInfo();
-        this.handleAntiPeepStatus(info);
-        this.isListenOn = listenOnAntiPeepStatus(this.antiPeepCB);
-        if (this.isListenOn) {
-          Logger.info('succeed in listenOnAntiPeepStatus ');
-        }
-      } else {
-        if (!this.isAntiPeepGuideDialogTriggered) {
-          try {
-            this.antiPeepGuideDialogController.open();
-            this.isAntiPeepGuideDialogTriggered = true;
-          } catch (error) {
-            Logger.error(
-              'Failed to open anti-peep guide dialog. code =' + error.code + ', message =' + error.message);
-          }
-        }
-      }
-    });
-  } else {
-    try {
-      this.getUIContext().getPromptAction().showToast({
-        message: $r('app.string.device_not_supported')
-      });
-    } catch (error) {
-      Logger.error('show toast error. code =' + error.code + ', message =' + error.message);
-    }
-  }
-}
-```
+   ```TypeScript
+   private initAntiPeepStatus() {
+     if (canUseAntiPeep()) { //Check if the device canUseAntiPeep
+       isAntiPeepOn().then((opened) => {
+         if (opened) {
+           let info = getAntiPeepInfo();
+           this.handleAntiPeepStatus(info);
+           this.isListenOn = listenOnAntiPeepStatus(this.antiPeepCB);
+           if (this.isListenOn) {
+             Logger.info('succeed in listenOnAntiPeepStatus ');
+           }
+         } else {
+           if (!this.isAntiPeepGuideDialogTriggered) {
+             try {
+               this.antiPeepGuideDialogController.open();
+               this.isAntiPeepGuideDialogTriggered = true;
+             } catch (error) {
+               Logger.error(
+                 'Failed to open anti-peep guide dialog. code =' + error.code + ', message =' + error.message);
+             }
+           }
+         }
+       });
+     } else {
+       try {
+         this.getUIContext().getPromptAction().showToast({
+           message: $r('app.string.device_not_supported')
+         });
+       } catch (error) {
+         Logger.error('show toast error. code =' + error.code + ', message =' + error.message);
+       }
+     }
+   }
+   ```
 
-1. 处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
+4. 处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
 
-```TypeScript
-private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
-  Logger.info(`[handleAntiPeepStatus] ${status}`);
-  switch (status) {
-    case dlpAntiPeep.DlpAntiPeepStatus.PASS:
-      break;
-    case dlpAntiPeep.DlpAntiPeepStatus.HIDE: {
-      //Prevent the mask layer from being triggered repeatedly within the cooldown period
-      const now = Date.now();
-      if (now - this.lastMaskTriggerTime < Index.MASK_COOLDOWN_MS) {
-        Logger.info('AntiPeep mask layer cooldown, skip trigger');
-        break;
-      }
-      this.lastMaskTriggerTime = now;
-      const windowId = AppStorage.get('windowId') as number;
-      await showSystemMaskLayer(windowId);
-      break;
-    }
-    default:
-      break;
-  }
-}
-```
+   ```TypeScript
+   private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
+     Logger.info(`[handleAntiPeepStatus] ${status}`);
+     switch (status) {
+       case dlpAntiPeep.DlpAntiPeepStatus.PASS:
+         break;
+       case dlpAntiPeep.DlpAntiPeepStatus.HIDE: {
+         //Prevent the mask layer from being triggered repeatedly within the cooldown period
+         const now = Date.now();
+         if (now - this.lastMaskTriggerTime < Index.MASK_COOLDOWN_MS) {
+           Logger.info('AntiPeep mask layer cooldown, skip trigger');
+           break;
+         }
+         this.lastMaskTriggerTime = now;
+         const windowId = AppStorage.get('windowId') as number;
+         await showSystemMaskLayer(windowId);
+         break;
+       }
+       default:
+         break;
+     }
+   }
+   ```
 
 ## 锁屏盯盘
 
@@ -503,7 +503,7 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 
 **锁屏卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JbTprYLBQXmSE7APewU9fA/zh-cn_image_0000002810427090.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE0F7AFFC8C66A52DD1981606EB7537CB99DF45E26C00CFA2951F14EA55E963)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wJm5mNSxRD-QXP8mdb-8fQ/en-us_image_0000003600081997.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4151CBCE6AAACCDAFE3F54A18646718415BC776F8122AFBC279FFA6CCAF94CF8 "Click to enlarge")
 
 ### 实现原理
 
@@ -517,100 +517,100 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 
 2. 配置锁屏卡片信息：在form_config.json中配置卡片名称、页面路径、尺寸和渲染模式。锁屏卡片必须配置renderingMode和supportDimensions字段。其中renderingMode字段仅支持配置为"singleColor"或者"autoColor"。supportDimensions字段取值中必须包含"1*1"或"1*2"。
 
-```json
-{
-   "forms": [
-     {
-       "name": "LockScreenCard",
-       "displayName": "$string:widget_display_name",
-       "description": "$string:widget_desc",
-       "src": "./ets/widget/pages/LockScreenCard.ets",
-       "uiSyntax": "arkts",
-       "isDynamic": true,
-       "isDefault": false,
-       "transparencyEnabled": true,
-       "updateEnabled": false,
-       "renderingMode": "autoColor",
-       "defaultDimension": "1*2",
-       "supportDimensions": [
-         "1*2"
-       ]
-     }
-   ]
- }
-```
-
-1. 实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
-
-```TypeScript
-let storageUpdateByMsg = new LocalStorage();
-
-@Entry(storageUpdateByMsg)
-@Component
-struct LockScreenCard {
-  @LocalStorageProp('finalWatchList') lockScreenStockList: WatchedStockInfo[] = []
-  readonly actionType = 'router';
-  readonly abilityName = 'EntryAbility';
-  @Builder
-  LockScreenStockTable() {
-    Column({space:3}) {
-      ForEach(this.lockScreenStockList.slice(0, 3), (stock: WatchedStockInfo) => {
-        Row({ space: 2 }) {
-          Text(stock.name)
-            .textAlign(TextAlign.Start)
-            .fontSize(10)
-            .width(45)
-            .maxLines(1)
-            .textOverflow({ overflow: TextOverflow.Ellipsis })
-          Text(stock.rate)
-            .textAlign(TextAlign.End)
-            .fontSize(10)
-            .width(35)
+   ```json
+   {
+      "forms": [
+        {
+          "name": "LockScreenCard",
+          "displayName": "$string:widget_display_name",
+          "description": "$string:widget_desc",
+          "src": "./ets/widget/pages/LockScreenCard.ets",
+          "uiSyntax": "arkts",
+          "isDynamic": true,
+          "isDefault": false,
+          "transparencyEnabled": true,
+          "updateEnabled": false,
+          "renderingMode": "autoColor",
+          "defaultDimension": "1*2",
+          "supportDimensions": [
+            "1*2"
+          ]
         }
-        .width('100%')
-        .justifyContent(FlexAlign.SpaceBetween)
-        .padding({
-          left:'12%',
-          right:'12%'
-        })
-      }, (stock: WatchedStockInfo) => stock.code)
+      ]
     }
-    .justifyContent(FlexAlign.Center)
-    .height('100%')
-    .width('100%')
-  }
+   ```
 
-  @Builder
-  LockScreenEmptyState() {
-    Column() {
-      Text($r('app.string.watchlist_empty_hint'))
-        .fontSize(12)
-    }
-    .justifyContent(FlexAlign.Center)
-    .width('100%')
-    .height('100%')
-    .padding({ left: 10, right: 10 })
-  }
+3. 实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
 
-  build() {
-    Column() {
-      if (this.lockScreenStockList.length === 0) {
-        this.LockScreenEmptyState();
-      } else {
-        this.LockScreenStockTable();
-      }
-    }
-    .onClick(() => {
-      postCardAction(this, {
-        action: this.actionType,//router
-        abilityName: this.abilityName,//EntryAbility
-      });
-    })
-  }
-}
-```
+   ```TypeScript
+   let storageUpdateByMsg = new LocalStorage();
 
-1. 实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-form-update#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
+   @Entry(storageUpdateByMsg)
+   @Component
+   struct LockScreenCard {
+     @LocalStorageProp('finalWatchList') lockScreenStockList: WatchedStockInfo[] = []
+     readonly actionType = 'router';
+     readonly abilityName = 'EntryAbility';
+     @Builder
+     LockScreenStockTable() {
+       Column({space:3}) {
+         ForEach(this.lockScreenStockList.slice(0, 3), (stock: WatchedStockInfo) => {
+           Row({ space: 2 }) {
+             Text(stock.name)
+               .textAlign(TextAlign.Start)
+               .fontSize(10)
+               .width(45)
+               .maxLines(1)
+               .textOverflow({ overflow: TextOverflow.Ellipsis })
+             Text(stock.rate)
+               .textAlign(TextAlign.End)
+               .fontSize(10)
+               .width(35)
+           }
+           .width('100%')
+           .justifyContent(FlexAlign.SpaceBetween)
+           .padding({
+             left:'12%',
+             right:'12%'
+           })
+         }, (stock: WatchedStockInfo) => stock.code)
+       }
+       .justifyContent(FlexAlign.Center)
+       .height('100%')
+       .width('100%')
+     }
+
+     @Builder
+     LockScreenEmptyState() {
+       Column() {
+         Text($r('app.string.watchlist_empty_hint'))
+           .fontSize(12)
+       }
+       .justifyContent(FlexAlign.Center)
+       .width('100%')
+       .height('100%')
+       .padding({ left: 10, right: 10 })
+     }
+
+     build() {
+       Column() {
+         if (this.lockScreenStockList.length === 0) {
+           this.LockScreenEmptyState();
+         } else {
+           this.LockScreenStockTable();
+         }
+       }
+       .onClick(() => {
+         postCardAction(this, {
+           action: this.actionType,//router
+           abilityName: this.abilityName,//EntryAbility
+         });
+       })
+     }
+   }
+   ```
+
+4. 实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-form-update#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
 
 ## 待机屏保盯盘
 
@@ -618,7 +618,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启"不充电可显示"开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/OdJ-kfwTQem6UivP-6FRqg/zh-cn_image_0000002838587003.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1EEB8F8FB1BF87E9871C18802DDB7E8336DF69B02DBE0DC42547D70A102F87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TdbyUX4KRnGphIPvdvJxbg/en-us_image_0000003600141944.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA6CF186104356D66432300639F20388B175DDC11832619B21889081AC2DC14 "Click to enlarge")
 
 ### 实现原理
 
@@ -630,125 +630,125 @@ struct LockScreenCard {
 
 2. 配置待机屏保卡片信息：在form_config.json中为待机屏保卡片配置standby字段，设置isSupported为true声明支持待机屏保展示，isAdapted为true表示已适配待机屏保UX规范。
 
-```json
-{
-   "forms": [
-     {
-       "name": "widget",
-       "displayName": "$string:widget_display_name",
-       "description": "$string:widget_desc",
-       "src": "./ets/widget/pages/WidgetCard.ets",
-       "uiSyntax": "arkts",
-       "isDynamic": true,
-       "isDefault": true,
-       "updateEnabled": false,
-       "renderingMode": "autoColor",
-       "defaultDimension": "2*2",
-       "supportDimensions": [
-         "2*2"
-       ],
-       "standby": {
-         "isSupported": true,
-         "isAdapted": true,
-         "isPrivacySensitive": false
+   ```json
+   {
+      "forms": [
+        {
+          "name": "widget",
+          "displayName": "$string:widget_display_name",
+          "description": "$string:widget_desc",
+          "src": "./ets/widget/pages/WidgetCard.ets",
+          "uiSyntax": "arkts",
+          "isDynamic": true,
+          "isDefault": true,
+          "updateEnabled": false,
+          "renderingMode": "autoColor",
+          "defaultDimension": "2*2",
+          "supportDimensions": [
+            "2*2"
+          ],
+          "standby": {
+            "isSupported": true,
+            "isAdapted": true,
+            "isPrivacySensitive": false
+          }
+        }
+      ]
+    }
+   ```
+
+3. 实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
+
+   ```TypeScript
+   let storageUpdateByMsg = new LocalStorage();
+
+   @Entry(storageUpdateByMsg)
+   @Component
+   struct WidgetCard {
+     @LocalStorageProp('finalWatchList') widgetCardStockList: WatchedStockInfo[] = [];
+     readonly actionType = 'router';
+     readonly abilityName = 'EntryAbility';
+
+     @Builder
+     WidgetCardStockTable() {
+       Column({ space: 14 }) {
+         ForEach(this.widgetCardStockList.slice(0, 3), (stock: WatchedStockInfo) => {
+           Column({ space: 2 }) {
+             Row() {
+               Text(stock.name)
+                 .textAlign(TextAlign.Start)
+                 .fontSize(14)
+                 .maxLines(1)
+                 .textOverflow({ overflow: TextOverflow.Ellipsis })
+                 .fontColor(Color.White);
+               Text(stock.price)
+                 .textAlign(TextAlign.Start)
+                 .fontSize(14)
+                 .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
+             }
+             .width('100%')
+             .justifyContent(FlexAlign.SpaceBetween);
+
+             Row() {
+               Text(stock.code)
+                 .textAlign(TextAlign.Start)
+                 .fontSize(11)
+                 .maxLines(1)
+                 .textOverflow({ overflow: TextOverflow.Ellipsis })
+                 .fontColor('#999999');
+               Text(stock.rate)
+                 .textAlign(TextAlign.Start)
+                 .fontSize(11)
+                 .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
+             }
+             .width('100%')
+             .justifyContent(FlexAlign.SpaceBetween);
+           };
+         }, (stock: WatchedStockInfo) => stock.code);
        }
+       .alignItems(HorizontalAlign.Center)
+       .padding({
+         left: 12,
+         top: 12,
+         bottom: 12,
+         right: 12
+       })
+       .height('100%')
+       .width('100%')
      }
-   ]
- }
-```
 
-1. 实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
+     @Builder
+     WidgetCardEmptyState() {
+       Column() {
+         Text($r('app.string.watchlist_empty_hint'))
+           .fontColor(Color.White)
+       }
+       .justifyContent(FlexAlign.Center)
+       .width('100%')
+       .height('100%')
+       .padding({ left: 15, right: 15 })
+     }
 
-```TypeScript
-let storageUpdateByMsg = new LocalStorage();
-
-@Entry(storageUpdateByMsg)
-@Component
-struct WidgetCard {
-  @LocalStorageProp('finalWatchList') widgetCardStockList: WatchedStockInfo[] = [];
-  readonly actionType = 'router';
-  readonly abilityName = 'EntryAbility';
-
-  @Builder
-  WidgetCardStockTable() {
-    Column({ space: 14 }) {
-      ForEach(this.widgetCardStockList.slice(0, 3), (stock: WatchedStockInfo) => {
-        Column({ space: 2 }) {
-          Row() {
-            Text(stock.name)
-              .textAlign(TextAlign.Start)
-              .fontSize(14)
-              .maxLines(1)
-              .textOverflow({ overflow: TextOverflow.Ellipsis })
-              .fontColor(Color.White);
-            Text(stock.price)
-              .textAlign(TextAlign.Start)
-              .fontSize(14)
-              .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
-          }
-          .width('100%')
-          .justifyContent(FlexAlign.SpaceBetween);
-
-          Row() {
-            Text(stock.code)
-              .textAlign(TextAlign.Start)
-              .fontSize(11)
-              .maxLines(1)
-              .textOverflow({ overflow: TextOverflow.Ellipsis })
-              .fontColor('#999999');
-            Text(stock.rate)
-              .textAlign(TextAlign.Start)
-              .fontSize(11)
-              .fontColor(stock.rate.startsWith('+') ? Color.Red : Color.Green);
-          }
-          .width('100%')
-          .justifyContent(FlexAlign.SpaceBetween);
-        };
-      }, (stock: WatchedStockInfo) => stock.code);
-    }
-    .alignItems(HorizontalAlign.Center)
-    .padding({
-      left: 12,
-      top: 12,
-      bottom: 12,
-      right: 12
-    })
-    .height('100%')
-    .width('100%')
-  }
-
-  @Builder
-  WidgetCardEmptyState() {
-    Column() {
-      Text($r('app.string.watchlist_empty_hint'))
-        .fontColor(Color.White)
-    }
-    .justifyContent(FlexAlign.Center)
-    .width('100%')
-    .height('100%')
-    .padding({ left: 15, right: 15 })
-  }
-
-  build() {
-    Column() {
-      if (this.widgetCardStockList.length === 0) {
-        this.WidgetCardEmptyState();
-      } else {
-        this.WidgetCardStockTable();
-      }
-    }
-    .onClick(() => {
-      postCardAction(this, {
-        action: this.actionType,
-        abilityName: this.abilityName,
-      });
-    })
-    .width('100%')
-    .height('100%')
-    .backgroundColor('#1C1C1C')
-  }
-}
-```
+     build() {
+       Column() {
+         if (this.widgetCardStockList.length === 0) {
+           this.WidgetCardEmptyState();
+         } else {
+           this.WidgetCardStockTable();
+         }
+       }
+       .onClick(() => {
+         postCardAction(this, {
+           action: this.actionType,
+           abilityName: this.abilityName,
+         });
+       })
+       .width('100%')
+       .height('100%')
+       .backgroundColor('#1C1C1C')
+     }
+   }
+   ```
 
 ## 常见问题
 

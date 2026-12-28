@@ -22,7 +22,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NvnTU14TSeCwZhKNQMHZyA/zh-cn_image_0000002811006852.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B78764ADC3AF6F66785108AF00296F2108ACF446F23EA1448CE72732D3FD04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/uOfSnANfQLaGzd6VVRq3gw/en-us_image_0000003600141848.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8027B3776C8A53438041B875385505A1CC5EF0480C2C92B23DCDEF2CE5587386)
 
 ### 实现原理
 
@@ -50,7 +50,7 @@
 
 1. 为Swiper组件设置[loop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#loop)、[autoPlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#autoplay)、[interval](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#interval)和[indicator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#indicator)属性。在手指未滑动的情况下，图片每3秒会进行一次切换，并且自动进行轮播。
 
-   ```screen
+   ```TypeScript
    Swiper(this.swiperController) {
      LazyForEach(this.data, (item: PhotoData, index: number) => {
        Image($r(`app.media.` + item.id))
@@ -66,10 +66,10 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7I6yvyB-QgyZBjh_4Vvflw/zh-cn_image_0000002839126747.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDFC4084A4AB1CAC41C38AA5E48D20FAD7DF8504984EF21C2A1631479E83FD78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/F9zuvj3bQ2OKqn5LwHWzzQ/en-us_image_0000003600201390.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF68D1A4793098E04E47C03D2A2039BCD973C662BBE67C66BD7D1B274C8F27A2)
 2. 创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
 
-   ```screen
+   ```TypeScript
    @Builder
    progressComponent() {
      Row({ space: 5 }) {
@@ -102,10 +102,10 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-jHYD_25SRSIUEFlIOqaOw/zh-cn_image_0000002811166838.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD05B099A1D5378725F47C90AD2897714921597EABF0E76108B6DCB97F0C6655)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xcm-4BMqQCGpG46fjqszDQ/en-us_image_0000003600081902.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75CFC11AB6230E8ACB070163F8FC7E7213729943D78F49748B238DD3F667179)
 3. 设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
 
-   ```screen
+   ```TypeScript
    Swiper(this.swiperController) {
      // ...
    }
@@ -119,10 +119,10 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oa7iG_LmRQKOXok7dZludw/zh-cn_image_0000002811006852.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6D34B71785FCB9377E3A85631D4F6DAE7FC8B369D083446E7577325E38BA2A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/p4tuhThKR8-KrAkKCSpt6Q/en-us_image_0000003600141848.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=95184CB667BC8A1E024EA69F55ADDF90505D50ECF9871EFDBC7170C41645AB69 "Click to enlarge")
 4. 适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
 
-   ```screen
+   ```TypeScript
    aboutToAppear(): void {
      try {
        this.isFoldable = display.isFoldable();
@@ -164,7 +164,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SLclIV7vRESHVlWLbV0cgg/zh-cn_image_0000002839206759.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C5C541FA1FD380E32465DFE5F371C126CF965FDC8FACE7CEF9EF0E2A5F92F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/80yiH4rTTTWlv_FdBj36Mw/en-us_image_0000003600141849.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=306BD8816A566EC20140D6A76BCC992F252BB3DA04BF4AF0D1525BAA7FF2249D "Click to enlarge")
 
 ### 实现原理
 
@@ -221,7 +221,7 @@
          let index0 = this.currentIndexArray[PageIndex.FIRSTPAGE];
          // The animation effect of the top card
          this.offsetXArray[index0] = event.offsetX;
-         if (this.offsetXArray[index0] < 0) { // 左
+         if (this.offsetXArray[index0] < 0) { // left
            distanceScl = this.offsetXArray[index0] > -OFFSET_DISTANCE_4_FADE_THREHOLD ?
              1.0 + this.offsetXArray[index0] / OFFSET_DISTANCE_4_FADE_THREHOLD : 0;
          } else { // right
@@ -281,7 +281,7 @@
 
 例如，在onGestureSwipe()回调中，判断下标以及偏移量，当偏移量超过一定距离时填充数据。
 
-```screen
+```TypeScript
 @Entry
 @Component
 struct MySwiper {
@@ -339,7 +339,7 @@ struct MySwiper {
 
 父组件有机制可以干预子组件的手势响应，可以通过手势拦截增强能力解决手势冲突，在回调onGestureRecognizerJudgeBegin()中进行滑动手势判断，处理对应业务逻辑。
 
-```screen
+```TypeScript
 @Component
 struct MySwiper {
   @State swiperIndex: number = 0;

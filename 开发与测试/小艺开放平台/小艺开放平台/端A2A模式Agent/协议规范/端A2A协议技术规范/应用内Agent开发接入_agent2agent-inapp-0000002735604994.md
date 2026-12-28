@@ -2,10 +2,14 @@
 
 ## 概述
 
-应用Agent接入端A2A需要实现两类Ability，分工如下：
+当前小艺仅支持在手机与平板设备使用和分发端A2A Agent。
+
+应用Agent接入端A2A需要在应用包内实现两类Ability，分工如下：
 
 * **AgentExtensionAbility** ：负责与小艺进行A2A协议通信，接收小艺发来的消息并返回处理结果，是接入端A2A的核心组件，**必须实现**。
 * **AgentUIExtensionAbility** ：负责向小艺返回自定义UI卡片内容，仅在Agent需要以卡片形式呈现内容时使用，**按需实现**。
+
+这两个模块从API version 24 开始支持，请参考[HarmonyOS版本概览](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-611)。
 
 ## AgentExtensionAbility
 

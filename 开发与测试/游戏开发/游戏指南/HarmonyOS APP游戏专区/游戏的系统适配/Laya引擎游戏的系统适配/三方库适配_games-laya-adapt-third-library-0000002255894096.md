@@ -8,17 +8,17 @@
 
 ### 源码集成方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/y7U9_PvKTIicXYDhILmr2Q/zh-cn_image_0000002382055085.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=173FAB9547FCC1483728FD3F7CAC8D256B7FA7F5A7FE55F9CF6F518585FCF92C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/y7U9_PvKTIicXYDhILmr2Q/zh-cn_image_0000002382055085.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1D43EFAF1DFAC759F522A4BCB8FF94E41F0C7FA766EA3587AE14E74A65C06B)
 
 ### 库文件集成方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TapFhOFvT-Gnqsnqaq6w6w/zh-cn_image_0000002382174797.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C1427DD7C4D5D8EA932A517F34A495E7C909047BE39B258184F46FD207DCBE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TapFhOFvT-Gnqsnqaq6w6w/zh-cn_image_0000002382174797.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14320B260D5CAF4A3FFCE76D0DF2631DD6226D6F72BC246484062C9EF20BE62)
 
 您可以通过三方库文件的CMakeLists.txt中add_library方式区分集成方式，也可简单地通过目录来进行判定。
 
 若三方库中使用不同平台文件夹来存放平台编译好的库文件即为库文件集成方式。库文件集成方式需将三方库使用HarmonyOS NDK进行编译，编译好后添加HarmonyOS目录，将库文件放到HarmonyOS目录下，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GETfMl01SCuakkpoWYCAdg/zh-cn_image_0000002348294584.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B338D55C2F6DE8AFF3EFA5D7B51ADA8F762ACF0D9F3163B303E8BF674E5985C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GETfMl01SCuakkpoWYCAdg/zh-cn_image_0000002348294584.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC9E3237CCE27A57BE7428E9AAC22BEB70EB5FABC9BF1A8E6BE7F241494FC83)
 
 ## 编译指导
 

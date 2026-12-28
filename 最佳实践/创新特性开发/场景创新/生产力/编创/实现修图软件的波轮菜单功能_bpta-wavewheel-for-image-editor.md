@@ -2,7 +2,7 @@
 
 ## 概述
 
-**波轮菜单（WaveWheel）** 是一种创新的交互组件，通过轻捏手写笔唤出环形菜单，为用户提供快捷操作入口。在图片编辑应用中，开发者可以通过波轮菜单快速切换裁剪、滤镜、调节等编辑模式，提升操作效率。
+**波轮菜单（WaveWheel）**是一种创新的交互组件，通过轻捏手写笔唤出环形菜单，为用户提供快捷操作入口。在图片编辑应用中，开发者可以通过波轮菜单快速切换裁剪、滤镜、调节等编辑模式，提升操作效率。
 
 波轮菜单SDK提供了完整的波轮菜单功能封装，开发者只需简单的接入即可在应用中集成波轮菜单功能。使用波轮菜单可以实现的功能包括：
 
@@ -37,8 +37,8 @@
 波轮菜单功能在各种设备类型上的实现效果如下表所示
 
 |**直板机**|**双折叠**|**平板**|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ysCJA9lqRDy00iQX7Q29Qw/zh-cn_image_0000002810587074.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04EBCFFC707759D960919E130E8EBE53F77BB180F79F502EA9FCD79CE2BB4322)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eCbugTmiQl27KsZlQAlHyQ/zh-cn_image_0000002838707009.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3E3E733AA7D4327E0DF5FF7D14DA5F224D14D681D7338CF0289ED6040077A1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/1BmdKA0iTqSc2jZ-gDfoPw/zh-cn_image_0000002810427082.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=40EE951642F70E49B0C415A56248AA72887A9EF7D510DBFFF05DB52EFACEF9BC)|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/uzXIm0DhRJKJA-nI5bNSiQ/en-us_image_0000003600201478.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=33910F39E23FB2AD5AF10D6F584D660B7231D1786125D654E103287DE9AB9778 "Click to enlarge")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/_ubz3wGoRF-BVyUjsB_1eg/en-us_image_0000003600081990.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=138BDAFBF72DCCED4F6B282AA22D91E7BD1BFBDB6B94E727C29DDB3B9B965F7E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/T83mV6btRp2xB8dB7MI8-g/en-us_image_0000003600141937.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9A6C7F48AC95E7A99B0D10E43ED1C9417CCF006917C113030423611C731C01)|
 
 ## 应用接入波轮菜单
 
@@ -80,7 +80,7 @@ WaveWheelController是SDK的核心控制器，负责管理菜单选项、处理�
 
 引入后即可在所需页面导入wavewheel模块内容。
 
-```screen
+```TypeScript
 import type { SimpleWaveWheelOption, WaveWheelCallback } from 'wavewheel';
 import { WaveWheelController } from 'wavewheel';
 import { WaveWheelSettingViewBuilder, clearTempOptions } from '../view/WaveWheelSettingView';
@@ -88,7 +88,7 @@ import { WaveWheelSettingViewBuilder, clearTempOptions } from '../view/WaveWheel
 
 1. 定义获取控制器实例的方法：使用getInstance()接口获取控制器单例。
 
-```screen
+```TypeScript
 private wavewheelController: WaveWheelController = WaveWheelController.getInstance();
 emptyOptionDialogController: CustomDialogController = new CustomDialogController({
   builder: EmptyOptionDialog({
@@ -104,7 +104,7 @@ emptyOptionDialogController: CustomDialogController = new CustomDialogController
 
 1. 初始化控制器：在EntryAbility的onWindowStageCreate()接口中初始化控制器，传入WindowStage参数。
 
-```screen
+```TypeScript
 const controller = WaveWheelController.getInstance();
 controller.init(windowStage);
 ```
@@ -140,7 +140,7 @@ SDK使用SimpleWaveWheelOption定义菜单选项的基本属性，使用WaveWhee
 
 1. 定义菜单选项：创建SimpleWaveWheelOption数组，定义所有可用的菜单选项。
 
-```screen
+```TypeScript
 export default class WaveWheelConstants {
   /**
    * Routes
@@ -174,7 +174,7 @@ export default class WaveWheelConstants {
 
 1. 创建回调函数：为每个菜单选项创建对应的回调函数，定义点击后的行为。
 
-```screen
+```TypeScript
 private createWaveWheelCallback(key: string, mode: EditMode, adjustType?: AdjustType): WaveWheelCallback {
   return (id: string, x: number, y: number) => {
     Logger.debug(TAG, `id2callback ${key} id = ${id} x = ${x} y = ${y}`);
@@ -189,7 +189,7 @@ private createWaveWheelCallback(key: string, mode: EditMode, adjustType?: Adjust
 
 1. 设置菜单选项和回调：使用setWaveWheelOptionsBySimple()方法将选项和回调关联。
 
-```screen
+```TypeScript
 private initWaveWheel(): void {
   // add wavewheel options
   const id2callback: Map<string, WaveWheelCallback> = new Map();
@@ -218,7 +218,7 @@ private initWaveWheel(): void {
 
 1. 设置空选项回调：当用户未配置任何菜单选项时，可以设置空选项回调进行提示。
 
-```screen
+```TypeScript
 private emptyOptionCallback = (_: stylusInteraction.SqueezeEvent): void => {
   this.emptyOptionDialogController.close();
   this.emptyOptionDialogController.open();
@@ -239,7 +239,7 @@ SDK需要在合适的时机启动和停止手写笔事件监听。通常在页�
 
 1. 启动监听：在页面的aboutToAppear()方法中调用start()方法。
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   // ...
   this.initWaveWheel();
@@ -254,32 +254,13 @@ aboutToAppear(): void {
 
 1. 停止监听：在页面的aboutToDisappear()方法中调用stop()方法。
 
-```screen
+```TypeScript
 aboutToDisappear(): void {
   AppStorage.delete(CommonConstants.KEY_PREFIX + 'isColorInfo');
   WindowMenuHelper.release();
-  // Drop the reference to the displayed PixelMap before the manager releases its own ones,
-  // otherwise the image component could still draw a released PixelMap during the exit transition.
-  // The preview is a clone owned by this page, so it must be released here as well.
-  const previewPixelMap = this.previewPixelMap;
-  this.previewPixelMap = undefined;
-  this.releasePixelMap(previewPixelMap);
-  try {
-    this.pixelMapManager?.destroyPixelMapManager();
-  } catch (error) {
-    const err: BusinessError = error as BusinessError;
-    Logger.error(TAG, `destroy pixelMapManager failed, error ${err.code}: ${err.message}`);
-  }
-  this.pixelMapManager = undefined;
-  this.editController = undefined;
-  this.closeUsageDialog();
-  this.releaseOverlayPixelMap();
-  try {
-    this.listener.off('draw', StatusBarUtil.setWindowStatusBarProperties);
-  } catch (error) {
-    const err: BusinessError = error as BusinessError;
-    Logger.error(TAG, `off draw listener failed, error ${err.code}: ${err.message}`);
-  }
+  this.pixelMapManager?.destroyPixelMapManager();
+  this.imageSource?.release();
+  this.listener.off('draw', StatusBarUtil.setWindowStatusBarProperties);
   if (this.imageFile) {
     try {
       fileIo.closeSync(this.imageFile);
@@ -287,35 +268,9 @@ aboutToDisappear(): void {
       const err: BusinessError = error as BusinessError;
       Logger.error(`closeSync failed, error ${err.code}: ${err.message}`);
     }
-    this.imageFile = undefined;
   }
   CustomTransition.unRegisterAnimationByID(this.navDestinationId);
   this.wavewheelController?.stop();
-}
-
-private closeUsageDialog(): void {
-  try {
-    this.dialogController.close();
-  } catch (error) {
-    const err: BusinessError = error as BusinessError;
-    Logger.error(TAG, `close usage dialog failed, error ${err.code}: ${err.message}`);
-  }
-  const contentNode = this.dialogContentNode;
-  this.dialogContentNode = undefined;
-  if (contentNode) {
-    try {
-      contentNode.dispose();
-    } catch (error) {
-      const err: BusinessError = error as BusinessError;
-      Logger.error(TAG, `dispose dialog content failed, error ${err.code}: ${err.message}`);
-    }
-  }
-}
-
-private releaseOverlayPixelMap(): void {
-  const overlayPixelMap = this.overlayPixelMap;
-  this.overlayPixelMap = null;
-  this.releasePixelMap(overlayPixelMap);
 }
 ```
 
@@ -345,7 +300,7 @@ SDK支持运行时动态修改菜单选项，开发者可以提供设置界面�
 
 1. 在主页面监听选项变化：使用@StorageLink()接收设置界面的修改。
 
-```screen
+```TypeScript
 private initWaveWheel(): void {
   // add wavewheel options
   const id2callback: Map<string, WaveWheelCallback> = new Map();
@@ -386,7 +341,7 @@ SDK支持深色模式自动适配，开发者需要在系统颜色模式变化�
 
 1. 初始化时设置当前模式：在控制器初始化后立即设置当前颜色模式。
 
-```screen
+```TypeScript
 async onWindowStageCreate(windowStage: window.WindowStage): Promise<void> {
   Logger.info(TAG, 'Ability onWindowStageCreate');
   try {
@@ -428,7 +383,7 @@ async onWindowStageCreate(windowStage: window.WindowStage): Promise<void> {
 
 **示例代码**：
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   // ...
   this.initWaveWheel();

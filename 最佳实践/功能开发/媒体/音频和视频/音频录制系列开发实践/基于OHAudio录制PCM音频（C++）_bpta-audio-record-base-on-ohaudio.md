@@ -6,7 +6,7 @@
 
 基于OHAudio录制PCM音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mmtIYRy2SHOWpW1PRchB3Q/zh-cn_image_0000002810605390.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB9010590F49A803C6D9C00E88241EA9A089DCE16EB5C2C62C9D5E63A2FC234)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/-4VTTazcTWukUy_u0KCaMw/en-us_image_0000003600081503.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB406CA94195EC62B0FA981C4960E22460DBAC5F6824CCFD66E68751EEC4649B)
 
 本文的主要内容如下：
 
@@ -20,7 +20,7 @@ OH_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音�
 
 **图1** OHAudio音频录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rIoBtQkVS12VdxGyqormGw/zh-cn_image_0000002810445412.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF5861BEB3A2F59E8992CF82B2F96DD43A0DCE2A4E4EDFE87E43D31EB616E2B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Ov-pslReS8S5KpQjJ47idA/en-us_image_0000003600141450.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1314B4F4079087A245C6284C91EAB92D2065052810D968A775331C6D5165C731 "Click to enlarge")
 
 ### 开发步骤
 

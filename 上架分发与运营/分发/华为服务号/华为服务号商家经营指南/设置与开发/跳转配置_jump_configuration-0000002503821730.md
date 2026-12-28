@@ -10,7 +10,7 @@
 
 步骤1：选择元服务，只有操作关联过的元服务才会出现在选择列表中，可以进入"[关联元服务](https://developer.huawei.com/consumer/cn/doc/service/association_service-0000002508947051)"栏目操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9NBYv3c-SnGNGFQNsZpNcA/zh-cn_image_0000002793364883.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=476C55A3A477FEB7E6ACB63712873ECB8FE60F38EE3EFC649C18F9219DBF59FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1tKvVN-lSomj4i0HBVeHxg/zh-cn_image_0000002793364883.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=880885F4F8F66FEF3E35F83B7171E70B088B873AD8C6567BEC74D017587372BF "单击放大")
 
 步骤2：设置自定义参数
 
@@ -20,7 +20,7 @@
 
 在主页装修、自定义菜单、文章内等位置，跳转目标支持设置跳转文章详情。您可以根据条件搜索到文章素材，在列表中选中文章素材，只有正常审核通过的素材才会出现在列表中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/LS9DjYKiTC-ADm_Kc9Hi1Q/zh-cn_image_0000002558680544.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=A26C89EEDD505577F8EA58D5DBE2B4D18CE0E64FDC455C997B748B25646BDE8C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/nXRSvVgLQgKrQEIiv8IzMw/zh-cn_image_0000002558680544.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E129B85B3EF5CEBCB09C1D9D426088174DA94A47DB12D0762DA64C09474148D "单击放大")
 
 ## 跳转H5网站
 
@@ -28,7 +28,7 @@
 
 在主页装修、自定义菜单、文章、模板消息等位置，支持配置跳转到开发者对应的网站。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/cb9yoLaaQzi2Qzkxa2jvbA/zh-cn_image_0000002663307547.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=6795CDC8FFCD7613F67A0E63600F2255EC5ACB17BECEA0EAC761BE788424F722 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cnjFnv1ZRV-EwlbjqQ2yDw/zh-cn_image_0000002663307547.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C5359380DCEDFCCA9E2DE26E4B1200F90C5956AC356ACD4EC2967FCF6A6D2B3 "单击放大")
 
 配置步骤：
 
@@ -36,11 +36,11 @@
 
 2. 确认链接的对应的域名是否已经录入配置和通过验证。如果没有配置过， 点击界面上的"配置域名"，弹出录入域名弹框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2VZIjQFcTIKDPWm-lwhsvw/zh-cn_image_0000002663433273.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA65A5E719753CE5AF8CF441F61F2AE6CAD675766B990EABD0E311829CD380A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vMTvLe9QQkyK08QJiJ6mpw/zh-cn_image_0000002663433273.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACEBF9F744C8F2AC21C5BC26B656EBD9B4F6C8D3646D48C140166298AEAA93B "单击放大")
 
 3. 配置域名前，需要联系您的开发或者运维人员，将所对应的服务器根目录下需要建一个服务号对应的验证文件。文件名需要跟您服务号界面上的文件名提示保持一致，否则无法正常配置保存域名。注意：验证文件内容不可为空，请填入服务号ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/mh6zugVcRZOqRXyCKDhrAg/zh-cn_image_0000002633116236.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0ACD7084BA4C88F119E649DFDE728B57F6C2EBFAB42EFBDE9A9B16BE6D197D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5R8az5nRTmuPb2sZSY_YmA/zh-cn_image_0000002633116236.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B65B7A6D9B92C1BD38088F16508D37E4F7BE623A8039B1E1A833E4945D4998 "单击放大")
 
 4. 在界面输入域名，需要带https://前缀。验证通过才能正常保存。
 
@@ -52,7 +52,7 @@
 
 在主页装修、自定义菜单、文章、模板消息等位置，支持配置跳转到开发者对应的APP页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rfTyFypQQMCAaqv2Y05fRg/zh-cn_image_0000002792145187.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E7858E644E54DBE6E14FAC5EE628191C8FF7BD60CA895F8A01CE71E04A5E9B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6Q_0yZU9QFGFlgcxQ0C3ug/zh-cn_image_0000002792145187.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D39A331C4E9622B96B6B085DBF530C5B87E2BDC82520A11E64F8315B56E7DA4 "单击放大")
 
 配置步骤：
 

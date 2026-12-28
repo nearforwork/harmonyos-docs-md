@@ -10,7 +10,7 @@
 
 1、进入服务号管理页面，选择菜单"服务管理"-"关联元服务"栏目，可以添加和查看关联元服务列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/gLPXVpfCRd2O4AfFbDKxNg/zh-cn_image_0000002589080431.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBCB0159B523C2A01DCEB2B15468EA8261243C3E5D9436772E5C2455DD9C380 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/PDkYowJcT_auG_HMOzrgfg/zh-cn_image_0000002589080431.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=3584E4BB13DF7DD6DBE16FDA4A0E36083E7B18AC1DB991969F24A6FBC7CBB984 "单击放大")
 
 2、点击按钮"添加"，可新增关联。
 
@@ -20,19 +20,19 @@
 
 （备注：异主体关联有权限控制，联系邮箱：atomicservice@huawei.com）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/6J3muQsjRO6BHrrQKhKmNA/zh-cn_image_0000002589160359.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA310E6C7FDB530D0E35161F2449E212350C0362E927FA067EB47F5B8586376 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Js5X2chLRTu4IFXauKJIBQ/zh-cn_image_0000002589160359.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F2152398B671162AD2CB2BD20329F1C9E2725D6C274A12CB4B62C88D890C25 "单击放大")
 
 3、搜索到元服务后选中元服务，提交关联。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/MRHYswt5QdqzpS2G8L6o5A/zh-cn_image_0000002558680540.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=D619D947CC377034BC81516B88E71E6F655F38EC42351F3FFF1EF045FE069C99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Q_EnkHesRDK31lV6DKkBuA/zh-cn_image_0000002558680540.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EE8B7243BF7ECE165D94C164D9ED59F6FD8F80BFA35491410F3871936BE8896 "单击放大")
 
 4、提交弹出提示绑定成功，点击确定后，返回到关联元服务列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/dxmTgrknTHWsPDPGR9XDlA/zh-cn_image_0000002558520906.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3725481A882CB02A09130E6DA57FBC4E8BA957C1F6EB372AE9BA9E80720EA77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/wYIsrb6pTqWbsSBi_0k83A/zh-cn_image_0000002558520906.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=A229D93B01295CFE72B7DB5234EF203611CC0D7269C966489841AE4313C1F45E "单击放大")
 
 ## 管理关联元服务
 
 已关联的元服务支持删除，删除元服务后，用户界面无法继续跳转至对应的元服务，相关的跳转入口会显示链接失效，请勿删除正常使用的已关联元服务。已关联的元服务不支持修改，如有需要，先删除后再添加。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/on1zzuT1SWy0hXvSnSsjzw/zh-cn_image_0000002589080433.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=638863728D706A03AD7B55AE80DE14FBD5203D5DCF3C4F27A4E6FD581A13A816 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9pGGlNj7TMmHavOcafIfGQ/zh-cn_image_0000002589080433.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B6BC1ED2F1BC6E254C0E0E3322477E9CAE9D61F068621A1755E1CC319728A7 "单击放大")
 

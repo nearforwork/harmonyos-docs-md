@@ -60,9 +60,9 @@ V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激
 
 ArkWeb堆内存快照导出方法：
 
-参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --arkweb-js pid [--raw]导出内存快照。其中--arkweb-js表示执行arkweb js堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
+参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --mem-heap <render_pid> --arkweb-js [--raw]导出内存快照。其中 --mem-heap <render_pid> 指定要导出的 render 进程（进程名以 :render 结尾，可通过 hidumper --mem 或 ps 查询到）；--arkweb-js 表示执行 ArkWeb JS 堆 dump（主进程 pid 由 render 进程自动推导）；--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
 
 堆内存快照分析方法：
 
-得到heapsnapshot格式文件后，参考[devtools通用分析手段](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。
+得到heapsnapshot格式文件后，参考[使用DevTools进行网页内存分析](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。
 

@@ -67,10 +67,10 @@
 
    5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ljX_hapTQfyBHCcOBnOs1A/zh-cn_image_0000002810391308.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3112AF154D66A5F648C004D427E2AB16A961981E59205811EE81C44076BF424F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/LwOYEF6GTUi96c5DrjDpzw/en-us_image_0000003600201778.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F40C292C389B7915CAF032A0CA7E1934EDE84D733586D9374E139D227790EB)
 5. 分析调用栈指向的代码段，发现应用循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wDsgBQ9SRPaWpIWKPjlnJQ/zh-cn_image_0000002838551237.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=765D51828F516F3523E8BE8CB0C69095DF76253E397FDCE08641504D4B48583B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/WOTdZ8R6SUKPM3SDebwm4A/en-us_image_0000003600082290.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76A77EF8E214920D74A545822DBC334FF8346F31E55E20C9D7A337477790BB2)
 
 **开发态分析思路**
 
@@ -110,10 +110,10 @@
 
 4. 先单击下图1处Call Trees按钮，再单击下图2处筛选Created & Existing，找到异常的线程申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2I_FV1tdRnChfsZL-7ZA6g/zh-cn_image_0000002810391310.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B99461E0B35E8958792E52B0A4CB711D58CF00D85BC911448007DE6C3FD24C5B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/nIK8kepdSVWt22NDDURa8A/en-us_image_0000003600142237.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6C7183141FA0C9CCC83CD25191866FB1D06E9ED15E19F0B28346C70186C5C1)
 5. 分析调用栈指向的代码段，发现应用正在循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/6z3_q1x6SUeUZCg99GOkwA/zh-cn_image_0000002838551237.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADDD435000954C2DAA72EB6D5701C6580833C0E56A1151DDFA5778B10758E824)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/81bvifRwQpe-_UV3T2LlaA/en-us_image_0000003600082290.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1166B0551D75C1098EBC374262567C5AC80AE729EC06C091C820942A6DB6D5D7)
 
 ## 修复建议
 

@@ -29,28 +29,28 @@
 
 进入小艺开放平台->新建项目->Agent，开发模式选择云A2A模式，下划鼠标滚轮配置Agent的名称、头像、描述语和设备类型，全部配置完成后点击**确认创建**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/121kvudDTkuRv0uHpiDXEg/zh-cn_image_0000002776381293.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=9043F35ADFED6DF7AAD90EE521FB8CDCF9803F96F323C4699AB34CA36E67AFFB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/JgEe3DoFQNGXJFZ51JXNJw/zh-cn_image_0000002776381293.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=142D1DA21DC3CF9884E6A62741D76A8D8C44DFF6D8BA2AF1486909CF289E84A9 "单击放大")
 
 |**配置项**|**说明**|**参考示例**|**小艺效果展示**|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Agent名称|字数限制：20个字以内|天气查询助手|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/m9hnsplmTZCE8wRkgjTOtg/zh-cn_image_0000002746900804.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2346648FBDDCF6B6B280EE5A2A3DDCF6F3E69BC6B875AAC686FA45B482F7E3 "点击放大")|
+|Agent名称|字数限制：20个字以内|天气查询助手|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/N5lwbZsqQq280MlM0nrVuQ/zh-cn_image_0000002746900804.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=906949229EC677629276E06A424EBA5F1E3FF5B765CE814DB6A971DD0C3F487D "单击放大")|
 |Agent头像|直角1:1不透明背景的图片，大小不超过5M，支持png、jpeg、jpg格式；详细见[图标设计指南](https://developer.huawei.com/consumer/cn/doc/service/icon-guide-0000002724969358)|/|  |
-|Agent描述|一句话概括Agent的主要功能，便于用户通过关键词搜索到该Agent|可以根据你的要求快速给出天气信息和穿衣建议|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kB1zgusaR5i_27uvDgUScQ/zh-cn_image_0000002776342299.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B317A200245D62D01BEFCAF7859BEA0C2D5DC75766DE01CC9F578F8908C0FA "点击放大")|
-|设备类型选择|选择Agent支持的设备类型和系统版本，用户可在选定设备上使用该Agent|分别勾选手机的HarmonyOS5.0及以上系统版本、平板的HarmonyOS5.0及以上系统版本 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Ivf2e--sSIKNeZLGl5clsQ/zh-cn_image_0000002765422447.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD3DB537078A83894F222AF7BBE4BCD20F7F10ECB7F732B772222793359D7C9E "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/e_PzmF92TsqWKE3OAm0MKw/zh-cn_image_0000002765262571.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DFFCF0EA11C395B0B464AAD3DCDF4FD8DC8F3EAC31D58AFC006134AA4F8AF4 "点击放大")|Agent上线后，HarmonyOS5.0及以上的手机、平板用户，可在小艺APP搜索并使用该Agent|
+|Agent描述|一句话概括Agent的主要功能，便于用户通过关键词搜索到该Agent|可以根据你的要求快速给出天气信息和穿衣建议|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/-Jmj-MtKQoeBqb7LdlqYEA/zh-cn_image_0000002776342299.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=519577DB3B3AF1C07830B2AC18BDCA4A1A13D4478D1FEA55AE311388CDCE9CCD "单击放大")|
+|设备类型选择|选择Agent支持的设备类型和系统版本，用户可在选定设备上使用该Agent|分别勾选手机的HarmonyOS5.0及以上系统版本、平板的HarmonyOS5.0及以上系统版本 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/qWk3PcKKTdWpPjUuiGGuRg/zh-cn_image_0000002765422447.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DD45E89E0EE890C3314D8B3B43004FFFDF2CAED07936F50150B395AEBA379D "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BchMz3DDQSWFYLVYEILMnA/zh-cn_image_0000002765262571.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B516A5A65685EEFEBF25578960858FF1FA99CCAE9CF6FAC4827A0CC01EDBF0 "单击放大")|Agent上线后，HarmonyOS5.0及以上的手机、平板用户，可在小艺APP搜索并使用该Agent|
 
 ### 第三步：A2A基础配置
 
 Agent创建成功后，进入到"编排"页面工作台。其中"A2A基础配置"是你需要完成的必选配置项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/mKzi9u35QAKRfJkKvsGorg/zh-cn_image_0000002733428534.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC16E8346E256359BA2EF7D0D946441186C1768CFC6FFBAECE1CB24DA8122449 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/yf_dPSdWRO2sVDkx0sPDgA/zh-cn_image_0000002733428534.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9536A5F145414C475975ED13839614C3EC8E40DF291A36C56A5A58B2C2F5A8B8 "单击放大")
 
 下面的页面配置云侧Agent的API URL和鉴权方式，完成小艺Agent与云侧Agent的A2A对接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/12iSACgrRfqnD1wZcubgdA/zh-cn_image_0000002776722001.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB38A696106C677F18A4A1D3F1E57C7EB5051D2CCE19B07346DF07833D36D6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/idrtgJYFRnCshP4wn9dOXQ/zh-cn_image_0000002776722001.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB3FD43C4104A4A00B751EB4248367482323FA906B3CFBAD7215F9CF2D8B4EA7 "单击放大")
 
 **API URL** ：云侧Agent与小艺Client Agent对话的接口，根据云侧Agent的信息配置，通信协议参考[协议规范](https://developer.huawei.com/consumer/cn/doc/service/cloud-a2a-protocol-0000002762998141)。
 
-**客户端服务器间会话维持方式**：分为"由服务器侧分批Session"和"服务器间采用无状态通信，每次携带认证凭据"两种方式，按云侧Agent需求选择。
+**客户端服务器间会话维持方式**：分为"由服务器侧分配Session"和"服务器间采用无状态通信，每次携带认证凭据"两种方式，按云侧Agent需求选择。
 
 **认证信息**：根据云侧Agent API的鉴权方式选择，支持APIKey、AK/SK认证、OAuth认证三种方式。以API Key，Header为例，Key：默认填写Authorization即可，Value：填写云侧Agent的API Key的值。
 
@@ -71,7 +71,7 @@ Agent创建成功后，进入到"编排"页面工作台。其中"A2A基础配置
 
 示例效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qD_X7SHQQWuiak4WWUBo-g/zh-cn_image_0000002746903414.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD95EBAC5B21F50D9D4AA86C826BDAE0D4F32800E3FA65085030A2DDBDDA6904 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/LZAMKrwgTFW_uuIhm8491g/zh-cn_image_0000002746903414.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE9B3D5C115B03044185C37AF17CFBBF207728EA841535985C8FC936D3A2B35 "单击放大")
 
 **动态开场对话** ：如果希望用户每次进入Agent时，给用户呈现不同的开场语和预置问题，就可使用该功能。具体方式参考[动态开场对话](https://developer.huawei.com/consumer/cn/doc/service/base-ability-0000002735939520#ZH-CN_TOPIC_0000002735939520__section254816371533)。
 
@@ -81,21 +81,21 @@ Agent创建成功后，进入到"编排"页面工作台。其中"A2A基础配置
 
 第一次使用真机测试功能，需要先配置真机测试白名单。点击"测试白名单"->"新建用户组"，创建云A2A真机测试用户组，点击加入测试组，当前开发者账号对应的华为账号便自动加入用户组，若用其它账号测试，点击管理用户可以通过邮件邀请账号加入。打开"是否开启"的开关，该用户组下的用户账号便可用于真机测试。配置好真机测试用户列表后，**点击左侧的"编排"回到Agent的编排界面**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/juN1B3r4Swa0nUZkByZx7w/zh-cn_image_0000002776311895.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ABF84CF6BF6EA48CF787916028293DB66D09631189F25957A597223C44D1755 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/nGm6zz0fS_WMS9sZV8voBw/zh-cn_image_0000002776311895.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=216E3E29C8098B43BB5F5FC6F92C5B7E86728DD1BA803F3ED44479312B19883E "单击放大")
 
 点击真机测试图标，点击发布真机测试，便可在白名单账号的小艺APP内进行真机测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/A7iDFYYOTSmfIz7KPN4xdw/zh-cn_image_0000002746743688.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01873C7A8C5DA5C89C877CEED16E71B80CDC2721468BCFD30C6AC0CA7EB5088 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/hRThLuWESryNN-1DB9OLlw/zh-cn_image_0000002746743688.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F6F828C841846B5EB25347500DA5268EF68486650D3A14ACB1ACB0D4143EF8 "单击放大")
 
 小艺App中点击左上角菜单按钮，在"智能体"中选择你的Agent，进入后直接进行真机测试。若在小艺APP的对话列表中没有找到你的Agent，可以清理小艺APP进程中重试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1hetkzjyR-ywr32yxiSLaA/zh-cn_image_0000002776422845.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=211653AAF212E07C266E064DDA7446756E00758911E84576DD60B532D6EC288B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/jN1gFTmyQJKv7Z2vz_lAAw/zh-cn_image_0000002776422845.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=53E7BB8CFBCB39E4B3A8E2D99ED0E8CC996F82368D3E77DCF19FC04A7D3E0ED0 "单击放大")
 
 ### 第六步：A2A输出配置（可选）
 
 经过上述配置后，Agent答复内容将以txt文本或者markdown格式呈现给用户，如果开发者觉得markdown不足以满足输出和交互功能，希望增加"卡片"展示，可以查看本步骤。卡片展示效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/MAp8OVCUQpOketDV6K4DKA/zh-cn_image_0000002739590620.jpg?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F49593D0B08140C1AFDD749E44FF298AD9535E0A26644B45E75AC7B53AC01ADF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/izLzJWIEQCioJ9iUpwUmwQ/zh-cn_image_0000002739590620.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3443410FCF1F639D7B95F7263863A361CCB2A1AAA4A97C987891CBC521516431 "单击放大")
 
 **输出配置名称** ：此处填写的名称必须与云侧Agent返回的绑卡数据中的cardName保持一致。云侧绑卡数据结构参考[卡片数据定义](https://developer.huawei.com/consumer/cn/doc/service/response-data-0000002505931382#section1776154905619)。
 
@@ -111,7 +111,7 @@ Agent创建成功后，进入到"编排"页面工作台。其中"A2A基础配置
 
 输出配置示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ADg_KYCgQ3W7OdZb8s4SwQ/zh-cn_image_0000002772923149.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6D29697563E659E2A96D9733E06BC23BB9FF960497211F79188ADC8510D042 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/u4qG2pDmTNurVcl6CJi5hA/zh-cn_image_0000002772923149.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B63E98BFB62BA32ED697FD0FB5A6F97CD985F0471123CC65C317F32DD12946 "单击放大")
 
 Agent Server向Agent Client基于SSE协议推送结果示意：
 
@@ -160,33 +160,33 @@ Agent Server向Agent Client基于SSE协议推送结果示意：
 
 **绑定卡片**：完成输出参数配置后，点击"编辑卡片"进入卡片选择页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/6OeSbzx9QaymCnNwrB3ALQ/zh-cn_image_0000002733428536.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16A402514BA07756F1E8CF290DA0BD6954B1D0E912DF5F92E8F5B7C1D9EE0E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/FGQ2llTiQnSsvakz17r82g/zh-cn_image_0000002733428536.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71B250D7E074C1307845C221A4D83B3F4EF92C3E18F6FA1D8D090FAC979BBA0 "单击放大")
 
 进入绑卡页面后点击"我的卡片"，点击"+新增"创建卡片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/OpU2SpiqTp2opjySU-0Ilw/zh-cn_image_0000002778328769.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB6F27410EFE109B72378061DF91F681ED32E48D350D0B40C62D847CFCCE283 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/o-x8zbJxQ_-1HZeqdXXy2A/zh-cn_image_0000002778328769.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=10660A7830DF9355A99104BA7F621A6AE37744B9B481CF63E656947B3F2D69A0 "单击放大")
 
 **创建卡片** ：选择"标准创建"，输入卡片名称（自定义即可）和卡片描述后点击"新建"进入卡片编辑页面。卡片创建也可以采用AI生成的方式，具体参考[卡片](https://developer.huawei.com/consumer/cn/doc/service/development-card-0000002763006537)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Wur8PS3XQH-EUune_cpt5A/zh-cn_image_0000002743418422.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=21FCF434F7E079E88E2919969FF4766D08C03F2488E481C674C8130096D57F73 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CFOkDRJ0TCG47IOgoA3KXw/zh-cn_image_0000002743418422.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=777801880B7E1CED670E3947451302A8DAE6218C2076F7F0D928A8D24BAAB154 "单击放大")
 
 **编辑卡片**
 
 **自定义变量**：进入卡片编辑页面后首先在变量页面进行添加变量，自定义变量名称，变量类型选择Object（必须与A2A输出配置保持一致），把卡片参数配置到默认值编辑框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/o4SklwFJTSWfISe7sz2cXw/zh-cn_image_0000002743418660.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A18789DFB481D7362F514D701A38B6DF36B295F463E49CFADCBC57247F2BA47 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/LMpahvEGS9KF1l4FSyTWIw/zh-cn_image_0000002743418660.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=48BB2644DC5F65E131ACE85CE9D38E2BACAE6721C40FFA2911144743BA2CFC62 "单击放大")
 
 **卡片设计**：绑定好变量后在组件页面进行卡片设计，可以添加布局组件和基础组件（也可以在模板页面选择合适模板直接使用或者改造使用），添加完组件后，点击内容区的（x）可以进行变量绑定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EV2ksV_9ReSBbfV6FWynVg/zh-cn_image_0000002776424331.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD23D87C045C4966255EEF9D3FA8532C4B07766ADB869B11A32E499E3EEFC14 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/QWQJs1uDTtK9TOGzbfEhnw/zh-cn_image_0000002776424331.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BADB019025BFDDD65735767DA9563A3776656A1252DBCB5D653FE9E3988A8B94 "单击放大")
 
 此时，返回卡片绑定页面后，可以在"我的卡片"中看到自己已经发布的卡片。点击"添加"按钮，表示使用这张卡片承载Agent的答复结果。此处绑定变量的映射关系，就是绑定Agent的输出中，各个字段分别映射到卡片的哪些输入变量中。完成此处绑定后，运行态的数据关系就确定了。Agent返回的各个字段，按这个界面的绑定关系给卡片的输入变量，而卡片的输入变量与卡片上各个组件的绑定关系，是上面创作卡片时你设置的(x)决定的。有了这两层绑定关系，就可以做到Agent的输出呈现在卡片中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/86u6W_NuTkS_0uCJuBHCXw/zh-cn_image_0000002772936865.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=361D914C2C93590790F9703D1A18C5A8E153057D6A8F106A7ED3FA4C7360CBAD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/XPDXjZvJSPizOynLRB750A/zh-cn_image_0000002772936865.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F0773995AE7A6F345693A4647A7F6AF16012CFBA4A4A5D7D6CEA17A354E7462 "单击放大")
 
 **提示：** 若修改卡片配置，需要在新版本卡片发布后，在绑卡页面点击"**立即升级** "后**保存**才可生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/iSxL_gI_SIK7EnScW7YYlQ/zh-cn_image_0000002772938449.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=31612E8DD779DC58008CFEC6449A273082E4574A5643A39F424D4BF4EF5D5AA7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/FLH8moOvRPiN52KOxQ1UAQ/zh-cn_image_0000002772938449.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=235F04949300D9EBF715A9C1779E4F048B77AF56154C8C79E8C4151BF4D24E8D "单击放大")
 
 绑定卡片建议使用真机测试功能进行验证，以手机上的展示效果为准。
 
@@ -194,19 +194,19 @@ Agent Server向Agent Client基于SSE协议推送结果示意：
 
 根据你的Agent需求配置是否支持用户向Agent发送图片或者文件，配置和使用效果如下。如果你的Agent只接收文字输入，那可以直接越过这一步。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/F2pV_dtPQSGM667woZhYqQ/zh-cn_image_0000002769181471.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1F9237C46AC89A33019F0046EF44959AB6AA571AC91A5DADD0771DF209AF85 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zuCMzA9iQO667LylBz4P8A/zh-cn_image_0000002769181471.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA4503C74D8B844317D78DEEB030D57254705ABC38AF1BCF05A5E8FE4BB714F "单击放大")
 
 用户侧效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/M81m7JIAQS2KJpYLgD7wKQ/zh-cn_image_0000002769224983.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3825AF619ADBDDAB4D08A7D7A5429FBF959D3725729D09753B0529A96FA67783 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rSiiPRmARZWji6YhMQRsiQ/zh-cn_image_0000002769224983.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0154B4F40CBE354A4E7C89E7E440424A03435F948DB9BE0E25AF18FB02D373 "单击放大")
 
 ### 第八步：快捷指令（可选）
 
 配置底部的快捷指令，快速跳转或发送指令。详细情况可参考[快捷指令](https://developer.huawei.com/consumer/cn/doc/service/quick-command-0000002746271326)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/zluULuekRjW_Sw88vFboKA/zh-cn_image_0000002743266718.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=31829125DD059FBDFEAD91931D5DC57B44EBA440C07FAFE3F0AC0E42ECFF3C5F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MLFgst_RS3iAU_-CKTN0GQ/zh-cn_image_0000002743266718.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4547DEC0A14539164F9A64204A810FC306CD744857BD1200B39DCD3027D0DE4 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/9nglMOUOQWWAPrCXwBHZrA/zh-cn_image_0000002746904026.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B2CF4F3EEC1FA4A87ACACD9BEBBB45E38B6286E5B7793C295FC33153395384 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/srlzGi7GQROoHQ_bqeMh4A/zh-cn_image_0000002746904026.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=985940BADB2C0F71002F480BA88D370AE4274AE0B522A765B8578110E6EDA03F "单击放大")
 
 ### 第九步：插件（可选，企业开发者支持）
 
@@ -220,11 +220,11 @@ Agent Server向Agent Client基于SSE协议推送结果示意：
 * 选择需要使用的工具。
 * 单击**添加**，将插件添加至当前Agent。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/W5gyWpEHT_ijM7rOZLMjVA/zh-cn_image_0000002769153837.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDE0B8A6DA878E5CAC1C640E9FD4122D02E4227267BDEE128F10A775A752E9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/sFOcsPe8QjibGyFiNp48pg/zh-cn_image_0000002769153837.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED2037515EB3647658A8C3494708ADFBF24F95409D5F3C1FC611315613AF83E "单击放大")
 
 以位置服务插件为例，可以具备获取当前位置的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/wOtP8FIYQyiygjZQ6GgQyg/zh-cn_image_0000002769031537.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=66472771000172ADF9809CB091943B49BDB7AE615F59E673CE5355D4ED89208B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/gLUz5dxjRlqYV3o7D8DBKA/zh-cn_image_0000002769031537.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=659605C4E67010137C37B002E9B8E3446E9F288FB5D4EB2D92C3B3C9A1437BDB "单击放大")
 
 处理流程和示例代码：
 
@@ -368,5 +368,5 @@ Agent Server向小艺发送报文，调用GetCurrentLocation端插件请求位�
 
 获取用户的账号信息用于登录使用，云侧Agent有对应的HarmonyOS应用在同一个开发者账号下，可以直接绑定该HarmonyOS应用的Client ID，若无HarmonyOS应用，需要到HarmonyOS开发者中心完成HarmonyOS应用创建，获取Client ID用于绑定使用，参考[账号绑定](https://developer.huawei.com/consumer/cn/doc/service/account-0000002735779654)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ZYWfrZ7xR3uF_FETfVnahg/zh-cn_image_0000002740343664.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F468778AA8EFFEE4D1047004D374F67BB1B8D97605BDB4ECE517E4853E06A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/NhNDJIk-TJWonsyQegOIRA/zh-cn_image_0000002740343664.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B4D1BF577BED9DDCFA3691A78F982E4537660D3DF6339EC4A876CFC7939DC9 "单击放大")
 

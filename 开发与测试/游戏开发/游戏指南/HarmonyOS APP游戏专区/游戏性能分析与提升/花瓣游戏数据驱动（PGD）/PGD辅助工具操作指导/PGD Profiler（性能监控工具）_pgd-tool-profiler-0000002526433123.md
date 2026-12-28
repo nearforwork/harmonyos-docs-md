@@ -8,7 +8,7 @@ PGD Profiler是一套以System为维度监控PGD数据的工具。
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/G1Pr2K_OTQWAcj5UbiVUrg/zh-cn_image_0000002527485189.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84E320D1C9AC2CF1F27648CD752053E5FCFCCFAED75F3DE1DDF5E5D86B070A8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/G1Pr2K_OTQWAcj5UbiVUrg/zh-cn_image_0000002527485189.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=4608292E361F339209D72EA84B6D327E29A0C8A1E4D83C627BAD4DDD40502657 "点击放大")
 
 |界面|说明|
 |:-----------------------------|:------------------------------------------------------------|

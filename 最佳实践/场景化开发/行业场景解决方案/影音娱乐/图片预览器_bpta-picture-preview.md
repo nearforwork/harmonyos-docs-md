@@ -2,9 +2,9 @@
 
 ## 概述
 
-图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。 本文将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何"跟手"，如何计算并合理限制图片的边界，以及如何解决[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件与滑动手势之间产生的冲突问题。
+图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。本文将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何"跟手"，如何计算并合理限制图片的边界，以及如何解决[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件与滑动手势之间产生的冲突问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/B95BzG5oSWyrtaxUdhFIpg/zh-cn_image_0000002811006870.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02D7E7F409E4E2211D71E16C43FB96BBB2F4BA41C343342295EC93D0699348D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vn244X_VRXyxFvLT0H0WzA/en-us_image_0000003600201391.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=236306A7BE0D3A590F7FF346D872BEA9BEAE163929849D71B0F846A670D7343F "Click to enlarge")
 
 ## 实现原理
 
@@ -20,7 +20,7 @@
 
 4. 点击或滑动图片指示器，主图会随之更新。
 
-其中，缩放图片是通过矩阵变换功能[@ohos.matrix4](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-matrix4)来实现的，图片的平移是通过属性[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)来实现的。
+其中，缩放图片是通过矩阵变换功能[@ohos.matrix4（矩阵变换）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-matrix4)来实现的，图片的平移是通过属性[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)来实现的。
 
 ### 关键技术
 
@@ -32,11 +32,11 @@
 
 在平移"跟手"中，无论用户的手指如何在屏幕上滑动，其触摸点相对于图片所保持的百分比位置始终保持不变。缩放"跟手"则是在用户手势缩放图片时，保持手势中心点相对屏幕坐标不变。同时，该中心点相对图片内容的百分比位置也保持不变。屏幕是蓝色区域，初始图片是橙色区域，放大后的图片是灰色区域，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/z4kmGgwWT3uYLDJVkFGRIQ/zh-cn_image_0000002839126765.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B234D699D47059239B6DBE630ECF68D36540FAFDA6F5EA37B47F7887A11814C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/BXtiHVyqTnmESEGB_Yc1Dw/en-us_image_0000003600081903.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4379DA3FD29E223437652EBB4A9093860E2EA05053D4595F5D9ABB153A91B52)
 
 假定当前图片位置是<lastScale, offsetX, offsetY>，组件原始宽高为<w, h>，本次缩放图片的缩放值为scale，缩放的中心点百分比位置为<centerX, centerY>，偏移为<offX, offY>，计算终点位置设为<scale', offsetX', offsetY'>。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/qbQNiGQQTCmqKbYjInErKQ/zh-cn_image_0000002811166856.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3628EAF4071B015F2B33D01745196B65FF3E666E12E5E10A662719737C8C81D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Zel12MiFTh-DSi-uqecZfA/en-us_image_0000003600141850.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CD39729244C675DA2B0330AB9A8BE046079E16773316E9B4981654EBBAACBA)
 
 如上图所示，假定缩放时未发生偏移。蓝色表示交互开始时的组件，橙色表示交互后的组件。若缩放中心位于图片中心（图1），组件最终的offset保持不变；若缩放中心位于最左边缘（图3），放大过程中整个组件的中心向右偏移。由此可计算图片的最终位置。其中，图2、图3中的问号代表图片的偏移量，图中橙色圆点是图片缩放操作的中心点。在以下计算公式中，0.5表示图片中心点的百分比位置，即50% = 0.5。
 
@@ -56,9 +56,9 @@
 
   = (offsetY + offY) + (0.5 - centerY) * h * (1 - scale) * lastScale
 
-  缩放中心百分比位置<centerX , centerY>计算。橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设组件布满全屏），如下图所示：
+  缩放中心百分比位置<centerX, centerY>计算。橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设组件布满全屏），如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jC5j4PZySr2ItfKrd94N4w/zh-cn_image_0000002839206777.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=141EAFFF774212C41E0F0C56939B7BCFEA58F85DAE7A27664BFDF01F25A45F95)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/p7a6_lKbQF-7ORGCuNjz7g/en-us_image_0000003600201392.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FFD275557E2456D47F84125787CA3FED2DC7F82820ABA4420C594BA5320573F)
 * centerX = ( x - imgX ) / imgWidth
 
   = ( 触摸点坐标x- X方向图片左上角的坐标）/ 图片的宽度
@@ -74,7 +74,7 @@
 
 边界计算涉及两个方面：当前图片显示边界计算、offset范围计算。
 
-* 当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向拖动。
+* 通过计算图片显示边界，可确定图片当前位置在上下左右方向是否与显示区域边界对齐；若已对齐，则该方向不允许继续拖动。
 
 * 平移/缩放时必须对offset作限制，否则会将图片移出显示区域或是手势结束后周围有黑边。从原理上看，某个scale下offset（x&y方向上）的范围是固定的，所以只需在手势交互时根据当前的scale计算得出offsetRange即可（超出边界时取边界作为结果）。
 
@@ -82,11 +82,11 @@
 
 如下图，当X方向offset到达上界时图片上边缘x坐标等于0：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/rHIBL64QT_CdOnyjDIU1tA/zh-cn_image_0000002811006872.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=554BAA2D24FA9C27EEFB959B0CE6C65ECD78BE585E665650A23B4185024328AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IED8zmEhRTm9CzBXUg2WDw/en-us_image_0000003600081904.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=90AFD9016EC722320F8F805B664767EAE4C8A9D37316130D3EBBC7D107188628)
 
 到达下界时，图片右边缘与显示区域右边缘重合：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-3WvAvtTTtOfOPxrQDIYEA/zh-cn_image_0000002839126767.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E9AD72BEBC099BFA86A218BC51B3B5B04EDB07ED5755BDFD6CBC2C9D743754)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0miPZSJxSnqYSJY6liK6Sg/en-us_image_0000003600141851.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E7868084DB03EF132B4791F0A3AC424D494F9CC61851436339FC44866F2B259)
 
 ```TypeScript
 // Calculate the actual display size of the scaled image.
@@ -136,9 +136,9 @@ if (scaledImageHeight > this.componentHeight) {
 
 跟手技术细分为两大类别：平移"跟手"与缩放"跟手"，接下来，将对这两者进行讲解。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/wffhtCP9RZuREpaHAjmOGw/zh-cn_image_0000002811166858.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4A194E5335039170283B8122AECE3C537394CD6D89F05A48AA668B833F213A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RPCW7GVNSP6hH4QDufFRhQ/en-us_image_0000003600201393.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=717FF3BE14CA3D02792FB19F2EF8A80B48F1A23AC6855BF33799BFAEAEFA46DE "Click to enlarge")
 
-1. 响应平移手势：使用[PanGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
+1. 响应平移手势：使用[PanGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture#pangesture-1)接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
 
    ```TypeScript
    // Slide picture
@@ -182,7 +182,7 @@ if (scaledImageHeight > this.componentHeight) {
    }
    ```
 
-3. 响应缩放手势：使用捏合手势[PinchGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture)接口，将参数fingers设置为2。当捏合手势识别成功时，适时触发onActionStart()回调，在这一过程中，会计算出当前图片缩放中心百分比位置。手势移动过程中会触发onActionUpdate()回调函数，在onActionUpdate()回调函数里计算出当前图片的缩放值以及图片在X方向和Y方向的偏移量，并实时更新图片的位置。
+3. 响应缩放手势：使用捏合手势[PinchGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture#pinchgesture-1)接口，将参数fingers设置为2。当捏合手势识别成功时，适时触发onActionStart()回调，在这一过程中，会计算出当前图片缩放中心百分比位置。手势移动过程中会触发onActionUpdate()回调函数，在onActionUpdate()回调函数里计算出当前图片的缩放值以及图片在X方向和Y方向的偏移量，并实时更新图片的位置。
 
    ```TypeScript
    // Two-finger scaling
@@ -208,8 +208,8 @@ if (scaledImageHeight > this.componentHeight) {
 
      = Math.max((centerX - ((this.componentWidth - ( (this.imageWidth * this.lastScale))) / 2 + this.lastOffsetX)) / (this.imageWidth * this.lastScale), 0)
 
-     = Math.max((捏合手势中心点的X轴坐标 - ((组件屏幕的宽度 - (图片的宽度 * 上次图片的缩放值)) / 2 + 上次图片X方向的偏移量)) / ( 图片的宽度 * 上次图片的缩放值 ), 0)
-   * cY = Math.max((centerY - imgY) / imgDisplayHeight, 0);
+     = Math.max((捏合手势中心点的X轴坐标 - ((组件屏幕的宽度 - (图片的宽度 * 上次图片的缩放值)) / 2 + 上次图片X方向的偏移量)) / (图片的宽度 * 上次图片的缩放值), 0)
+   * cY = Math.max((centerY - imgY) / imgDisplayHeight, 0)
 
      = Math.max((centerY - ((this.componentHeight - (this.imageHeight * this.lastScale)) / 2 + this.lastOffsetY)) / (this.imageHeight * this.lastScale), 0)
 
@@ -401,7 +401,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    当图片滑动至左边界或右边界时，将this.isDisableSwipe设置为false；此时，Swiper组件将激活滑动切换功能，允许用户切换图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/4pMDHfZZRl69Sbd8NPwLgA/zh-cn_image_0000002839206779.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6C88BC7E5CA4B656D43F30C1F7D491F9CDBA272840C62BC31D72ECBB61BBFA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gjevCKzZQXeVGIJodoZZzw/en-us_image_0000003600081905.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0CD7E265A2B880302B8CBC959652913FF485983A10129B2F18D0B0880AD35C5 "Click to enlarge")
 
    ```TypeScript
    // Picture Boundary Restriction
@@ -447,7 +447,7 @@ if (scaledImageHeight > this.componentHeight) {
 当Swiper组件与PanGesture()滑动手势事件在同一组件上并发作用时，两者之间的冲突会导致Swiper无法正常切换图片。下面，将详细讲解如何有效解决Swiper组件与滑动手势之间的冲突问题。
 > 说明
 >
-> * Swiper组件内包含了[PanGesture()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)拖动手势事件，用于滑动轮播子组件。[disableSwipe](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#disableswipe8)属性设为true会取消内部的PanGesture()事件监听。
+> * Swiper组件内包含了[PanGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture#pangesture-1)拖动手势事件，用于滑动轮播子组件。[disableSwipe](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#disableswipe8)属性设为true会取消内部的PanGesture()事件监听。
 
 1. 需要将Swiper组件的disableSwipe属性设置为变量this.isDisableSwipe，即disableSwipe(this.isDisableSwipe)。
 
@@ -488,7 +488,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 ### 将图片放大后，若在拖动图片的过程中，该如何控制其边界，确保图片不会超出显示区域的界限？
 
-该问题涉及到图片边界的约束。主要涉及两个方面：当前图片显示边界计算以及offset范围计算。当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向继续拖动。平移/缩放时必须对offset作限制，否则会将图片移出显示区域或是手势结束后周围有黑边。只需在手势交互时根据当前的scale计算得出offset的范围即可（超出边界时取边界作为结果），即可对图片边界进行限制。
+如果已经对齐，则不能继续往某个方向拖动。
 
 ## 示例代码
 

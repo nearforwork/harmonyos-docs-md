@@ -26,7 +26,7 @@
 
 7. 在Details栏的Anomaly Reason中可以看到影响功耗的原因，如自渲染图层设置透明度属性有120帧，这些帧都会使用GPU合成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RA1oE4c_T-OyvkFeDVd0KA/zh-cn_image_0000002838672569.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E724699937BCAA04A9A0E2E18DF110A7B7E1506472611202173FAD76DDEAD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/2yIO8AAkRlSVgxKPXWtVMw/en-us_image_0000003600082180.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=392296DC1699F5F6369867A08AB24B2AA2E742CDDE0AF878367208E050C71430)
 
 ### 基于Trace分析
 
@@ -40,13 +40,13 @@
 
 5. 开始录制&结束录制：点击④开始录制/结束录制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/v_GOibwXSFKdDa2XDNYJ9A/zh-cn_image_0000002838552551.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3885C94700F6CE90DB38E2C0940C40FC289D93DA3AD9C395AC4190B8032CD46F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/r3QmdFveSuqRVADm-ciDOg/en-us_image_0000003600142127.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1027CF3D16DAE05057D353B441FBFA6E233D0A4C5A19BA962D980DA8F72C370)
 
 1. 等待解析完成，点击展开render_service进程。
 
 2. 在搜索框搜索DrawImage(GPU)，按下回车，如果搜索数量为0，且在展开的render_service进程中的RSUniRenderThre线程中没有DrawImage(GPU)打点，则表明该场景使用HWC硬件合成；否则，如果搜索数量不为0，并且在展开的render_service进程中的RSUniRenderThre线程中有DrawImage(GPU)打点，则表明该场景使用GPU合成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/9AFAShtQQdaKGEesgv-UBg/zh-cn_image_0000002810552640.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=200853D1D8A3B0C44E2BEA5854F2D96B780771B0FA0AC935BF7E45591FD9AB0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xxo8q8d3RimfQ-ePXiTojQ/en-us_image_0000003600201669.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C822F95D2AB6A2917062A8D7C8567AA4DBD8892A83E5630C148A95E7EEB211C0)
 
 ## 常见问题根因
 
@@ -54,9 +54,9 @@
 
 ### 自渲染图层设置透明度
 
-当存在透明自渲染图层时，由于RS节点遍历中，自绘制节点不知道其透明区域是否可以被下方不透明的UI节点填充，因此必须使用GPU叠加，避免显示问题。 示例图如下所示，红色区域表示自渲染图层，蓝色表示UI图层。
+当存在透明自渲染图层时，由于RS节点遍历中，自绘制节点不知道其透明区域是否可以被下方不透明的UI节点填充，因此必须使用GPU叠加，避免显示问题。示例图如下所示，红色区域表示自渲染图层，蓝色表示UI图层。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/BfV3o8COTkKp3NZN7DF1LA/zh-cn_image_0000002810392622.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E90B3C823004EB8D7C5D9CBB8BBC46C2FB1AD632BDEF6E932BD658F2B93CEB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/foYDY1AnTFWglbtX1FhERA/en-us_image_0000003600082181.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F439C9E22870A4BF6693BA0415C7AEA647B806E282A2ABCC338A5A763B1873D)
 
 如果自渲染图层设置了透明度，使用GPU合成，为了达到更优的性能功耗，在非必要的情况下，建议开发者去除自渲染图层的透明度。示例见：[场景三：避免UI控件上方自渲染图层设置透明度](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-utilize-hwc-efficiently#场景三避免ui控件上方自渲染图层设置透明度)。
 
@@ -64,7 +64,7 @@
 
 如下图，ArkUI控件使用模糊等高阶视效并与自渲染图层区域交叠，RS在绘制该控件时，需读取自渲染图层内容以正确绘制。相比无高阶视效的情况，此时需要额外读取内容，并直接使用GPU载入自渲染图层进行渲染。此过程会带来额外的CPU、GPU、DDR开销，导致功耗增加和性能下降。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7SKbBFPtRnuM2Lw1RE1_nQ/zh-cn_image_0000002838552555.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEB7F0A52EAE78280997A55DBEE223824B4F71437241C7D06D4EB8A9DD179AE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fXGUUon0RYOaMod7YTungw/en-us_image_0000003600142128.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C37B064FADEFBB1A2C75B33B3A5C9531D73179ECE02D73273FDE421973D548B)
 
 因此，建议开发者合理评估UI界面的视效需求，通过移除模糊等高阶视效或调整控件位置等方式，避免非必要高阶视效控件与自渲染图层交叠。去除UI控件的模糊效果后使能HWC合成，从而优化场景功耗。示例见：[场景一：在视频区域上方合理使用模糊控件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-utilize-hwc-efficiently#场景一在视频区域上方合理使用模糊控件)。
 

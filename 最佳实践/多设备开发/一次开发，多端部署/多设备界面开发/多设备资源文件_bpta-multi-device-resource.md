@@ -79,7 +79,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 在代码中通过"$r('app.type.name')"的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/iPNMXqQESwyq_jjdb0tWlw/zh-cn_image_0000002838651599.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14411C2FCA7547D5BE6ECEA1139B4C77B93B66E319DD03E173D1FE558525651)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zWqBmVe3QbyMfpSU3ZU1pw/en-us_image_0000003600141590.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=303AD219001614B4828FCAD786A9F1B5AD4AB8C798C6422E238492141BDE9058)
 
 ```TypeScript
 @Entry

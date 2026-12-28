@@ -34,7 +34,7 @@
 
 **图1** 模块流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7btZrBg_QamS-LoSNYb4GA/zh-cn_image_0000002810391258.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6CB0D297DE4B7C99BEA8D5A6C9855F7EC98B8FE8805801A79DF64DB87554866)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/41-sDKEZSAmuMBM4lItfeQ/en-us_image_0000003600201638.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7E6A5F8E90AE9BB21E75AAFA5451AE5EB7584574EEF8997041E807BF308EDB)
 
 ## 常见场景和解决方案
 
@@ -72,7 +72,7 @@
 
 **图2** 上传数量和耗时对比图表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Im7VFDUQSsWoZUMsQ5P3SA/zh-cn_image_0000002810551262.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=722856CB3F52A2D4DB95D64B2C6C13AA316A1E37EB31C20A29A234B802ACE0DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SZmLFpHiT5eg1rVxSym5uw/en-us_image_0000003600082150.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC49CD76195CC7D98DD5CD4ABA68D6ED8C952A46FC0100ED0FE62861B4AD722)
 
 由于上传耗时受网络状态影响较大，结果取多次测量的最小值。尽管如此，数据仍显示优化前的耗时呈线性增长，而压缩优化后的耗时在上传文件数量较少时变化不明显，甚至因额外的压缩处理而增加耗时。然而，随着上传照片数量的增加，优化后的耗时与优化前的差距逐渐增大，优化效果更加显著。
 
@@ -161,7 +161,7 @@ async zipUploadFiles(fileUris: Array<string>): Promise<void> {
 
 **图3** 断点续传上传流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/LC0jz-FKQtGFZBAApuFLfw/zh-cn_image_0000002838671195.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=285874D3710D4DCE7E6676625D9A01473353F403766203DD8BB0E3D475518BE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4pGwvLbSRGa7ce_sQ36lPA/en-us_image_0000003600142097.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EB3B98D22EBE371E87D1B1EB44B06F3A4274A3DE01AC68A82358CAAAA1CF18)
 
 1. 导入相关模块:
 
@@ -362,7 +362,7 @@ await downTask.start();
 
 以具体场景为例，下图是常见的多文件下载列表：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i1S0FqelQZ2ngXLT3elKNQ/zh-cn_image_0000002838551181.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C7CD383473BD75F507C5587247F0CAF38CEC53722890B7C0BCE9074D9BD44B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YPqdM3IQS5Ksnw81HPq3jQ/en-us_image_0000003600201639.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=056E198B32BCDA18F988204CDE6CA020C256196B940BABAEBE29465E40DC368E)
 
 进入页面后，点击"全部开始"按钮，启动所有文件的下载任务。点击"全部暂停"按钮，暂停所有文件的下载任务。再次点击"全部开始"按钮，可重新启动未完成的下载任务。下载完成的文件将保存在应用的缓存路径下。如果下载失败，通常是因为网络不稳定，点击"全部开始"按钮可重新下载。
 

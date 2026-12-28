@@ -20,7 +20,7 @@
 
 有时候进入页面，希望页面中的输入框能主动获焦并且弹出软键盘，方便用户直接输入，例如，点击应用首页的搜索框，进入应用搜索页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/bJjWFlbUS66OF6sditlGhA/zh-cn_image_0000002810445380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E929B9B06AF25B4C9A0C29091D6AA8972F41FA885547DB4CA99C7D3D5A566F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/OZrUIJeJT-eD_eA-JeVEIQ/en-us_image_0000003600081481.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B363A64B9F110DE2BAA30B36A280850B6D95776810BF38B503A3B55FDA5EB9AE "Click to enlarge")
 
 可以通过将输入框的defaultFocus设置为true来实现。
 
@@ -33,7 +33,7 @@ TextInput()
 
 开发者可以使用FocusController的[requestFocus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#requestfocus12)方法，通过组件的id将焦点转移到组件树对应的实体节点，并且弹出软键盘。例如，表情面板切换到文本输入时，点击表情图标拉起系统软键盘，便于用户直接输入。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vdI8KEQ7THKdQcwqFooi6A/zh-cn_image_0000002838605277.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD6B373046017DB41733364C22D449A1337AB9D5DE8F967C486BD06F6366003)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_OV3Pq_iQfCOoT1Enj93jQ/en-us_image_0000003600141428.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE90F8B65686541064346C90C9CA0EB8776F48C58BF62B405391D1C861E8D47 "Click to enlarge")
 
 示例如下：
 
@@ -55,7 +55,7 @@ Button('login')
 
 通过全局的焦点控制对象FocusController的[clearFocus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#clearfocus12)方法，软键盘收起，例如在下面的搜索页面中，点击搜索按钮时软键盘收起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/aXLVAZatSSaeDq0eV5vMbg/zh-cn_image_0000002838725283.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A8668366ED7E75E35803ADCBC2E1A374366217ADA9EEBAE7249F07C787ABE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3Dz27qsQTpCxhvwPexGH8w/en-us_image_0000003600199970.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=272D09FB9C09C58053D5FDBC4ECC0668879941805157BE89AA45928B6C8B0C75)
 
 示例代码如下：
 
@@ -90,7 +90,7 @@ struct StopEditingCpt {
 
 开发者可以通过获取软键盘高度、监听软键盘的弹出和收起状态，调整组件位置以适配界面或显示隐藏某些组件。通过[@ohos.window (窗口)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-window)模块的[on('keyboardHeightChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onkeyboardheightchange7)方法开启软键盘高度变化的监听，实时获取软键盘高度。例如下面这个示例软键盘弹起后显示表情栏，软键盘收起后隐藏表情栏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/PbLlKFs6QnyjaDBAZkS4Vg/zh-cn_image_0000002810605360.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7A757D6675D5E3D7BDA863C52AB16D1B7CDA381B5DFCB817E34C783575B8FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/XWZCLn66Q-q7ULBPUwLDSw/en-us_image_0000003600081482.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C81EB09EEF6CD7891E6D4DD3ED8D79AABAFD06B51063248797822A9E732955)
 
 上面效果图的实现示例代码如下，通过[on('keyboardHeightChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onkeyboardheightchange7)方法实时获取软键盘高度（返回值为整数，单位为px），并赋值给变量keyboardHeight。当keyboardHeight为0的时候表示软键盘处于收起状态，此时隐藏表情栏；keyboardHeight不为0的时候表示软键盘处于弹出状态，此时显示表情栏。
 
@@ -197,7 +197,7 @@ struct GetSafeAreaHeightDemo {
 
 为了确保输入框不被软键盘挡住，系统默认提供了输入框避让软键盘的能力，结合下面这个输入框列表，介绍软键盘避让的主要表现形式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/VdLypUwnRheuMULnQudXww/zh-cn_image_0000002810445382.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7061A76D7E1E9884D9513AB33F11E7ECEECD26635570287C9447B7F97B14270E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/p93q0uPpQtKamK8smq05kw/en-us_image_0000003600141429.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85C1DF1D6BC607B16652E9929269759393C1F353A05B64759CEA9FDDF7B51D9 "Click to enlarge")
 
 默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡：
 
@@ -209,13 +209,13 @@ struct GetSafeAreaHeightDemo {
 
 |描述|- 如果当前输入框不会被软键盘遮挡，则不上抬组件，如图所示点击输入框1，组件不会上抬。|如果当前输入框会被软键盘遮挡，则上抬组件至刚好在软键盘上方显示完整的输入框，输入框上方的组件会跟着抬起，下方的组件不会露出，可以看到输入框11下方的输入框12不会露出。|
 |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Psf461BWSSeTjvD_ZdWCTg/zh-cn_image_0000002838605279.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=713FEA14E267796BEC9E13E1AF9FEB3B880E3E5C1BAF38D413B09A0A6FD7905F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/kvlQXJFNRWy-gn8cHf41BA/zh-cn_image_0000002838725285.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F56EE1037EB825306B97CFDD62BB9D9EE0E4BA560652F1D35FE03C4EFD47769)|
+|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Yz9_G0gnTY2LyPcxbutLeQ/en-us_image_0000003600199971.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CAD6EA59A86CB200F8A608E92F2971039B833A165BF0C9A2CFCB516B248ED82)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/U_jLP_WaRrC_bvp6HFw9wg/en-us_image_0000003600081483.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C71A889A59308CFACB1D535522ED752AD3C532AEB2FE6AFE8A6059D3E738363)|
 
 **弹窗内输入框避让规则**
 
 弹窗避让可以通过BaseDialogOptions，设置弹窗的避让模式KeyboardAvoidMode，当设置为默认避让Default模式时，如果软键盘弹出会覆盖输入框，弹窗整体会上抬，并且为了UX美观，会存在默认的间隔，默认大小为16vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/yLH4VI1-Tx6sVwHUY13TKg/zh-cn_image_0000002810605362.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F592C1276086C48824A454B7A5B368D33BFB7474DD1F3B306FFEB17F74B010A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/h0eSFWvER52JgzQlOeuB5Q/en-us_image_0000003600141430.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D26A4886517C88FF441584C6FBE374F11B6C740FC52151D73BFAFE1255838A0)
 
 系统默认的软键盘避让形式仅能确保输入框不被遮挡，但输入框下方的组件可能会被软键盘遮挡。要解决此问题，需要了解软键盘的避让模式。
 
@@ -241,7 +241,7 @@ struct GetSafeAreaHeightDemo {
 
   示意效果如下，上抬整个页面实现软键盘避让：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fNlSMExoSqG_VFZtuZS2lg/zh-cn_image_0000002810445384.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=205B0F177D1DA158745452D023B17137FF7E2AB92762CF7A761DA44C023B70C9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/AkiCE3f9SH27seyYw5lDlg/en-us_image_0000003600199972.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=525F4343A3242C33C5BA0C6DC4424A4DE1645D0AC27C1D9BBA8814533CE05969)
 * 压缩模式（KeyboardAvoidMode.RESIZE）：当软键盘高度改变时，调整Page大小。Page下设置百分比宽高的组件会跟随压缩，直接设置宽高的组件保持固定大小。设置KeyboardAvoidMode.RESIZE时，expandSafeArea([SafeAreaType.KEYBOARD],[SafeAreaEdge.BOTTOM])不生效。
 
   ```TypeScript
@@ -257,7 +257,7 @@ struct GetSafeAreaHeightDemo {
 
   示意效果如下，通过压缩内容区域高度实现软键盘避让：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/5RXe5ItMRvSAbdQbX3d85A/zh-cn_image_0000002838605281.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0FD8D74A86805C8DBE7338FDBDD310EA9938855ED7C4804973472F2415D170)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/83ZkC2s9SDa39xdybmBCwA/en-us_image_0000003600081484.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FE091458A4C7EB81B0D388F3AB06C767ABE06D09B5A48DF0394FA162B2F77E)
 * 不避让模式（KeyboardAvoidMode.NONE）：软键盘将直接覆盖页面UI，不会触发界面布局调整。例如在全屏沉浸式场景（游戏/视频播放器等），为保障用户体验的完整性，开发者可以使用KeyboardAvoidMode.NONE模式。
 
   ```TypeScript
@@ -294,7 +294,7 @@ this.getUIContext().getPromptAction().openCustomDialog({
 
 通过[expandSafeArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area#expandsafearea)属性支持组件不改变布局情况下扩展其绘制区域至安全区外，当设置expandSafeArea属性type为SafeAreaType.KEYBOARD的时候，即expandSafeArea([SafeAreaType.KEYBOARD])，系统会将软键盘区域视作安全区，从而不会避让软键盘。如果开发者希望某些组件不避让软键盘，可以给组件设置expandSafeArea属性。组件避让软键盘的示例效果如下，软键盘弹出时页面整体上抬，自定义标题栏固定不动，具体实现可以参考[软键盘弹出导致布局错位](#软键盘弹出导致布局错位)的示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/zpvPPnqqQvaZc4oYNEouug/zh-cn_image_0000002838725287.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3749BE8D50A473C01A078A03B83BF791082082F351621648805CB2C4B52D700C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/TB7iWZkkTOST19zscBzOgg/en-us_image_0000003600141431.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD2A612480DB37C755B03A8470E8E601E9E3ACAA1736D7AB452D51F57D14C09)
 
 ## 软键盘避让常见问题
 
@@ -304,7 +304,7 @@ this.getUIContext().getPromptAction().openCustomDialog({
 
 例如下面这个电子邮件示例，内容包括标题栏、内容区域和底部操作栏。点击输入内容的输入框时，软键盘会遮挡底部操作栏，影响用户体验。具体如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/SshOhiAYQp6Z1m7Rc9iLhA/zh-cn_image_0000002810605364.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=06BABA2B5EDC1E9EE7871C83190F8FF9FE2BC5D9B84B2D3A5A1FED4A0A9B5BCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/n-GcjgWySJargx-jbuPiaA/en-us_image_0000003600199973.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC974179AB39006EE62DF9012392EBD366EDD7740F6BCCA81EFE56A4707317D3)
 
 对应的示例代码如下，其中标题栏和底部操作栏都是固定的高度56，内容区域高度是非固定高度layoutWeight(1)，自适应高度。
 
@@ -368,7 +368,7 @@ aboutToDisappear(): void {
 
 需要注意的是内容区域高度的设置需要用百分比的方式实现，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wk6sodpLQ6y1Phb4hawjXg/zh-cn_image_0000002810445386.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC874728BC6616DD2AEE9EF8DF0996D1772DABCF6A48B50E14AF16A16C762450)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/8nRdcuqMScm7wZfc1Q1yxQ/en-us_image_0000003600081485.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DC0DECB5E219AF59D19C62B1164E381DEC4A9916850F14FC9FF3831D0097C6)
 
 **通过监听软键盘弹出，实现软键盘避让**
 
@@ -477,11 +477,11 @@ export struct ContactPage {
 
 由于软键盘避让默认为上抬模式，会将整个页面向上抬起，因此标题也会被顶上去，如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rNIcAhrgQiWkvP2Qjk32fw/zh-cn_image_0000002838605283.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=880E46EE3883BCC444764FBC4E68EB073A74D5E5DA950E14FFD340DCCE003D64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Ah1zFhtFQoO_a8IezwJ3HQ/en-us_image_0000003600141432.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4FECE734071DC345625521632963BCDC1923EE2AE085D4655C372E565A92B18)
 
 现在需求是希望顶部标题固定，点击底部输入框软键盘弹起的时候，标题不上抬，只有内容区域上抬。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/jkjAXq3JQ3mL0J0gR_-8aA/zh-cn_image_0000002838725289.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BA9B92885E4E5DCA24E3B9BAC6080CAF0CF083F002076D8CF5DC830BC7EC24E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/mPirz5YRRa2S9lx3eYYUZw/en-us_image_0000003600199974.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE7677681EA0F23B911BDE8B7FFBE51DADC0286306ABC0F13F3A4E6955DFF4C)
 
 想要顶部标题不被软键盘向上抬，需要给对应的组件设置 .expandSafeArea([SafeAreaType.KEYBOARD])属性，使标题组件不避让键盘，示例代码如下：
 
@@ -599,7 +599,7 @@ struct CustomDialogDemo {
 
 当用户点击弹窗底部的输入框的时候，弹窗会整体上抬，输入框上抬的距离也过多。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hC2IQ1f2TGaxmoffkqZANg/zh-cn_image_0000002810605366.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F18979B3FD032B976030AF666B3FD8E3B4A572F06F5A9C4E0E48CF198C26B99C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/aq0qvF7CS8SjF7ADKhHsBg/en-us_image_0000003600081486.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F67B1130B69161C080F03903C5B7C4152EB3BB5BDA619B687E0D70022AE2B8F)
 
 为了解决以上问题，可以通过设置NavDestination的mode为NavDestinationMode.DIALOG弹窗类型，此时整个NavDestination默认透明显示，示例代码如下：
 
@@ -696,7 +696,7 @@ export default class EntryAbility extends UIAbility {
 
 运行效果如下，点击输入框后，内容区域会进行压缩，弹窗整体不会发生上抬。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/O8JknMwOQC2l081xWKz2Lw/zh-cn_image_0000002810445388.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0067BEC7B3CAA3EB51388F9B7CC04F1971A1868BA65284F0F7304D473F9330E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4u0ZaEaDQTm8holR31z6aQ/en-us_image_0000003600141433.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=37128C4E17774D0EF5D0F85C01AE851F84B1932DECD8023F92F0A73C5FAC4B17)
 
 关于评论回复场景的实现，可以参考：[评论回复弹窗](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-comment-reply-pop-up-window)。
 

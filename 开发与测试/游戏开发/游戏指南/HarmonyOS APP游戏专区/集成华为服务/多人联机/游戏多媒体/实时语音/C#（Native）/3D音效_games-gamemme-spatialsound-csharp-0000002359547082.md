@@ -4,7 +4,7 @@
 
 ## 接口调用流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yHjLenHDS_2X1KaTFB-RLA/zh-cn_image_0000002393621989.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAB8F1892087FE8FC9B581A7FE83E25C6939C7952C102C2C124B098BDAEA3082)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yHjLenHDS_2X1KaTFB-RLA/zh-cn_image_0000002393621989.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1EBDCC3F3B0EC1790447B8CE18C126CD50243EDF7B886F6B0C607E7DE16BEB5)
 
 ## 前提条件
 

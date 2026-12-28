@@ -18,7 +18,7 @@
 * **[多设备API版本兼容性适配常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0016)**   
 * **[自定义文件类型关联与打开方式问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0017)**   
 * **[HarmonyOS深色模式关闭常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0018)**   
-* **[鸿蒙媒体库受限权限申请全场景常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0019)**   
+* **[媒体库受限权限申请全场景常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0019)**   
 * **[应用图标名称包名来源覆盖与显示常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0020)**   
 * **[应用签名与标识信息获取及排查常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0021)**   
 * **[HAR/HSP环境变量监听订阅常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0022)**   

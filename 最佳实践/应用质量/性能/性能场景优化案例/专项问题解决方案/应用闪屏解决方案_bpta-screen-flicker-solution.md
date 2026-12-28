@@ -18,7 +18,7 @@
 
 连续点击后，图标大小会异常变化，导致闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_AP6UCs3SKyg3QBMAJ0mUw/zh-cn_image_0000002838672521.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=33AC0A986026EB6E81CF9EB718CB22F41B2701FB5ED664987A50AB071C359384)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/DwKifEW7SLGNpx1la8GFgw/en-us_image_0000003600142105.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDE268AE81DBC0C3F465734CFE204D9D084BAF7CCA825F2A73FD21EFCBBE8B8)
 
 ```typescript
 @Entry
@@ -145,7 +145,7 @@ struct ClickError {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8f5f0qETQzKjhq_qjQq_-g/zh-cn_image_0000002810552590.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=357106199FF5F34BDB1F6F77C751D547AB1C0C9C0E58373E4E496DCFAAF815CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VRbmj-rORHS2ZA2OkCF-ag/en-us_image_0000003600201647.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E012245ECFCDECBD0B6C75DBA024E96D21E29B5DDF807E83B9611F38B721EEA7)
 
 ### 动画过程中，Tabs页签切换场景下的闪屏问题
 
@@ -153,7 +153,7 @@ struct ClickError {
 
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CzZuVPhIRlWyLyxJS01pEA/zh-cn_image_0000002838552501.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F201DACC8F5CF00D6F7AED29C0EA86229C7A5AB4DACE920FFAE7DFA0595D6F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/yKQJUK1yTt6i9egIKIELVg/en-us_image_0000003600082159.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=38DDC6F6919E388EDF335E45F4A11AC8A673BEFC99289A0F2011DC228CC71ECE)
 
 ```typescript
 @Entry
@@ -324,7 +324,7 @@ build() {
 }
 ```
 
-TabsAnimationEvent方法如下所示。
+事件详情如下所示。
 
 ```typescript
 private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Record<string, number> {
@@ -364,7 +364,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/8V8UFVCeSM6Wn7aQUvr9lg/zh-cn_image_0000002810392580.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C925A9598DE4F44F0DBAE4FDB9F8570035F6A8E3A211BB5C22CD8F760F5F73CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/rQQyU_fdQp6Fzk2R8BAU6Q/en-us_image_0000003600142106.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D7255663ACED7DB5FA64DFABAF5A0ED73389FDD02FDED5D976308744078E6D)
 
 ### 刷新过程中，ForEach键值生成函数未设置导致的闪屏问题
 
@@ -372,7 +372,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 下拉刷新时，应用卡顿，出现闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3rPW_yeATHOa8eyRO9uvyA/zh-cn_image_0000002810552588.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=561B7BD37A40B23D88BD76892263F44AC09FFCA14DA750545DC0F33FC142F95D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DVsGxCldT4mL4BH9K8Ze0g/en-us_image_0000003600201648.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6326FF9869E1C2D76627A67FE00B2ABF5C82C9044CC3AD6ACC5C5E6520DEF60D)
 
 ```typescript
 @Builder
@@ -442,7 +442,7 @@ private getListView() {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nht81OubSY6cZFwM0o2v7g/zh-cn_image_0000002838672523.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B2AAECB280F86E4746802050241FFA2E9D21D8BC0DFF62D2A16F7BCB88BB2E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/2MjJsclzRAquy_Z-efCkHA/en-us_image_0000003600082160.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56AFBFE460A357930486966C8E424A5A41BBD6CB914E4539A11ED7EF41B9925)
 
 ## 总结
 

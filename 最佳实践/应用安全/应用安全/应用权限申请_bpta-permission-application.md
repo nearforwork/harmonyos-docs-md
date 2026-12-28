@@ -59,7 +59,7 @@
 
 * 实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/owjOkZG8Teu3zJldGMi0AA/zh-cn_image_0000002810391786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69C120E7ED9BEA36AFCABAD9F214E6751CC96BFE0206D27871C49AE43334D7C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xQ6PGrIVSzu-V-MHvjjwgQ/en-us_image_0000003600201493.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6507A34B50BAE45772213A54C840434A448A62C1E3854A0B2183CD51655A660E)
 
 ## 明确声明原因
 
@@ -89,7 +89,7 @@
 
   解释：此示例清晰地说明了应用为何需要位置信息（展示您的当前位置信息），并承诺了信息的使用范围及用途（仅用于本应用的展示），确保了信息的保密性，符合规范且易于用户理解。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eTR-YDK6RKCBesCDF0A52A/zh-cn_image_0000002838551717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1E20EA95962D831C9AEA0DCF501F8FF4DD856A00A1F081A5821D7AF901B81E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/I6GV7QqQQ-G5MaYAaFwPqA/en-us_image_0000003600082005.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=951F25BF19EA73E0C5F4ACA7A33F8E81EEEFD0DADB743CDA44C8FDCFF17A9297)
 * 正例2
 
   权限：相机
@@ -134,11 +134,11 @@
 
 3. 不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IJuY1Ff8QV66lTofIGi4_Q/zh-cn_image_0000002838551717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2BCFA23D3548FC4F2139458256C6FD9627E150C41BB24B8EC2FAFB8477418B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/MIW4mtcJSmOwtwak8MG-MQ/en-us_image_0000003600082005.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=44FE666F676B7D52B7F81ADE858130678087E970C0818ADDAA0B00E9592892B9)
 
 具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/VRECUspmT8eSRZYrD07QnA/zh-cn_image_0000002838671733.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=596C8D2C06CAC2DF9B6F4311E40F18FE724A7C2C09AA574FF7F1B31D386C736A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BCyUVaQbRLmFuxWLRkV-FA/en-us_image_0000003600141952.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=689E2A2160294E17FF0FB91EED71195B6004CF53D9F47409C84A71236D79BAA8)
 
 **示例代码**
 
@@ -244,7 +244,7 @@ private openPermissionsSetting(): void {
 
 用户可以在系统设置中，打开超级隐私模式或者关闭相机、麦克风、位置的全局开关，此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式（如拉起全局开关的弹窗或一段描述性文字引导用户开启全局开关等）来提醒用户并辅助开启对应的全局开关。所以需要在调用接口前判断全局开关是否被关闭，如果全局开关被关闭，则需要调用[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)方法来打开它，之后才能继续调用所需的接口，具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NuhbaC5ORMOWllxUIOpJDg/zh-cn_image_0000002810551794.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD2846D4F924818DEC74754D352B37A135FEB663CD21018872EEEB3D3163A6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KXuMjoe7T2yQPeJ2ULp6ew/en-us_image_0000003600201494.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8DE546113B920F117B30727CE504E99FC7B1376B517D245725021C4BB28023)
 
 以下为判断各全局开关是否打开的方法：
 

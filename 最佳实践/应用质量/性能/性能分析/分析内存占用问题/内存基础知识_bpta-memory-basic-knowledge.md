@@ -4,7 +4,7 @@
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vfj3cXCkTNOZudn1Fbin7w/zh-cn_image_0000002838671253.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2615AA7F53E0A69B609F96D21548058A4BD21A487A2D2922A38DD319F0930FD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/B5WGyjztSVe5vLGnHxMiwA/en-us_image_0000003600142012.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE635A89BA48C13B23308085F2CD6DC735A55A6E8A6EAFAD9946A45010FEC3A)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -14,7 +14,7 @@
 |RSS（Resident Set Size）|当前加载到物理内存中的那部分进程内存，包含私有内存和共享内存。|显示实际占用的物理内存。|RSS = USS + 共享内存。|
 |PSS（Proportional Set Size）|按比例分摊后的内存大小，其中共享内存按参与共享的进程数平均计算。|更准确地反映了多进程环境下的内存使用。|PSS = USS + ∑(共享页大小 / 共享该页的进程数)。|
 |USS（Unique Set Size）|仅属于该进程的私有内存，不包含任何共享部分。|杀死进程后可释放的实际物理内存。|-|
-|Graph|Graph代表图形内存，即DMA内存|-|-|
+|Graph|Graph代表图形内存，即DMA内存。|-|-|
 |VMA（Virtual Memory Area）|用来描述进程虚拟地址空间中一段连续、属性相同的虚拟内存区域的核心数据结构。|内核管理虚拟内存的基本单元，决定内存权限、共享、文件映射属性。|VSS是所有VMA长度的简单加和，不考虑物理内存是否分配。操作系统一般都会对VMA的个数做限制，超过限制会导致无法创建新的虚拟地址映射。|
 |Ashmem（Anonymous Shared Memory）|具备压力感知回收机制的匿名共享内存缓冲区。|通过Pin/Unpin机制解决共享问题，处理多进程环境下内存溢出风险。|-|
 |ION内存|内存管理器，用于硬件间分配共享物理缓冲区。|基于文件描述符的缓冲区所有权流转机制，解决内存共享问题。|-|
@@ -39,7 +39,7 @@
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wuA3czhwQk2-MrYSyWGweA/zh-cn_image_0000002810551322.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D250F61339E4D3A1B3B3D2C4987C70B9BC3A8EC298A06F7AC5E9191A5A7852A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0twlI1QrTeiAXimgVEiEBg/en-us_image_0000003600201554.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FC964B604720D9771E3A3582A30C71083891CB35A471116D545052048AB101)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 

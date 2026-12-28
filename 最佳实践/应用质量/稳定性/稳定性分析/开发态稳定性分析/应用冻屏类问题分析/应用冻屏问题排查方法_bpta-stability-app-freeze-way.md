@@ -47,7 +47,7 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
 
    该字段表示应用发生故障时所处前后台状态。
 
-   值得注意的是，APP_INPUT_BLOCK 用户输入响应超时，事件能够分发到应用上，所以应用必为前台状态。
+   值得注意的是，APP_INPUT_BLOCK用户输入响应超时，事件能够分发到应用上，所以应用必为前台状态。
 5. 故障检测时长
 
    该信息可从故障类型和前后台信息推理得出。
@@ -357,7 +357,7 @@ DFX 相关打印：
    搜索关键词"hisysevent write result=0, send event [FRAMEWORK,PROCESS_KILL]"获取故障查杀原因，结合AppRecovery。
 5. 应用退出
 
-   搜索关键词"is going to exit due to APP_FREEZE"获取应用退出时间点
+   搜索关键词"is going to exit due to APP_FREEZE"获取应用退出时间点。
 
    一种可能的场景：应用退出时还未完成抓栈，该情况下无法获取到栈信息。
 
@@ -369,15 +369,15 @@ DFX 相关打印：
 
    c. 判断该时间区间内应用主线程运行状态：
 
-   应用主线程日志完全无打应输出：卡死在最后日志打印的接口调用处
+   应用主线程日志完全无打印输出：卡死在最后日志打印的接口调用处
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zM-XyH5LTAq8COFRxGkNrg/zh-cn_image_0000002838671791.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=35365EC0A0A3C0BED747B45F1A06439AA1A6F9AA25812711FCB51C8E321C43C2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/jrVUGf66S0iSSxTYGiQJBQ/en-us_image_0000003600201843.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=97AEE442CCDC4FFD3DE7B4278B350C5912B98E9D977DEFBD57BB6D520F08F5D2)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TnRNIz6SQsaXfwWsfTcVOQ/zh-cn_image_0000002810551854.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B67A38B76FACAE0601A5B9F236D9FE63532226671311E93CA17B6EB9589039B)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tSXmuE6bSjin_Z3xKSAEiQ/en-us_image_0000003600082355.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D088D968B1BB1B6B59E6BD79D20B14C984109CCC1F158EB59282576F5B1F88)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
 
    应用高频打印输出同类日志：分析对应输出表示的场景及其合理性
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/jgk3g9dLQIW8FcjhQ85AzA/zh-cn_image_0000002838551775.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F20FF524E48699A7DE629F0881A5451385D083E344E6C5FD68E07340B58A1144)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/g77w0RA-SJ-DSu0g8tTXYw/en-us_image_0000003600142302.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43B2CCDE0638D540C8E5E011F8C9111FDD5A04F7ECAB1DAD6825CB20C51A121)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
 
 ### 结合trace信息
 
@@ -385,21 +385,21 @@ DFX 相关打印：
 
 1. 进程频繁执行密集任务超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X60ngHVjR2WP8fzjLaddcg/zh-cn_image_0000002838551771.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96373164D8857994936626ACA308842F76A78E6ED19080531EA94B01258A983)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UtK8qlfeRVSUq72uE7HbFA/en-us_image_0000003600201844.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9D651B5A9A3B4A1914A26C55020EB5049BDEA90AEBE1AC99A5CCEFE3E4675A4)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/jaC57_twSDuE-g2sWG0MnA/zh-cn_image_0000002810391842.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E655515EFE6CC822498E16310E07E05F29D48AB4209CFABBFD4F71A1F8A53D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pd02lDsXRR-p-XVJaMC47g/en-us_image_0000003600082356.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E862B2F24C210D8A5C83DA4845F567BA2FE0B3742416474DB9048E592774EF5)
 
-   示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s；
+   示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s。
 
    线程繁忙地循环执行某业务，分析每一小段业务：
-   1. 不符合业务场景（此处不应该频繁调用），分析业务代码，为何会循环执行；
-   2. 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格；
+   1. 不符合业务场景（此处不应该频繁调用），分析业务代码，为何会循环执行。
+   2. 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格。
 2. 进程执行某一任务超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hL48JnKaRWiZLprVKJlPhw/zh-cn_image_0000002810391844.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=595A577ED5ED0CD13C24265BEAF841EB0DC0003F8A2824334C269F6254820D88)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mMskBd-GS46gBRiMQ3BMaQ/en-us_image_0000003600142303.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6565F2A00E0F73D2A2DE6A83AC9427D0427845BB5998DA32626D5856E3D3E385)
 
    示例为：OHOS::AppExecFwk::FormMgrAdapter::GetFormsInfoByApp接口执行时长达到8s。
 3. 进程多段任务累积超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/TMWa_LogSrqsAW6mx69PfQ/zh-cn_image_0000002810551856.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F63C193698763594E0FD0FF892E81D403B2D70C0C38B8AE155C27CD6F0CB825F)示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/RBtmIHdVQtyilrOzPNHtsQ/en-us_image_0000003600201845.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=80270D74776F4A41175D256A56AC72C7D76F6AB055813F704675C992E28557FF)示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
 

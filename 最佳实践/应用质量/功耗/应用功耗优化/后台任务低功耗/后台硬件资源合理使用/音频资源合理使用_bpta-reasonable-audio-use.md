@@ -4,7 +4,7 @@
 
 ## 约束
 
-NA
+不涉及
 
 ## 示例
 
@@ -101,7 +101,7 @@ const SoundPool = async () => {
     uri = 'fd://' + (file.fd).toString()
   }) // '/test_01.mp3' is used as an example. The path of the file needs to be transferred
     .catch((err: BusinessError) => {
-      hilog.error(0x000, 'testTag', `avPlayer stop failed, code=${err.code}, message=${err.message}`);
+      hilog.error(0x000, 'testTag', `fileIo open failed, code=${err.code}, message=${err.message}`);
     })
   await soundPool.load(uri)
     .then((soundId: number) => {
@@ -109,7 +109,7 @@ const SoundPool = async () => {
       soundPool.play(soundId)
         .then((data: number) => {
           streamId = data;
-          hilog.info(0x000, 'testTag', 'setPreferredOrientation success');
+          hilog.info(0x000, 'testTag', 'soundPool play success');
         })
         .catch((err: BusinessError) => {
           hilog.error(0x000, 'testTag', `soundPool play failed, code=${err.code}, message=${err.message}`);

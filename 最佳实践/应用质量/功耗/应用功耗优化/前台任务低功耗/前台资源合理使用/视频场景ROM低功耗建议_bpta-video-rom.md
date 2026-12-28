@@ -8,7 +8,7 @@
 
 推荐使用异步接口fileIo.write()将数据写入ROM。该函数返回number，其中number为实际写入的数据长度（单位：字节）。通过统计该返回值的累计值，可获得应用在一段时间内写入ROM的文件总大小。建议结合定时器或速率控制逻辑，确保视频和小视频在线播放场景下，文件下载速率不超过20MB/min，以降低ROM写入带来的额外功耗。
 
-```screen
+```TypeScript
 let filePath: string = pathDir + "/test.txt";
 let file: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
 let str: string = "hello, world";
@@ -26,5 +26,5 @@ fileIo.write(file.fd, str).then((writeLen: number) => {
 
 通过查看storage_info节点的信息，如下所示：Total Host Write Data表示整机下载文件的总大小（单位为100MB）。建议文件下载的总速率不超过20MB/min。以视频播放10分钟为例，测试前后的Total Host Write Data节点差值应小于或等于2，符合要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/fkPOGGJ2QXO2CKHVbwD5Iw/zh-cn_image_0000002810551224.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A6721467A864EB5931D52AB99DF402C7372BC95ABFB17E832874A25C5E1911 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/DOUqe9dURFmMGrzxZ99Kug/en-us_image_0000003600142144.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=053CE109A2078B19D791C3B0110B88E0E539924708A650A87821E9AD52883072)
 

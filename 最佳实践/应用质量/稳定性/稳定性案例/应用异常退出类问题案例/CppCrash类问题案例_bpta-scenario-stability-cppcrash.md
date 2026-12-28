@@ -2,7 +2,7 @@
 
 本文以列举常见案例方式介绍如何分析并修复CppCrash问题。阅读本文之前，建议开发者先阅读[应用崩溃问题检测方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-runtime-crash-detection)了解系统检测CppCrash问题的原理和机制，然后阅读[CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-cpp-way)了解分析CppCrash问题的一般步骤。
 
-除本文之外，开发者还可以参考以下文档分析API相关的CppCrash问题:
+除本文之外，开发者还可以参考以下文档分析API相关的CppCrash问题：
 
 [UI相关应用崩溃常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-stability-crash-issues)
 
@@ -27,7 +27,7 @@ Timestamp:1970-12-07 10:27:48.228
 Pid:26984
 Uid:20010045
 Process name:xxx
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0000000000000004  probably caused by NULL pointer dereference 额
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0000000000000004  probably caused by NULL pointer dereference
 Fault thread Info:
 Tid:27270, Name:xxx
 #00 pc 0000000000022770 /system/lib64/libapp context.z.so(OHOS::AbilityRuntime::ApplicationContext::DispatchWindowStageFocus (std::__l::shared ptr<NativeReference> consts, std::__l::shared_ptr<NativeReference> consts)+152)
@@ -62,7 +62,7 @@ napi_env释放后仍被使用。
 
 核心崩溃栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/PGuwTJeQSm2Fnuq77o-PBg/zh-cn_image_0000002810391534.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AD10CB2FC17B0CB803CC98E92D511D97E396685C5456559894620D5CBF6914)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ttnbYn0BT4iYSQs-3MMrZg/en-us_image_0000003600201967.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B80CBF00BD08B015CC33938FFA1FD482C1B5C98A17EDF8F859B0249B4D310C73)
 
 ### 分析步骤
 
@@ -106,7 +106,7 @@ ipc在线程2中使用先前保存的env,出现崩溃
 
 崩溃调用栈如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/rD5SNl5OREy0nUtiQciNfA/zh-cn_image_0000002810391536.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=476189C49E582DCE3CBB120C8C544B8A5C9FA4478452FE157C9E559585EC4732)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/vZDnIy2LSommZBhEut8xXw/en-us_image_0000003600082479.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=900CE9A6FFF501A4FD60BA40A9F716F7CBDDD5C68E6D35FB63F07469CDC88EE2)
 
 ### 分析步骤
 
@@ -165,15 +165,15 @@ previously allocated by thread T0 (thread name) here: <- 内存申请的现场
 
 根据调用栈继续分析，JsiWeak析构或重置的时候会触发其成员（类型为JsiObject/JsiValue/JsiFunction）父类JsiType中CopyableGlobal被释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/j9QI2I3sSq6SwKA_QA84iA/zh-cn_image_0000002838551463.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91299DD3F50862477AAD22D9042F0656996D4648E76FA1279D8301BD541D9C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Xln0fjRRTm-UUFEd7tH9yQ/en-us_image_0000003600142426.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF355BDAEA066FC0C1CB97EBE3D8D3DC0D0A815251947189B23179F2E623EE8)
 
 运行时在GC过程中IterateWeakEcmaGlobalStorage，会对无callback的WeakNode调用DisposeGlobalHandle操作，也对其进行释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/D8eSy3gTTyKPXt09eIpF3A/zh-cn_image_0000002838671477.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C496B2832DCE76BA78B57A3054AA2DA04089721602713253525797011ED0DB5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/OWawY97GT0WDgDNStaQ_mQ/en-us_image_0000003600201968.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E34B305336C814DC24B5FBAA2180C61B87858C0C810D274237C3223510D6D7F)
 
 对于同一个WeakNode，可能会存在两个入口释放。如果是GC过程中IterateWeakEcmaGlobalStorage先释放，因为无callback回调通知到JsiWeak进行清理，JsiWeak那边仍保存一个对已释放的WeakNode引用，即CopyableGlobal；当前面讲的WeakNode所在的NodeList被整体释放，JsiWeak处保留的CopyableGlobal再释放，就会存在重复释放内存问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/JQmdMjFlQiyaiJnMwfTg8g/zh-cn_image_0000002838671471.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=998F1523E69D989F23A6A74239D0541CA2A7D4138C1481A12BD12B308BFC4674)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/hVAMw1feQfOFUEPBhyc4kQ/en-us_image_0000003600082480.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD51EBDCBF23ED7A89444CD842591EEEC63F338F15F08C41A7905149FB0AA91)
 
 ### 修复方法
 
@@ -204,7 +204,7 @@ napi_value超出napi_handle_scope的作用域范围，如下：
 ```screen
 napi_value g_Values;
 
-// Add方法默认在napi_handle_scope的作用域范围内，方法结束后会关闭scope
+// The Add method runs within the scope of napi_handle_scope by default, and the scope is closed when the method completes
 static napi_value Add(napi_env env, napi_callback_info info)
 {
     size_t argc = 3;
@@ -227,17 +227,17 @@ static napi_value Add(napi_env env, napi_callback_info info)
     napi_create_typedarray(
         env, napi_int8_array, dataList.size(), arrayBuffer, 0, &typedArray
     );
-    g_Values = typedArray; // Add方法执行完后，typedArray因离开作用域内存会被回收
+    g_Values = typedArray; // After the Add method finishes execution, the memory of typedArray is reclaimed as it goes out of scope
     return nullptr;
 }
 
 static napi_value Get(napi_env env, napi_callback_info info)
 {
-    return g_Values; // 还在使用已经回收的内存，导致崩溃
+    return g_Values; // The reclaimed memory is still being used, resulting in a crash
 }
 ```
 
-JS侧通过Add接口添加数据，native侧以napi_value保存到vector，JS侧通过get接口获取添加的数据，native侧将保存的napi_value以数组形式返回回去，然后JS侧读取数据的属性。出现报错：Can not get Prototype on non ECMA Object。跨napi的napi_value未使用napi_ref保存，导致napi_value失效。
+JS侧通过Add()接口添加数据，native侧以napi_value保存到vector，JS侧通过Get()接口获取添加的数据，native侧将保存的napi_value以数组形式返回回去，然后JS侧读取数据的属性。出现报错：Can not get Prototype on non ECMA Object。跨napi的napi_value未使用napi_ref保存，导致napi_value失效。
 
 ### 建议与总结
 
@@ -260,9 +260,9 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 
 ### 分析步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/L5NSYuO-RBCOk3GUU0eB3Q/zh-cn_image_0000002810391530.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B99C6CF58E946DD9628FA9F9DB519355780D2F1D6B1D4303A7CE7FA26695E19)构造主动调用abort函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pteRiSaJSq2dDIxzwFy_kw/en-us_image_0000003600142427.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBF5B7A80CC9EDA6F5E505D8AA9129E6A9CE7CF9603304F94D9BAD6FED1389A)构造主动调用abort()函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort()函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
 
-除了调用abort函数外，C++中的另一个异常处理机制还包括assert函数，assert用于校验当前函数执行流程中的一些数据，校验失败进程会主动终止，分析问题的方法都是一样的。
+除了调用abort函数()外，C++中的另一个异常处理机制还包括assert()函数，assert用于校验当前函数执行流程中的一些数据，校验失败进程会主动终止，分析问题的方法都是一样的。
 
 ```cpp
 static napi_value TriggerCrash(napi_env env, napi_callback_info info)
@@ -277,7 +277,7 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/7CsYmHKWRPW3VZ-pEYPyCA/zh-cn_image_0000002838551461.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B252F72EFE5CF40E88D90066AAFF4AEC6F4608084D090BC802ECD234429BFF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/xOSqli6iS9CgAPDT9ethsQ/en-us_image_0000003600201969.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B556A154F887CBE02296ACEE79360F4D7D0965B904B3334396246BD032C4387)
 
 ## 案例6：通过反汇编分析CppCrash问题
 
@@ -350,7 +350,7 @@ Tid:48552, Name:xxx
 
 2. 根据寄存器值，结合上下文确定哪个对象导致了问题。
 
-   非类成员函数x0寄存器加载的是函数第1个参数，x1加载的是第2个参数，x2加载的第3个参数，依次类推；类成员函数，x0加载的是类实例对象的指针，其后x1、x2、x3为参数，注意函数参数超过5个会压入栈中。栈顶函数void* memcpy(void* restrict dest, void* restrict src, size_t n)参数，x0是dest（目的地址）, x1是src（源地址），x2是n（拷贝字节数）。
+   非类成员函数x0寄存器加载的是函数第1个参数，x1加载的是第2个参数，x2加载的第3个参数，依次类推；类成员函数，x0加载的是类实例对象的指针，其后x1、x2、x3为参数，注意函数参数超过5个会压入栈中。栈顶函数void* memcpy(void* restrict dest, void* restrict src, size_t n)参数，x0是dest（目的地址），x1是src（源地址），x2是n（拷贝字节数）。
 
    ```text
    Register:
@@ -460,7 +460,7 @@ lr:0000005615e4499c sp:0000007fc581cac0 pc:0000005615e449a8
        unsigned long context = 0xa51f;
        void *addr = (void*)(&SupportPac::SupportPacPrint);
        char a[8] = {};
-       memcpy(a, &g_ori, sizeof(g_ori)); // 伪造内存溢出攻击，篡改addr内容
+       memcpy(a, &g_ori, sizeof(g_ori)); // A forged memory overflow attack tampers with the content of addr
    #ifdef __ARM_FEATURE_PAUTH
        __asm__ __volatile__("autia %0, %1\n\t"
            "blr %0\n\t"
@@ -471,7 +471,7 @@ lr:0000005615e4499c sp:0000007fc581cac0 pc:0000005615e449a8
    }
    ```
 
-2. 通过反汇编查看汇编指令，汇编指令片段如下:
+2. 通过反汇编查看汇编指令，汇编指令片段如下：
 
    ```screen
    0000000000001954 <main>:
@@ -508,13 +508,13 @@ lr:0000005615e4499c sp:0000007fc581cac0 pc:0000005615e449a8
    19cc: d65f03c0 ret
    ```
 
-   a. 0x19a8地址对应的指令是autia x8, x9。autia是armv8.3芯片上的一个指针校验指令，第一个参数x8为函数指针，第二参数x9为用于指针校验的key值，key在编译时期自动生成。
+   a.0x19a8地址对应的指令是autia x8, x9。autia是armv8.3芯片上的一个指针校验指令，第一个参数x8为函数指针，第二参数x9为用于指针校验的key值，key在编译时期自动生成。
 
-   b. 从崩溃日志中发现x8寄存器中的地址0x5a00000000是异常的，所以导致autia指令执行失败。
+   b.从崩溃日志中发现x8寄存器中的地址0x5a00000000是异常的，所以导致autia指令执行失败。
 
-   c. 向上查找汇编指令寻找x8寄存器的值怎么来的，发现0x19a0地址处ldr x8, [sp, #24]，x8寄存器值是从sp+24地址处加载得到，再往上查找发现0x197c地址处指令str x8, [sp, #24]，将x8的寄存器的值存入内存地址sp+24。
+   c.向上查找汇编指令寻找x8寄存器的值怎么来的，发现0x19a0地址处ldr x8, [sp, #24]，x8寄存器值是从sp+24地址处加载得到，再往上查找发现0x197c地址处指令str x8, [sp, #24]，将x8的寄存器的值存入内存地址sp+24。
 
-   d. 排查0x197c到0x19a0地址之间是否有写栈内存的操作，排查发现memcpy函数第一个参数x0为sp+16，第二个参数x1为9056，第三个参数x2为12，即往a数组首地址sp+16拷贝12个字节内存。但a数组缓冲区大小只有8个字节，所以在拷贝时写入内存超过缓冲区边界，造成sp+24地址处内存值被非法改写，该地址处原本存的是函数指针。
+   d.排查0x197c到0x19a0地址之间是否有写栈内存的操作，排查发现memcpy函数第一个参数x0为sp+16，第二个参数x1为9056，第三个参数x2为12，即往a数组首地址sp+16拷贝12个字节内存。但a数组缓冲区大小只有8个字节，所以在拷贝时写入内存超过缓冲区边界，造成sp+24地址处内存值被非法改写，该地址处原本存的是函数指针。
 
 ### 修复方法
 

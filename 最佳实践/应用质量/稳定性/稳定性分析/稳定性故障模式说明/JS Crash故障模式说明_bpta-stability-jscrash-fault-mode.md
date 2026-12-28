@@ -61,7 +61,7 @@ ArkTS崩溃日志中的其他字段及含义，详见[日志规格](https://deve
 
 ### 案例分析
 
-**案例一：** **ArkTS侧空值访问**
+**案例一：ArkTS侧空值访问**
 
 **问题日志**
 
@@ -135,7 +135,7 @@ public updateGestureValue(screenWidth: number, recentScale: number,
 }
 ```
 
-**案例二：** **对象被混淆后导致报错**
+**案例二：对象被混淆后导致报错**
 
 在官方文档的混淆问题场景中，由于开启混淆导致"Cannot read property <property-name> of undefined"错误案例详见[典型报错案例及解决方案](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-questions#典型报错案例及解决方案)。
 
@@ -200,7 +200,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 
 ### 案例分析
 
-**案例一：** **非空断言失效：访问null对象的属性**
+**案例一：非空断言失效：访问null对象的属性**
 
 **问题日志**
 
@@ -407,7 +407,7 @@ ArkTS崩溃日志中的关键字段及含义，可查看[日志规格](https://d
 
 ### 案例分析
 
-**案例一：** **number类型误调字符串方法**
+**案例一：number类型误调字符串方法**
 
 **问题日志**
 
@@ -832,7 +832,7 @@ static napi_value GetValue(napi_env env, napi_callback_info info) { return objVa
 
 1. 根据崩溃栈定位到Index.ts第60行，对应testNapi.getvalue().length调用，结合[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)解析行号信息。
 2. 追踪objValues的赋值，发现Add()函数将其赋值为一个新建数组。
-3. 查看Add()函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时JsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
+3. 查看Add()函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时jsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
 4. ArkTS侧在调用Add()后立即调用ArkTools.hintGC()强制触发垃圾回收，垃圾回收器回收jsArray对象。此时objValues彻底成为悬空指针。
 5. 随后调用GetValue返回悬空指针，并在ArkTS侧访问其length属性，引擎尝试在已释放的对象上获取原型，抛出"Can not get Prototype on non ECMA Object"错误。
 6. 最终得出结论：Native代码将仅在局部HandleScope内有效的napi_value(jsArray)赋值给全局变量，而未使用napi_ref持久化，垃圾回收对象后代码仍继续使用悬空指针，引发崩溃。
@@ -949,7 +949,7 @@ ArkTS崩溃日志中的其他字段及含义，可查看[日志规格](https://d
 
 ### 案例分析
 
-**案例一：** **Unexpected end Text in JSON（JSON字符串提前结束）**
+**案例一：Unexpected end Text in JSON（JSON字符串提前结束）**
 
 **问题日志**
 
@@ -982,7 +982,7 @@ let str1 = "{\"name\":\"value\",\"age\":21}";
 JSON.parse(str1)
 ```
 
-**案例二：** **对象被混淆后导致报错**
+**案例二：对象被混淆后导致报错**
 
 **问题日志**
 
@@ -1064,7 +1064,7 @@ JSON.parse(str2)
 
 ### 根因描述
 
-Stack Overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message: Stack overflow!
+Stack overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message: Stack overflow!
 
 ### 问题分析思路
 
@@ -1345,7 +1345,7 @@ Release构建的应用包安装后，JS异常栈缺少与源码行号的映射�
 
 ### 案例分析
 
-**案例一：** **.js文件中直接调用class构造函数缺少new**
+**案例一：.js文件中直接调用class构造函数缺少new**
 
 **问题日志**
 
@@ -1529,7 +1529,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 
 ### 案例分析
 
-**案例一：** **登录表单向空数组越界下标写入属性**
+**案例一：登录表单向空数组越界下标写入属性**
 
 **问题日志**
 
@@ -1762,7 +1762,7 @@ Release构建的应用包安装后，JS异常栈缺少与源码行号的映射�
 
 ### 案例分析
 
-**案例一：** **模块重构后类名变更，导入方未同步更新**
+**案例一：模块重构后类名变更，导入方未同步更新**
 
 **问题日志**
 

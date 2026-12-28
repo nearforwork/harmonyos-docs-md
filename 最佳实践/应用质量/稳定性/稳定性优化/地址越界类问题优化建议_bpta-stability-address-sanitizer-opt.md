@@ -125,7 +125,7 @@ int* g_ptr1 = nullptr;
 void WorkerThread1()
 {
     std::this_thread::sleep_for(std::chrono::milliseconds(100));
-    *g_ptr1 = 24; // A child thread accessed a released object, a UAF issue
+    *g_ptr1 = 24; // 24：A child thread accessed a released object, a UAF issue
 }
 
 int Demo3()

@@ -25,7 +25,7 @@
 * 申请须知：权限申请请使用企业邮箱提交，个人邮箱不予受理。
 * 申请邮箱地址：agconnect@huawei.com。
 * 邮件标题：[申请企业MDM应用发布证书和发布Profile]-[应用名称]-[应用包名]-[APP ID]-[Developer ID]-[支持设备]，支持设备可参考[配置支持设备](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-devicetype-0000002271592112)查询，Developer ID等查询方法可参见[查看应用信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-view-app-info-0000002282674569)。
-* 邮件正文：请说明申请原因，并附上您应用的支持设备截图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/33Q-DcJMQ_q4P5JW1I51yg/zh-cn_image_0000002818955575.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=607AA2A90E50AF85D50C6555D9073FE34609256567DB990257B5DE2C4EFD2FE2)
+* 邮件正文：请说明申请原因，并附上您应用的支持设备截图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/33Q-DcJMQ_q4P5JW1I51yg/zh-cn_image_0000002818955575.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFDDF9EBC514AD749F116942193A8167A11E853C89D0720F45F3FA9C14E1B45)
 
 * 邮件请抄送华为应用生态对接人员或硬件设备销售对接人员。
 
@@ -42,9 +42,9 @@
 > 每个账号最多申请1个企业MDM应用发布证书。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/G4_3IwcxT0OLWNlAR_y8Hg/zh-cn_image_0000002818835655.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9455D95502BEED4A4763BFC438957030B170430D6ECB13419BBF54229E2C5BEE)
+2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/G4_3IwcxT0OLWNlAR_y8Hg/zh-cn_image_0000002818835655.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=220BA4B98D7B4FB2526F2716BDF5484FD966D80FE48C6AC1F7659FD131EF961A)
 
-3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/iuGMJkZTRaWOZDtuNHUg6w/zh-cn_image_0000002789636258.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D187FCAD5DD345097DCA1377065CF98DC76981A04167E6A0D352304E1B10BE)
+3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/iuGMJkZTRaWOZDtuNHUg6w/zh-cn_image_0000002789636258.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=881A463017B66C792B203C35704831D8C50098AD89176924F195DD8B15610484)
 
    |参数|说明|
    |:------------|:-----------------|
@@ -52,7 +52,7 @@
    |证书类型|选择"企业MDM应用发布证书"。|
    |选取证书请求文件（CSR）|上传准备好的证书请求文件。|
 
-4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9tKh-QkCS1S3rVxkyMkZrw/zh-cn_image_0000002789796194.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=91522D7EE3F9431317D19134342BB50DE5C2FF3AC2F3F970F76846B54A898503)
+4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9tKh-QkCS1S3rVxkyMkZrw/zh-cn_image_0000002789796194.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6286DB751C7709E5E6DA94C70B4C07177F8A0FC27442D1F8B0A5B732F6BD45)
 
    > 注意
    > * 证书申请成功即为"生效"状态。若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，且通过此证书申请的Profile也会全部失效或吊销。您需要重新申请证书与Profile。

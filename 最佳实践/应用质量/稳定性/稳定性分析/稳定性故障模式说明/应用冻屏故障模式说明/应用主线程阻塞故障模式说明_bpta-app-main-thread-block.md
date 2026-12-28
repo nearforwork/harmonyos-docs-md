@@ -105,14 +105,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/urDwIZ88S--WIHhwBzDTxA/zh-cn_image_0000002838551379.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=347EF6A658F7353BFA84BA5C2E336C4DE2BF02FF4ABC0CEBEA474E1490A49719)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/o8ohr-7IQR2UEglzHqZKYw/en-us_image_0000003600082272.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDD5F07492832B767F647054531AF5D8FB594852588E062D65D9F64270AD958)
 
    代码行指向pthread_mutex_lock(&g_deadlockMutexSecond)，即等待锁g_deadlockMutexSecond。继续分析g_deadlockMutexSecond的持锁情况。
 3. 在代码中查找g_deadlockMutexSecond，确认除TriggerDeadlockSync外，仅在DeadlockOtherThread中有使用。
 
    证据3：DeadlockOtherThread的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_5NliEgVTueCeTbGZUVnaQ/zh-cn_image_0000002838551383.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=61DCF2C4F5BEE0428E606B28028DDB9E91BB98E19866EF34E5DBBB1AD433D2AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VQvOwalfTcukrk7FOCx07A/en-us_image_0000003600142219.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEADA33A9C6894EB93DD6632CF16EA13F43EEB71257BBA34C2F61F8977A9F4F)
 
    DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进入后先获取锁g_deadlockMutexSecond，然后等待1s再获取锁g_deadlockMutexFirst。创建子线程前主线程就已经获取g_deadlockMutexFirst，创建子线程后主线程又去获取g_deadlockMutexSecond。主线程和子线程发生死锁，主线程一直等锁阻塞。
 
@@ -143,14 +143,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/DVEVtswhS0yHnpWTnxEebA/zh-cn_image_0000002810391452.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3828CA4DAD14C37A8D5C85387B15BE782CECE3CA0C56EC2C35A53D2729AAF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/073gkaiaS26s4_NAWb48wg/en-us_image_0000003600201761.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F8E29CD8CDE1BBCC2D8511661D2D1860A6B8E934E4C0961B41A6BE4493787D4)
 
    代码行指向pthread_join(t1, nullptr)，即等待子线程结束。继续分析子线程的实现。
 3. 查看t1和t2两个子线程的实现代码。
 
    证据3：两个子线程的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/s-s1ujH8QZaU9t1E1xVs1Q/zh-cn_image_0000002810551464.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=080DD23DD715074890CB7A1B8DF3A561B96F30C479E20AAB2D7EAD7589893141)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/2qPR8NIFSg2YURpeiK66Rw/en-us_image_0000003600082273.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ACFB9C4A35131A00E3B9EACD37A8D4FA7B189FA2C0264400AA030CFDB03AFFD)
 
    线程A进入后先获取锁g_deadlockMutexFirst，然后等待1ms再获取锁g_deadlockMutexSecond。线程B则反过来，先获取锁g_deadlockMutexSecond再等待1ms获取锁g_deadlockMutexFirst。这样两个子线程进入后都获取到了对方想要获取的锁，从而造成死锁。两个子线程都无法结束，导致主线程等待阻塞。
 
@@ -599,7 +599,7 @@ DumpHeapSnapshot
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/u058wIlzQ9eoOFi5dPESOw/zh-cn_image_0000002838671393.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E667879C76D1A8E6B41DAEF985143FC055F23E854A0491908919CFA33F4E285)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/J4-vPKGbQK-uOQxYbqDToQ/en-us_image_0000003600142220.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0278DACD9814014F688CA5986954A1A09B25CFAECE2111C9A57F4A5165A1DC)
 
    TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
 

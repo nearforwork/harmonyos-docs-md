@@ -23,7 +23,7 @@
 
 移动支付应用的UX设计可参考[移动支付类](https://developer.huawei.com/consumer/cn/doc/design-guides/mobile-payment-0000001957421613)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Rzv03ldaStSypGfUPcz4xg/zh-cn_image_0000002838651613.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2857AF3675E4D40F050A50E3AF4245A6C19E893A96C89A1AF15F7E6AFEEDDDC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AicFVKLNR3Wwrnq_LJOBBQ/en-us_image_0000003600081756.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2810A388B96EC445923158F24B617AEFC1A601DF0FCB0BB07AF5F770718C067)
 
 ## 工程管理
 
@@ -37,7 +37,7 @@
 
 移动支付应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。各层级设计如下：
 
-* products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为"pc"和"watch"的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
+* products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为"pc"和"watch"的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过"一多"的[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
 
 * features层：移动支付应用主要包含推荐页（multimobilepaymentrecommend）、扫一扫（multimobilepaymentscan）和收付款（multimobilepaymentpay）三个核心业务模块。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
 
@@ -130,11 +130,11 @@
 
 |示意图|sm|md|lg/xl|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M_etXlUqTcGvQ_RCgEHKbA/zh-cn_image_0000002838771635.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC8595FF462FC5D45908382414D015A228E2AFFE2CBDB74B477A51BE12B2A34)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FDBwleeRQaqDLxmoL6yjLQ/zh-cn_image_0000002810491704.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A7AAA72AA923B41AA9A9B350DA365D9CD88756E8D54EF988830F38B0EB0154)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vuvawmeTRbG-aj09mE1NPA/zh-cn_image_0000002810651696.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BAE19DBCA4B08B4EDDBECE3AC6FA6C015A93BCF27C72F4D9A6076455943946E)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/sFqUucKYTsuDhF3WyiaVGA/en-us_image_0000003600141703.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=585F8172E5D60BCAC0A9986CA0214DEBEA0625DB0449B8D824E4089E153E9928)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5p0sEZVPR9ey5atmwAPFzQ/en-us_image_0000003600201245.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E03627229B3703905AA64DBEC105A36508BECE9CA7E9D0F21BB68D8E76DEDAB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/JfNvBhmYTQyJ0B8Ddfzh7A/en-us_image_0000003600081757.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC55E18EEB9CF8FF8E97FBE345C42E970DF1558E08D124D0426C17B2C603F4EF)|
 
 **界面开发**
 
-推荐页借助"一多"自适应布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
+推荐页借助"一多"适应性布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -156,12 +156,12 @@
 扫一扫页主要功能为拉起相机进行扫码，同时提供其他相关功能入口。按照功能设计，将扫一扫页相关内容划分为4个区域，效果图如下：
 
 |示意图|sm|md|lg/xl|
-|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vR_OSTA_Ry-DX5xnRzdtqg/zh-cn_image_0000002838651615.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=574259BE571B79635680EDE7DE14BC0018897DC9975313F9F127B448BD6858D3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NcMSAlILTvOJvO2vPM2WwQ/zh-cn_image_0000002838771637.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3ABE661C0B7B536571C982D97D7E1E93D2081F029DAD1DC6F47C311FA6C832)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/f4YNgxupRH6Di08AyUXY2w/zh-cn_image_0000002810491706.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B2A443799CDB5E18C2F3D03790CBC4A8EBD0C2669BAA352F06287DEEA44539)|
+|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/BPy1TXcxRu2pB6LpDxxr2Q/en-us_image_0000003600141704.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14A983FA6DAA6E75226C8855A941A4290EAB9ACD98650E632547BF2F6247A7F "Click to enlarge")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/eeAMbCVGRr29N0AkVvxJzw/en-us_image_0000003600201246.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD0BB6F3B4FE964F018A83E30C3A50C785581809FBD774953E3F887646C7BC2 "Click to enlarge")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/36mgV4aaQhOXEyeSWgrXoA/en-us_image_0000003600081758.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC86BF7FD0D446BFBE5C20A9C801EBD169678230F74E476C6721C531CB67E40 "Click to enlarge")|
 
 **界面开发**
 
-扫一扫页借助"一多"自适应布局的均分能力，实现不同断点下的布局效果。
+扫一扫页借助"一多"适应性布局的均分能力，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -186,11 +186,11 @@
 
 |示意图|sm|md|lg/xl|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bRgQdU06RnC1PxUSk3iIFw/zh-cn_image_0000002810651698.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C158D979BC6E8E04BD79215D3F306BC9C7DDE4C1CBB999307303CEA39A9C56FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/tAeFb3mVSQ6I9-vUq_-2_w/zh-cn_image_0000002838651617.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E26360603B4391DC89755A59A27AF4F8367026A86D6311D49EAC77997E0CD7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3TiiZqd9TGuZ8SfRnDjJYg/zh-cn_image_0000002838771639.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25F61A3BDC5BE9E9E51055AC14D2873952B15ACFF15B373F359ECFF0FDA302E)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/J9tesO6CSlayQvRYkuTZ9g/en-us_image_0000003600141705.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=947B9FBAFA6D69A9CF0B9B8E2CC690B375D018AE183FD9FA26C892CC395C3BB4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/m3f7EBvoRvq7OZeLfhR_-w/en-us_image_0000003600201247.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D093C7C349AA7DB2D19A9F81CB34961A89447DDC1164AD51FF2283241176702)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TAqtny4RRVy7BMIwE17R8Q/en-us_image_0000003600081759.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A3439665AD509A3D86D43B08CB37627FD3F9BB46DC9FABD74097F821F4F413)|
 
 **界面开发**
 
-收付款页借助"一多"自适应布局的拉伸能力，实现不同断点下的布局效果。
+收付款页借助"一多"适应性布局的拉伸能力，实现不同断点下的布局效果。
 
 具体介绍及实现方案如下表所示：
 
@@ -224,7 +224,7 @@
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/38PjjxI9QfqJcbUplEM5Kw/zh-cn_image_0000002810491708.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=52BDD525D2E054C8696F78132BD8290A1668C792C4E283805FDD0B4002E25306)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jY2b8reRRdm3uuLfAdlrxQ/en-us_image_0000003600141706.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABADDE55989E8DC26D38A3803AD6E5D3E1826CAD1F60EBA6F79E8FD63DBEC50B)
 
 **界面开发**
 
@@ -249,7 +249,7 @@
 
 |示意图|xs|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hLi1iPXFSfypEvF3UIvsaA/zh-cn_image_0000002810651700.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C62F29C85FAE9665D2CAF835FBB181D3F9E9F1A22CC3997682FDB3B56C285D1)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xPq4N05uRJeCVSDMiDtdlg/en-us_image_0000003600201248.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3F1CA82C87F65077227ED9014F181E06F3A284525636666BA7F31609A7229F)|
 
 **界面开发**
 
@@ -261,7 +261,7 @@
 
 |示意图|xs|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8UF2tzapSHu8W4MLNMmI8w/zh-cn_image_0000002838651619.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1296C4B8E656CA8DECB8A71C5F8432978C331A19FF8D111F5190838BF13138)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/0kJoIakmRNKnfszSiAICyg/en-us_image_0000003600081760.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB56D1A980084F7EDD59C8BE8A44BC5AD51AD39000D08D9FD789088C4E8C963)|
 
 **界面开发**
 

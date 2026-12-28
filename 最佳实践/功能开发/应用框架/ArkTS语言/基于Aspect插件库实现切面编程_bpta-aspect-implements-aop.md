@@ -34,7 +34,7 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 
 开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](#不同应用场景的切面类开发)中详细介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VbCfobntQGWJFV2pZVdgNw/zh-cn_image_0000002838605269.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A334565399E85E9DB0902EF51E6786F478050860250E4B788B469C3F8728F1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d63kN5bhTaqZIWwfeL_Aug/en-us_image_0000003600199961.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCC899688F3E2627AFB752C80944EA20633CBE1FDAD1ACF3F58429672AB5C8D)
 
 ### 编写切面类
 
@@ -159,7 +159,7 @@ struct CompA {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/XCZk66GqSPeWN0URbIVM1Q/zh-cn_image_0000002838725275.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F98F6650FC522D2419B13B4EA5AA533202A1F6A04396DE42F2C85D58EEB9C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/580Id22SRaS33z43Q0kz4A/en-us_image_0000003600081473.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=28804B60A8D3A4F27E5C18B2014B4E649DCE1BFD56D1D694D86E46D5C031D152 "Click to enlarge")
 
 1. 定义类MyDefinitionAspect，添加装饰器@Aspect将其标记为切面类。
 
@@ -227,7 +227,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/f5ZoxdWQRcOPnNzXV_qptg/zh-cn_image_0000002810605352.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26D4AB6CBFC22F9CE7F8FBAFCBE90F71835D37C5039A1B0C04DF87430F07621)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KM3C6iFYR4WSz0ts3Rui-Q/en-us_image_0000003600141420.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBCE2ED56543338A2B6D56E2981B7D697242DAE593B17D3799B22A5F6B8668FE)
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 
@@ -298,7 +298,7 @@ getLocationAddress(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HvsQG1rcTmmoomP8wcmnyA/zh-cn_image_0000002810445374.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4A118DC8DBD600799A5C267D3B0A03B39E2ECCA9084C28527219B274FF4A5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/AYKew9HRQsW4WGEWK6ThBw/en-us_image_0000003600199962.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=272E8106BE0F65B5363FD031D598FE608746AB3D0EFB794C2D9EA765FA5ADDE1)
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 
@@ -372,7 +372,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/72KRVhwUT6uGGOJ6rKcthQ/zh-cn_image_0000002838605271.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8177C1004F99AFAAEA4685398A750EE9C7EE85FFB1132CA8FBC7D38EB407AFE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/FppkKgYyRP6DWBxci1UCvQ/en-us_image_0000003600081474.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BECDCC3500F5F4507D9C722EF2ECFCC65BAAA35FFB8FDBB605A6E92EC5A6B2B)
 
 1. 定义类MyCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 
@@ -451,7 +451,7 @@ Button($r('app.string.event_onclick'))
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/lD-S6wvSSUaY8TbFko2fAA/zh-cn_image_0000002838725277.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB08759C4BBEA58BE2336843527CDB6554A4B53EC053774F1E2062DE3DF41D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/EvvBCxHdQfyt0z6gBXs-WA/en-us_image_0000003600141421.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FD9EF5B71718FD3DDD153C84DB996123E127594E31B05378235F03C5E638A4A)
 
 1. 定义类MyEventCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 

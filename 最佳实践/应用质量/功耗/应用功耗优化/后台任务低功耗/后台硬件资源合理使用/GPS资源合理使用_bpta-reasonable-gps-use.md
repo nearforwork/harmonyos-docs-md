@@ -27,7 +27,7 @@ export default class EntryAbility extends UIAbility {
       'maxAccuracy': 0
     };
     let locationChange = (location: geoLocationManager.Location): void => {
-      console.log('locationChanger:data:' + JSON.stringify(location));
+      console.log('locationChange:data:' + JSON.stringify(location));
     };
     try {
       //The change of the listening position

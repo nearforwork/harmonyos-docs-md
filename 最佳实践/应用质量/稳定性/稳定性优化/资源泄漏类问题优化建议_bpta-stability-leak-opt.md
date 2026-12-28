@@ -142,23 +142,23 @@ void processWithLeak2(int fd, size_t size) {
 
 提供的API接口使用方法可参考：
 
-JS层API： **[setMemoryNameSync()](https://developer.huawei.ditamap)**
+JS层API： **[setMemoryNameSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#setmemorynamesync13)**
 
-NATIVE层API： **[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.ditamap)**
+NATIVE层API： **[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)**
 
 建议name按照窗口+组件+图片序号自定义，如果出现批量组件图片内存未释放，可快速定位。
 
 修改方法示例 **：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8pcSIQ9PTdCfnyQiDdusUQ/zh-cn_image_0000002810551724.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=059EC68798536F824E96E1C14E0A4BF39C03D47B006A9C4D525716CE1E4C1410)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/yt80AwLhQo-_9ySwobhUtw/en-us_image_0000003600142414.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DDB48F346A50038EEAFE2E7D35E56182B7D734E30A47F1E22BEF446216F55B8)
 
 ashmem日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IeimRdAmTUeh1kikUV_rdg/zh-cn_image_0000002810391716.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=919D5434EBCED2249CBB5661445D7E721AFFE939229A44688B1FB29D6804E6D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/iVaj1TwDSzawiHPoju653g/en-us_image_0000003600201956.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D041C0F2B9CD9435456EA395412C754060D5B5C0AA889A9E203CA5E8108FA75E)
 
 ION日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LYsqpoV4S9Cmv54FZjRJPw/zh-cn_image_0000002838551643.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4CF5B01396208204EE196E9F14C275D6620A0AF16972BBD5324801B56AB49A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZnnmHAl5QhSB16kg3Vqa-w/en-us_image_0000003600082468.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F2B884032AE1DF1E0B04B0A68A5688D8E29527B9237556F27012F6E9754ED4)
 
 ## 句柄泄漏问题优化建议
 

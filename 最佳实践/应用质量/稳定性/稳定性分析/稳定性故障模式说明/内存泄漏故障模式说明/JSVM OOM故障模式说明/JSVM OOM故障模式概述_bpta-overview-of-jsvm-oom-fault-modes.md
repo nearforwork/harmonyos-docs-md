@@ -61,11 +61,11 @@ V8提供调整GC的参数与配置，可结合业务对内存或性能进行激�
 
 JSVM堆内存快照导出方法：
 
-1. 参考[导出heapsnapshot格式内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-debugger-cpuprofiler-heapsnapshot#heap-snapshot接口使用方法)，通过JSVM-API [OH_JSVM_TakeHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_takeheapsnapshot)，导出heapsnapshot格式内存快照。
-2. 参考[导出rawheap格式内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-threshold-callback)，通过JSVM-API [OH_JSVM_TakeRawHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_takerawheapsnapshot)，导出rawheap格式内存快照。
-3. 参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --jsvm pid [--raw]导出内存快照。其中--jsvm表示执行jsvm堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
+1. 参考[Heap Snapshot接口使用方法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-debugger-cpuprofiler-heapsnapshot#heap-snapshot接口使用方法)，通过JSVM-API [OH_JSVM_TakeHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_takeheapsnapshot)，导出heapsnapshot格式内存快照。
+2. 参考[使用JSVM-API获取堆快照及监控堆内存阈值](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-threshold-callback)，通过JSVM-API [OH_JSVM_TakeRawHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_takerawheapsnapshot)，导出rawheap格式内存快照。
+3. 参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --mem-heap <pid> --jsvm [--raw] 导出内存快照。其中<pid>为应用进程ID，--jsvm表示执行JSVM堆dump，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
 
 堆内存快照分析方法：
 
-得到heapsnapshot格式文件后，参考[devtools通用分析手段](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。
+得到heapsnapshot格式文件后，参考[使用DevTools进行网页内存分析](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。
 

@@ -26,13 +26,13 @@
 
 |特性|体验视频|
 |:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|跨设备互通|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/o_hBQGj1TKSR8IS8MYvWGQ/zh-cn_image_0000002810587104.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F02A1D944F7BDCF8C4707946D69B55B1D0E893B0760BF1DC19AEDCBB3ABA438)|
-|跨设备拖拽|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/YleMABwdTO--hL87b978VQ/zh-cn_image_0000002838707033.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0A93EB41056B50516F7A356AD1F7826FA5DA9B14B9062BB6D6058A0E8D9100)|
-|跨设备剪贴|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/TZGpFRFDR8iiLtV99Be0zg/zh-cn_image_0000002838707039.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=472869C72A1D3AF11F0036F32AA632F2F99A2718A329B5EDA19AFF43AA3E5D2E)|
-|跨设备应用接续|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/yiNfMlq5RQe7aa4RaRzl8A/zh-cn_image_0000002810427112.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF4E34FF853BC419EAC1AB044F6E363245117690185B04755DCC8890F883AC1D)|
-|碰一碰插入图片|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/SACwqwUERhWD4lpVAFRJIg/zh-cn_image_0000002838587025.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6707115B503C39618E22B404217FEDD1392CFFE0B5B20BB2B34C6FDD8647DB8)|
-|碰一碰分享页面|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/2HZFwi6JRK2ndY3emycwdw/zh-cn_image_0000002810587106.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF683C3CDAB4F97651D6568FAB8BC1D82D6B237F9F5B7350BBFE0738D3FDC7EF)|
-|隔空传送分享页面|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VauNkE0zQPWYFiGA7ucDxA/zh-cn_image_0000002838707041.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ADDB6F1263654494B6FE9DDE73B2F60815476834C3C632BEB4CB571E27EBD40)|
+|跨设备互通|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/i0Io9NdASMmiCw5Ks8OusQ/en-us_image_0000003600081980.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7FC4A4B32F08BC649C9E4418513641F48F419F4A847FC3F2D73E3A4103135F)|
+|跨设备拖拽|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/B9qltAj6TY-0pJaTlUpkMw/en-us_image_0000003600201463.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=907F4E769B708927CBC53EFB64BAE666C5689F4CF7B678E18B0E2F0E1686F5D0)|
+|跨设备剪贴|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/md6sjMZEQRSWFmljLrXdBA/en-us_image_0000003600141927.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF9A0082D018C8A0484F8E1662E3EE9CA39F94EB9880081C4EF0DE24642B5C6)|
+|跨设备应用接续|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/dvG0S-bORT6b3hPYADOTYA/en-us_image_0000003600201469.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EFB77398C79D7E9C26F8F44591E9E72C162D2DD07744841EEB42A7A51C2A95)|
+|碰一碰插入图片|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Cy_xRp-uSeeun3XE-nfFfQ/en-us_image_0000003600081981.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4CBE8658ADC572535465EB7CEF0B1563E7D4588EA8635E948EAC12E013C7D0)|
+|碰一碰分享页面|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/WyyaTNNwRCSV1wZT-tdvzw/en-us_image_0000003600141928.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=766E69BC0D1B26A9A7E3D993A4125DF6F5E4C16CD9DDAFB83068F4ADB9EC634C)|
+|隔空传送分享页面|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NnewGekgShSk5U_yho80zA/en-us_image_0000003600201470.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=66E583117774C06D5ADF1A36FC12A4FBD2D91386CDAB73BAF2935DC6B7DB5374)|
 
 ### 使用限制
 
@@ -65,7 +65,7 @@
 
 3. 使用远端设备完成拍照或选择图片/视频并确认，远端拍摄状态信息实时回传到本端，并将数据插入到本端设备的应用中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yRkSuq7CSgyBDzMRYIr0vA/zh-cn_image_0000002810427114.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F2A30AFD8684EB8EA55CB3F2B32908FD83EC6E6A3C7D66380AD6584477292E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WRLRBoOBQrCBfIUxPh738Q/en-us_image_0000003600081982.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F67D5460E638A01791E3C4F7DBDAA729D61E510F43561C651F0AAAA739AA65)
 
 **关键技术**
 
@@ -185,7 +185,7 @@
 
 3. 当用户释放鼠标时，触发拖拽松手事件，远端应用处理接收到的拖拽数据，并将其写入远端编辑页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/dmNbh0O0QO6td6lQPKHq_w/zh-cn_image_0000002838587027.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F2C9FFAB41E4D476E014C57EC82FE492B0C808D8A069008868AC729AE2D345)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/kKWZqrz_QxOVcT10ioxhmw/en-us_image_0000003600141929.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1474FFBF1D09336EB93AA6F477B71035F988681B83B63E586066DB446E0FF9)
 
 **关键技术**
 
@@ -311,7 +311,7 @@
 
 3. 用户在远端读取系统剪贴板内容，粘贴来自本端的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1mnDYn6JSOiyJs4fZ3gKuQ/zh-cn_image_0000002810587108.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B50F55C65876C583975F02918E729A9901C0B0700C3FDDCC9470AFA58C808DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/08MGsH50Rk-ndlXVilWh1g/en-us_image_0000003600201471.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B0BEDEF822DA86F3F434E08F7955C5B724B8B4B793CE6B72AA41BC2CF6C367)
 
 **关键技术**
 
@@ -404,7 +404,7 @@
 
 3. 远端设备接收接续数据并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SdyMbscuRP6YyJef18dx8w/zh-cn_image_0000002838707043.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C52FEFD59753E3F336BC798670912347B96D52CBB6592C1CB3FC5511FC12F96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Y_TksdP0TS-yuojNfLcPmw/en-us_image_0000003600081983.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F8CF259491993AAED881F6D1088A875B2E9C68176B73E5B2662528DEEEEA11A)
 
 场景核心在于应用接续的过程中如何传递数据。对于文字信息可使用分布式数据对象保存，对于图片/视频可以拷贝到分布式文件目录下，使用分布式数据资产作为分布式数据对象的根属性保存。
 
@@ -695,7 +695,7 @@
 
 3. 电脑端接收到分享的图片后，插入到应用页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JrK6oi4jTSS_vhfj6-MXvg/zh-cn_image_0000002810427116.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA4E5F56683625FC63C234B0CEE20F09E3F36B686D8CB18FC9FCA219E603A74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QMXrS9vnQyKejrHwyLSFXg/en-us_image_0000003600141930.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D59C6192974E81AB5D45132B420ED0348C7C14437A867AD8FC64C51316E92914)
 
 具体流程可参考：手机与电脑碰一碰分享概述中[业务流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview#业务流程)章节的"电脑设备作为数据接收端"部分。
 
@@ -884,7 +884,7 @@
 
 3. 远端设备弹出接收面板，点击接收可以直达应用分享页面。若点击拒绝，则本端设备上会显示分享被拒绝的提示弹框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/kpy0fqEdSwWYNdni_ObJvw/zh-cn_image_0000002838587029.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FA6B8F1CC18F7E268B7F9990A3C3BD927AE5843068689141F8242B1F38BB3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/_OZNX7E6TjGU0ExOkuwaWA/en-us_image_0000003600201472.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FDFF6AF24A914E6A3189E5D0B64EE1C8C274A4AE0FD181480D124590A4090E)
 
 **关键技术**
 
@@ -892,7 +892,7 @@
 
 ### 实现方案
 
-1. 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-video-share#section97421941152319)章节。
+1. 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-video-share#配置app-linking服务)章节。
 
 ```JSON5
 {
@@ -1130,11 +1130,11 @@ export function getValueFromWant(want: Want, key: string): string {
 
 3. 远端设备识别成功后，可以直达应用分享页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SBLDrHn3Q5qtDuCoqDQsCQ/zh-cn_image_0000002810587110.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=854B03624C51181313DF4886BCA5C52F1F4231FB73CBFF36EF2B6CC80014455F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IxGfzkCrRKuOEnkzFN7j4w/en-us_image_0000003600081984.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D59E1756D57DA45A80FF2FEBF1D1E90EE52BE924A6213A47251CDE150C440A6)
 
 **关键技术**
 
-隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的"一抓一放"手势实现跨端分享。详情可参考[关键技术](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-gesture-share#section1065412435817)。
+隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的"一抓一放"手势实现跨端分享。详情可参考[隔空传送快速分享](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-gesture-share#section1065412435817)。
 
 ### 实现方案
 

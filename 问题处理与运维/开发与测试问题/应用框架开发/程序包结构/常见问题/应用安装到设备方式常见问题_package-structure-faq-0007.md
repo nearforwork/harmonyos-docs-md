@@ -30,7 +30,3 @@ hdc shell rm -rf "data/local/tmp/entry-default-signed.hap"
 
 方式四：将.app文件上架到应用市场后，通过应用市场将HAP分发部署到设备中。参考[发布应用（APP）](https://developer.huawei.com/consumer/cn/doc/app/agc-help-releaseharmony-0000001933963166)。
 
-**Q：如何实现应用侧载？**
-
-**A** ：目前不支持侧载（直接安装包体）的方式，需通过应用市场上架流程进行安装。具体流程参考[发布应用](https://developer.huawei.com/consumer/cn/doc/guidebook/develop-once-deploy-everwhere-7-1-0000002625192371)。
-

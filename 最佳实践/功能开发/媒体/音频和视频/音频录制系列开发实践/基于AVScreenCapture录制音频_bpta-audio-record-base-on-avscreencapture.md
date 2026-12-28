@@ -6,7 +6,7 @@
 
 基于AVScreenCapture录制音频实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LnBmpCe1R3SNHdhImAjvzg/zh-cn_image_0000002838725313.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C6105F7AC5AA27FDF6D17813432A37E8F06BD1D7E7851A1AC814C38CEF9FF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/EUbEiX9XRVuib8Zm3yAEWw/en-us_image_0000003600081505.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A15371E060E04BF4D0140C2BB9461889CFE2F9D0661D0A5C8F03216F6F895C "Click to enlarge")
 
 本文的主要内容如下：
 
@@ -74,17 +74,21 @@ void AVScreenCapture::SetConfig(OH_AVScreenCaptureConfig &config) {
 * 然后，调用[OH_AVScreenCapture_StartScreenRecording()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_startscreenrecording)启动音频录制。
 
 ```CPP
-OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StartScreenCaptureToFile(int32_t outputFd) {
+OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StartScreenCaptureToFile(int32_t outputFd, bool withVideo,
+    int32_t videoWidth, int32_t videoHeight)
+{
     if (avScreenCapture != nullptr) {
         StopScreenCaptureRecording(avScreenCapture);
         OH_AVScreenCapture_Release(avScreenCapture);
+        avScreenCapture = nullptr;
     }
     avScreenCapture = OH_AVScreenCapture_Create();
     if (avScreenCapture == nullptr) {
         OH_LOG_ERROR(LOG_APP, "AVScreenCapture create screen capture failed");
+        return AV_SCREEN_CAPTURE_ERR_NO_MEMORY;
     }
-    OH_AVScreenCaptureConfig config_;
-    SetConfig(config_);
+    OH_AVScreenCaptureConfig config_ = {};
+    SetConfig(config_, withVideo, videoWidth, videoHeight);
     std::string fileUrl = "fd://" + std::to_string(outputFd);
     config_.recorderInfo.url = const_cast<char *>(fileUrl.c_str());
 
@@ -93,18 +97,20 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StartScreenCaptureToFile(int32_t ou
     OH_AVScreenCapture_SetStateCallback(avScreenCapture, OnStateChangeSaveFile, nullptr);
 
     OH_AVSCREEN_CAPTURE_ErrCode result = OH_AVScreenCapture_Init(avScreenCapture, config_);
-
     if (result != AV_SCREEN_CAPTURE_ERR_OK) {
-        OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture OH_AVScreenCapture_Init failed %{public}d", result);
+        OH_LOG_ERROR(LOG_APP, "AVScreenCapture ScreenCapture OH_AVScreenCapture_Init failed %{public}d", result);
+        OH_AVScreenCapture_Release(avScreenCapture);
+        avScreenCapture = nullptr;
+        return result;
     }
-    OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture OH_AVScreenCapture_Init succ %{public}d", result);
 
     result = OH_AVScreenCapture_StartScreenRecording(avScreenCapture);
     if (result != AV_SCREEN_CAPTURE_ERR_OK) {
-        OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture Started failed %{public}d", result);
+        OH_LOG_ERROR(LOG_APP, "AVScreenCapture ScreenCapture Started failed %{public}d", result);
         OH_AVScreenCapture_Release(avScreenCapture);
+        avScreenCapture = nullptr;
+        return result;
     }
-    OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture Started succ %{public}d", result);
     isRunning = true;
     return result;
 }
@@ -132,7 +138,7 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StopScreenCaptureToFile() {
         } else {
             OH_LOG_INFO(LOG_APP, "AVScreenCapture OH_AVScreenCapture_Release success");
         }
-        isRunning = ialse;
+        isRunning = false;
         avScreenCapture = nullptr;
     }
     return result;
@@ -147,7 +153,7 @@ void AVScreenCapture::ReleaseAVScreenCapture(struct OH_AVScreenCapture *capture)
     if (capture != nullptr) {
         OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture ReleaseSCInstanceWorker S");
         OH_AVScreenCapture_Release(capture);
-        isRunning = ialse;
+        isRunning = false;
         avScreenCapture = nullptr;
     }
 }

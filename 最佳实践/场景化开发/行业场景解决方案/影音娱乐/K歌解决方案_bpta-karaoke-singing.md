@@ -23,7 +23,7 @@ K歌各功能的实现方式如下表所示：
 
 在K歌时，单击首页中的原唱和伴奏按钮，可以实时选择播放带人声的原版音乐或者播放纯伴奏音乐。单击首页面底部的音量按钮，弹出音量设置面板，通过设置伴奏音量可以调整播放器的音量。伴奏音量设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AW9l70tfSCOj5681jwmluw/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4392B811D176D0ED415D188F287D6D4B1CB30CA547AE3517030521E6779A69F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/oqmkUXRjRaO4T_6s-Kz3ZA/en-us_image_0000003600201381.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=05886F72A4E5611318058029752AEDAEFF4565F02E96E081376D467E67D2C7CB)
 
 ### 实现原理
 
@@ -102,7 +102,7 @@ g_position = position;
 
 K歌过程中需要录制麦克风采集的音频数据，用于后续人声和伴奏的混音合成、耳返以及K歌文件的保存。单击首页面底部的录制按钮，开始录音采集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/K-Tt0THxRze46mCMByfAag/zh-cn_image_0000002839126757.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=73691E7C649B38A881C048763AE6C171EB6D7E8A8821AC9E7C6A12A0A7E0A738)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/u5GL0W-TSLKugOU1JE4xUg/en-us_image_0000003600081893.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D9CC3A0C01FF04C67014B6377170AC8BFAF8558BB6696FAD10EB5202405213B)
 
 ### 实现原理
 
@@ -174,7 +174,7 @@ await this.audioCapturer.start();
 
 录音后将人声和伴奏混音并合成一个文件，文件可以直接预览、导出或发布。单击首页面底部的音量按钮，弹出音量设置面板，打开混录模式，可以启用混音合成功能。混录模式设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bBRQOzi9Ra6MgETEKQpQxQ/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06E9524441246874B457B1B9D25D8B492B296A6AEEE31853348E2753588E943)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8O0oF7JESrKJ68uS-FiF4g/en-us_image_0000003600201381.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1916694BE07A95D2111E78D7962D541CDD3D62A50DC2977ED4042040C2B53C)
 
 ### 实现原理
 
@@ -285,7 +285,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 耳返是指通过耳机系统将音频实时传输到耳机中，让使用者能够听到自己的声音、伴奏或其它需要的信息。在K歌类应用中，将录制的人声和背景音乐实时传输到耳机中，使用户通过反馈即时调整，获得更好的使用体验。单击首页面底部的音量按钮，弹出音量设置面板，可以在耳返模式中设置硬件耳返、软件耳返，可以调节耳返音量。耳返设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/V2TGOOZrS-q_lf4ohhHpZg/zh-cn_image_0000002811166848.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE725AE7D4EEFF7B55143FC4A38DE6427F2CC2F761BA61479CA87990633742E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sLYGTru4SVKNNvg0hR63qw/en-us_image_0000003600141840.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=31ED04B042C2EC6E736301801DF8C8CFB86736F2EF846C5EF50E5328CBD525AE)
 
 ### 实现原理
 
@@ -415,7 +415,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 混响是K歌核心音频美化功能，通过模拟不同的环境效果，让声音更饱满通透。单击首页面底部的音效按钮，弹出音效设置面板，可以选择不同的混响音效。音效设置面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zTcgcnoPTnqZKqha6aK81w/zh-cn_image_0000002839206769.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6AA00354A36DE990F634E7ED96A6FF7EA3647341E5B24FC572EACD5BC9F923A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/LYspo9GiTYyyDhUbwG7C0w/en-us_image_0000003600201382.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5459DB78D966F3DEDE5A52874C62EDBA43C7428FED20F9D6BB9DD5A39FBEE07)
 
 ### 实现原理
 
@@ -463,7 +463,7 @@ setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
 
 单击首页面底部的设备按钮，弹出设备面板，用于显示设备连接状态。设备面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/C3eTILtGQWOZ61kPM5lS3Q/zh-cn_image_0000002811006864.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=81C978E2F8D8EBE3678884C0C57642249B4B1F7E04373A93F72AE0631BDD9266)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/wBtA-U1gQ2yL_EWcWu7Umw/en-us_image_0000003600081894.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEAB926E15CAEC8078E38427374102DC814FF36E250D858CE10A1D9E626E0148)
 
 ### 实现原理
 

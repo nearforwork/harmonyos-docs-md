@@ -23,7 +23,7 @@
 
 **图1** 深色模式适配UX示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2AGCDFGHSR-kgq43pseV8A/zh-cn_image_0000002838705777.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDD3CB722DD1710B4DBA6A5DA723F5D1F7CEF3E9E41D012475AA46B2F9A87F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MFc3jIcBSyeXvL88NH42BQ/en-us_image_0000003600141415.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1B0ED8033B044D5F4A9F5C84030C94FAC32CFC513A70ED4D5E5B366F17A7D2)
 
 从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](#颜色资源适配)、[媒体资源适配](#媒体资源适配)、[状态栏适配](#状态栏适配)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](#web页面适配深色模式)。
 
@@ -57,7 +57,7 @@
 
 |浅色模式|深色模式|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/c7-9dcz6Q0qYkD4p6QFjpQ/zh-cn_image_0000002810425858.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2606DC7D7058DD50BED62304FB13E717A4809989123BC2411C254290D3476EBF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qPqfeJLkRje_cRVcNxMQ1Q/zh-cn_image_0000002810585846.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7151E6792F471669EFD9245A3B9250701898D4CB8DFCCF100902901AD1894F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/5ahUVSODQFu9Nx2u2WVMGA/en-us_image_0000003600199957.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6541D44FF08C7459731B8F206AA6065EE6371A613697B492A628B91DE7A029)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ZGZf0AzYR6erSnoZgWPixw/en-us_image_0000003600081469.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40318FB65F1AED480CA2C14CD2AEB5BA77BEEB7BF17608F620BFD344E1D58CC)|
 
 表2中页面效果在浅色模式下显示正常，但是当切换到深色模式后，弹窗内文字与背景色的对比度低于5:1，用户识别弹窗内容困难。上述效果的关键问题在于使用自定义弹窗时，若未手动指定弹窗背景色，系统默认对弹窗背景色做了深浅色适配，但是系统无法对弹窗内容（特别是开发者的自定义内容）自动适配深色模式，于是当系统切换到深色模式下，弹窗背景色自动变为深色，而弹窗内容保持与浅色模式一致的颜色，导致内容无法看清，该类问题对应解决方案有以下两种。
 
@@ -131,7 +131,7 @@
 
 |浅色模式|深色模式|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ApgOK_j4Ryqm09c5SYfBSw/zh-cn_image_0000002838585765.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C675FD622F37F94A34FB94B9AE5D1533FBCF2B6ADA60A331049CC6963809CD4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6nhsPE20T-inTXhC4ERC3Q/zh-cn_image_0000002838705779.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BA5B223846F6087BAD1909C23FCCC63F835D64CE051D3514E336DF6A62A0E08)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/H_H-kJIyRRqpvQ4s9a-kaA/en-us_image_0000003600141416.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8DABEB27D7D1CD86BBC6CCD26A22F3CF5B3BBA433FA1C5F4A3C908C5A1E1036)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/L9zTPIQCQyKTf-DhkE_pcQ/en-us_image_0000003600199958.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=4364BD51DE0CAD6B140AF7E50D884C8B7035AFC7DB5EBCF6A3C1D03C6D8BFE11)|
 
 ### 媒体资源适配
 
@@ -140,8 +140,8 @@
 **表4** 应用内图标未适配深色模式效果示例
 
 |浅色模式|深色模式|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yyUCUOMbR5W00TybbprmTw/zh-cn_image_0000002810425860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=76759F7F32A70840C0ABEEACA8083EA36E5CF100E2305FE076DCF6E91E497ABF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jus4WzT3S_qZ95MYoln8xQ/zh-cn_image_0000002810585848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=23789ABF195BEAF51C9D38C2B3FB2F2A1329645825EDA22551C263B839DB0D1E)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/cl1Lkx_pT-CvtSjzLQC85g/en-us_image_0000003600081470.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7CEC0EABB1A6520A3047D1641E66DB7669F85FAB61769F2825BDA1AC6E9E4C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Eouyv5vDTtCL9XfskLg3_w/en-us_image_0000003600141417.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F1E9BF48E9E3FC9BCE06E1BEC1A614D9D7286D8D19F82E9275A6F72D989FFE2)|
 
 上述错误示例效果的关键在于应用内的图标并未做深色模式下的适配，于是图标的颜色在深浅色下始终不变。而深色模式下，图标颜色与背景色对比度过低，导致用户无法看清应用内图标。该类问题对应解决方案有以下两种。
 
@@ -185,7 +185,7 @@
 
 |浅色模式|深色模式|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ak4buOVPQC2gIP23aeWKFQ/zh-cn_image_0000002838585767.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3612A58FE2C5049CF48EAA2CB83C6003340A610B9A22AD9B95D5ABE14B360E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/egBY8KoaS6W9UXUFpLRJhw/zh-cn_image_0000002838705781.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64DFCC76F6008A9F0EFEDE7C8811F3AF0EB5C7BB516F4E0453D878DD1BB129D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/4SmkT9uGRnqjgzQrf7lHdg/en-us_image_0000003600199959.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72AA39B730E3B03DAAD7ECFCFD22F508602A64D1F5ACED33947D4E4E57A5CB4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4RkLFEeFT1S2VhAA2tk7pA/en-us_image_0000003600081471.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC14469BE67493490DEB8D08D38EDC5DF09061B03EF38C7B7B1A411600EAD11)|
 
 ### 状态栏适配
 
@@ -193,7 +193,7 @@
 
 **图2** 状态栏适配错误效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hZhCn4y_T4CTXYiTjcEBVg/zh-cn_image_0000002810425862.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2C29BD2D6D25BF0C0BBAE8BB5F461DCB87894CEEB93EF04DABCBE8F1F7C190)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/j6r_Ip4STXGafuLgssAWkw/en-us_image_0000003600141418.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFFAF152BDCAFCC383E788549C87865C89BEAF8E2A1EFBF85B95800729D9765)
 
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
 
@@ -289,7 +289,7 @@
 
 **图3** 状态栏适配深色模式后效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BL6SCE-7SZel4Xgr94b1wQ/zh-cn_image_0000002810585850.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=63872CD941F795C04228DD5C1DF1F04064307F4C707632A9100F16953A081FF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZXJ918n9SEWl_ui5FdE1mQ/en-us_image_0000003600199960.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=171C99A95F3E1821EA472C6A5E86CDCAD893E9C607B0646AF7290694E02F77F4)
 
 ### Web页面适配深色模式
 

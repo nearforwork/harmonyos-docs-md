@@ -21,7 +21,7 @@
 
 **图1** **在线短视频滑动切换效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0C033780CF4B18A86FBC697447815D9BC1580C4B2A2DD783172D6291C88B15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jrYTb90pRZSipG5NeqjAGg/en-us_image_0000003600201365.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF5DB00345DF193807B86A67D9DAC539F32C811F4DC7F008137659CC33673B8)
 
 ## 场景说明
 
@@ -93,13 +93,13 @@ AVPlayer：
 
 **图2** **功能时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E099D409CA34E30C8346616A4E66ED4D0F6FE55CA4F90E787661BBBD690B69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SRQIM3alQEucm8pj19mmkQ/en-us_image_0000003600081877.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF351DBD57E2E1CF377CADE5486985C974BDE45E4F4195865B17D205C3FE108)
 
 ### 在线短视频快速切换
 
 **图3** **实现流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=987D57BDAC4EB1D40DB0AB61A9974463D270C721285A849298028BCB169F49F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iygQDRwpTAKrssu2hRh5nA/en-us_image_0000003600141824.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A571F499E0AB5E05B06DF0CBEE19E8FC86C888BE2BC661883A5AC4D773AC96AB)
 
 **关键点**
 
@@ -117,7 +117,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图4** **视频懒加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=14489D4600D0F14C33D29F6EA2C7595695B32EBC5BF17EC292B14C213B8E4FE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/TDLjbRUtQo-JgxO4weR3Ew/en-us_image_0000003600201366.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=482CA8A10325C5B26096AFE02EABD24A409E0B623B1996663DF1F49BF6FF4832)
 
 **异步视频预加载**
 
@@ -127,13 +127,13 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图5** **单视频加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93B6E2B8A37C36FCA807299DE429A15C66ECBF2523C4586B990FA901855D85D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ndrXy_AWRbi2IkdJJ4V0Nw/en-us_image_0000003600081878.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB42C42774F324AC1B5119D95A110BF36C4D400D89652891A85732B7C874F8A)
 
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
 
 **图6** **异步视频预加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BDCC15EA9189121DAB221054FEA0775DDE2F880A070C2FAE9EF6EFD9F07C34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/GlZFNbbSSJi4nYFLE00PPQ/en-us_image_0000003600141825.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=17537C2837CE46069B24683146AB1507A47A218A673F47A2636DE9EA34FD6471)
 
 **视频播放预启动接力**
 
@@ -147,7 +147,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图7** **视频播放预启动接力示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=043250F2F344C8FF00DB86828F539EE116258482FFA778653834FED4B21D7D15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LAjTU8RmRQCMlEpvGuCt7Q/en-us_image_0000003600201367.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=647162BDC1A996473261D97AA4AB1F9707858408DA91AB2806076E9ECB8B0A3F)
 
 **开发步骤**
 
@@ -247,44 +247,43 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
        pauseVideo(this.avPlayer, this.curIndex, this.index);
        this.isPlaying = false;
        this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-     } else {
-       hilog.info(DOMAIN, TAG,
-         `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
-       // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
-       if (this.flag === true) {
+     }
+     hilog.info(DOMAIN, TAG,
+       `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
+     // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
+     if (this.flag === true) {
+       playVideo(this.avPlayer, this.curIndex, this.index);
+       this.isPlaying = true;
+       this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+       return;
+     }
+     let countNum = 0;
+     let intervalFlag = setInterval(() => {
+       countNum++;
+       if (this.curIndex !== this.index) {
+         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
+           curIndex: ${this.curIndex}, index: ${this.index}.`);
+         clearInterval(intervalFlag);
+       }
+       // Start playing when the video is prepared and the page is visible.
+       if (this.flag === true && this.isPageShow) {
+         countNum = 0;
          playVideo(this.avPlayer, this.curIndex, this.index);
          this.isPlaying = true;
          this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+         clearInterval(intervalFlag);
        } else {
-         let countNum = 0;
-         let intervalFlag = setInterval(() => {
-           countNum++;
-           if (this.curIndex !== this.index) {
-             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
-           curIndex: ${this.curIndex}, index: ${this.index}.`);
-             clearInterval(intervalFlag);
-           }
-           // Start playing when the video is prepared and the page is visible.
-           if (this.flag === true && this.isPageShow) {
-             countNum = 0;
-             playVideo(this.avPlayer, this.curIndex, this.index);
-             this.isPlaying = true;
-             this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-             clearInterval(intervalFlag);
-           } else {
-             hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
+         hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
             flag: ${this.flag}, curIndex: ${this.curIndex}, index: ${this.index}.`);
-             if (countNum > COUNT_MAX) {
-               hilog.info(0x0000, TAG,
-                 `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
+         if (countNum > COUNT_MAX) {
+           hilog.info(DOMAIN, TAG,
+             `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
                curIndex: ${this.curIndex}, index: ${this.index}.`);
-               countNum = 0;
-               this.initAVPlayer();
-             }
-           }
-         }, INTERVAL_TIME);
+           countNum = 0;
+           this.initAVPlayer();
+         }
        }
-     }
+     }, INTERVAL_TIME);
    }
    ```
 

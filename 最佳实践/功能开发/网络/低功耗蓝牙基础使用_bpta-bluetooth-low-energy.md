@@ -18,7 +18,7 @@
 
 4. 断开连接阶段：服务端在连接状态回调中处理断开事件，可以停止广播并清理资源；客户端主动断开连接，关闭GATT客户端，注销监听器，重置连接状态，可选择将设备ID持久化以便后续自动重连。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/wBZTwM1lRpeTSkFQUY9L6g/zh-cn_image_0000002838605335.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9623DAD9E741C908BA67ED4E5A3C485E1D26F861DDFE397F84299DF231D46BCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FSdqVhxXT6eqScQxMmJo2Q/en-us_image_0000003600199978.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAA9A2433EE695E187F75C402A49DCE3C80B7D8111A725D53D476A1D00E484DF)
 
 ### 关键技术
 
@@ -94,7 +94,7 @@
 
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_aoOLgflTCCIa6H3rirVBw/zh-cn_image_0000002838725341.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9BEB23D6A92324D28C8AA74536D7967D0107A18BFD1FDE6B2B7C202AB62E4CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nlCPKs6NRg2pzgIz9EggbQ/en-us_image_0000003600081490.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DD5D769632A9A19DD02D9D35914886242D787A6530C899C9DC11958B371D3C)
 
 **关键技术**
 
@@ -132,7 +132,7 @@
      try {
        state = access.getState();
      } catch (error) {
-       Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${JSON.stringify(error)}`);
+       Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${error.message}`);
      }
      Logger.info(`isBluetoothEnabled: state = ${state}`);
      if (state === access.BluetoothState.STATE_ON || state === access.BluetoothState.STATE_TURNING_ON) {
@@ -184,7 +184,7 @@
      try {
        this.mGattServer.addService(service);
      } catch (err) {
-       Logger.error(`addService: err = ${JSON.stringify(err)}`);
+       Logger.error(`addService: err = ${err.message}`);
        this.releaseGattServer();
        return StartAdvertiserResult.FAILURE;
      }
@@ -195,7 +195,7 @@
        ble.startAdvertising(setting, advData, advResponse);
        return StartAdvertiserResult.SUCCESS;
      } catch (err) {
-       Logger.error(`startAdvertiser: err = ${JSON.stringify(err)}`);
+       Logger.error(`startAdvertiser: err = ${err.message}`);
        this.releaseGattServer();
      }
      return StartAdvertiserResult.FAILURE;
@@ -227,7 +227,7 @@
      try {
        ble.stopAdvertising();
      } catch (err) {
-       Logger.error(`stopAdvertiser: err = ${JSON.stringify(err)}`);
+        Logger.error(`stopAdvertiser: err = ${err.message}`);
      }
      this.releaseGattServer();
      this.cachedDeviceId = '';
@@ -280,7 +280,7 @@
        ble.startBLEScan([scanFilter], scanOptions);
        return true;
      } catch (err) {
-       Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`startBLEScanInner: err = ${err.message}`);
      }
      return false;
    }
@@ -338,7 +338,7 @@
        ble.startBLEScan([scanFilter], scanOptions);
        return true;
      } catch (err) {
-       Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`startBLEScanInner: err = ${err.message}`);
      }
      return false;
    }
@@ -381,7 +381,7 @@
        gattClientDevice.connect();
        return true;
      } catch (err) {
-       Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`connectInner: err = ${err.message}`);
        return false;
      }
    }
@@ -486,7 +486,7 @@
        this.isStateChangeListening = true;
      } catch (err) {
        this.isStateChangeListening = false;
-       Logger.error(`onBTStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBTStateChange: err = ${err.message}`);
      }
    }
    ```
@@ -528,7 +528,7 @@
        this.mGattServer.on('connectionStateChange', this.connectionStateChangeFunc);
        this.isConnectStateChangeListening = true;
      } catch (err) {
-       Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+       Logger.error(`connectInner: err = ${err.message}`);
        this.isConnectStateChangeListening = false;
      }
    }
@@ -568,7 +568,7 @@
         this.isBTStateChangeSubscribed = true;
       } catch (err) {
         this.isBTStateChangeSubscribed = false;
-        Logger.error(`onBTSTateChange: err = ${JSON.stringify(err)}`);
+        Logger.error(`onBTStateChange: err = ${err.message}`);
       }
     }
    ```
@@ -608,7 +608,7 @@
      try {
        this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
      } catch (err) {
-       Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
      }
    }
 
@@ -675,10 +675,10 @@
            this.resetConnectionState();
          }
        } catch (error) {
-         Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${JSON.stringify(error)}`);
+         Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${error.message}`);
        }
      } catch (error) {
-       Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${JSON.stringify(error)}`);
+       Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${error.message}`);
      } finally {
        this.mIsAutoReconnecting = false;
      }
@@ -750,7 +750,7 @@
      }
      this.mGattServer.notifyCharacteristicChanged(deviceId, notifyCharacteristic, (err: BusinessError) => {
        if (err) {
-         Logger.error(`notifyCharacteristicChanged callback failed: err = ${JSON.stringify(err)}`);
+         Logger.error(`notifyCharacteristicChanged callback failed: err = ${err.message}`);
        } else {
          Logger.info(`[BluetoothServerModel] Heart rate notify success, device=${deviceId}, value=${sanitizedHeartRate}`);
        }
@@ -793,7 +793,7 @@
      try {
        this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
      } catch (err) {
-       Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+       Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
      }
    }
 
@@ -842,7 +842,7 @@
        await device.writeDescriptorValue(descriptorObj);
        Logger.info('[BluetoothClientModel.enableHeartRateNotification] Notification enabled successfully.');
      } catch (error) {
-       Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${JSON.stringify(error)}`);
+       Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${error.message}`);
      }
    }
    ```
@@ -876,7 +876,7 @@
      try {
        this.mGattClientDevice.on('BLECharacteristicChange', this.BLECharacteristicChangeFunc);
      } catch (error) {
-       Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${JSON.stringify(error)}`);
+       Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${error.message}`)-;
      }
    }
    ```

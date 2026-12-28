@@ -30,7 +30,7 @@ HarmonyOS 5.0及以上工程使用Deveco Studio进行开发，以Hvigor作为构
      java -jar .\MkConverter.jar simple {Android.mk文件的绝对路径}
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/X5xBNYiLRoGOSjOvoXkz8w/zh-cn_image_0000002382054565.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1EBA8DDC0E789FC3E49A1994F47E2FDE913B29D11E2418E3E354018F5A994A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/X5xBNYiLRoGOSjOvoXkz8w/zh-cn_image_0000002382054565.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=111C848943D11D873B0B326395B519FBE5DB958036186C39BD7C40DBABCA6FC0)
    * 全工程模式操作步骤如下：
      1. 执行如下命令行：
 
@@ -43,20 +43,20 @@ HarmonyOS 5.0及以上工程使用Deveco Studio进行开发，以Hvigor作为构
      4. 命令行窗口提示是否将路径和文件名中Android字样自动替换为HarmonyOS，若输入"Y"，将自动进行以下转换：
         * **android** /**Android** 将替换为**ohos**
         * **ANDROID** 将替换为**OHOS**
-     5. 等待程序自动执行，并在Android.mk的同级目录生成相应的CMakeLists.txt。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/gNYJLNxiQ3WrrfL1qNiOlw/zh-cn_image_0000002348453856.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=9078FACABF93999F539ACDC2233DEA8617605E89AEEB5435A0958D2FC654F169)
+     5. 等待程序自动执行，并在Android.mk的同级目录生成相应的CMakeLists.txt。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/gNYJLNxiQ3WrrfL1qNiOlw/zh-cn_image_0000002348453856.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=7296A8B8D06B0FB696D33BA1CC38A3B13CF41A4AB278B059E6FB927F1CC0D564)
 
 4. 日志检查处理。 程序对不符合预期的情况会输出WARN或ERROR信息，需要处理，可根据报错文件及行号，快速找到错误位置，修正后重新执行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/N20sGQHcTrWdEfKWnoNedg/zh-cn_image_0000002382054569.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=680586F1F4578AF1F66A9F658C7506DF23941E40CC59BA3CD754BD0B4A4737CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/N20sGQHcTrWdEfKWnoNedg/zh-cn_image_0000002382054569.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1971128235BB2EB294C878D8681E8AB2E3448298B28A5668FE545D121DE109B)
 
    如上图红框中的"WARN"提示，表示Android.mk中第4行的语法不符合预期，正确应是"LOCAL_SRC_FILES :=\"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NkdK7lU_Tne5j9KTMFnwNg/zh-cn_image_0000002382054573.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF94D27F5017E00BA9A0D9F7FD68CF006FE3B68EB0DA12DCF96103A1FC27883)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NkdK7lU_Tne5j9KTMFnwNg/zh-cn_image_0000002382054573.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EAAFE65B197B7004591DE5887084258F19B1F31D3F70F91CE948E485997775)
 5. 打开新生成的CMakeLists.txt文件，根据如下步骤进行修改。若工具执行时已选择**自动将路径和文件名中Android字样替换为HarmonyOS** ，请跳过本步骤。
    * 将文件中的Android源文件名修改为HarmonyOS 5.0及以上的源文件名，如"xxx-**android** .cpp"修改为"xxx-**ohos** .cpp"。 注意
      >
      > 修改时请确认"xxx-**ohos**.cpp"在工程目录中存在。
-   * 检查所有HarmonyOS cpp源文件在CMakeLists.txt中是否都已经存在，如不存在则需要手动添加。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Okfa0eBPS3igItYJxZJuBg/zh-cn_image_0000002382174273.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A36F450CE12C6489EDE36E7CFC82A24784460F3B69628569041154E2D24D538)
+   * 检查所有HarmonyOS cpp源文件在CMakeLists.txt中是否都已经存在，如不存在则需要手动添加。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Okfa0eBPS3igItYJxZJuBg/zh-cn_image_0000002382174273.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0ED10410602667CC06EFCCAFCC973E24BB3044F549957D29FA008A2C6CAD72)
 
 ### 转换样例
 

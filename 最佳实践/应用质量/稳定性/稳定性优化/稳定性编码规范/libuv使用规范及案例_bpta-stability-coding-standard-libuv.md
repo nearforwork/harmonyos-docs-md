@@ -176,11 +176,11 @@ typedef struct uv_timer_s uv_timer_t;
 typedef struct uv_async_s uv_async_t;
 ```
 
-对于uv_loop_t的使用，不会出现严重问题。开发者在使用时，需在事件循环退出时正确释放事件循环中的资源，避免因事件循环无法退出导致资源泄露。如果开发者创建的事件循环不清楚上层业务如何使用，可以在退出时调用uv_walk遍历事件循环上的Handles，并在回调中调用uv_close将Handles从事件循环中移除。然后执行uv_run，确保异步任务执行完毕。这样可以保证事件循环的正常退出，前提是此过程中没有其他业务向事件循环中添加任务。具体可参考[libuv中的事件循环](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/libuv#libuv中的事件循环)。
+对于uv_loop_t的使用，不会出现严重问题。开发者在使用时，需在事件循环退出时正确释放事件循环中的资源，避免因事件循环无法退出导致资源泄露。如果开发者创建的事件循环不清楚上层业务如何使用，可以在退出时调用uv_walk()遍历事件循环上的Handles，并在回调中调用uv_close()将Handles从事件循环中移除。然后执行uv_run()，确保异步任务执行完毕。这样可以保证事件循环的正常退出，前提是此过程中没有其他业务向事件循环中添加任务。具体可参考[libuv中的事件循环](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/libuv#libuv中的事件循环)。
 
-在使用libuv中的Handles时，确保在不使用时调用uv_close，并且必须在事件循环所在的线程中调用，以避免多线程数据竞争问题。如果需要在多线程环境中操作Handles，可以参考[libuv timer使用规范](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/libuv#libuv-timer使用规范)。
+在使用libuv中的Handles时，确保在不使用时调用uv_close()，并且必须在事件循环所在的线程中调用，以避免多线程数据竞争问题。如果需要在多线程环境中操作Handles，可以参考[libuv timer使用规范](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/libuv#libuv-timer使用规范)。
 
-特别注意uv_close的使用，它并不会同步从事件循环中移除handle。在说明uv_close的运行逻辑之前，开发者需要了解几个背景知识：
+特别注意uv_close()的使用，它并不会同步从事件循环中移除handle。在说明uv_close()的运行逻辑之前，开发者需要了解几个背景知识：
 
 * libuv中的事件循环上有多个任务队列，依次串行执行。例如，使用uv_idle_t，该Handle会依次插入到loop->idle_handles上；使用uv_async_t，便会插入到loop->async_handles。
 
@@ -188,21 +188,21 @@ typedef struct uv_async_s uv_async_t;
 
 * 每一个Handle上都有两个成员变量：一个是queue，它挂在对应的任务队列上，例如uv_async_t中的queue就挂在loop->async_handles；一个是handle_queue，它挂在loop->handle_queue上。
 
-  以摘除uv_async_t为例，uv_close运行逻辑如下：
+  以摘除uv_async_t为例，uv_close()运行逻辑如下：
 
-1. 调用uv_close，将uv_async_t从loop->async_handles上摘除，然后将uv_async_t结点挂到loop->closing_handles上，表示该结点正在关闭，并设置一些标志位。
+1. 调用uv_close()，将uv_async_t从loop->async_handles上摘除，然后将uv_async_t结点挂到loop->closing_handles上，表示该结点正在关闭，并设置一些标志位。
 
-2. 事件循环在本次迭代中继续往下执行，直到执行到uv__run_closing_handles这个函数。
+2. 事件循环在本次迭代中继续往下执行，直到执行到uv__run_closing_handles()这个函数。
 
-3. 在2中的函数里，将uv_async_t中的handle_queue从loop->handle_queue摘下来，然后执行该结点的close_cb回调。该close_cb为开发者调用uv_close时传入的参数。
+3. 在2中的函数里，将uv_async_t中的handle_queue从loop->handle_queue摘下来，然后执行该结点的close_cb回调。该close_cb为开发者调用uv_close()时传入的参数。
 
-   因此，开发者需要注意的是：避免在调用uv_close后到事件循环执行在uv__run_closing_handles期间内，释放Handle句柄。
+   因此，开发者需要注意的是：避免在调用uv_close()后到事件循环执行在uv__run_closing_handles()期间内，释放Handle句柄。
 
 ## 与libuv相关的Crash案例
 
 本章将介绍应用调用uv接口引发的Crash案例。
 
-**案例一、某应用使用uv_close错误**
+**案例一、某应用使用uv_close()错误**
 
 问题描述：应用在native层调用libuv接口时，由于使用不当导致偶尔出现崩溃，崩溃栈位于libuv。崩溃栈如下：
 
@@ -235,7 +235,7 @@ Tid:44250, Name:crasher_cpp
 
 uv_run->uv__run_closing_handles->uv__finish_close->uv__queue_remove
 
-uv__queue_remove表示将某结点从事件循环队列上摘除。现在崩溃在这个函数上面，又是空指针解引用。这种情况下，开发者只需要参考[使用ASan检测内存错误](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection)这篇文档，开启ASan后复现，即可将具体崩溃栈获取到。通过解栈定位到具体代码行。在本例中，出错代码如下：
+uv__queue_remove()表示将某结点从事件循环队列上摘除。现在崩溃在这个函数上面，又是空指针解引用。这种情况下，开发者只需要参考[使用ASan检测内存错误](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection)这篇文档，开启ASan后复现，即可将具体崩溃栈获取到。通过解栈定位到具体代码行。在本例中，出错代码如下：
 
 ```screen
 class NapiTaskRunner : public AbstractTaskRunner {
@@ -279,15 +279,15 @@ NapiTaskRunner::~NapiTaskRunner() {
 }
 ```
 
-将内存操作放在析构函数中执行是个好习惯，但开发者可能并未完全理解uv_close的调用时序。当uv_async_t作为NapiTaskRunner的普通成员变量时，asyncHandle的生命周期与NapiTaskRunner保持一致。在析构函数中调用uv_close将该句柄从事件循环中移除，但由于uv_close是一个异步操作，调用后并不能立即完成整个移除过程。因此，当析构函数执行完毕后，asyncHandle会被释放。如果事件循环随后尝试操作该节点，将会导致崩溃。
+将内存操作放在析构函数中执行是个好习惯，但开发者可能并未完全理解uv_close()的调用时序。当uv_async_t作为NapiTaskRunner的普通成员变量时，asyncHandle的生命周期与NapiTaskRunner保持一致。在析构函数中调用uv_close()将该句柄从事件循环中移除，但由于uv_close()是一个异步操作，调用后并不能立即完成整个移除过程。因此，当析构函数执行完毕后，asyncHandle会被释放。如果事件循环随后尝试操作该节点，将会导致崩溃。
 
 崩溃原因如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/99TfWzb0RE2SyoEgRMf9Mw/zh-cn_image_0000002838672087.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D13B6B2F76318EAD6E75FCEBDF5C7AF8C994C534E2286FD0CA024B7C5A145E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ZlcLXMuWSRKP9WO9U6rDTQ/en-us_image_0000003600142394.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=4830645A2A74B26256420BD57492C095A72DFAFD935BD58861D7C6CB711F72D9)
 
 解决方法：
 
-如果开发者需要将asyncHandle放在自定义对象中，可以将其作为指针放在NapiTaskRunner中。在构造函数中使用new创建asyncHandle，在析构函数中调用uv_close。这样，NapiTaskRunner和asyncHandle可以互不影响。
+如果开发者需要将asyncHandle放在自定义对象中，可以将其作为指针放在NapiTaskRunner中。在构造函数中使用new创建asyncHandle，在析构函数中调用uv_close()。这样，NapiTaskRunner和asyncHandle可以互不影响。
 
 ```cpp
 class NapiTaskRunner : public AbstractTaskRunner {
@@ -340,15 +340,15 @@ NapiTaskRunner::~NapiTaskRunner() {
 
 异步任务执行过程中出现崩溃，可以分为三种场景进行分析：
 
-* 崩溃在主线程的after_work_cb的封装函数uv__queue_done()执行之前。
+* 崩溃在主线程的after_work_cb()的封装函数uv__queue_done()执行之前。
 
-* 崩溃在主线程的after_work_cb的封装函数uv__queue_done()执行期间。
+* 崩溃在主线程的after_work_cb()的封装函数uv__queue_done()执行期间。
 
 * 崩溃在异步线程的work_cb执行之前。
 
 场景一
 
-问题描述：应用在主线程执行after_work_cb之前，函数地址被破坏，导致崩溃。部分调用栈如下：
+问题描述：应用在主线程执行after_work_cb()之前，函数地址被破坏，导致崩溃。部分调用栈如下：
 
 ```screen
 Pid:13724
@@ -373,25 +373,25 @@ Tid:13724, Name:crasher_cpp
 
 问题分析：
 
-根据崩溃栈，第0帧为Notmapped，表明after_work_cb的地址为ddde2ddf82f7dddd，该地址已不是正常的PC地址，且ddd和末尾的ddd表示这块内存已被释放。因此，可以判定这是由于UAF（useafterfree）导致的崩溃。对于这类问题，开发者可以根据崩溃栈的寄存器信息找到一些现场信息，但异步任务的崩溃通常离问题现场较远。因此，HarmonyOS还提供了ASan检测工具，使用该工具复现问题，可以轻松找到问题现场。下面是通过工具抓到的现场：
+根据崩溃栈，第0帧为Not mapped，表明after_work_cb()的地址为ddde2ddf82f7dddd，该地址已不是正常的PC地址，且ddd和末尾的ddd表示这块内存已被释放。因此，可以判定这是由于UAF（useafterfree）导致的崩溃。对于这类问题，开发者可以根据崩溃栈的寄存器信息找到一些现场信息，但异步任务的崩溃通常离问题现场较远。因此，HarmonyOS还提供了ASan检测工具，使用该工具复现问题，可以轻松找到问题现场。下面是通过工具抓到的现场：
 
 初次分配的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oJzjvOhpQbmHGG3NT1BcYA/zh-cn_image_0000002838552073.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3124DD49AB9AD29DEEA0A7D6B179B6D772A15B3F56A0308584261FE53A9E14A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zOqyyTN9SUS6z9VD4TXQoQ/en-us_image_0000003600201936.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D407CCF634D6CC1E2DBD6CFB35E3BC2B1FF974C5E6CEF5F19D62BCD209C12E)
 
 第一次释放的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QKGmYNhdQd2EOYw-HdieDw/zh-cn_image_0000002810392140.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5E388ABCE1D8FDC2D199A404EC21E3C617E661CE283E92BBC54863D94698B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/M9kxZjOnRo2aGoGDCLcEfA/en-us_image_0000003600082448.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7507DE39859C17B7D4BAEDF3D9114E21BAEDE570EDA06D677C8D21013181DB)
 
 经过相关开发者的反编译，定位到现场，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rHSHW-GsTgS8O0P15aYr9w/zh-cn_image_0000002838552075.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB0F5BB9CB351FCA5A98B904A76C536EEB19D19F0BEDC5F5A0F0B7021D3B83E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/S4vgWZa0SniaWYNlptQRnQ/en-us_image_0000003600142395.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB30DF3CF1196E0D14CAD007D6C604B28ADBF8CE784C347156B9BD7B947B98F)
 
-问题结论：调用uv_work_t相关的函数时，内存的释放动作一定要放在after_work_cb里面。如果开发者没法控制好自定义对象的生命周期，就可以通过uv_work_t和自定义对象分开的方式，将uv_work_t的内存释放放在after_work_cb里，自定义对象的内存由开发者自行管理。
+问题结论：调用uv_work_t相关的函数时，内存的释放动作一定要放在after_work_cb()里面。如果开发者没法控制好自定义对象的生命周期，就可以通过uv_work_t和自定义对象分开的方式，将uv_work_t的内存释放放在after_work_cb()里，自定义对象的内存由开发者自行管理。
 
 **场景二**
 
-问题描述：应用在异步任务生命周期管理中出现问题，导致在uv__queue_done期间崩溃。崩溃栈如下：
+问题描述：应用在异步任务生命周期管理中出现问题，导致在uv__queue_done()期间崩溃。崩溃栈如下：
 
 ```screen
 Pid:26268
@@ -428,7 +428,7 @@ Tid:26268, Name:crasher_cpp
 
 首先，经过反编译，可以看到具体的代码行和汇编指令，如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Qhd8hWZxS5a-C4SHzt31VQ/zh-cn_image_0000002810392158.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6808E305040319F02BF5123B0CB37B25446D34B26179D1B3CA280C006E64CD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GNB0zA1tTC2A40I3sBbMZw/en-us_image_0000003600201937.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C61B32496439E69F654C26859F7041AA5460A610A823944C37B36A81986CE1D)
 
 上图红框中的汇编指令含义：
 
@@ -450,15 +450,15 @@ struct uv_work_s {
 
 根据上述内存布局，x8寄存器存放的是loop的地址。当前的错误出现在x8寄存器上，这验证了上述结论，表明这是一个异步任务的UAF问题。
 
-接下来，通过分析uv_work_s结构体，可以发现该结构体包含uv__queue_done的第一个参数w，以及最重要的after_work_cb函数指针。
+接下来，通过分析uv_work_s结构体，可以发现该结构体包含uv__queue_done()的第一个参数w，以及最重要的after_work_cb()函数指针。
 
-after_work_cb是开发者传入的函数指针，通常在开发者编写的代码文件中定义，并最终编译到动态库（so）中。HarmonyOS上的crash文件包含当前应用进程映射的so文件的地址范围。因此，开发者可以通过after_work_cb的地址在crash文件中找到对应的so文件，并通过起始地址定位到具体代码行。检查x0寄存器是否仍然保留after_work_cb的信息。
+after_work_cb()是开发者传入的函数指针，通常在开发者编写的代码文件中定义，并最终编译到动态库（so）中。HarmonyOS上的crash文件包含当前应用进程映射的so文件的地址范围。因此，开发者可以通过after_work_cb()的地址在crash文件中找到对应的so文件，并通过起始地址定位到具体代码行。检查x0寄存器是否仍然保留after_work_cb()的信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZMx_edq1Q06GbnFIHhFHfw/zh-cn_image_0000002838672105.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90BCE7FE196CA23C539EC622E338ADA99FD0469C9EC5710408EA7963A1FBA63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YamK3MCSQ_6kmlwcizntjw/en-us_image_0000003600082449.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=73359745A932D3DED4FE155F688FE3AF84B1EA4F07812D798D373C7620CE2A3B)
 
-x0包含after_work_cb的地址。根据该地址确定其所在的so文件地址范围，再用该地址减去so文件的起始地址，即可得到其偏移地址。通过反编译可以找到具体的代码行。
+x0包含after_work_cb()的地址。根据该地址确定其所在的so文件地址范围，再用该地址减去so文件的起始地址，即可得到其偏移地址。通过反编译可以找到具体的代码行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/G8uDxMEHRvO5tyutYvLaSA/zh-cn_image_0000002810552174.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCE59D926803E73AB30024CFBE15811F1E2935A864D58E692F830210CA0FB6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/GLuPqzDHSeGvZYgabIRQ3A/en-us_image_0000003600142396.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=48023EE76D795076CE4FD171A6DE32E7AD9F7D7A9DD2857DB3E5ED10112D5126)
 
 具体的代码：
 
@@ -539,13 +539,13 @@ void DataShareUvQueue::SyncCall(NapiVoidFunc func, NapiBoolFunc retFunc)
 
 1. 首先它会根据uv_work_t中的异步任务work_cb的状态判断该任务可否被取消，如果不可以则返回。
 
-2. 然后，将work_cb置为uv__cancelled。并将异步流程继续往下执行，然后将status设为UV_ECANCELED传给after_work_cb
+2. 然后，将work_cb置为uv__cancelled。并将异步流程继续往下执行，然后将status设为UV_ECANCELED传给after_work_cb()。
 
 3. 最后，继续执行after_work_cb()。
 
-   uv_cancel实际上不会真正取消异步任务，也不会阻止after_work_cb()回调的执行。如果开发者调用uv_cancel但不在回调中检查status是否等于UV_ECANCELED，代码将不会按预期执行。这可能导致清理工作不到位，进而引发double free或UAF问题。
+   uv_cancel()实际上不会真正取消异步任务，也不会阻止after_work_cb()回调的执行。如果开发者调用uv_cancel()但不在回调中检查status是否等于UV_ECANCELED，代码将不会按预期执行。这可能导致清理工作不到位，进而引发double free或UAF问题。
 
-问题结论：确保在after_work_cb中释放异步任务对象的内存。
+问题结论：确保在after_work_cb()中释放异步任务对象的内存。
 
 **场景三**
 
@@ -567,7 +567,7 @@ Thread name:OS_FFRT
 
 由于该问题场景复现极其困难，只能依赖大数据复现，因此工具的作用并不大。最终只能排查代码，将前文伪代码写法2的代码全部分离，采用自定义对象与uv对象独立创建的形式，修改完毕后，该问题不再复现。修改如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ThnLquI8TOamL3mOTqMYwg/zh-cn_image_0000002810392152.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18055F4C14208385DA30652E78E2B343F046D64209FA5171140E92E8F817EAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/_wxL6cOmQX-TEVu3vG2bRw/en-us_image_0000003600201938.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=80463F9E26EEF849816B81314C115CAC873FA7DE265AE590E1D613C37B45D97C)
 
 问题结论：参考场景一，如果不确定自定义创建的对象与UV异步任务对象的生命周期管理是否同步，建议将两者分离开来，独立进行管理。
 
@@ -678,7 +678,7 @@ Tid:61139, Name:example.pdftest
 
 首先经过反编译，看一下卡死在哪一行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ioLqDl-8SKuSDT3uvPI8gw/zh-cn_image_0000002838552085.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85F046D9EAAFDEE2D06F68F1F9E524320BA6F6A85B205D26F317181EEDFDD0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/W7vlVE3ASAC7Igf-3GwLhg/en-us_image_0000003600082450.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFDE6921D80BE3ED95E85778D47032B912CA743B732BFDB19E0E877CD54E9B7)
 
 这段代码的逻辑是依次遍历loop上的队列，判断内部的pending是否已更改。如果已更改，则往下执行传入的回调函数。
 
@@ -690,23 +690,23 @@ Freeze发生在这个循环里，一直处于死循环。造成这种现象的�
 
 针对第一种情况，可能性较低。经过加日志验证，确实不是该原因导致的。对于第二种情况，通过GDB调试，模拟出卡死时链表的操作过程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OgJDDCuSTVqcuV66Zo5dhg/zh-cn_image_0000002810392150.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=737A6E55AE9D82AFD3814555CBAB20448C0D53EEF7952292E9B55968B46539F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/nUK3mo7pT82Sd28T603S-Q/en-us_image_0000003600142397.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A091D3498C5EA6AB88115EA8B41CA1CD79098C4A1D06EA252EBEA8026EED7CD)
 
 该图显示，在卡死发生时，遍历loop上的async_handles队列会将之前取出的节点重新挂载到当前队列上，导致死循环。这种现象可能是由于同一个句柄在两个事件循环中初始化，导致两个链表互相交织。为了验证这一推断，我们再次加日志复现，日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mj3v73C0Qoeqnf186BejFw/zh-cn_image_0000002838672103.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=573210E36BD006AFD0DC443644409B73B0F878EA97A3C6CED04EA5BD72D460C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/MEUOkmUbSAWZHq8S9CqXBg/en-us_image_0000003600201939.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0DA89693C64B3CD7C84428F30C66125CFBDA5CFC315D9CF56F1C47E0E7BC0F9)
 
 该日志证明了同一个句柄在主线程的loop和TaskPool的TaskWorker线程上进行了初始化。
 
 接下来查看该SDK下的so代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0Sjp7PPUT3qVx91BCoRgCw/zh-cn_image_0000002810552160.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0A6631DC22EA60D37ADB4FF544984962B46EE6AA88F866EEB15F2D6EB58752)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/DxwSre8KS3iQGO10CACAkA/en-us_image_0000003600082451.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=217172B264DE830A27D145D2FC773FC0CA3BCA6D91C07125F1D9B3DC817832C9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/XPJQ6TqhTeq6Nvww1iOD1w/zh-cn_image_0000002810552164.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A022326E1D5BD812EE6731A239C306399ADE8970F0D31209F99937E5711C62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bWd-HZsDS6aKSm8_TWVTZQ/en-us_image_0000003600142398.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CB6025178C39FE211AC4F2548DA6AE78A8D6D3D25F2715CEDC44E195FD472C9)
 
 该代码保存了一个普通的uv_async_t对象在静态对象中，但未进行call_once处理，导致每次导入组件时都会初始化，从而造成同一个句柄在不同的事件循环中被多次初始化。
 
-问题结论：开发者应使用call_once处理单例，避免同一个句柄在不同事件循环中初始化，这会导致事件循环死循环。如果在主线程上，可能会出现系统冻结。此外，一个句柄在一个事件循环中初始化两次会导致之前初始化的节点丢失，进而引发功能失效。如果开发者遇到创建了多个napi_threadsafe_function或uv_async_t，且触发这些句柄时回调未执行，可以考虑上述问题。
+问题结论：开发者应使用call_once处理单例，避免同一个句柄在不同事件循环中初始化，这会导致事件循环死循环。如果在主线程上，可能会出现系统冻结。此外，一个句柄在一个事件循环中初始化两次会导致之前初始化的节点丢失，进而引发功能失效。如果开发者遇到创建了多个napi_threadsafe_function()或uv_async_t，且触发这些句柄时回调未执行，可以考虑上述问题。
 
 ## double close问题导致的libuv的crash
 
@@ -752,7 +752,7 @@ Tid:39304, Name:OS TaskManager
 
 经过大量的试验，double close可能造成的影响主要有三种：
 
-1. 如果A创建的fd被B关闭后，此时该fd未被分配给其他模块，在使用时会报errno = 9的错误。
+1. 如果A创建的fd被B关闭后，此时该fd未被分配给其他模块，在使用时会报errno=9的错误。
 
 2. 如果A创建的fd被B关闭后，该fd已经被分配给其他模块，但与之前的类型不一致（比如旧的fd是eventfd类型，新创建的fd是一个文件类型），会报错errno=22。
 
@@ -762,19 +762,19 @@ Tid:39304, Name:OS TaskManager
 
 1. 如果应用进程内包含native侧代码并涉及文件操作，在对文件描述符 (fd) 进行操作时，必须遵循谁申请谁释放的原则。若有特殊业务需求，例如透传fd，需明确约定：透传方不得对透传的fd执行close操作，确保每个fd仅创建一次并仅关闭一次。
 
-2. 如果没有ArkTS层有使用TS接口，返回了具体的fd数字，需要按照第一条方法操作fd。另外，fd是从0开始的，开发者一定要保证关闭后，将该变量设为-1，而不是0。
+2. 如果ArkTS层使用了返回具体fd数字的TS接口，同样需要按照第一条的方法操作fd。另外，fd是从0开始的，开发者一定要保证关闭后，将该变量设为-1，而不是0。
 
 **案例一、某应用退出账号，重新启动闪退（偶现）**
 
 问题描述：应用存在double close导致偶现崩溃。复现步骤为退出账号后点击应用，出现crash。崩溃栈与文章第一幅图中的崩溃栈一致，主要集中在Worker线程或与TaskPool相关的线程（TaskManager线程、TaskWorker线程）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/IQqqfT1IQ7yTrshaoIHU-Q/zh-cn_image_0000002810552170.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E6F9117EB8445E5BD8873759A0DAB6454EA629CA0572E1EFC1849EE9CA5B21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/jw0mlsQuRPamvF_rx_GIFA/en-us_image_0000003600201940.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CFE8EBCDDCA0BAC8DA6828DEBE62387E6F910F7D28F61A214ADAF13EB6E15D)
 
 问题分析：
 
 排查应用方代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/K65gqDO8RiebWzTmSNrf8g/zh-cn_image_0000002838672099.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D491673F71E5DA4CCC6D729EB0BA19FA213D628B72E38523ECD8B20E758C3984)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rcCsyohLRYGGgmr8Kbx5HQ/en-us_image_0000003600082452.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=80A7D197540E54C60102E503EA00034F75B3B3C82A163D3A8CAFC75A4024C9C2)
 
 其中rawFileDescriptor是资源管理子系统通过rawFilePath获取的文件描述符的管理对象。
 

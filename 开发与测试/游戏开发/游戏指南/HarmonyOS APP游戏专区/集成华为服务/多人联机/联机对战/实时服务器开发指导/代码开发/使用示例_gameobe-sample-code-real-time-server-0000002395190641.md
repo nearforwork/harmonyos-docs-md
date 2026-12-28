@@ -2,7 +2,7 @@
 
 如下示例主要展示实时服务器与客户端交互等业务逻辑，具体内容请参见[示例代码](https://developer.huawei.com/consumer/cn/doc/games-samples/gameobe-samplecode-server-0000001630174649)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/80kR7wJ8RAaM1-M-ccAesg/zh-cn_image_0000002361511012.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=45853F69A4B3A4568F7341F75115C5B3DC4B072D700FC861B10DAE65A01988C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/80kR7wJ8RAaM1-M-ccAesg/zh-cn_image_0000002361511012.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA1AD9C80BE945039D5D25FD8DF0873759ACFE8FF952B7EA096716707FC6F6AE)
 
 * 当客户端创建房间后，通过发送消息接口将消息发送给实时服务器，实时服务器通过onRecvFromClientV2接口接收到消息，通过解析type值判断游戏状态并实现相关游戏逻辑。
   * 当type值为InitGame时，实时服务器会初始化对战房间。

@@ -12,10 +12,10 @@
 
 * 点击快捷方式入口列表中的"回家"项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/iyV__0QjQreVF0kezGzcgA/zh-cn_image_0000002838605291.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3877E45595B4735BC70931F989F8481052ADEFF9A3797CAEAD062E97D0F036)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Gc1GqXYgS5yF1lcyp2pdsA/en-us_image_0000003600081475.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20F18E3C87421DFDDDD290E44CA06666D1FDCCCD78DD30F235B1664B11337E8)
 * 长按快捷方式入口列表中的"回家"项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5QExLaj2RRKPB_aqA6LcFA/zh-cn_image_0000002838725297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED3900E08083A7EE9A97C5D307391F7D9C20165444E781DF9A75C27551BF12C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8FbM-hl-Qw2h3jNb_rIIJg/en-us_image_0000003600141422.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BABC7B45AED01872092C7F70D21CE5C7E664F5C3A29D4BA05B9BDB3508E454)
 
 > 说明
 >

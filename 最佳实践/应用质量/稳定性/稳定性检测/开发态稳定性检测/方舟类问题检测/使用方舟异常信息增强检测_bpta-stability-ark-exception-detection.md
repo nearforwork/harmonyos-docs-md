@@ -12,7 +12,7 @@
 
   点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/D6jIJiz_QBeWbq2UmMLT3A/zh-cn_image_0000002838671559.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=038ED715EA58BE556AC70AD1001D5B4F3E82CF05ADA5C3C38E2F2DA0B124D9BE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TLVjkSGmRwKeZnLfppv0Bg/en-us_image_0000003600082251.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=230901BC165DAF3D2DFBBF04A1DF5A33206E4641CC0751D62DC3EBB7E6B8A52C)
 * 方式二
 
   通过命令行开启。
@@ -27,5 +27,5 @@
 
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LpC3b4LNQqWKFeR27ONOXw/zh-cn_image_0000002810551628.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9856D359D6DEC952A50CB2B4FD0FE458C14494D9ED345CA3593432763BC4C0B9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rPrh4IrnQ0awx41ViuLi4g/en-us_image_0000003600142198.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2D39C021DF23CFD995072554751A6BA1939FA19DDD6CE9B61B5E6B5613EC13)
 

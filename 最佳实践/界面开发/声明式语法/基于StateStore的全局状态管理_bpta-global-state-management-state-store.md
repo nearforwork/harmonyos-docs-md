@@ -22,15 +22,15 @@ StateStore提供了下列功能特性：
 
 **图1** 待办列表效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/si9A4y-SRuOFeOeQAX7mVA/zh-cn_image_0000002838585717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03012E84A975D398D4C9D60BEA9B626905B7AF66DF770452206809979EFBA7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Y-f9AZefQdiY_LjtbrLxEQ/en-us_image_0000003600081458.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAAC04F2BD4EC2EDCADBE27F6F0BC36B4F888C675EE0078B9DFE499050DC8EB)
 
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WlDQd5KIRrSJcoRZNkWniw/zh-cn_image_0000002838705731.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E243F2FCE7ED8A1A9CEF5879D4E3B9467738EF92B6C5C715882C6EC05D19F210)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/eU_TTXmwQIeEjZDFVv4oEA/en-us_image_0000003600141405.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E9C94FD79604BFE5D43E6C5D40C4FE151E47BE1405D83020D7B60F5D66E695)
 
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rhOBihNxRTOT7j-XvqwgkQ/zh-cn_image_0000002810425812.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C255C9411D4BC8C352659290E6FF2F6060614FA5E31EF8A67F0A6FD74F0A8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/19evGHZaSGGAQbUsbjTX5g/en-us_image_0000003600199947.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C2ABE98BFE8E7CC0075A4B5D1BBABA41E706D14733F0278758E1076C1E63BB)
 
 ## 实现原理
 
@@ -46,13 +46,13 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图2** **运行原理图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Hy3_tsiXSv2xdXNju74tCQ/zh-cn_image_0000002810585798.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A37903C203E5B10D9C66B80203DB4FEDCA5DEAF5548A90D3B8E250D0A93BF30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/7vKANs5hRfy3acgPml673w/en-us_image_0000003600081459.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D30333826B2835757276E4C538601F83D26D3F38347CE4F2552350DE44E63AE3)
 
 **核心概念解释**
 
 * View：视图层
 
-  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch()方法分发Action事件，从而触发状态更新的流程。
+  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过Dispatch()方法分发Action事件，从而触发状态更新的流程。
 * Store：状态管理仓库
 
   Store作为状态管理的核心，主要向外部提供两个关键方法：getState()和dispatch(action)。getState()方法允许外部获取当前的状态信息，而dispatch(action)方法则用于接收并处理来自UI的Action事件。
@@ -109,7 +109,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图3** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vgyh1CZhTd6j9pDRaJ0gZw/zh-cn_image_0000002838585719.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A353F1ACF366B5CED9DE8B5E6B25B3173221B27C01B8FCAC2D96C6630916AA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RpCuQmawQX2pt6g4fXKFMw/en-us_image_0000003600141406.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA44E928A22022BDDB7FFA3ED3E048043E9B31CFED170F87FA0F0D20B2E2433)
 
 ### 开发步骤
 
@@ -296,7 +296,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图4** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/FlSDDeusRsOjAjQEDPloxg/zh-cn_image_0000002838705733.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7797F96C51A8F47FA895C2886F3C2DB3B489897137719286CA765923C743F74F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xxJYDBKoTtaWX4dDdGAsKQ/en-us_image_0000003600199948.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18B47AAA7D23F1A04475459C77D682FC67C901DE794BE57990022B8BBDAB6DB)
 
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
 
@@ -435,11 +435,11 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图5** **日志效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/R8eVPlqySmmiHfX4W88dEA/zh-cn_image_0000002810425814.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=255D9BEC3433073D6C2B73AE61A0ED52C046F8594B420F5BE584263C72DA4084)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6f9IvNyDQOSvs7GGBUSyCQ/en-us_image_0000003600081460.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=249030E7984843B50210D2BE19E6B7CFC76DF21FFD83A386D0698A247DCA0DB6)
 
 **图6** **中间件执行流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pLDwM_jvRGK1T39Fz_cNag/zh-cn_image_0000002810585800.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EADE72530ABC8954A53F72045251BFFBB6ED1B06EE865F65AA55A43D214D4749)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/IXU683nNTdy-HMTHc87iVQ/en-us_image_0000003600141407.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F589F9504E106926E07C1DB3FE178C0AD38A68C4F760BCB344E23006FBD1ED3)
 
 ### 开发步骤
 
@@ -478,7 +478,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
      StateStore.createStore(TODO_LIST_STORE_ID, new TodoStoreModel(), todoReducer, [logMiddleware]);
    ```
 
-在Store中注册LogMiddleware后，所有状态更新逻辑执行前都会触发LogMiddleware的beforeAction 逻辑打印日志，状态更新逻辑执行后也会触发afterAction 逻辑打印日志。
+在Store中注册LogMiddleware后，所有状态更新逻辑执行前都会触发LogMiddleware的beforeAction逻辑打印日志，状态更新逻辑执行后也会触发afterAction逻辑打印日志。
 
 ## 示例代码
 

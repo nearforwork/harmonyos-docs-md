@@ -6,11 +6,11 @@
 
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/71pK4K0CQcKJ_pwgz2r5ZA/zh-cn_image_0000002838707067.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B47842B2ADAC43C0127C947796EB2F585050CA8D56A58483678B5AEDE36F36B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7JgKljyETWq9bG4Uu7LqHQ/en-us_image_0000003600081965.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9A383499AF51B307183808291BE553F95B0EC212F03EA4F95DA21E4499D555)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GCU9mefLSxqz93a5yAJj8g/zh-cn_image_0000002810427140.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3572E695DE0E785B30150E20D9A809B4B93BE6A8229ABC06CB2FC1AE2071C73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AajsEWY8TCuj3iwT-djwFA/en-us_image_0000003600141912.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A519E0FDDEE65307A47ED0A8A3C0E0653C43F92315A6D5F2D16E14875FCD41)
 
 1. 用户在设备A复制数据。
 

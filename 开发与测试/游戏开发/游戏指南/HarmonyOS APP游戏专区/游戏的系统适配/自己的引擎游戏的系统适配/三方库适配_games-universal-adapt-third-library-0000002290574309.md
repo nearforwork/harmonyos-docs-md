@@ -8,11 +8,11 @@
 
 ### 源码集成方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/G0DsVdtmTZeOqN2WXCXs7w/zh-cn_image_0000002382055085.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0652D65CFAD9F833B835B3BEBABC60EEA0E1571508784BAA139ACFB8EE542481)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/G0DsVdtmTZeOqN2WXCXs7w/zh-cn_image_0000002382055085.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8200284333D291D2C06C03F03948C14F42CE18B40FB74F004233129B88C27EEE)
 
 源码集成示例：
 
-1. 将include中文件添加到项目中，并在CMakeLists.txt中增加头文件目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/S-Pf_XMaQSezc8bHG-RZjg/zh-cn_image_0000002401375257.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=993DEBF27DB2B30BBDC72A287BE1213D42434CF1ADBBCB069DB61D4DAB307ABC)
+1. 将include中文件添加到项目中，并在CMakeLists.txt中增加头文件目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/S-Pf_XMaQSezc8bHG-RZjg/zh-cn_image_0000002401375257.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0906F2D1F5FC5D62603932403B0205D3B5DC2116F675ED6EA9E0E64E4F392A)
 
 2. 参考源码中example中示例编写cpp文件验证功能。
 
@@ -144,11 +144,11 @@
 
 您可以通过三方库文件的CMakeLists.txt中add_library方式区分集成方式，也可简单地通过目录来进行判定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VrbuFDP1RRi6JfJjUr8QJg/zh-cn_image_0000002670469623.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFA149B9590AA7893916D1B53C6C23CAB001E55F982C5DC15C41B92AE8BD939)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VrbuFDP1RRi6JfJjUr8QJg/zh-cn_image_0000002670469623.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDEBB09CA78CE5700A1E4C0A4E548422D5E34BA48A4DE55FDB2E9E53F61D5AE3)
 
 若三方库中使用不同平台文件夹来存放平台编译好的库文件即为库文件集成方式。库文件集成方式需将三方库使用HarmonyOS NDK进行编译，编译好后添加HarmonyOS目录，将库文件放到HarmonyOS目录下，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K7AOcIckRsOUpq_HF-XOxA/zh-cn_image_0000002670470171.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=919A97E011DABEA7AC083D4FD2A5ED591394BCEC1FC61EC648F6E42B19C4416A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K7AOcIckRsOUpq_HF-XOxA/zh-cn_image_0000002670470171.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD02793807B2DEBFCA5A71C581C85D4FF59E54B803E9BDC853B0C060847C4A6)
 
 ## 编译指导
 

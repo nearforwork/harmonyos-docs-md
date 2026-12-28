@@ -41,7 +41,7 @@
 
 ## 案例分析
 
-以下案例均未额外设置 fdsan_error_level，使用默认的FDSAN_ERROR_LEVEL_WARN_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
+以下案例均未额外设置fdsan_error_level，使用默认的FDSAN_ERROR_LEVEL_WARN_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
 
 如需在检测到异常时触发崩溃，可参考[fdsan使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fdsan)，通过fdsan_set_error_level()接口将fdsan_error_level设置为FDSAN_ERROR_LEVEL_FATAL。
 
@@ -89,7 +89,7 @@
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KU8zlpqET7uMxczkITaJyA/zh-cn_image_0000002838671151.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E1B2681752516B56F9B4FA6EBFB2B1EE3A4246594B7E56B7B09EF744DBBD068)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Gen58E6AQtmTKg-IBUFo3g/en-us_image_0000003600082267.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2C8136087DD2D40DA7EF54D5903E20C04A7680014E27F45901E86ADEE29488)
 
 **问题结论与总结**
 

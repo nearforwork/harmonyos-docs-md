@@ -6,7 +6,7 @@
 
 基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avrecorder)录制格式化音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OE6aQNBcTmqGNjWakizAmg/zh-cn_image_0000002810445410.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B403D1FCADCFBB32FDC2B9AE85E4E95758E32B5AFEF3594536C9034BB7F100B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zzd_0NZ8S0uawo0uyzlXxw/en-us_image_0000003600141451.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF719B3B56CAFF6561B1D568BC04F82CF9AFE671B1ED3BB888D881E4BEAFCAC)
 
 本文的主要内容如下：
 
@@ -20,7 +20,7 @@
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LLCIwPU0T-2V0GzIFmknTA/zh-cn_image_0000002838605307.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA154CE64AD02DB1B09FF7E8061B6E4CBF607B8FA15CE7F86B4E0B213BBB76E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/k9_rPdH6Sjy-5ciV90hVTA/en-us_image_0000003600199993.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4955C4F06F4281E9E24094A7C4380EE6A65073BFD30F596DDABA046B4D0BB9)
 
 ### 开发步骤
 

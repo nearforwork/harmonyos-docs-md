@@ -6,7 +6,7 @@
 
 [游戏性能调优（HiSmartPerf）](https://developer.huawei.com/consumer/cn/agconnect/huawei-smartperf/)能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。具体操作步骤如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/mrihin_NRf6GcdWkmNgbVA/zh-cn_image_0000002810391600.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4015BDA8535B057293D7FCAC2330F1F6EB75D9B029D7B2B7612B7CAA5BD582A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/J_z63yb3S7WRkP5KyIc6gA/en-us_image_0000003600142112.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=316BA1DDA46CE0850824A44F3C105A45533E881B4B28C577FAA69AF431123E60)
 
 手动设置预置条件：
 
@@ -16,7 +16,7 @@
 
 测试完毕后，在HiSmartPerf的测试报告页面查看温度上升及电流数据（参考下表典型值）。
 
-下表是基于华为Mate 60Pro典型场景的整机电流参考值（屏幕亮度固定为最大亮度的50%，连接Wi-Fi），若偏差超过100mA，建议重点关注。
+下表是基于华为Mate 60 Pro典型场景的整机电流参考值（屏幕亮度固定为最大亮度的50%，连接Wi-Fi），若偏差超过100mA，建议重点关注。
 
 |场景|电流参考值|
 |:-----------|:-----------|
@@ -34,11 +34,11 @@ DevEco Profiler工具是[DevEco Studio](https://developer.huawei.com/consumer/cn
 
 1. 实时监控界面：可以在实时监控界面实时查看应用在静态（无操作）或者操作过程中的温度、整机电流、应用耗电以及各器件的功耗数据，如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/el08u3OtRR2cASDUHyP4aQ/zh-cn_image_0000002810551606.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=11057E86FE7D851B8610F5B2DE681E617636569F823AFEA73BC0501CA06E6EA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HG2PREfhT_iriQCVHef_Yg/en-us_image_0000003600201654.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D58D7D42C0617A17F2EE390CC608D091E2276F775D71266E03E2244F832353F)
    * Temperature（温度）：用于检测应用运行时的设备温度，采集周期为3s。若功耗过高，可能会导致温度上升和设备发热，[ThermalLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-thermal#thermallevel)，从而影响应用的整体使用体验。
    * Device Current（设备电流）：显示当前设备的最大电流、平均电流以及最新的电流值（若出现负数，则表明设备正在充电）。
    * Energy（功耗）：展示各项部件（重点关注CPU、Display、GPU）在周期内的平均功耗占比，采集周期为3s。
-2. 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成hitrace、hiperf等信息，便于开发者进行深入分析，Energy泳道如下图所示。
+2. 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成HiTrace、HiPerf等信息，便于开发者进行深入分析，Energy泳道如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/y1xB6-1IQhKcX29N_HZrqQ/zh-cn_image_0000002838671541.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C79C4F7CCFEB6CEB9D09654E3BDC9B852E70EACDA26A8E81AF66FB93281F738)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qjhY3wkOQ6qFRsMBw6T-VQ/en-us_image_0000003600082166.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3FF2A429B6FC4CE0FD6DE4CF7C1149B35DA21CF5404BC0B4BA46048EC88781)
 

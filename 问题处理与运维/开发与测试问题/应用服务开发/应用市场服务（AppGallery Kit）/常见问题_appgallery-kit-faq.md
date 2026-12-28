@@ -19,7 +19,7 @@
 * **[隐私声明和用户协议，若用户没同意该如何处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0017)**   
 * **[动态图标及名称配置切换常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0018)**   
 * **[应用发布签名证书与配置文件常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0019)**   
-* **[鸿蒙上架证书公钥指纹appId常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0020)**   
+* **[上架证书公钥指纹appId常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0020)**   
 * **[开发者账号证书申请共用与生命周期常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0022)**   
 * **[应用上架审核驳回常见问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0023)**   
 * **[应用测试及上架发布全流程常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-faq-0024)**   

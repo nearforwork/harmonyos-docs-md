@@ -4,7 +4,7 @@
    >
    > "Client ID"和"Client Secret"信息主要用于SDK接入校验。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/tOGDgH1aSzO_4E8X3PytTg/zh-cn_image_0000002794654917.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0932C697947BB95A42DA376DBB2E1F1EA594F430EBE2B9CFFFA236914A9986)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/tOGDgH1aSzO_4E8X3PytTg/zh-cn_image_0000002794654917.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=71DB02ECE665002324757A6B51EFBD9D9D5A36CC1BE1D487889D45174630AB6C)
 
    |参数|说明|
    |:------------|:----------------------|
@@ -15,7 +15,7 @@
    >
    > "APP ID"信息主要用于SDK接入校验。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/fWwNoR9qR8qI-bsvSbUayA/zh-cn_image_0000002794575493.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D30346BA9B35C2559773BFDBC4F04A9BCAD1BF3B38E3E05592361B8A8A293B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/fWwNoR9qR8qI-bsvSbUayA/zh-cn_image_0000002794575493.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D8146AAF75CB8D0EFC4157CD50C8AE9996AD0EF489C0A36C1F0E03499E4591B)
 
    |参数|说明|
    |:-----|:----|

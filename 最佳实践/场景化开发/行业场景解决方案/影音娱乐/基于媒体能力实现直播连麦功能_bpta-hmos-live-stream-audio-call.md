@@ -8,13 +8,13 @@
 
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIDdubmUSImQpk1KiDgB4A/zh-cn_image_0000002811006854.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=753B9AD299D28C79D5A7A179029D1663480C957F31C8230D8FA50DD61B8362F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Z66iB5j6R2y5jhQgQ1c51A/en-us_image_0000003600081888.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D07F62289DF51535BBA2A2F13DC62B16E7C4E34471498E149B06DCA0DEBF90)
 
 ## 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cWo4rEUbQO65y4E_JQezYQ/zh-cn_image_0000002839126749.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC633B9BF7D30F63C822A3C7C1EC4FEEC2708A780ECBA881C938367A09ED30C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XCD569YOSZiTn2JOVoV5xQ/en-us_image_0000003600141835.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B34D2E354EE5E27BA697FA5D7CA83321E44C5FB7A6BD54463F502C8ACF329B)
 
 由上图可见，直播连麦的整个流程可以分为**发起连麦** 、**连麦建立** 和**观众观看**三个主要阶段。
 
@@ -36,7 +36,7 @@
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/HQC5NhAeSceEdDxC0Qk8pQ/zh-cn_image_0000002811166840.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=86222F84FAD4B8F978CB99C01A8D9F8F2234B666019FA759206EAE6A2E086D64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/4GCLjSa2RzqkVAO_MVfWHQ/en-us_image_0000003600201377.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8005A69231878AC90F90CC0F0372C7A27AA6A24A838E896407BCE4A503D9C44)
 
 ### 开发步骤
 
@@ -48,7 +48,7 @@
 
 1. 创建视频解码器实例。
 
-```screen
+```CPP
 int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
     // Create a video decoder instance
     decoder = OH_VideoDecoder_CreateByMime(videoCodecMime.c_str());
@@ -59,7 +59,7 @@ int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
 
 1. 配置视频解码器。
 
-```screen
+```CPP
 int32_t VideoDecoder::Configure(const SampleInfo &sampleInfo) {
     // Configure the video decoder
     OH_AVFormat *format = OH_AVFormat_Create();

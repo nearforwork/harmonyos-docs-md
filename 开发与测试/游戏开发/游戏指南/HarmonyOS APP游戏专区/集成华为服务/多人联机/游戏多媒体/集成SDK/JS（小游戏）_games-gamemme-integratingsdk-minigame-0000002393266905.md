@@ -17,7 +17,7 @@
 以Cocos Creator工程为例：
 
 1. 下载[SDK压缩包](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Library/gamemme-sdkdownload-quickgame-0000001613694434)到本地，建议单独创建目录用于存放SDK脚本。
-2. 打开您的Cocos工程，将SDK压缩包解压并拷贝到项目的assets目录下（如示例中的GMME目录）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8833lRJhRIGxuCALIH_ZrA/zh-cn_image_0000002372035938.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9898945EE9BD2B36E385189BC827E432C8170252EF87C02FDCD2AFB26181B185)
+2. 打开您的Cocos工程，将SDK压缩包解压并拷贝到项目的assets目录下（如示例中的GMME目录）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8833lRJhRIGxuCALIH_ZrA/zh-cn_image_0000002372035938.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=855F7DDFB99DFD45A7497A6E6997392E44422A479ECB46F8CD3A4C8FB9168A52)
 
 3. 在项目中使用import引入GameMediaEngine。
 
@@ -29,5 +29,5 @@
    * 先导出HarmonyOS 5.0及以上工程，并用DevEco Studio打开。
    * 从SDK包体中取出**endpoint-cert.cert** 证书，放到HarmonyOS 5.0及以上工程目录（**entry > src > main > resources > rawfile** ）下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/gBHRsLI-Ss2wqFWVxXTZMQ/zh-cn_image_0000002405715553.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DAD6DF692F6030C8E9B0F045D56550A098BCA148E5FFA5273B2F9FB4BF7C07)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/gBHRsLI-Ss2wqFWVxXTZMQ/zh-cn_image_0000002405715553.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=50ECAF02D8B94810E349A45638CD80E8CE6C274311CF3E445009488655532068)
 

@@ -7,9 +7,9 @@
 当前系统支持耳返的两种方案如下：
 
 | |实现方案|优点|缺点|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------|:--------------------------------------------------|
-|硬件耳返|基于AudioLoopback（参考[Interface (AudioLoopback)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback)）实现音频耳返|1. 物理耳返，延时低。 2. 在API21，提供混响和均衡器等音效。|1. 当前仅支持有线耳机，不支持蓝牙耳机。 2. 在耳返的场景下，仅支持录制麦克风。|
-|软件耳返|基于[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)实现音频耳返|1. 可以支持有线耳机和蓝牙耳机。 2. 可以支持耳返（使用者自己的声音或其它需要的信息等）和背景音乐同时录制写入到文件中。|1. 暂无硬件耳返的接口，软件耳返延时比硬件耳返高。 2. 无音效相关的接口，音效等算法需要自行实现。|
+|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------|:------------------------------------------------|
+|硬件耳返|基于AudioLoopback（参考[Interface (AudioLoopback)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback)）实现音频耳返|1.物理耳返，延时低。 2.在API21，提供混响和均衡器等音效。|1.当前仅支持有线耳机，不支持蓝牙耳机。 2.在耳返的场景下，仅支持录制麦克风。|
+|软件耳返|基于[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)实现音频耳返|1.可以支持有线耳机和蓝牙耳机。 2.可以支持耳返（使用者自己的声音或其它需要的信息等）和背景音乐同时录制写入到文件中。|1.暂无硬件耳返的接口，软件耳返延时比硬件耳返高。 2.无音效相关的接口，音效等算法需要自行实现。|
 
 本文将介绍以下两种实现音频耳返方案：
 
@@ -23,7 +23,7 @@
 
 点击进入AudioLoopback页面，连接有线耳机，点击录制按钮开启耳返。开启耳返后开发者可通过麦克风在耳机中实时听到自己或周围的声音，同时进行耳返内音频的录制，并且可通过Slider滑块实现耳返音量调节功能。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rZcMfwJ3TDSd7I6foCNkgQ/zh-cn_image_0000002838725321.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F3E22ECCBFF05632E03AD3A659C8D2355133821D050C74F405F0EE6F33DA6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/XoYMqq07RmWlSfa0Cmy1nQ/en-us_image_0000003600141460.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=39DF9B243F9EB03C361296B1800E90B637F07B8F7672091824DCB401B0FF59B3)
 
 ### 实现原理
 
@@ -31,19 +31,19 @@ AudioLoopback是HarmonyOS提供的音频返听接口，用于实现低时延耳�
 
 AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，调用对应的方法可以进入指定的状态实现对应行为。同时需要注意的是，在确定的状态执行不合适的方法，可能导致AudioLoopback发生错误，建议开发者在调用状态转换的方法前进行状态检查，避免程序运行产生预期以外的结果，详细开发指导请参考：[实现低时延耳返](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-ear-monitor-loopback)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SrNsonwqRTuVXjv6o8x87g/zh-cn_image_0000002810605398.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CC0C5E1EF957630474156E7C20CF21808660569EBD7F4A22CC70A3EE3329A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/3U9CrzCaQW2BkGHjVQAVAg/en-us_image_0000003600200002.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C4C27460BB3158E7371CAFD30AD81935B2A5B3C33BE018657E191024301AB2)
 
 ### 开发步骤
 
-使用AudioLoopback控制耳返的开启和关闭，结合AVRecorder（参考[Interface（AVRecorder）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)）实现音频的录制，将录制的音频保存在应用沙箱目录，并通过[@ohos.file.fs（文件管理）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs)打开录制的音频文件，再通过AVPlayer（参考[Interface（AVPlayer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)）实现已录制音频的播放控制，详细流程如下图所示：
+使用AudioLoopback控制耳返的开启和关闭，结合AVRecorder（参考[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)）实现音频的录制，将录制的音频保存在应用沙箱目录；通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs)打开录制的音频文件，再通过AVPlayer（参考[Interface（AVPlayer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)）实现已录制音频的播放控制。详细流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HBpj77ehTkOBUqsQD_X2WQ/zh-cn_image_0000002810445420.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=590815644E329A3814136DA63279094983D29DF83D4F8233D564844CA819DC72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Xu1RDEXVRSmeFjRI3H-QTQ/en-us_image_0000003600081514.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBADC4083F1347221BBE97AA99CFC2A9A48E12205C4F77AB43210839252C6A91)
 
 具体开发步骤如下：
 
 1. 创建AudioLoopback。
 
-   * 通过[isAudioLoopbackSupported()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiostreammanager#isaudioloopbacksupported20)查询当前系统是否支持音频返听模式。若支持，则调用[audio.createAudioLoopback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudioloopback20)接口创建音频返听器。
+   * 通过[isAudioLoopbackSupported()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiostreammanager#isaudioloopbacksupported20)方法查询当前系统是否支持音频耳返模式。若支持，则调用[audio.createAudioLoopback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudioloopback20)接口创建音频耳返器。
 
      ```TypeScript
      private audioLoopback: audio.AudioLoopback | undefined = undefined;
@@ -65,12 +65,12 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
          }
        } catch (error) {
          let err = error as BusinessError;
-         logger.error(`Failed to use isAudioLoopbackSupported, code=${err.code}, message=${err.message}}`);
+         logger.error(`Failed to use isAudioLoopbackSupported, code=${err.code}, message=${err.message}`);
        }
      }
      ```
 
-   * 通过AudioLoopback的[getStatus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#getstatus20)方获取音频返听状态，当返听状态为AVAILABLE_IDLE时，表示返听可用，此时可调用[enable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#enable20)方法传入参数true，开启音频返听。
+   * 通过AudioLoopback的[getStatus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#getstatus20)方法获取音频耳返状态，当耳返状态为AVAILABLE_IDLE时，表示耳返可用，此时可调用[enable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#enable20)方法传入参数true，开启音频耳返。
 
      ```TypeScript
      // Set up a listening event and enable audio feedback.
@@ -338,7 +338,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
    * 开启耳返并录制音频。
 
-     [@ohos.abilityAccessCtrl（程序访问控制管理）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl)提供了应用程序的权限校验和管理能力，通过[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissionsfromuser9)接口拉起弹框，向用户请求授权麦克风权限。
+     [@ohos.abilityAccessCtrl (程序访问控制管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl)提供了应用程序的权限校验和管理能力，通过[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissionsfromuser9)接口拉起弹框，向用户请求授权麦克风权限。
 
      ```TypeScript
      // Pull up the pop-up box and request user authorization.
@@ -350,11 +350,11 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
          this.capturesStart();
        })
        .catch((err: BusinessError) => {
-         logger.error(`requestPermissionsFromUser fail. err.code=${err.code}, err.message=${err.message}}`);
+         logger.error(`requestPermissionsFromUser fail. err.code=${err.code}, err.message=${err.message}`);
        });
      ```
 
-     调用自定义capturesStart()方法，通过AudioLoopback的enable()开启耳返，并通过prepareAVRecorder()进行耳返音频的录制。
+     调用自定义capturesStart()方法，通过AudioLoopback的enable()方法开启耳返，并通过prepareAVRecorder()方法进行耳返音频的录制。
 
      ```TypeScript
      // Start collecting audio.
@@ -385,7 +385,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
    * 暂停录制。
 
-     定义capturesPause()方法，在其中调用pauseRecorder()暂停音频录制，并调用disable()禁用音频返听。
+     定义capturesPause()方法，在其中调用pauseRecorder()方法暂停音频录制，并调用disable()方法禁用音频返听。
 
      ```TypeScript
      capturesPause() {
@@ -401,14 +401,14 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
          }
        } catch (error) {
          let err = error as BusinessError;
-         logger.error(`AudioRecording:audioCapturer stop. err.code=${err.code}, err.message=${err.message}}`);
+         logger.error(`AudioRecording:audioCapturer stop. err.code=${err.code}, err.message=${err.message}`);
        }
      }
      ```
 
    * 继续录制。
 
-     定义capturesContinue()方法，在其中调用enable()重启音频返听，并通过resumeRecorder()恢复录制。
+     定义capturesContinue()方法，在其中调用enable()方法重启音频返听，并通过resumeRecorder()方法恢复录制。
 
      ```TypeScript
      // Continue to collect.
@@ -458,7 +458,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
    * 停止录制。
 
-     定义capturesStop()方法，在其中调用stopRecorder()方法停止录制，并通过disable()禁用音频返听。
+     定义capturesStop()方法，在其中调用stopRecorder()方法停止录制，并通过disable()方法禁用音频返听。
 
      ```TypeScript
      // Stop audio collection
@@ -509,7 +509,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
 点击进入OHAudio页面，连接有线耳机或蓝牙耳机，点击录制按钮开启耳返。开启耳返后开发者同样可以通过麦克风在耳机中实时听到自己或周围的声音，并进行耳返音频的录制，以及可以通过Slider滑块实现耳返音量的调节。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/JE5ppUtPQ7qnmfP9SVpHrg/zh-cn_image_0000002838605317.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B612E01F59B15AE91907BAD6C5F664DF831B3E621DC8E57747ABC8BDF14577)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/VFAKyKWZRKOhXCtn2uFR7w/en-us_image_0000003600141461.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2FBBCED4D7699879D7391F14AA7D82C8F0B33F865272B62F36E2CB3C7F01BE)
 
 ### 实现原理
 
@@ -519,13 +519,13 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
 2. 读取音频的公共缓存，通过native_audiorenderer播放音频，实现返听。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pguFoV0xTWO3HfSrCyzxWg/zh-cn_image_0000002838725323.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A55DBA29E84E92BC4CBDED2A7BE04D472E9C2FCE51A9A2529FAA6FAC0B0D25D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IbXoHJvNQyiyPeyk9K0sDA/en-us_image_0000003600200003.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF4BE016202E96E336B29EB775856F8D6A0E9B61100F9F467BE07E7B5C9384B)
 
 ### 开发步骤
 
 1. 录制音频数据。
 
-   * 调用[OH_AudioStreamBuilder_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_create)，并指定[OH_AudioStream_Type](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_type)音频流类型为AUDIOSTREAM_TYPE_CAPTURER，创建输入类型的音频流构造器实例，并设置输入音频流的采样率、声道数、低时延模式、采样格式、编码类型及工作场景等属性。
+   * 调用[OH_AudioStreamBuilder_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_create)方法，并指定[OH_AudioStream_Type](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_type)音频流类型为AUDIOSTREAM_TYPE_CAPTURER，创建输入类型的音频流构造器实例，并设置输入音频流的采样率、声道数、低时延模式、采样格式、编码类型及工作场景等属性。
 
      ```CPP
      static napi_value AudioCapturerInit(napi_env env, napi_callback_info info) {
@@ -561,7 +561,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioCapturer_Start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_start)启动音频采集器，获取音频数据。
+   * 调用[OH_AudioCapturer_Start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_start)方法启动音频采集器，获取音频数据。
 
      ```CPP
      static napi_value AudioCapturerStart(napi_env env, napi_callback_info info) {
@@ -571,7 +571,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioCapturer_Pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_pause)暂停音频流数据输入。
+   * 调用[OH_AudioCapturer_Pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_pause)方法暂停音频流数据输入。
 
      ```CPP
      static napi_value AudioCapturerPause(napi_env env, napi_callback_info info) {
@@ -580,7 +580,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioCapturer_Stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_stop)停止音频采集器，停止音频流数据输入。
+   * 调用[OH_AudioCapturer_Stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_stop)方法停止音频采集器，停止音频流数据输入。
 
      ```CPP
      static napi_value AudioCapturerStop(napi_env env, napi_callback_info info) {
@@ -589,7 +589,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioCapturer_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_release)释放输入音频流，并通过[OH_AudioStreamBuilder_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_destroy)销毁输入类型的音频流构造器。
+   * 调用[OH_AudioCapturer_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiocapturer-h#oh_audiocapturer_release)方法释放输入音频流，并通过[OH_AudioStreamBuilder_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_destroy)方法销毁输入类型的音频流构造器。
 
      ```CPP
      static napi_value AudioCapturerRelease(napi_env env, napi_callback_info info) {
@@ -608,7 +608,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
 2. 播放音频数据。
 
-   * 调用[OH_AudioStreamBuilder_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_create)，并指定[OH_AudioStream_Type](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_type)音频流类型为AUDIOSTREAM_TYPE_RENDERER，创建输出类型的音频流构造器实例，并设置输出音频流的采样率、声道数、低时延模式、音频播放回调帧长、采样格式、编码类型及工作场景等。
+   * 调用[OH_AudioStreamBuilder_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_create)方法，并指定[OH_AudioStream_Type](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_type)音频流类型为AUDIOSTREAM_TYPE_RENDERER，创建输出类型的音频流构造器实例，并设置输出音频流的采样率、声道数、低时延模式、音频播放回调帧长、采样格式、编码类型及工作场景等。
 
      ```CPP
      static napi_value AudioRendererInit(napi_env env, napi_callback_info info) {
@@ -645,7 +645,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioRenderer_Start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_start)输出音频数据。
+   * 调用[OH_AudioRenderer_Start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_start)方法输出音频数据。
 
      ```CPP
      static napi_value AudioRendererStart(napi_env env, napi_callback_info info) {
@@ -656,7 +656,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioRenderer_Pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_pause)暂停输出音频数据。
+   * 调用[OH_AudioRenderer_Pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_pause)方法暂停输出音频数据。
 
      ```CPP
      static napi_value AudioRendererPause(napi_env env, napi_callback_info info) {
@@ -666,7 +666,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)设置音频流音量值。
+   * 调用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)方法设置音频流音量值。
 
      ```CPP
      static napi_value AudioRendererSetVolume(napi_env env, napi_callback_info info) {
@@ -680,7 +680,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioRenderer_Stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_stop)停止输出音频流。
+   * 调用[OH_AudioRenderer_Stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_stop)方法停止输出音频流。
 
      ```CPP
      static napi_value AudioRendererStop(napi_env env, napi_callback_info info) {
@@ -690,7 +690,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
      }
      ```
 
-   * 调用[OH_AudioRenderer_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_release)释放输出音频流资源，并通过OH_AudioStreamBuilder_Destroy()销毁输出类型的音频流构造器。
+   * 调用[OH_AudioRenderer_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_release)方法释放输出音频流资源，并通过OH_AudioStreamBuilder_Destroy()方法销毁输出类型的音频流构造器。
 
      ```CPP
      static napi_value AudioRendererRelease(napi_env env, napi_callback_info info) {
@@ -758,14 +758,14 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
          }
        } catch (error) {
          let err = error as BusinessError;
-         logger.error(`AudioRecording:audioCapturer stop. err.code=${err.code}, err.message=${err.message}}`);
+         logger.error(`AudioRecording:audioCapturer stop. err.code=${err.code}, err.message=${err.message}`);
        }
      }
      ```
 
    * 继续录制。
 
-     调用audioCapturesStart()方法和audioRendererStart()方法获取并输出音频数据，开启返听，并通过resumeRecorder()恢复录制。
+     调用audioCapturesStart()方法和audioRendererStart()方法获取并输出音频数据，开启返听，并通过resumeRecorder()方法恢复录制。
 
      ```TypeScript
      // Continue to collect.

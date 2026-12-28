@@ -479,7 +479,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
            munmap(addr, mapSize);
        });
 
-       // Thread B: simulate the log clearing thread and continuously truncates the file to tuncated size.
+       // Thread B: simulate the log clearing thread and continuously truncates the file to truncated size.
        std::thread cleaner([=] () {
            while (true) {
                int fd = open(fileName, O_RDWR);
@@ -605,7 +605,7 @@ int CorrectMmapUsage()
     }
     fileSize = st.st_size;
 
-    // The mapped area dose not exceed the file size.
+    // The mapped area does not exceed the file size.
     size_t mapSize = fileSize;
     void* mapped = mmap(nullptr, mapSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     close(fd);

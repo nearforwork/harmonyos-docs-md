@@ -10,7 +10,7 @@
 
 * [远程请求跨域](#远程请求跨域)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
 
-* [跨域请求的Cookie设置](#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
+* [跨域请求的Cookies设置](#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
 
 * [自定义协议跨域](#自定义协议跨域)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
 
@@ -51,7 +51,7 @@
 
 当路径列表中的任一路径不满足上述条件时，系统将抛出异常码401，并判定路径列表设置失败。如果路径列表设置为空，file协议的可访问范围将遵循[fileAccess](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#fileaccess)规则。
 
-在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起http请求跨域问题。
+在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起HTTP请求跨域问题。
 
 ```TypeScript
 Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.controller })
@@ -87,7 +87,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
   **图1** 代理请求方案流程图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Y8kUguSATaKQUxOfjm4ocA/zh-cn_image_0000002810605354.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6739CF384271FE8BBA747E812413AC5DF25AFE0B772974A369F55C087ADA43AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ojmK6nzkTu2ETfiB-BBDcQ/en-us_image_0000003600141436.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE04EB236DABCE21B1948596CDBD1627FFBC10A4CA2478D81156D55A47191E5)
 
 ### 开发步骤
 
@@ -203,7 +203,7 @@ appB.use(cors({
 
 ### 实现原理
 
-跨域请求的Cookie设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
+跨域请求的Cookies设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
 
 * 前端配置：在发送跨域请求时，需设置credentials: 'include'（Fetch API）或withCredentials: true（XMLHttpRequest），告知浏览器允许携带Cookie。
 

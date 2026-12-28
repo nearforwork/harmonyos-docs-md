@@ -58,7 +58,7 @@
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cxoa7XFhRkGRS9uK_gOvSg/zh-cn_image_0000002838605309.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93C760023476EF28A2DD07B16F4196B6A6D2C7C662BCBD564870AA28350A55B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8w8bCGsYQmWqv6JYIYMkfw/en-us_image_0000003600081495.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=96518F58083B1850110B7A129BE160625CD190391E610B12E4749C12794E0691)
 
 ### 实现原理
 
@@ -104,7 +104,7 @@ Slider({
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qilXzeH0QuOSGvPpohajSg/zh-cn_image_0000002838725315.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D61CB11BF083CF2CDC45F5C54E83EC37411FA7E45CFEEAC9765F16EEDA2256)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/PGruyxE9RwWjiSsOBEF0RA/en-us_image_0000003600141442.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=67BA247DE8AFDDE43217AB5443AA43FD4041537005E9699629E15E48342FB120)
 
 ### 实现原理
 
@@ -195,11 +195,11 @@ this.avPlayer.on('stateChange', async (state) => {
 
 **图1** 拉伸至与窗口等大模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/upxYkcjoRDWPr_zO-BfC5Q/zh-cn_image_0000002810605392.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=785EF05A807A85B73977F9FB06D924FF8CE00A9D1B89177B79C026FCD4452FA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_pnwMjjjSr2Ef_kIZYEu1A/en-us_image_0000003600199984.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=652D43D1447643FD932844A3C2CD079876FFB3C0340404DC69618B26231C7F3D)
 
 **图2** 缩放至最短边填满窗口
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/-ud5Vbm7SY6sNsmHN8RVLw/zh-cn_image_0000002810445414.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08C14AFCB77F9E22A01867651E3D0CFE5A0BD43F29B2669F699952F95ED0763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/sCrOW_w6SfmJtSUgrUJM4A/en-us_image_0000003600081496.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B813FEC9647A1C80389D1AB4AF6F06240AB8A0B2CF2B11B7DE5E22CA373AC532)
 
 ### 实现原理
 
@@ -284,7 +284,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zd5TzlPMQp6woCiLWa1b2Q/zh-cn_image_0000002838605311.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=876C3FF206B15261A108A8D949BAB9E99A7338325C35BAB97DBE9EB46826E012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/yD1wZEA_SOSvWh5rw5yKjQ/en-us_image_0000003600141443.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA54FADB436A560137541C4AB588BAC3A42D5ABA5A3DA573F7C8111C45F6FDB6)
 
 ### 实现原理
 
@@ -400,7 +400,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/g5fkdz-FQKOZvJJE_XRYow/zh-cn_image_0000002838725317.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=440A5F77372048D6600ACB3D5D5C8C96F8C20A7C0831674560BF199BB56E6900)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qdBgiZtvTxiraOb1iquPbg/en-us_image_0000003600199985.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D717B01EFD4E1247B8E2C7A302D6531E9DF35E3651C2532E85FC198D244220)
 
 ### 实现原理
 
@@ -463,7 +463,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cZ55FmLOS4iKCgvb0dWhxA/zh-cn_image_0000002810605394.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F934C0FF1C267C9B7D5A5D8BEF716EAD7BB8074DE033C250E873003FB8009AEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/5BGYLDLsTXa5BNK6I-4UAg/en-us_image_0000003600081497.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B223927179B2FC130F2A28B2C3B5A6AE7912BAB6A58DC0E1737D4057223900)
 
 ### 实现原理
 

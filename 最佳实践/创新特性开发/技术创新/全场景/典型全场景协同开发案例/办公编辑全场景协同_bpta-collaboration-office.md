@@ -28,13 +28,13 @@
 
 | |特性|特性体验|体验视频|
 |:-------|:---------|:--------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|插入其他设备图文|跨设备互通插入图片|1、用户使用平板/电脑打开应用。 2、点击应用跨设备互通按钮。 3、弹窗选择设备拍照/图库。 4、用其他设备拍照/选择插入的图片。 5、插入图片到文档中。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/By724TjISxa5-wgknj8-uQ/zh-cn_image_0000002810427104.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0354F25691DFA1F29EDCD23ABF6763BED24C41C55839DC1535BFD2F99FED6AAF)|
-|插入其他设备图文|碰一碰文件/图片插入|1、用户在电脑上打开应用。 2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。 3、文档接收文件，图片直接展示，文件形成链接。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rMqTbGmoQlGlUf0BECrOAA/zh-cn_image_0000002838587017.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C492AF1C27E858C9DC42B9387A91FBFD038CBB76879231770620259DC08973)|
-|插入其他设备图文|跨设备剪贴板|1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。 2、复制图文。 3、粘贴选中图文到另一台设备的应用，图文正常落入。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/J8b7pMGqR96hirC6Dc8n0Q/zh-cn_image_0000002810587098.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F590B62A157675EC55F8172D03A72F552570474B46FA356D76808D580878DB4F)|
-|插入其他设备图文|跨设备拖拽|1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。 2、拖拽图文到另一台设备的应用窗口。 3、图文正常落入。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fz8St_oxTHiSkHrMdYiJ4A/zh-cn_image_0000002838707033.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9C687CA6364A75C785994580B7449E5B4BEC919D2C14AEDA74BC1F71148BC8)|
-|切换设备继续编辑|应用接续|1、应用在源端设备打开，想切换到对端设备继续编辑。 2、点击对端设备docker栏应用图标。 3、对端设备正常打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/4Wahv5efTXyucdd8myLmYg/zh-cn_image_0000002810427106.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6971770B9466D6D897621A7EE5763A61D7525754D4D2A73E04407317CE6DE49)|
-|分享协作|碰一碰邀请协同|1、用户A打开应用。 2、A的设备和B的设备之间相碰。 3、用户B的设备打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Uh58bUgzSyK2bjfwKoTnag/zh-cn_image_0000002838587019.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2BE09A5EAA888A4CAA8E1AECB35D71D22AB1D3058805275A96CF409BB7C868F)|
-|分享协作|隔空传送邀请协同|1、用户A打开应用。 2、用户A做隔空传送手势到用户B的设备，手势见[场景介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-share-overview#场景介绍)。 3、用户B的设备打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/jBYFQsASQx2Abt9fav5Mug/zh-cn_image_0000002810587100.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE14CD8F370FA36C1D1903535776E4D736C33EA6A104E6BE54D509355E0326E)|
+|插入其他设备图文|跨设备互通插入图片|1、用户使用平板/电脑打开应用。 2、点击应用跨设备互通按钮。 3、弹窗选择设备拍照/图库。 4、用其他设备拍照/选择插入的图片。 5、插入图片到文档中。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/7nzdwqiQRy6fho_UjyOUtw/en-us_image_0000003600201462.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=93AF9AFE93461DC63EF5B682518C8AC9047759F8943018812E2678C8C5E4B038)|
+|插入其他设备图文|碰一碰文件/图片插入|1、用户在电脑上打开应用。 2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。 3、文档接收文件，图片直接展示，文件形成链接。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZWfhbu6RTSCAMShp6_BTug/en-us_image_0000003600081974.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30332106E47F158BC414113E87AE73BC1B232C03872F023B3EEDEA970E0D497)|
+|插入其他设备图文|跨设备剪贴板|1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。 2、复制图文。 3、粘贴选中图文到另一台设备的应用，图文正常落入。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/N8lhmPTlSq2S_GvDJIiwMg/en-us_image_0000003600141921.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9025CAEBAEA829C535F7422D30F803CCB8B58EDD385D0B1F81BFB63D0CB574)|
+|插入其他设备图文|跨设备拖拽|1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。 2、拖拽图文到另一台设备的应用窗口。 3、图文正常落入。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HbTuhZ-sQOSS8z9B9h3aYQ/en-us_image_0000003600201463.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=35BA61FEFD3B98954B3C3786A32C7A68B09FE5DF6FDBAA96446CD3A85EDF5064)|
+|切换设备继续编辑|应用接续|1、应用在源端设备打开，想切换到对端设备继续编辑。 2、点击对端设备docker栏应用图标。 3、对端设备正常打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/pCGTw2kHQ1Kpv9D6X1H-kg/en-us_image_0000003600081975.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBA5D6AF8F01680AE2CE22A58A834E273A442B4FAACC350D56CDC80F55C5EFC)|
+|分享协作|碰一碰邀请协同|1、用户A打开应用。 2、A的设备和B的设备之间相碰。 3、用户B的设备打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/clFoU2ZjTBqbYPNgM23kpQ/en-us_image_0000003600141922.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EC7B2CAF8C9DA464513DCA3DB73DDF0A79196387AA65790E4967B672E78242)|
+|分享协作|隔空传送邀请协同|1、用户A打开应用。 2、用户A做隔空传送手势到用户B的设备，手势见[场景介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-share-overview#场景介绍)。 3、用户B的设备打开文档。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8A2P0nfySSKo2xp7maCHGw/en-us_image_0000003600201464.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6B3D6A9ABA5E0E5E5B9E97C72CB38B2D08BAF5382A78B1C1121DEC36342A46)|
 
 ### 使用限制
 
@@ -60,7 +60,7 @@
 
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)将图片插入Web编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/dd8bdlSlRbWOlh1-DRtusg/zh-cn_image_0000002838707035.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA175C81DF2DC8A47CDBCACEE412121604E1F447C41FB22759233168008191B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/wkA-rb8KQ_m-4k6Zgd_lSw/en-us_image_0000003600081976.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D1583A7C8829B6D0C0AADFC9BA0EC60991EACACA35AF86F160487D8081AD31)
 
 **开发步骤**
 
@@ -414,7 +414,7 @@
 
    拖拽落入时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/W8wrWqw0St-2B9kt8MBeZw/zh-cn_image_0000002810427108.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7467530BE7DD217D28DBC1CE3B4D43E5E53E7C8126FE9108A9CAD2984D8434BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6p63HFRES9G2UOkfJ6oRTg/en-us_image_0000003600141923.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D232A2C16843B164AD6FEB7211AD94478D4EA0F9A8ECC793635179D2C03846A)
 
 拖拽拖出：
 
@@ -590,7 +590,7 @@
 
 首先获取剪贴板权限，通过[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuresult#paste9)，系统自动将剪贴板内容插入WebView。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SwzcfvHNSiakn3E0zQVr8g/zh-cn_image_0000002838587021.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEE2CE5052B9842C8B7DE0B00FFF04E568D093B02D8DC6A09E1DF2703433253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9mQM1jCvRO-FhZ-m1AGOgA/en-us_image_0000003600201465.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE69B53280E180345991B605D6021DF038F38BEDC7302328D6812732B6F758FD)
 
 **开发步骤**
 
@@ -723,7 +723,7 @@
 
 编辑页加载时注册[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#receive)接收数据。解析[getRecords()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)插入编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e9woUo8ASOaThDECg6QWog/zh-cn_image_0000002810587102.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1844976E695BA90911A6E3450B33F4456A1143A26841A124F93A1DAE518E81AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mxuEKh2pQSK_AfH60sUywg/en-us_image_0000003600081977.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C706CC3EECBD212A36982DB479DFC86DE563730ED9A322D03414DC18B5F82482)
 
 **开发步骤**
 
@@ -848,7 +848,7 @@
 
 源端在[onContinue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)/[onNewWant()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gPdJ6gQPTs2m3Yi9jB3opA/zh-cn_image_0000002838707037.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B474F3FBD39C9941011642612BBFC8B4E23590A5CA1F73E6F0CFC6E2B5DF7D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/mieoNpgQSiSGdjFjruDWvQ/en-us_image_0000003600141924.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E370FC496EF7E5A6A6AAC55205A38E1160D65D0FBB450984613F1326E328344)
 
 **开发步骤**
 
@@ -958,7 +958,7 @@
 
 初始化时注册[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KCtvpz9cR7i9UZeDuMLM4Q/zh-cn_image_0000002810427110.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF48EBA736C6D5B91CD29E168CDF991E578DD5BD7F95C4707329F03F2687E480)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/pjmiM0zHToW4vPaQGL8lXw/en-us_image_0000003600201466.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E052346473D5772E6ACA4F2F010AE8B866DFB11604AE99F1B1A29D1DE72E2C)
 
 **开发步骤**
 
@@ -1145,9 +1145,9 @@
 
 **实现原理**
 
-初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设 备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
+初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gAM8QhAwRgWOq9D2g9fxBg/zh-cn_image_0000002838587023.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DA3ED86C3919EC2A2F179302B4C1F392C9C549BD4FABA1AF2DC232BB73568D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/m4_pxJRaQiysP8H1RVwaug/en-us_image_0000003600081978.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CCB75D3E6C7BDC3E0E17192E3ACBB8E865CFF50F399ACD006F63510C934ADDA)
 
 **开发步骤**
 

@@ -123,7 +123,7 @@ ld-musl-aarch64.so.1
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HoSmFD0uSTaO0FHpGXGRtA/zh-cn_image_0000002810391714.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FDE3218BEF12D65F07ABC22F08CD3C8C2BE91E84B7519A7FE3E6A09DEFAEF15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Oc3QQTDQRtm1M2dGpj5mBQ/en-us_image_0000003600201762.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C6CCB6190FCBAFE87E0A62779AD482DD3818B86F16CCF56A3B15A6D059DF84A)
 
    代码中创建了多个子线程，并且子线程中循环竞争锁资源，导致主线程繁忙。
 
@@ -239,7 +239,7 @@ WriteBinder
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8-iBlu-TSzyWlclEO4A4vQ/zh-cn_image_0000002838551641.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70A4747E79549066DC8A4B56396B68E9D33FC62BC4C064E6B3ADFF7306BD6B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/YfPl8zyaTxSEAivZ0moB0Q/en-us_image_0000003600082274.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA730AC17B958C400ADB3F37FA5B3F4FCFD9339C76201AE713BFE6BA210EF4F9)
 
    业务中循环调用系统音频服务接口导致主线程繁忙。
 
@@ -357,7 +357,7 @@ ld-musl-aarch64.so.1
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/2nwezXf9TxCObqMUXijvbA/zh-cn_image_0000002810551722.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8EC98DD5F9953323B636E2F75EC5A0083F504F874DA758D76D316BFA54E0EA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gLk8TQQCQnmTX1XbMTcpGw/en-us_image_0000003600142221.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7562F493B876ADAB928A8EC761D297B6F48C1A04C35992B6F54BD17CBC8E08D5)
 
    业务中循环进行文件读写操作导致主线程繁忙。
 
@@ -469,7 +469,7 @@ libace_compatible.z.so
 
    证据3：故障栈帧关联的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0T47AAQ8SMqLEaOqMG0rNA/zh-cn_image_0000002838671659.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E9F9FB81722DBEC98DD981D6A1959AEC9EFC97D679579ECBADF8F3E8AD9254A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Lxuy9AjOQCGAHjAHsoPtkw/en-us_image_0000003600201763.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=389DBC68E493DE1966AF1BF9C5302A7FCFAD2FF09263D96A2547F97270BFBC5F)
 
    业务中循环刷新Text组件导致主线程繁忙。
 
@@ -567,7 +567,7 @@ libace_compatible.z.so
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/auxFG3jNQTapRWofEJ4TBQ/zh-cn_image_0000002838671657.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E7D24CED8CC8818AB5A134EB7816EC0DDABDAD0DB4376AFAA768C19FFC68A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CCTfyb6zQuyhcloglFdYfA/en-us_image_0000003600082275.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=04612EB01458FFE42C726FA17FD244DDA4FBAB7108C3AA30D0928D2364B4979B)
 
    业务中循环处理计算任务导致主线程繁忙。
 
@@ -648,7 +648,7 @@ libace_compatible.z.so
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ilvrt5SXTR-TkkzA9lNCgA/zh-cn_image_0000002810551720.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=881A5B46FE903B095640D6736CD5889037243B7DCC32C1EA92153008C3E46E70)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/XOQB36eZQ4qfjmIAZZlHjw/en-us_image_0000003600142222.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D75D1BB131636941E14313346196040FBDE022A6EFFF6B225ADA1286CC5D735)
 
    业务中循环处理多个不同类型的耗时子任务导致主线程繁忙。
 

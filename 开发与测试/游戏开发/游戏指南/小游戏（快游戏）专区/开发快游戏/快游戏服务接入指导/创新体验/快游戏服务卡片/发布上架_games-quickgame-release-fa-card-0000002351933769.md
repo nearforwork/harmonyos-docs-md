@@ -10,13 +10,13 @@
 
 打正式发布包前，请在DevEco Studio界面左下角选择"build Variants"，选择"release"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ufy7BBEaSb2Ys_Xet_vuSA/zh-cn_image_0000002366335594.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A035FDAE5B864EB5283EF4A44B6C75691576F052A91FFEE0BD7CA2219650A93B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ufy7BBEaSb2Ys_Xet_vuSA/zh-cn_image_0000002366335594.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=339389D017D304352EB97F458C3DCFD4DFE15E5BFF3E8A3A2F35ED8AA072C53F)
 
 ## 编译构建
 
-1. 编译构建是将元服务的源代码、资源文件等打包成可以发布的APP上架包。菜单栏选择"Build > Build APP(s)"进行构建APP软件包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/kK9I06q3QRyZx2gOjP9pwA/zh-cn_image_0000002399695525.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B440AD05A9E02E034896F99FA203D4D933146346826DB4D4F4DA62F731E54F1A)
+1. 编译构建是将元服务的源代码、资源文件等打包成可以发布的APP上架包。菜单栏选择"Build > Build APP(s)"进行构建APP软件包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/kK9I06q3QRyZx2gOjP9pwA/zh-cn_image_0000002399695525.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B4E1CB30F859A730FFC75C33C805ED22189F07E7AD751C2B27E83EE6922B58)
 
-2. 工程目录结构切换为"project"视图后，APP包体存放至工程的"build"文件夹下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SkxQLYo5SgaqDps_v9IleQ/zh-cn_image_0000002366175710.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE5EF95737829567984D738B815B82CD40F99BFB425D88A551E870474A58808)
+2. 工程目录结构切换为"project"视图后，APP包体存放至工程的"build"文件夹下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SkxQLYo5SgaqDps_v9IleQ/zh-cn_image_0000002366175710.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BD83ADFB7BC17D9D3C43B88E237368E1847884AFB4A57735846CF9F58CDE01)
 
    > 说明
    >
@@ -29,5 +29,5 @@
 >
 > 上架时请注意，元服务的**应用图标**位置请上传按照216*216尺寸模板设计的元服务图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0LeddSjVSlu9lsdJ3E7nDA/zh-cn_image_0000002399815405.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BE3D2F1A4E2B5B411547ACACE3CC2B3E61F5E762AFCAEE6D930556166930E2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0LeddSjVSlu9lsdJ3E7nDA/zh-cn_image_0000002399815405.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D068ACB0C5FD75DD9A4907BD0B894BD0A9E006C37DFC3B169ECAFCECFA0914)
 

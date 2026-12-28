@@ -6,7 +6,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 本文是音频播放系列文章的第3篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4AnkVY6GT4efOg1ydS1Yeg/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3C0147597A091874DC5C47654211CB666DF383FAE6BEADC77DF630796F54BC) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QSf2D2shSfWKSW6CIsVoIA/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03DA831C2592D173D28FD16EC0D08CEB9F48ED1205E3FB900ACE7EF86704360) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-9LfPOdVT5mRwqF10T-Mlw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D63079D9E553AEE0E6863B55BC11749C1AB34BA1DF35B05C41B6F2288171D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/eOMADviwSQ-ufUuMZNP3Yw/en-us_image_0000003600141444.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=650E8070910AC7E079DDA2495DA0EBB1C3C65846F8907A53048773F2FE619E3B) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/JDuvAdJ6RTqQw7VQK8o1AQ/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=20CC3DC10C86D1CCD78D8F8C5E84877D94A820005A166D9CE5A805A8A71719E5) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kL0fUTieQcaS8A1DM11lJw/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41F1B7193B08A4119F4857E5DAA44F2D64B38AF62CFF7D29A784A9C3F279E63)
 
 ## 场景分析
 
@@ -27,7 +27,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 ### 场景描述
 
 通过[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/bIbbGIRURiqa2bw0ygMzUA/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB12A6FAF13E7C96002939A49950EEF3B42AE83FC5D456914A1BA499A7486EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/yzxmLNNIRKe5-AAIEp-rMg/en-us_image_0000003600141445.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40129455B1675DD4D56364917C1C0E86FD8F444C97A4AC24C716A9108CCCFAD "Click to enlarge")
 
 ### 实现原理
 
@@ -226,7 +226,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/GGt7OVTJQeC0_Znm6DpCZQ/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A6D28AD7B67720419A9622736064526889DBE154DA5969B3D3FED702639758)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/oryO9SPrQXOXM-Tu2Ex1xQ/en-us_image_0000003600199986.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD05E78D4DFA8FF9635306D88E3E257F09F53CE0ABB0770EAA74255D90B981D)
 
 ### 实现原理
 
@@ -252,7 +252,7 @@ public seek(ms: number) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/LwgmrOiSSoagp2hG-ajc6Q/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C991ABF39CC8E24B94951764BBF70D22ABD7D918B597B6542F143E779A4E221)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VXe9lDT7TbahaxrOixlnPQ/en-us_image_0000003600199987.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F759C5F64354B438CCA0F55ECD82670B91CE9499257F60B861511BB0AC590C)
 
 ### 实现原理
 
@@ -279,7 +279,7 @@ public setSilentMode(isSilentMode: boolean) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Gmhf6tL1RZupbL8ZYeBWxA/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2326ABE900070DFAA8CB4E6ECFAE92F03431CA9A63E9D45C968BDA0A6D1D5339)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/fLywQFTzSyKNCh_rEu1Tzw/en-us_image_0000003600081499.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=081AB0F57B2B913E13903A255102912BB7AF4D4E3882A4A4A549F56A5AE4313A)
 
 ### 实现原理
 
@@ -323,7 +323,7 @@ public async stop() {
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/25kWLSeJQvyfHndih-WGBw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BEAFE77C0704497AD05716C8445A0F4FE8A68211491180FEBD4236661D9B91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4ZFPktxGRF6HGgZSAcQy2Q/en-us_image_0000003600199990.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DE0278C77A57E16532FE984D6E17DF855B4860F7EA8E4D0F0165C6A9A2665B)
 
 ### 实现原理
 
@@ -371,7 +371,7 @@ public async stop() {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vaIsl55FSJi-LaxL5sgCXA/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=27093CE7E1053A8AFFC658774D4EB8D418D0577E6565F6FFCB913B30C62D5171)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/3G_Q9vVGThaI3LMKc2V-RQ/en-us_image_0000003600141446.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0611308B6C5BC751477633A77CD4C30C80D02064DCD333BFFFC4C490F26FE2A)
 
 ### 实现原理
 

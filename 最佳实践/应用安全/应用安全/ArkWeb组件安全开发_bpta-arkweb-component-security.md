@@ -152,7 +152,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (error) {
-        hilog.error(0x0000, 'ArkWebSecurity', 'url: ', error.url);
+        hilog.error(0x0000, 'ArkWebSecurity', 'url: %{public}s', error.url);
       }
     } catch (error) {
       hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
@@ -198,7 +198,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (event) {
-        hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+        hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
       }
     } catch (error) {
       let e: BusinessError = error;
@@ -273,6 +273,8 @@ struct WebComponent {
               promise.then(() => {
                 hilog.info(0x0000, 'ArkWebSecurity', 'prepare response ready');
                 this.responseWeb.setResponseIsReady(true);
+              }).catch((error: BusinessError) => {
+                hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
               })
               this.responseWeb.setResponseIsReady(false);
             } catch (error) {
@@ -962,7 +964,7 @@ struct WebComponent {
                 }
               });
             if (event) {
-              hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+              hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
             }
           } catch (error) {
             hilog.error(0x0000, 'ArkWebSecurity',

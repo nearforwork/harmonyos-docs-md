@@ -44,7 +44,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vtfoar9rQQe5WP24pORPtA/zh-cn_image_0000002810391514.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4171529DEB2AE60BD655462050A9607672E28DC77C51118C067989FA94ABA8D) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/m8rF7oRRSpelTaI9Me2ZLg/zh-cn_image_0000002838551437.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFAE57E55736703051BFDE01F018E048842C3BC4C584981A77CDFDBE9D3EC2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/DvrI1hFVTtWURgGg4mQy6Q/en-us_image_0000003600201676.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7414B39294AC7155FDE276E76377980B1B14A35CCA66F375307315FED814A9D4) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ysjaltyiQQyF5PMFS5iddw/en-us_image_0000003600082188.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D41387C9F33B903FC36794CDC899C9B58164D9437C309C8CDB00D305853DE7)
 
 ### Profiler工具测试手机功耗
 
@@ -52,7 +52,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 2. 打开工具Profiler，并按图示选择需要监控的设备、app、进程。未启动app会出现设备、app等选项为空的情况，此时不能进行Profiler性能分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yku5at5ESEyJYbqwFDV7WA/zh-cn_image_0000002838551443.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D58FBAF9E966C3F5E5D92CB1173FA599BEB41CB446F9C9890E0A27736D5AA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/esiCBwnPTwCfj-d-B-l4LA/en-us_image_0000003600142135.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2FF7BE11C630D1C8B83031FECEEBBB1B11BBA609D726F8B1A553FA60245A521)
 
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
 
@@ -60,7 +60,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 2. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/TN6mUA4cRPeHbqmcJSd7kg/zh-cn_image_0000002838671447.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED02AEF755CC77C4531E81B466A5961609A407E27E9B472037F61F9E46A12D89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LKfuz2AuT-eDE1ghm5MY0w/en-us_image_0000003600201677.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDA95B0954FDD96FBAE58E74CD2D83FACFAC60164F6848EBCEB02BB74790699D)
 
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
 
@@ -89,7 +89,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/01n0OCNuTpGopJWJOMO6eQ/zh-cn_image_0000002838671451.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FC523929E952133C2984B8B4D23BE378C246154F01016B8F239CDB86E5D82E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SJUvelPbSmq5-w3cSlNvXg/en-us_image_0000003600082189.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55CAF439F84A02DD5D3FFF5A3CF2A729B1AC9F4D6F5B1B461AC9F86AE857252)
 
 **功耗对比**
 > 说明
@@ -100,7 +100,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/uXqjHvnOQnaTOst-7pjPeA/zh-cn_image_0000002810551518.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=219E862709A429023A3A1222F8FD96858C026314161FE7B7A2C4E78523536BB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/mB2_7V4nQ2Gcd-q-V4YlWw/en-us_image_0000003600142136.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF05F2DC3BC6C157AF284C5FF401904C6D0D5543ECCA020683E84145F5C29BA1)
 
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
 
@@ -118,8 +118,8 @@ import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 定义并构建DisplaySync对象。
 
 ```TypeScript
-private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
 ```
 
 定义图片组件，添加旋转方法。
@@ -127,8 +127,8 @@ private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
 ```TypeScript
 Row() {
   Image($r('app.media.avatar'))
-    .height(40)
-    .width(40)
+    .height(NUM_40)
+    .width(NUM_40);
 }
 .rotate({
   x: 0,
@@ -137,7 +137,7 @@ Row() {
   centerX: '50%',
   centerY: '50%',
   angle: this.rotateAngle
-})
+});
 ```
 
 使用DisplaySync实例设置帧率并注册订阅函数。
@@ -157,14 +157,15 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 import { displaySync } from '@kit.ArkGraphics2D';
 import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 
+
 @Entry
 @Component
 struct Index {
-  @State drawFirstSize: number = 25;
-  @State rotateAngle: number = 1;
-  @State drawSecondSize: number = 25;
-  private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-  private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+  @State drawFirstSize: number = NUM_25;
+  @State rotateAngle: number = NUM_1;
+  @State drawSecondSize: number = NUM_25;
+  private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+  private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
   private isBigger30: boolean = true;
 
   aboutToDisappear() {
@@ -178,7 +179,7 @@ struct Index {
     }
   }
 
-  CreateDisplaySyncSlow() {
+  CreateDisplaySyncSlow(): void {
     // Defining the Desired Drawing Frame Rate
     this.backDisplaySyncSlow = displaySync.create(); // Creating a DisplaySync Instance
     let range: ExpectedFrameRateRange = {
@@ -188,26 +189,26 @@ struct Index {
     };
     this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame rate
 
-    let draw30 = (intervalInfo: displaySync.IntervalInfo) => {
+    let draw30 = (intervalInfo: displaySync.IntervalInfo): void => {
       if (this.isBigger30) {
         this.rotateAngle += 1;
       } else {
         this.rotateAngle -= 1;
-        if (this.rotateAngle < 25) {
+        if (this.rotateAngle < NUM_25) {
           this.isBigger30 = true;
         }
       }
     };
 
-    this.backDisplaySyncSlow.on("frame", draw30); // Subscribing to frame events and registering subscription functions
+    this.backDisplaySyncSlow.on('frame', draw30); // Subscribing to frame events and registering subscription functions
   }
 
   build() {
     Column() {
       Row() {
         Image($r('app.media.avatar'))
-          .height(40)
-          .width(40)
+          .height(NUM_40)
+          .width(NUM_40);
       }
       .rotate({
         x: 0,
@@ -216,7 +217,7 @@ struct Index {
         centerX: '50%',
         centerY: '50%',
         angle: this.rotateAngle
-      })
+      });
 
       Row() {
         Button('Start')
@@ -227,9 +228,9 @@ struct Index {
             if (this.backDisplaySyncSlow) {
               this.backDisplaySyncSlow.start(); // DisplaySync enable off
             }
-          })
-      }
-    }
+          });
+      };
+    };
   }
 }
 ```
@@ -255,7 +256,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/LmlsQlMGSLCQ3zZos14Swg/zh-cn_image_0000002838551441.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=39970B5B7C52A347E95F3A603D73AC66B90EE9059762A380D40AA7142D92B577)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dhjjrA_tQXiqIeFZ-YtrjQ/en-us_image_0000003600201678.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=44112CBDE219CA2075DF6CBD7DC5DFC1B4E459E1CC404C22B3B0A6C8CBF57132)
 
 **功耗对比**
 > 说明
@@ -266,7 +267,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oWdR3P44So2LnDcGNhYG_A/zh-cn_image_0000002810391516.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF880582EF901BB3B061221476F119BA903B68691F8AB90E291DE38A8C6B11A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/uSyOo0ObS-qlj2tNa4bqLg/en-us_image_0000003600082190.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B12158B154EF297E9A09EB4BE3313E3AFB0FA2392ED6564E1419AE08AED892)
 
 屏幕刷新率降低时，功耗也会降低。
 

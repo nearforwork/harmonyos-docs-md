@@ -439,7 +439,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -501,7 +501,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -535,7 +535,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }

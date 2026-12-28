@@ -1,8 +1,12 @@
 # 点击完成时延分析
 
+> 说明
+>
+> 本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+
 ## 完成时延优化概述
 
-在移动终端应用开发中，完成时延指用户从输入触控指令到界面完全刷新结束并达到可以阅读的稳定状态所用时间。点击完成时延分为页面内跳转和页面间跳转两种类型。完成时延在用户体验设计中至关重要，直接影响用户对产品的满意度和使用体验。完成时延反映了用户对响应速度的整体感受，影响触控交互的及时性和愉悦性。如图一所示，点击完成时延包含点击响应时延。有关响应时延阶段的优化分析，请参考[点击响应时延分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-click-to-click-response-optimization)。
+在移动终端应用开发中，完成时延指用户从输入触控指令到界面完全刷新结束并达到可以阅读的稳定状态所用时间。点击完成时延分为页面内跳转和页面间跳转两种类型。完成时延在用户体验设计中至关重要，直接影响用户对产品的满意度和使用体验。完成时延反映了用户对响应速度的整体感受，影响触控交互的及时性和愉悦性。如图1所示，点击完成时延包含点击响应时延。有关响应时延阶段的优化分析，请参考[点击响应时延分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-click-to-click-response-optimization)。
 
 应用性能体验建议中针对时延建议[应用或元服务应用内点击操作完成快](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-delay#section2406192820717)（应用完成时延≤900ms，元服务≤1400ms），针对转场建议[应用或元服务应用内转场操作流畅](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-frame-rate#section1591383182619)（卡顿率为0ms/s），当前AppAnalyzer工具已支持（或等效支持）上述指标项。
 
@@ -10,11 +14,11 @@
 
 **图1** 点击完成起止点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/WW8T_dE3QMujpv0mRF3_Qg/zh-cn_image_0000002810392242.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4510E9FE660CA36CAB116ADF7E90BCB590382D12EB23FFAD438C493F87C63E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2lJVz3qQTXWdF6piTvXW1A/en-us_image_0000003600082024.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C173121F34A9080A71A0AB2F7B29BF50A20F27CAC98606C0FDAB39675E0B560F)
 
 **图2** 页面转场过程解析
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/jH1UWXOYSYGvqZuT5C9GGg/zh-cn_image_0000002810552276.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FE8530E19D3478BE45B8F021D03840D8192A85A05C659837AA062568D08BB1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/8hrmpMDSSnK1nSrbvbCqZw/en-us_image_0000003600141971.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=871173307AF0B0D9E1484A918BAA3E5A560E325267BD27F78DBE90E75C0F036B)
 
 ## 完成时延检测工具
 
@@ -39,7 +43,7 @@
 
 **图3** 问题定位流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/gnhkJJHcSeWpCnemard4Uw/zh-cn_image_0000002810552266.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A067B5EF5F31E47680F10A83C69AB959B672F675B586903DFA420FE4E291384E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/I8gLjY9rRFCMvoApTlM2LQ/en-us_image_0000003600201513.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E29B0AD5A497C15A84F92CA1F17CF63F9947F7ABCA518B9E23B31C50667A71)
 
 如上图所示，分析点击完成时延问题通常需要以下步骤：
 
@@ -61,13 +65,13 @@
 
 2. 点击"手动性能页面间转场体检"按钮启动检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Sn06HHE1QJSA_KBXPKfOCQ/zh-cn_image_0000002838552187.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4C92725912CE0C8A7B1B0B8E6F3C59E4BA8C2C8C26BF90B5E62F5B4130A7CF8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/HxKNPxDTTvu_KKiLXQxmeg/en-us_image_0000003600082025.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55120C8C334F8BA32FD6AD7DBEA2F825D0F633EE689759309370AD41735005B)
 3. 开发者需根据提示，在应用中找到待检测页面，点击工具中的开始按钮，然后在应用中手动执行转场，操作后点击停止完成本次检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/3s_LD7CWTbC8r7FIJZ9j5g/zh-cn_image_0000002810552256.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6ECC0FCB76DC330019ACD8591485A6E846588038B4778278D9B432D721E85C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Q3VRLy1RRKihAMIl0HY53g/en-us_image_0000003600141972.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=631664F69BD8A2B76DFBBC5AD9A1E531DB053EB699B5D4F884D6C36DD9D60A61)
 4. 检测结果分析，点击完成时延应小于或等于900ms。如果存在大于900ms的点击完成时延，判断为存在性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/14-g-9hPTfyhkIh30F2_Zw/zh-cn_image_0000002810552272.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E438E8CCF5E3CAC9804C42C5221BDF2CA55AD1F3AA0952AC2FFC0931092E27A4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/quPJPbgWTSqjUSQNUkST8Q/en-us_image_0000003600201514.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1CAB9C2975D567B2DBF3F6E50432ADDBC7A7538290C526E00DBC46EE437DA5)
 
 检测出的点击完成时延报告中，可能会存在以下五种影响性能的故障原因。
 
@@ -85,7 +89,7 @@
 
 1. 获得检测结果后，点击详情报告中的"点击完成时延"，可以查看UI线程应用自身方法耗时长的检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IPFlIVILSCabYYZQSClqIQ/zh-cn_image_0000002838552199.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C252BEB4C1D53394A6065823CA18031719D954AF97AE5D718CBD48BB7D27D83)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/hybRf2TAQ0ykkzf96JeP4w/en-us_image_0000003600082026.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9E6428EFB62F6F35ED70E6731A45AE45FF63E259ED4A523A6A990628B827C7)
 
    检测结果中，可以根据方法总耗时的大小来判断该方法是否为耗时方法。如上图中，aboutToAppear[PageJumpSceneUseCase3.ets, 29]表示PageJumpSceneUseCase3.ets页面中的aboutToAppear()方法，其执行耗时较长。
 2. 点击方法名，可跳转定位至PageJumpSceneUseCase3.ets页面中的耗时方法处。
@@ -107,7 +111,7 @@
 
 1. 获得检测结果。点击详情报告中的"点击完成时延"，可以查看UI线程应用自定义组件创建耗时检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mzVUpRrqSCuyelOKTDgucw/zh-cn_image_0000002838672205.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81EB5B0C0FD3A1747D6788E8BAF298797516B0755D3935FA33F6B9B92F406D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/lJHUUPGkQ6C8KDoYJX6oVg/en-us_image_0000003600141973.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9F2DCD43326B3D7D37E3943AB10E27F22A2D065F542BFAC74116C169832E640)
 
    检测结果中，可以根据总耗时列来判断自定义组件创建是否耗时。上图中，TestResponseLatency组件创建总耗时40.933ms，耗时过长。如下图，TextItem在页面中自定义组件被创建多次，导致创建耗时过长。
 
@@ -126,7 +130,7 @@
          Column() {
            Flex() {
              ForEach(this.arr, (item: string, index: number) => {
-               TextItem2({ item: item, index: index })
+               TextItem({ item: item, index: index })
              })
            }
          }
@@ -139,7 +143,7 @@
 
 2. 点击源文件定位到创建耗时的UI组件，根据提供的可能故障原因，对UI组件进行相应的优化，还可参考静态检测结果中的优化建议，来对组件创建耗时进行优化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8Tukl-ehSESjWlnps6cXmw/zh-cn_image_0000002838672177.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D252DBA30898797E950282443F95BCF158EBDE5DC9504F98131D78D8C909AD31)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/kzyGMZv_QSSX0YrzBA8kCg/en-us_image_0000003600201515.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABA565779C0F8B44E72BBB2715977441EE9033D0511D1D11C4F1860EBBE1A46)
 
 ### 网络请求耗时长
 
@@ -149,24 +153,24 @@
 
    * 网络请求本身耗时长
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WO_uXO0ETDKyKED6ewz-TQ/zh-cn_image_0000002810552286.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6219D42A00486550D85A63D9A370E98A861515BFB16FD0540D8CAB1B50982EDC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/c1SCyZ9AQrimRk7_nbD0Bw/en-us_image_0000003600082027.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6DD5868D0396C237E8FA8E423908B0453BE381B768746C35FA940C268BB6F41)
 
      网络请求本身是否耗时可通过检测结果中的请求耗时时长来进行判断，时间越长，则网络请求本身耗时越久。详细分析请参考：[网络诊断：Network分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-network)。
 
      网络请求本身耗时长，可对该URL请求进行预连接和预解析来优化网络传输速度，提前完成DNS查询和TCP/TLS握手，即在应用启动或空闲时提前建立并维护一个持久的连接池；还可以使用CDN来优化网络传输速度，将静态资源部署到CDN上。
    * 网络请求发起太晚
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/WXMPxXwmTGaGO24tmDs6pw/zh-cn_image_0000002838672209.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A324934CD10EA5BC9E457AA212A57911FFAA05CBDB7C0C2C47F8D2B0BC50C0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3J5Rqa4tSjaigjTBvXdoGw/en-us_image_0000003600141974.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=46960D4E9FCF7745A489657255A29158202E25ABA36DBE053D5C3B923E5DE477)
 
      点击离手到请求发起间隔则表示用户进行点击操作后，到真正向服务器发起网络请求的那一刻止，这中间所经过的时间。可通过检测结果中的点击离手到请求发起间隔时长来进行判断，时间越长，则表示网络请求发起的越晚。可通过提前发起网络请求，来进行优化。可参考：[网络请求提前发送](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-cold-start-optimization#网络请求提前发送)。
 
-如果开发者既无法优化网络请求本身耗时，也无法将网络请求提前发起，可以考虑提前将网络请求数据缓存，下次发起请求的时候直接加载缓存数据，再通过发送网络请求二刷刷新数据。
+如果开发者既无法优化网络请求本身耗时，也无法将网络请求提前发起，可以考虑提前将网络请求数据缓存，下次发起请求的时候直接加载缓存数据，再通过发送网络请求刷新数据。
 
 ### 主线程长时间被阻塞
 
 1. 获得检测结果。点击详情报告中的"阻塞主线程的任务"，可以查看主线程长时间被阻塞的检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/tvVqHTH1Tj-MVFjN-C83qg/zh-cn_image_0000002810392252.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A0FBFAC44457AEA139D53076AE2F02C1376C1833D9CBB937F07E5F83728407)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ijzwJNwSTdWxthw9x_35VQ/en-us_image_0000003600201516.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=763CC6D6CD7EC21E632E80C18C6018810AFA75495398EB2D3CB10634CFB7160B)
 
    通过关键线程识别技术，体检工具能够基于唤醒关系算法精确构建线程间依赖链路，同时结合传统调度分析方法，全面检测可能阻塞主线程的子线程任务。检测结果中，可以根据实际空闲时间判断主线程是否长时间被阻塞：空闲时间越长，则阻塞时间可能越久。通过识别并定位阻塞主线程的关键任务，可以快速找到对应的耗时代码位置。任务耗时代表诊断出的阻塞主线程任务本身的执行时长；主线程等待耗时表示任务结束点到主线程上一个Running结束点之间的时间，用于衡量该耗时任务对主线程造成的阻塞程度。
 2. 可能存在以下5种诊断结果。
@@ -240,13 +244,13 @@
 
 3. 可参考优化建议中的文章，来对主线程长时间被阻塞导致完成时延不达标的问题进行优化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/CMZiYhjyTjCMDtJWTn0DjA/zh-cn_image_0000002838672167.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F8E5312E5774A1B701547A4CF4157169A94ED7B7F94E6C43465A37E4C4C922)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/t3qkRQpSS-6eqlYFEzy1Wg/en-us_image_0000003600082028.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A45A897FF2295395424E57994332B451543598F8EB1132F39EFDD62A1C3C6A)
 
 ### 图片大纹理
 
 1. 获得检测结果。点击详情报告中的"点击完成时延"，可以查看图片大纹理的检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/kUd9duTJSEaL6Vfzc2zn3w/zh-cn_image_0000002810552280.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FF5D3DDABB72046085869F7BEB64D8E655E01DC937375EB5F55B403CBF05D0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VSOEIrY7S9KcbPXcJZbybA/en-us_image_0000003600141975.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C0572F39CA229572BABA2FBA2FAF64472C099A934AEAE3D18E4EB1219F89F7A)
 
    检测结果中，可以根据超出尺寸占比来判断是否需要优化。
 2. 可通过图片组件所在源码文件进行定位，找到包含图片的源码文件。检测结果可以看出，源图尺寸与目标尺寸不同，超出尺寸占比较大。建议源图尺寸不要超过目标尺寸大小的10%。
@@ -297,18 +301,18 @@
 
 开发者可以使用录屏辅助测试，通过录屏分析工具确定点击完成时延的起止点，从而判断是否存在需要优化的时延问题。
 
-DevEco Profiler工具分使用方式可以参考[Frame分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)。下面介绍如何使用DevEco Profiler工具确定点击完成时延Trace的起止点。
+DevEco Profiler工具使用方式可以参考[Frame分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)。下面介绍如何使用DevEco Profiler工具确定点击完成时延Trace的起止点。
 
 1. 搜索"H:DispatchTouchEvent"标签，找到type=1的那个DispatchTouchEvent，就是点击离手起点，将该时间戳设为起点。
 
    **图4** 确认Trace起点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/m1Qo8L39TS6Gnc5S4x-utw/zh-cn_image_0000002838672207.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF748D3ED0CCCCCC55B560AAAFF20AE9015571E5DBD4A78E6A1AE6EAC131DF77)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/AHquDNdQReuiIb04BO2C3w/en-us_image_0000003600201517.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F97AFFFD7D3EA300447B3F55977661D506C2A41B9594E9600B5364F76ACCFA9)
 2. 点击操作完成时延的终点位置在泳道图中没有明确的Trace点，需要通过录屏工具计算出完成时延的耗时时间。从起点往后拉相同的时间找到终点位置。
 
    **图5** 确认Trace终点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/9Bd7ZwmDRIWPqdRXMreW2Q/zh-cn_image_0000002838672189.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D17758F02416086B91C3A665DCF8CE5DB64D678DC57CA0CC4C2FD7948502E660)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/8d5qWbBURVmiCfzzBzIihg/en-us_image_0000003600082029.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F75129A5024F695EF63DE865DCFBDA6B1FF885883AFBE28437B8F669345775)
 3. 使用Profiler工具标记Trace起点与终点。
 
 ### ArkTS Callstack泳道分析ArkTS侧耗时函数
@@ -317,13 +321,13 @@ DevEco Profiler工具分使用方式可以参考[Frame分析](https://developer.
 
 **图6** ArkTS Callstack泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SBarF-L2SP6BmjQEd1jASw/zh-cn_image_0000002810552232.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C9D165AC94E49ED158E9E8B83AEF3C4C72D582BB2153EC7F3F0AB17FC1F10D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/_YOzhRs3TIWDoeA22Jg8OA/en-us_image_0000003600141976.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B209E0DEE1F5EFF75821D08139E645D27FCE923DDBB833325F46C6CDA608E3DB)
 
 观察发现MainPage文件中匿名函数耗时350ms，展开该节点。
 
 **图7** ArkTS Callstack泳道耗时函数详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NZ8PId2eSySfRJv5pWrq5g/zh-cn_image_0000002838552177.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4061593AF3A5295DD022F1D820D22926002BE73AD739E3C2CD1FDB47D129A27E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/KKF3tsBiRFuFbl7Vn1VRUw/en-us_image_0000003600201518.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB975A0EBDB84327FB00934BF9062291925CCAD08555653F352566434C756279)
 
 展开节点后发现函数调用链中AudioPlayerService中getInstance函数调用耗时327ms，接下来定位源代码。
 
@@ -424,7 +428,7 @@ export class AudioPlayerService {
 
 **图8** 超长帧Trace信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/L_YdiDNaTXOSJ99qsI1wfA/zh-cn_image_0000002810392224.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD69F994266D77325DB9D2905758F70A82C84C050F3CF5629274FE3C35883857)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/O0zrqSTdTrKObZn2eR2WiA/en-us_image_0000003600082030.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=14FC08A7923FA71ACCC282FCA6A9D2111C87B6996DCD0D3AE95068656F409B7C)
 
 每帧的预期耗时（ms） = 1000ms / 帧率。如上图所示，选中超长帧后，可以看到该帧的预期耗时Expected Duration为 8ms 330μs，说明帧率是 120。实际耗时为 92ms 571μs，远超预期耗时，因此被识别为超长帧。超长帧的长时间渲染会直接影响用户体验，导致点击完成时延不达标。
 
@@ -440,7 +444,7 @@ Callstack泳道，该泳道显示Native函数调用泳道，也可以看到Nativ
 
 **图9** Callstack主线程泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/EPV-D3WeQaW9lB8NRPalDg/zh-cn_image_0000002810392234.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC95B763028CAD0F014A8001B474356B3E307DCADF1407A69F5EAFE3607D1796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jMjKOC53Q42W2ctsLimpjg/en-us_image_0000003600141977.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EA5B668B7676449A220C4A695EA33A9AD9E82729679EE0EA0B45EB6732E96D)
 
 滑动查看右侧权重最高的函数调用栈，定位到MainPage.ets文件第203行代码为主要耗时原因。
 
@@ -450,13 +454,13 @@ ArkUI Component泳道记录了自定义组件以及系统组件的绘制次数�
 
 **图10** ArkUI Component泳道泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/3Uwiz2IKRZeSy77oUBXtfQ/zh-cn_image_0000002810392218.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=197E775AC3CB7BAD72333FA166D57CD32947EB6CA5666A5561AE2D98F780431D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/iu12CILtRjuIiHpHsxAQTA/en-us_image_0000003600201519.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2952D9D08FAE98851F0C5AFEC2CE06D05F48D39C67AC7BF175A5E3104A80C137)
 
 然后可以在详情（Details）中使用下图中被框选的按钮过滤目标组件，查看组件在刷新过程中不同阶段的耗时情况。结合函数调用栈和ArkUI Inspector工具，定位目标组件绘制耗时过长的具体原因。
 
 **图11** ArkUI Component泳道图Details信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/djtkgT3ERWKj2r4ZqPy7EA/zh-cn_image_0000002838552175.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1AAC5A377CDCC3BEF538E8740573B0A512A51CB4AD72F85E611A7F5C25FF4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/X80iE7KmRSWyalp9TbWv5Q/en-us_image_0000003600082031.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=396703B2CE10CE0309609ED9DEF5A54851E9E0D9BD7A8060F4703582AF7950CE)
 
 ### H:Animator泳道分析动画时长
 
@@ -464,7 +468,7 @@ ArkUI Component泳道记录了自定义组件以及系统组件的绘制次数�
 
 **图12** H:Animator泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XO-DYDZ-Q2-20tzq6exQJg/zh-cn_image_0000002838672171.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4A528DDAA00E7F5AD3CACDE88A77676A49740703CC4755E624C1EE4224AC8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/m7yLpLafRnGXieMK2lpJww/en-us_image_0000003600141978.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0A7C96D0496BB953527BB488415EC6C7219E6E9B7316B78AECB16CB0A4534D6)
 
 ## 完成时延解决方案
 
@@ -480,7 +484,7 @@ ArkUI Component泳道记录了自定义组件以及系统组件的绘制次数�
 
 由于ArkTS单线程EventLoop特性，异步调用的执行时机会被延迟到同步逻辑之后。如果将Http请求接口放在异步函数中，网络请求可能会被UI绘制阻塞，等待第一帧UI绘制结束才开始。如果页面首帧较复杂，这会导致网络请求的延迟时间显著增加。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6pLPPydvQyqhaF9tr0Duiw/zh-cn_image_0000002838552167.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=032C6377CD763F13A15EB8C0CF5A4117850393D16925BF7CBBF7C84EDC21B229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/hWXM-PKmS-SooJLLKepQZw/en-us_image_0000003600201520.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1ABA58E603FD37E67005123D4C36528606AD1B3EEBF5CDF47C1F76082C1483)
 
 **避免在页面子组件中发起网络请求**
 
@@ -488,7 +492,7 @@ ArkUI Component泳道记录了自定义组件以及系统组件的绘制次数�
 
 如下图情况，应用页面结构分为Header和Tabs两部分，如果将Tabs内容数据的Http请求放在Tabs组件中发起，由于Tabs组件在UI结构上依赖Header部分，则需要先创建Header，同时又因为Header内容的渲染也依赖网络请求，所以最终导致Tabs的数据请求严重延后。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/02d3Bt2BScScQtKuf7CrYA/zh-cn_image_0000002838672213.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53221BE758D7454384FE4CAF05D774C391EE25579776DCBD536DC825D7BFF0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/VtfHFDOCS_WfKz5c9OQk6Q/en-us_image_0000003600082032.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BAD54011A9F82975B7E47CBA37775F27821832176C778280F5BF6EA5B855ED)
 
 ### 动画时延耗时
 
@@ -565,7 +569,7 @@ struct TabsPositiveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VBoF4F0wSCWPf3GQqkwvGw/zh-cn_image_0000002838552159.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F877F5024F294EE064832779BF748A27B466A920C4E21B7E55C4018321A4E57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZbqDd83sQUeBwE0YfFVlFg/en-us_image_0000003600141979.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=592AA04D1E8C5E6B51C7CD83A9DC875C5D4F0386ED62E3ED996EA35988A720E2)
 
 实验二：设置animationDuration为1000ms
 
@@ -592,13 +596,13 @@ struct TabsNegativeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4ipTSwEcQOK9Y-Vu08GvAA/zh-cn_image_0000002810552248.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA7F9169FA6D0BF3F060C8BEC9EF4748972B76C0DD97C7D736369C0D4C5A30BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/I-TXri5ZSw2432AMpsRNGg/en-us_image_0000003600201521.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE1FFC2DFD6244F37DB8544A2D7518FCF2A765893BF6801A4F249F45F7F7464)
 
 **表1** 运行效果图
 
 |设置animationDuration为100ms|设置animationDuration为1000ms|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cT1D85LmTUaeBgQ2BnSvhA/zh-cn_image_0000002810392226.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A165B270448B1024B831E644AAFE972DD3227FFD5BC7D776B690050952D785CA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/tozgk5O-RWuLawrCZv7eyg/zh-cn_image_0000002810552278.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3FC0B26F62899D7ED80786AE469788A623066D8130A8B93150806AD9DA33C79)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/YN7YzPvPQzmn4Uo0_5KaXA/en-us_image_0000003600082033.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4699BF9E61B8DD7C44D34F7E7A5B5550655FC90F159C7532448C755BED75BC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/j_59azbaTpu-GCjHFPRZ6Q/en-us_image_0000003600141980.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FA368918D35E72353C25C8E8C9F19F2B02CE8732913282BC9A56237745822C)|
 
 **表2** animationDuration属性值对比
 
@@ -625,41 +629,41 @@ struct TabsNegativeExample {
 
 在主线程长时间被阻塞的检测结果中，点击"存在大量等待时间无法诊断，请您确认"，打开Profiler工具，加载完成trace数据后，会框选主线程运行空闲的区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/5MNf1hBaRH6G7kQy1D5KiA/zh-cn_image_0000002838552155.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD99F1504B94E35033C09BEB5433238DA6D721D99620F3B1CE55649902CB9F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dweyC-P4SuC0rjXD4e2lzg/en-us_image_0000003600201522.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F2377633F5103368FE68F2492F00176C9E77FB368B75A47F9FBDAAC8276767)
 
 可以看到框选的397ms中，主线程主要处于空闲状态。放大该选中区域，并从框选的范围内，从后往前找Running前面的Runnable，点击查看Runnable详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ucAVVTOjSNOmzHe0ysuUBQ/zh-cn_image_0000002838552161.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A36FDC1C07E2A1910B89F30155BF2A4F15DF564A17C6C6E3C843A8DBBDE4A47A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/CDUSzOoGSy6j1ZeV7rekwg/en-us_image_0000003600082034.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC6FEE86F2044CEB252A7A9304137EECE765883A06499A4906FCE638A153310)
 
 通过Runnable详情中的WakeUP From Tid，可以看到是VSyncGenerator唤醒的主线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Bhgd2NXXRte3AQ9IT4Kceg/zh-cn_image_0000002810392230.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=44588598C3AC8EC3FC1AE3E37FE6BAD3C59DB9F4AFE6BB6255C4465BC36C7293)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/WEtpHeRTTtSXdTzIaxBKzg/en-us_image_0000003600141981.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1820364E3F9CC2F120383C743F0EBB6AB47FBC795468E82D24F7A6DB5AA89467)
 
 点击该线程名后面的跳转按钮，跳转到VSyncGenerator线程的Running详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Yq87IJARQaC2H4kuSfFj-Q/zh-cn_image_0000002810392250.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D33F39971634A3DF8049DE11DDACBDF07D2BA0FA06463BAA0CE2F868221E157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/qKyIAwxwSqG_x3oM-p_o9g/en-us_image_0000003600201523.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A51D920E0A3833ABED3F0DF5C3779E5B0E89195F11D3C6712E4AC202137454)
 
 放大该区域，并点击该Running前面的Runnable，可看到详情中没有WakeUP From Tid，表示该线程此刻Running不是被其他线程唤醒的，且上一个状态是Sleeping，说明这条唤醒链路就断了。若该链路断掉，则需要回到主线程运行空闲的区域中，从后往前，继续上述查找步骤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pw5tujRFSrqDwW-NfLNfXQ/zh-cn_image_0000002838672179.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=18555DC66D04F260F709536FC3C27461EB8A1E4A414F2928D3C274099996746C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Vl6zbDqQQQaZA2X11HffNg/en-us_image_0000003600082035.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=375A6AA073FE7D203F534A342E90B157880BE09F2CFDAE3783D1412933BD90B9)
 
 再次点击"存在大量等待时间无法诊断，请您确认"，回到主线程的空闲范围内，从后往前，继续找到上一个Running前面的Runnable，查看详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ft9NmTumRYexzDn6-2dY6w/zh-cn_image_0000002838672201.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=908245081DA87A476C79354B8C7BDC835BC6DADADA3FE127E0983DF2014FC2BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ri4eXIKBTrmKvepU2r3ZzA/en-us_image_0000003600141982.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=94584FC857B6E68E5251364A1EE8F1F08E1B60029984C2EDFDED86AF7C253935)
 
 通过WakeUP From Tid，可以看到是OS_FFRT_2_1线程唤醒的主线程，点击后面的跳转按钮，跳转到对应线程的运行泳道。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/m3oElmkMQuWw3_EKSG9kKA/zh-cn_image_0000002838552149.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=95912093F7FCF05F584B33F0697C4DAF161B232A7BED46491081A056210C552A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8QCKXm7MTfO-n6iugntDlg/en-us_image_0000003600201524.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9259164C062A6E7D5A0AA06F59399EAA93EA6EB0EAA92CC5FAF1FDF650C3B9)
 
 可以看到上一个状态是Runnable（Preempted），可能是CPU的时间片调度用完了，可继续查看该状态的前一个线程状态是否为Running。如果是，则缩小该区域，观察该线程是否连续在Running，并找到连续Running的开始时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/83arH6NoTpuuB_Aswke_lw/zh-cn_image_0000002810392246.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAC621F0FB2E181B815AF5E5B6C20404C3496C9D685B0C0E4B10B25A353FDF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7k_n0eOiSseBjeT0XVqwQw/en-us_image_0000003600082036.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C207815390AEFBFF4B97F76A2C236BEF8E29A688A92076718E3E52699A96618)
 
 通过连续Running的开始时间的第一个Running前面的Runnable，继续找线程唤醒关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/s4Ca2QSgRN2F9a7DmQQNlQ/zh-cn_image_0000002810552238.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E4B13B5E538ECE026551E4A3BCF2AE8D13A8ED2CC04846E0A4F8FBF885DA85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/M18M2cBPSFS1v2B0UI-toA/en-us_image_0000003600141983.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B00B1A9923722C1F3DF46922957908142ED5B437BB341F3880BF5D79C566D5)
 
-查看Runnable详情中的WakeUP From Tid，可发现此刻Running的线程是主线程的唤醒的，将该子线程泳道收藏，并通过跳转按钮找到主线程唤醒该子线程的位置。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/VczpP_dTTOajNhLTGGTJyQ/zh-cn_image_0000002838552181.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B1DAE18CD62A97BC2F4A5EB368F5407FE26E7827F0ECCE9120B5D9A58BB58B)
+查看Runnable详情中的WakeUP From Tid，可发现此刻Running的线程是主线程的唤醒的，将该子线程泳道收藏，并通过跳转按钮找到主线程唤醒该子线程的位置。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/S3WdnUQcTEmut24Zael8rg/en-us_image_0000003600201525.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE9CADBD183430DC0C1868E1E8A2D5877D30361BE007BA2F8A5E5625EB092680)
 
 可以看到该空闲时间段，主要是在等待子线程OS_FFRT线程执行耗时任务导致，需要开发者判断主线程是否依赖子线程的返回，如果主线程依赖子线程返回，需要优化子线程的函数耗时，或者将耗时任务提前执行。
 

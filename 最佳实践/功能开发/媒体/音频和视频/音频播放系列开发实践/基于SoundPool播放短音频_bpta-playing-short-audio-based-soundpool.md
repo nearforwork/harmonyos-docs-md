@@ -6,7 +6,7 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
 
 本文是音频播放系列文章的第5篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fpRVr8sWRBCsr4KIjlR71Q/zh-cn_image_0000002810605386.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64073913A454530DFB295C45DA96FDF88DC2EBF1E64145943F8D44929C90B2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/f6ZdGcyTS-mXHyvxUZHCuQ/en-us_image_0000003600081502.png?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC234E0BD4D1B1772116007DCE5C9875D8568F33B072D353CCE0CFF0632897BC)
 
 ## 规格与限制
 

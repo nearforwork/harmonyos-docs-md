@@ -20,14 +20,16 @@ async function read() {
   let path = context.filesDir; // Path of the file
 
   const filePath = path + '/voice_call_data.wav'; // Prohibit the file from being played silently
-  try {
-    let file: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_ONLY); // Open the file
-    let buf = new ArrayBuffer(bufferSize);
-    let readSize: number = await fileIo.read(file.fd, buf); // Read the file content
-  } catch (error) {
-    let err = error as BusinessError;
-    hilog.warn(0x000, 'testTag', `openSync or read failed, code=${err.code}, message=${err.message}`);
-  }
+  let file: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_ONLY); // Open the file
+  let arrayBuffer = new ArrayBuffer(bufferSize);
+  fileIo.read(file.fd, arrayBuffer).then((readSize: number) => { // Read the file content
+    let buf = buffer.from(arrayBuffer, 0, readSize);
+    console.info(`Succeeded in reading file data. The content of file: ${buf.toString()}`);
+  }).catch((err: BusinessError) => {
+    console.error(`Failed to read file data. Code: ${err.code}, message: ${err.message}`);
+  }).finally(() => {
+    fileIo.closeSync(file); // Close the file to avoid fd leak
+  });
 }
 ```
 

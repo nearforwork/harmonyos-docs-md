@@ -6,16 +6,23 @@
 
 在AOP中，定义切面（aspect）封装横切关注点，无需直接修改业务逻辑代码。这种方式在不修改源代码的前提下添加功能，常用于剥离业务代码和非业务代码，如参数校验、日志记录、性能统计等，以实现更好的代码解耦。
 
-HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-util#aspect11)，该类包含addBefore()、addAfter()和replace()接口。这些接口允许在运行时对类方法进行前置插桩、后置插桩和替换实现，为开发者提供了更加灵活的操作方式。在具体业务场景中，不同的需求可能需要不同的埋点功能和日志记录。通过调用addBefore()、addAfter()和replace()接口，可以实现对类方法的各种功能增强和定制化需求：
+HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-util#aspect11)类，该类包含addBefore()、addAfter()和replace()接口。这些接口允许在运行时对类方法进行前置插桩、后置插桩和替换实现，为开发者提供了更加灵活的操作方式。在具体业务场景中，不同的需求可能需要不同的埋点功能和日志记录。通过调用addBefore()、addAfter()和replace()接口，可以实现对类方法的各种功能增强和定制化需求：
 
-* [方法参数校验](#section087691214917)，可以在方法执行前或执行后进行参数校验，确保参数和返回值的合法性。
-* [统计方法执行次数、时间](#section2641205324412)，可以在方法执行前后插入统计逻辑，记录执行时间和次数。通过组合使用addBefore()和addAfter()接口，可以方便地实现方法执行情况的监控和统计，为性能优化提供数据支持。
-* [校验方法返回值](#section1160718122503)，可以对方法的返回值进行校验。在addAfter()的回调参数中，第二个参数为原方法的返回值，可校验该返回值。
-* [在方法中校验成员变量](#section9742181635910)，在方法执行时，检查成员变量以确保数据完整和准确，从而及时发现并处理潜在问题。
-* [替换方法实现](#section188512613119)，使用AOP的replace()接口，动态替换原有方法的实现逻辑。这种机制可在不改变原有方法调用的情况下，实现方法功能的替换或增强，便于项目功能扩展。
-* [替换子类继承的方法实现](#section7971133114214)，可以利用replace()接口以子类为targetClass参数，替换子类方法的实现。
-* [拉起应用时获取目标包名信息](#section636212218413)，可以在应用启动时获取并记录目标包名信息。通过调用addBefore()接口，实现应用启动过程的监控和记录，为性能优化和故障排查提供帮助。
-* [对系统SDK的接口插桩](#section8383163112217)，通过使用addBefore()接口，可以对系统SDK的接口进行插桩或者替换。
+* [场景1：方法参数校验](#场景1方法参数校验)，可以在方法执行前或执行后进行参数校验，确保参数和返回值的合法性。
+
+* [场景2：统计方法执行次数、时间](#场景2统计方法执行次数时间)，可以在方法执行前后插入统计逻辑，记录执行时间和次数。通过组合使用addBefore()和addAfter()接口，可以方便地实现方法执行情况的监控和统计，为性能优化提供数据支持。
+
+* [场景3：校验方法返回值](#场景3校验方法返回值)，可以对方法的返回值进行校验。在addAfter()的回调参数中，第二个参数为原方法的返回值，可校验该返回值。
+
+* [场景4：在方法中校验成员变量](#场景4在方法中校验成员变量)，在方法执行时，检查成员变量以确保数据完整和准确，从而及时发现并处理潜在问题。
+
+* [场景5：替换方法实现](#场景5替换方法实现)，使用AOP的replace()接口，动态替换原有方法的实现逻辑。这种机制可在不改变原有方法调用的情况下，实现方法功能的替换或增强，便于项目功能扩展。
+
+* [场景6：替换子类继承的方法实现](#场景6替换子类继承的方法实现)，可以利用replace()接口以子类为targetClass参数，替换子类方法的实现。
+
+* [场景7：拉起应用时获取目标包名信息](#场景7拉起应用时获取目标包名信息)，可以在应用启动时获取并记录目标包名信息。通过调用addBefore()接口，实现应用启动过程的监控和记录，为性能优化和故障排查提供帮助。
+
+* [场景8：对系统SDK的接口插桩](#场景8-对系统sdk的接口插桩)，通过使用addBefore()接口，可以对系统SDK的接口进行插桩或者替换。
 
 本文将介绍对应接口的基本原理，并具体说明如何在上述业务场景中使用运行时插桩接口对类方法进行埋点和添加日志。
 
@@ -23,31 +30,35 @@ HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](ht
 
 addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语义，即类的静态方法是类的属性，类的实例方法是类的原型对象(prototype)的属性。
 
-**图1**class的ECMAScript语义示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/I957j_VwSf-SRiPoO3gElg/zh-cn_image_0000002838552847.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85E026F16C3088235D2A6F3FD31302558FA21C071DC8DE65B28D9654147653A "单击放大")
+**图1** class的ECMAScript语义示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZmeQHKzeRE6uj1wqSKVEAw/en-us_image_0000003600141378.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=71B586CAC9F8164D7A9FDDFB086BE8ED5F03B6576BBF5348DFE1C7B17F6B5FE4)
 
 ### 原理解析
 
 类的实例有一个属性__proto__（称为原型），它是指向类的prototype的引用，如图2所示。实例调用方法时，会通过__proto__找到类的prototype，再在prototype中找到方法并执行。类的原型对象prototype被所有实例共享，因此修改原型对象中的方法会影响所有实例。
 
-**图2**类的实例化示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xqRsAN_kRSCXscvd2TEdwQ/zh-cn_image_0000002838672861.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E342043AB4C6CA54967C83741C591376015FEFAD949AF8EF3D22C28158FA146F "单击放大")
+**图2** 类的实例化示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/dbex8fLUR-eEG7V5fXQFoA/en-us_image_0000003600199920.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DB027F332C228CFF27435153F97C3D6EAC3DCF1B21D6A030DDE248A1791EFB)
 
 原型对象也有原型_proto_。类的继承通过原型实现。实例方法调用时，会在原型链上查找方法，找到后执行调用。具体如图3所示。
 
-**图3**类的原型与继承   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ii7L2iBXR4e19I5CD-lUUw/zh-cn_image_0000002810392914.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B58F7EE34DB5C41F047F81FD3782A7F2117A2A03DCB1561E4CEA162519D812 "单击放大")
+**图3** 类的原型与继承
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3Qb0O1YrTQiMmnqeKFh47g/en-us_image_0000003600081432.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=24EF11E88FEEDD081EED9A642B61149E1CAE3D29459033E8B2FBE10EA26AEE1E)
 
 插桩和替换的操作是将回调参数与原方法组合成新函数，再用新函数替换原方法。具体如图4所示。
 
-**图4**插桩和替换原理示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/EamHUB_aTO2NBKVQlLT7yw/zh-cn_image_0000002810552928.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=003D4BFD2F50F96939307CBE3989DE12710E65A509DC1364783DB569EA312F08 "单击放大")
+**图4** 插桩和替换原理示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/aQiidN5xSgqJfArYC3rL0w/en-us_image_0000003600141379.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E173BFC1B9E70AF308D288D467CE99D90C7CF040472C4803D0F3E9E976CF9EA)
 
 ### 接口原理的伪代码示例
 
 **addBefore: 类方法前插桩**
 
-```typescript
+```TypeScript
 // Instrument before class method execution
 static addBefore(targetClass, methodName, isStatic, before): void {
   let target =  isStatic ? targetClass : targetClass.prototype;
@@ -64,7 +75,7 @@ static addBefore(targetClass, methodName, isStatic, before): void {
 
 **addAfter: 类方法后插桩**
 
-```typescript
+```TypeScript
 // Instrument after class method execution
 static addAfter(targetClass, methodName, isStatic, after) : void {
   let target =  isStatic ? targetClass : targetClass.prototype;
@@ -81,7 +92,7 @@ static addAfter(targetClass, methodName, isStatic, after) : void {
 
 **replace: 替换类方法**
 
-```typescript
+```TypeScript
 static replace(targetClass, methodName, isStatic, instead) : void {
   let target =  isStatic ? targetClass : targetClass.prototype;
   // Define a new function that only executes "instead" inside.
@@ -107,7 +118,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 1. 在class A中，封装其基础能力，此处为获取数组指定下标的元素。
 
-   ```typescript
+   ```TypeScript
    // baseAbility.ts
    export class A {
      getElementByIndex<T>(arr: Array<T>, idx: number): T {
@@ -118,7 +129,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 2. 在主界面中集成基础能力，并校验参数类型、判断下标是否越界。
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import { util } from '@kit.ArkTS';
    import { A } from '../components/baseAbility';
@@ -166,14 +177,14 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 1. 统计执行次数。
 
-   ```typescript
+   ```TypeScript
    // somePackage.ets
    export class Test {
      foo(){}
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import { util } from '@kit.ArkTS';
    import { Test } from '../components/somePackage';
@@ -214,7 +225,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 2. 统计执行时间。
 
-   ```typescript
+   ```TypeScript
    // somePackage1.ets
    export class Test1 {
      doSomething() { // instance method
@@ -226,7 +237,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index2.ets
    import {util} from '@kit.ArkTS';
    import { Test1 } from '../components/somePackage1';
@@ -277,7 +288,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 1. 对三方库方法返回的网址进行校验，校验不通过的抛出异常。
 
-   ```typescript
+   ```TypeScript
    // someThirdParty.ets
    export class WebHandler {
      getWebAddrHttps(): string {
@@ -288,7 +299,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import {util} from '@kit.ArkTS';
    import { WebHandler } from '../components/someThirdParty';
@@ -322,7 +333,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
 
 1. 在getInfo()方法中校验Person类的name和age属性是否正常。
 
-   ```typescript
+   ```TypeScript
    // somePackage.ets
    export class Person {
      name: string;
@@ -337,7 +348,7 @@ static replace(targetClass, methodName, isStatic, instead) : void {
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import {util} from '@kit.ArkTS';
    import { Person } from '../components/somePackage';
@@ -373,7 +384,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
 1. 修改foo()方法中的打印日志。
 
-   ```typescript
+   ```TypeScript
    export class Test2 {
      foo(arg: string) {
        console.log(arg);
@@ -381,7 +392,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import {util} from '@kit.ArkTS';
    import { Test2 } from '../components/somePackage';
@@ -417,7 +428,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
 1. Base有两个子类Child1和Child2，两个子类都继承了foo()方法。需要修改Child1的foo()的实现，但不影响Base和Child2的foo()方法。
 
-   ```typescript
+   ```TypeScript
    // base.ets
    export class Base {
      foo() {
@@ -426,13 +437,13 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // child1
    import {Base} from './base';
    export class Child1 extends Base {}
    ```
 
-   ```typescript
+   ```TypeScript
    // child.ets
    import {Base} from './base';
    export class Child extends Base {
@@ -444,7 +455,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
 1. Child类继承了Base类的获取实时位置方法，但测试发现Child类的getCurrentLocation()方法在实际场景中调用非常频繁，需要控制调用频率。采取的措施是修改Child类的getCurrentLocation()方法的实现，通过缓存位置信息来减少系统接口的调用次数。具体实现为：如果从上次调用到现在的时间不足60秒，则直接返回缓存的位置信息；否则，调用系统接口获取新的位置信息并更新缓存。
 
-   ```typescript
+   ```TypeScript
    import { geoLocationManager } from "@kit.LocationKit";
    export class Base1 {
      getCurrentLocation() {
@@ -453,7 +464,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // child.ets
    import {Base1} from "./base";
    export class Child extends Base1 {
@@ -461,7 +472,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    }
    ```
 
-   ```typescript
+   ```TypeScript
    // index.ets
    import { util } from '@kit.ArkTS';
    import { geoLocationManager } from "@kit.LocationKit";
@@ -494,6 +505,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 > 访问设备的位置信息，必须申请以下权限，并且获得用户授权：
 >
 > * ohos.permission.LOCATION
+>
 > * ohos.permission.APPROXIMATELY_LOCATION
 >
 > 具体方法可参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-user-authorization)。
@@ -510,7 +522,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
 1. 通过类实例的constructor属性获取类对象。
 
-   ```typescript
+   ```TypeScript
    // EntryAbility.ets
    import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -539,6 +551,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 系统SDK的接口暴露有以下两种方式：
 
 * 场景1：直接暴露类和类方法，外部通过类的实例化或者实例调用系统能力，如AppStorage、UIAbilityContext等。
+
 * 场景2：声明namespace，并在namespace内暴露方法，如window、router等。
 
 对于第一种场景，可以接将类名、类方法名传给util.Aspect。如果类未导出，仅有类的示例，可参考场景7，通过实例的构造方法返回传参。
@@ -549,41 +562,41 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
 * 对于场景2，以window.createWindow()插桩为例，可以将window的相关需要插桩的方法封装成包装类，再对包装类进行插桩。
 
-  ```typescript
+  ```TypeScript
   // WindowWrap.ets
 
   import { window } from '@kit.ArkUI';
   import { util } from '@kit.ArkTS';
 
   export class WindowWrap {
-    private static instance: WindowWrap = new WindowWrap();
+   private static instance: WindowWrap = new WindowWrap();
 
-    private constructor() {
-    }
+   private constructor() {
+   }
 
-    public static getInstance() {
-      return WindowWrap.instance;
-    }
+   public static getInstance() {
+     return WindowWrap.instance;
+   }
 
-    public createWindow() {
-      let config: window.Configuration = {
-        name: 'test',
-        windowType: window.WindowType.TYPE_DIALOG
-      }
-      window.createWindow(config, () => {
-        // do something
-      })
-    }
+   public createWindow() {
+     let config: window.Configuration = {
+       name: 'test',
+       windowType: window.WindowType.TYPE_DIALOG
+     }
+     window.createWindow(config, () => {
+       // do something
+     })
+   }
   }
 
   util.Aspect.addBefore(WindowWrap, 'createWindow', false, (instance: WindowWrap): void => {
-    console.info('addBefore createWindow');
+   console.info('addBefore createWindow');
   })
   ```
 
 * 对于场景2，以window.createWindow()插桩为例，也可以自行封装入参为namespace的Aspect接口供插桩使用。
 
-  ```screen
+  ```TypeScript
   // NameSpaceAspect.ts
 
 
@@ -646,7 +659,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
   }
   ```
 
-  ```screen
+  ```TypeScript
   // WindowAop.ts
 
   import { window } from '@kit.ArkUI';
@@ -672,11 +685,14 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 ## 附录：接口使用注意事项
 
 1. 插桩的目标类通常需要导入。对于没有导出的场景，如果有实例，可以通过实例的constructor属性获取目标类。
+
 2. 插桩的目标方法名不得混淆，以确保插桩接口的正确运行。
+
 3. 对父类进行插桩会影响所有子类；对子类进行插桩不会影响父类（无论方法是否继承自父类），但会影响该子类的所有子类。
+
 4. 接口的第四个参数是回调函数，回调函数的第一个参数是执行方法调用的this对象。如果通过该对象调用原方法且没有退出机制，容易导致无限递归。若需调用原方法，建议在接口调用前将其存储起来。不推荐的用法如下示例。
 
-   ```typescript
+   ```TypeScript
    class Test {
      foo() {}
    }
@@ -689,7 +705,7 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
 
    如果有需要调用原方法的场景，实现方法参考如下示例。
 
-   ```typescript
+   ```TypeScript
    class Test {
      foo() {}
    }
@@ -701,10 +717,9 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    });
    ```
 
-
 5. 不推荐对ArkUI的struct进行方法插桩、替换。因为ArkUI的struct从设计上是一种介于函数和类之间的特殊存在，在编译时会进行中间码的转换，该转换可能会导致开发态的对象、方法在运行时并不存在，导致插桩、替换失败。虽然目前struct底层实现是类，使用接口可能也不会导致编译报错，但是仍然不推荐对struct的方法插桩/替换实现，因为可能随着ArkUI的演进，底层实现会改变，从而导致一些难以预料的问题。以下代码是错误示例。
 
-   ```typescript
+   ```TypeScript
    // Counterexample
    @Component
    struct Index {
@@ -720,10 +735,9 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    });
    ```
 
-
 6. 由于addAfter()的回调参数的返回值会劫持原方法的返回值，因此需要在回调参数中返回与原方法匹配的返回值。如果不修改返回值，请直接返回原方法的返回值（即回调参数的第二个参数）。
 
-   ```typescript
+   ```TypeScript
    // Example of unrecommended usage:
    class Test {
      foo(): string {
@@ -748,10 +762,12 @@ replace()的第四个参数是回调函数，该回调函数会代替原方法�
    })
    ```
 
+7. 接口不限制对系统提供的类方法进行插桩。只要类和方法在运行时是实际存在的对象，并且方法的属性描述符的writable字段为true，就可以使用对应接口进行插桩和替换。
 
-7. 接口不限制对系统提供的类方法进行插桩。只要类和方法在运行时是实际存在的对象，并且方法的属性描述符的writable字段为true，就可以使用对应接口进行插桩和替换。 说明
+   > 说明
    >
    > 如果类方法的属性描述符的writable字段为false，比如冻结(freeze) 的场景， 则不能调用接口操作这个类方法。
    >
    > 方法的属性描述符的writable字段默认为true。
 8. 使用Aspect类接口进行插桩，对AoT和JIT编译后的性能没有明显影响。
+

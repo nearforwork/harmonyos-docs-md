@@ -8,7 +8,7 @@ System窗口支持实时展示注册在被选World下的System信息，以及其
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/55bckFWCRk2HoDuHS25v3g/zh-cn_image_0000002526447331.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D559A25A28E2C7E1943802436A3B33BBF5CE10F43FD83A89B6593D20DA1235E2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/55bckFWCRk2HoDuHS25v3g/zh-cn_image_0000002526447331.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE63804C88D2358F7814840003AE928EB90645DC1A1062197E0C01964140509F "点击放大")
 
 |界面|说明|
 |:-----|:------------------------------------------------------------------|

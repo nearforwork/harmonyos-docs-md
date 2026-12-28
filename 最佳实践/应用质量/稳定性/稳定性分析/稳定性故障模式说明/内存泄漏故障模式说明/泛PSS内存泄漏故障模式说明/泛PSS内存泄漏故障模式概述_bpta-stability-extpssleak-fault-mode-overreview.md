@@ -33,7 +33,7 @@
 开发者可以按需订阅相关故障事件：
 
 * 订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)，故障事件中包含应用申请的泛PSS内存以及各子类型内存信息，同时会根据应用发生故障时的内存分布附带Smaps、DMA、GPU等基础维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
-* 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-killed-events)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。 开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
+* 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-killed-events)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
 ### 订阅资源泄漏事件
 

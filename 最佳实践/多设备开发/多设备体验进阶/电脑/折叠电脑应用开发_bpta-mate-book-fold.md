@@ -2,7 +2,7 @@
 
 ## 概述
 
-HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键盘](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/foldable-pc-0000002322600098#虚拟键盘)的交互方式，融合了一体机、笔记本和平板三种设备的使用体验，在形态创新与交互体验方面有所提升。
+HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键盘](https://developer.huawei.com/consumer/cn/doc/design-guides/foldable-pc-0000002322600098#虚拟键盘)的交互方式，融合了一体机、笔记本和平板三种设备的使用体验，在形态创新与交互体验方面有所提升。
 
 除传统电脑的基础功能外，该设备还具备以下核心特性：
 
@@ -10,17 +10,20 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 2. 交互设计：在半折叠态下，上下两块屏幕均可独立操作。用户可点击桌面右下角键盘图标，或通过八指及以上多指触控屏幕唤起全尺寸虚拟键盘，获得传统电脑的操作体验。
 
-3. 屏幕显示方向：半折叠态仅支持固定显示方向，不支持屏幕旋转；展开态支持三种屏幕显示方向（[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)）：横屏（1-LANDSCAPE）、反向横屏（3-LANDSCAPE_INVERTED）和竖屏（0-PORTRAIT），且默认开启屏幕旋转，无法关闭。
+3. 屏幕显示方向：半折叠态仅支持固定显示方向，不支持屏幕旋转；展开态支持三种屏幕显示方向（display.[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)）：横屏（1-LANDSCAPE）、反向横屏（3-LANDSCAPE_INVERTED）和竖屏（0-PORTRAIT），且默认开启屏幕旋转，无法关闭。
 
 > 说明
 >
 > 当磁吸键盘贴附在下屏时，设备进入半折叠态（唤起全尺寸键盘），此时下屏无法使用。
+>
+> 部分折叠电脑产品（如MateBook Fold S）还配有一块背部外屏，可作为辅助信息看板，供用户浏览轻量化信息。
 
-当前折叠电脑产品主要为MateBook Fold系列。
+当前折叠电脑产品主要为MateBook Fold系列和MateBook Fold S系列。
 
 |产品名称|示意图|
-|:------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**MateBook Fold系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/gWi2SaW_RUOssjjwlVwVBg/zh-cn_image_0000002838651017.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=725A7EAB4A6BBC9794A25E20AA6FB93B648124426B23C88E93CE0BD377C580BF)|
+|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|**MateBook Fold系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/b5OaGEIlSLmemUb3ffyV9w/en-us_image_0000003600081834.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72E05E670D05E3AD617EE73F49C1FF848376BA8DD13AC47E1A0678ABE8F54C7)|
+|**MateBook Fold S系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/N8502dCLT_iefwiyB-IXzA/en-us_image_0000003600141781.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D63131B7CF5AE96C7547CFA47CD49D38D24DFE4439CB6A588BB8FF58E81531)|
 
 > 说明
 >
@@ -28,89 +31,112 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 ## 产品硬件参数
 
-本章将以MateBook Fold产品为例，介绍折叠电脑的屏幕尺寸、相机、折叠能力等硬件参数信息。
+本章将以MateBook Fold产品和MateBook Fold S产品为例，介绍折叠电脑的屏幕尺寸、相机、折叠能力等硬件参数信息。
 
 ### 屏幕规格信息
 
 折叠电脑在不同折叠状态下，分辨率、屏幕宽度等属性存在差异，具体说明如下：
 
-* 在半折叠态（关闭全尺寸键盘）下，设备拥有上下两个屏幕，其中上屏的displayId为0，下屏的displayId为999；而在半折叠态（唤起全尺寸键盘）和展开态下，仅显示displayId为0的屏幕。
+* 折叠电脑使用时存在一个包含"启动"按钮的底部快捷栏，但在不同折叠电脑形态下，快捷栏占用的宽度和位置不同，屏幕可用宽高（[availableWidth/availableHeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)）也会随之变化。
 
-* 折叠电脑底部工具栏高度固定为118px，但在不同折叠电脑形态下，工具栏占用的宽度和位置不同，屏幕可用宽高（[availableWidth/availableHeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)）也会随之变化。
+* 折叠电脑外接显示器时，会自动进入横向展开态布局，且屏幕方向为反向横屏，此时折叠电脑默认作为主显示器，外接屏幕作为副显示器。可使用[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowproperties9)方法获取当前窗口的属性[WindowProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#windowproperties)，通过其中的displayId字段，判断窗口所在的显示器。
 
-* 折叠电脑外接显示器时，会自动进入横向展开态布局，且屏幕方向为反向横屏，此时折叠电脑默认作为主显示器（displayId为0），外接屏幕作为副显示器（displayId与接入的端口有关）。可使用[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowproperties9)方法获取当前窗口的属性[WindowProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#windowproperties)，通过其中的displayId字段，判断窗口所在的显示器。
+* MateBook Fold S拥有一块1:1的方形外屏。
 
 **半折叠态屏幕规格信息**
 
-|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)|0(0度)|0(0度)|0(0度)|1(90度)|2(180度)|3(270度)|
+|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)| |0(0度)|0(0度)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:-----------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|设备形态|设备形态|半折叠态（唤起全尺寸键盘）|半折叠态（关闭全尺寸键盘）|半折叠态（关闭全尺寸键盘）|NA|NA|NA|
-|半折叠态效果图|半折叠态效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/TrBhAeoJSrqZPx2XcYo_Bg/zh-cn_image_0000002838771029.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4DCAE4E548D5AAEDF2A789D269B9871178BF9F1500C385E8B4CF94068AF215)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/QVMVrD_gShuWIkGzsefUbg/zh-cn_image_0000002810651100.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4139F928A1F154DABBBA6ED5F997E25C22FD593426C791B0DF4AE81839331A72)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/RO_JoejWS8q6NMcfJBPfNA/zh-cn_image_0000002810651100.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C48AB184866EF10D211F90A3ADD41C6D922E304FE0B2120304871500077D01)|NA|NA|NA|
-|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)|竖屏PORTRAIT|竖屏PORTRAIT|竖屏PORTRAIT|NA|NA|NA|
+|设备形态| |半折叠态（唤起全尺寸键盘）|半折叠态（关闭全尺寸键盘）|半折叠态（关闭全尺寸键盘）|NA|NA|NA|
+|半折叠态效果图| |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/B-ZdTr85S2aTsPRjLyleIA/en-us_image_0000003600201323.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=76523F2573D831CB985139C4D32EA0C1492C78A268B18140A3AAE24824CDE304)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2wfSk85NSK6vypV44IxU7g/en-us_image_0000003600081835.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC786CF64ED800FF603C6C61538DE216068C231EDF440D84ACEC7397B7445EB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wbs0AmhkREa5tL_cmKI3MQ/en-us_image_0000003600081835.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D4AEBA3F88E8F7B9D5AFF684940B391599BFE96077ABC9796D774CB9A0A5CC)|NA|NA|NA|
+|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)| |竖屏PORTRAIT|竖屏PORTRAIT|竖屏PORTRAIT|NA|NA|NA|
 |MateBook Fold|分辨率（px）|2472*1608|2472*1608|2472*1606|NA|NA|NA|
-|MateBook Fold|分辨率（vp）（向下取整）|1373*893|1373*893|1373*892|NA|NA|NA|
-|MateBook Fold|屏幕可用宽高（px）|2472*1490（底部工具栏高度118px）|2472*1608|2472*1488（底部工具栏高度118px）|NA|NA|NA|
-|MateBook Fold|屏幕可用宽高（vp）（向下取整）|1373*827|1373*893|1373*826|NA|NA|NA|
-|MateBook Fold|[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|NA|NA|NA|
+| |分辨率（vp）（向下取整）|1373*893|1373*893|1373*892|NA|NA|NA|
+| |屏幕可用宽高（px）|2472*1490（底部快捷栏高度118px）|2472*1608|2472*1488（底部快捷栏高度118px）|NA|NA|NA|
+| |屏幕可用宽高（vp）（向下取整）|1373*827|1373*893|1373*826|NA|NA|NA|
+| |[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|NA|NA|NA|
 |MateBook Fold S|分辨率（px）|2160*1574|2160*1574|2160*1572|NA|NA|NA|
-|MateBook Fold S|分辨率（vp）（向下取整）|1107*807|1107*807|1107*806|NA|NA|NA|
-|MateBook Fold S|屏幕可用宽高（px）|2160*1446（底部工具栏高度118px）|2160*1574|2160*1444（底部工具栏高度118px）|NA|NA|NA|
-|MateBook Fold S|屏幕可用宽高（vp）（向下取整）|1107*741|1107*807|1107*740|NA|NA|NA|
-|MateBook Fold S|[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|NA|NA|NA|
+| |分辨率（vp）（向下取整）|1107*807|1107*807|1107*806|NA|NA|NA|
+| |屏幕可用宽高（px）|2160*1446（底部快捷栏高度128px）|2160*1574|2160*1444（底部快捷栏高度128px）|NA|NA|NA|
+| |屏幕可用宽高（vp）（向下取整）|1107*741|1107*807|1107*740|NA|NA|NA|
+| |断点|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|NA|NA|NA|
 
 **展开态屏幕规格信息**
 
-|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)|0(0度)|1(90度)|2(180度)|3(270度)|3(270度)|
-|:-----------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|设备形态|设备形态|竖向展开态|横向展开态|NA|横向展开态|外接显示器|
-|展开态效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/dZ6MlQbKRLW7AaMa55Pxpw/zh-cn_image_0000002810491098.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=80309B484DC3AB718B3792BB42410BB51D31D7D7CDB7DF99F1D06F7512296A21)|展开态效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/0YtArb81SeuoEVAg9Imzuw/zh-cn_image_0000002810491098.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5A9AC363DCF0D4EF745E48E24493E2B92546C25105FAE69B9BF0D02E104FC1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Y-fScNacQg6CIXiXdoqqbQ/zh-cn_image_0000002838651019.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46728FE71054B1ED5DF20EAB41AA60BD6595FBC2C03921B6945A8BDBBB548B7)|NA|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/htbE8JfuRa6uxxP1P_fRuw/zh-cn_image_0000002838771031.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F23EA2CFAC880A35B286D5825796A5FAE0E87C0D674D7BF9899BF2D340FCA37)|
-|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)|竖屏PORTRAIT|横屏LANDSCAPE|NA|反向横屏LANDSCAPE_INVERTED|反向横屏LANDSCAPE_INVERTED|
+|屏幕旋转角度[rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)| |0(0度)|1(90度)|2(180度)|3(270度)|3(270度)|
+|:-----------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|设备形态| |竖向展开态|横向展开态|NA|横向展开态|外接显示器|
+|展开态效果图| |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/SY0aqwhOTwyYy0GA-cUdPg/en-us_image_0000003600141782.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B848F4FED66F90D169D1BCDFCFA59148089467EBE24EE8D70A1B2D29D48B7E42)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zhkLMM12SHyDfqG7-06-0A/en-us_image_0000003600201324.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=03B199D5A9406CA91C159C2C3DA5A27A2B30B034AF06EBFDEBCECEBC33C5571B)|NA|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/efQcWZXZR3iMWR2n5GQBDw/en-us_image_0000003600081836.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A21791577F257FC271C1E6F85B78F59A65DCBD8DABEB12A9C1BF3A93B97A90B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WfCA1wAWTlKzhxb6x5ouzg/en-us_image_0000003600141783.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7E2D714E141A3812A956AEA43F19FB2BBE8A492C1B7BE653557AB9BA854432)|
+|屏幕方向[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)| |竖屏PORTRAIT|横屏LANDSCAPE|NA|反向横屏LANDSCAPE_INVERTED|反向横屏LANDSCAPE_INVERTED|
 |MateBook Fold|分辨率（px）|2472*3296|3296*2472|NA|3296*2472|3296*2472|
-|MateBook Fold|分辨率（vp）（向下取整）|1373*1831|1831*1373|NA|1831*1373|1831*1373|
-|MateBook Fold|屏幕可用宽高（px）|2472*3178（底部工具栏高度118px）|3296*2354（底部工具栏高度118px）|NA|3296*2354（底部工具栏高度118px）|3296*2354（底部工具栏高度118px）|
-|MateBook Fold|屏幕可用宽高（vp）（向下取整）|1373*1765|1831*1307|NA|1831*1307|1831*1307|
-|MateBook Fold|[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点lg|横向断点xl，纵向断点sm|NA|横向断点xl，纵向断点sm|横向断点xl，纵向断点sm|
+| |分辨率（vp）（向下取整）|1373*1831|1831*1373|NA|1831*1373|1831*1373|
+| |屏幕可用宽高（px）|2472*3178（底部快捷栏高度118px）|3296*2354（底部快捷栏高度118px）|NA|3296*2354（底部快捷栏高度118px）|3296*2354（底部快捷栏高度118px）|
+| |屏幕可用宽高（vp）（向下取整）|1373*1765|1831*1307|NA|1831*1307|1831*1307|
+| |[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点lg|横向断点xl，纵向断点sm|NA|横向断点xl，纵向断点sm|横向断点xl，纵向断点sm|
 |MateBook Fold S|分辨率（px）|2160*3240|3240*2160|NA|3240*2160|3240*2160|
-|MateBook Fold S|分辨率（vp）（向下取整）|1107*1661|1661*1107|NA|1661*1107|1661*1107|
-|MateBook Fold S|屏幕可用宽高（px）|2160*3112（底部工具栏高度118px）|3240*2032（底部工具栏高度118px）|NA|3240*2032（底部快捷栏高度128px）|3240*2032（底部快捷栏高度128px）|
-|MateBook Fold S|屏幕可用宽高（vp）（向下取整）|1107*1595|1661*1042|NA|1661*1042|1661*1042|
-|MateBook Fold S|[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|横向断点lg，纵向断点sm|NA|NA|
+| |分辨率（vp）（向下取整）|1107*1661|1661*1107|NA|1661*1107|1661*1107|
+| |屏幕可用宽高（px）|2160*3112（底部快捷栏高度128px）|3240*2032（底部快捷栏高度128px）|NA|3240*2032（底部快捷栏高度128px）|3240*2032（底部快捷栏高度128px）|
+| |屏幕可用宽高（vp）（向下取整）|1107*1595|1661*1042|NA|1661*1042|1661*1042|
+| |断点|横向断点lg，纵向断点lg|横向断点xl，纵向断点sm|NA|横向断点xl，纵向断点sm|横向断点xl，纵向断点sm|
 
-**常用接口**
+**折叠态屏幕规格信息（背部外屏）**
 
-* 获取屏幕对象相关接口
+|产品名称|屏幕规格信息|效果图|
+|:--------------|:----------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|MateBook Fold S|分辨率（px）：980*980 分辨率（vp）（向下取整）：326*326 横纵断点（横向断点*纵向断点）：sm*md|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HRjlqvojSG-T_v70fDBjnw/en-us_image_0000003600201325.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B26C098EDB4E12696EE961C9324B1960A7FA43CF82709857A655F3D64941045)|
 
-  [Display](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)对象中包含屏幕宽高，屏幕可用区域宽高等重要信息，对应的Display区域如下图所示：
+> 说明
+>
+> 应用页面适配背部外屏的开发场景，请参考小方形屏。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/BuJHs3CTTXmiRRE0cjhP-w/zh-cn_image_0000002810651102.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F4212AE4D39AE1F60693BBDE55A54BEF2425DEA69823B2BCDFFD2505C3875D)
+**获取屏幕对象常用接口**
 
-  |API|说明|
-  |:--------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-  |[display.getAllDisplays()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetalldisplays9)|获取所有的Display对象。不同设备形态下对应的Display区域如上图所示。|
-  |[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)|根据displayId获取对应的Display对象。具体的displayId可参考[屏幕规格信息](#屏幕规格信息)表格中屏幕ID行。 除半折叠态（关闭全尺寸键盘）分为上下两屏，上屏displayId为0，下屏displayId为999，其余状态折叠电脑屏幕的displayId均为0。|
-  |[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdefaultdisplaysync9)|获取当前默认的Display对象。除半折叠态（关闭全尺寸键盘）获取的Display对象为displayId为0的上屏，其余设备形态下获取的Display区域如上图所示。|
-  |[display.getPrimaryDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetprimarydisplaysync14)|获取主屏信息。对于折叠电脑，当外接屏幕时，获取的是当前主屏幕的Display对象；当没有外接屏幕时，获取的是设备自带屏幕中displayId为0的Display对象。|
-  |[display.on('add' | 'remove' | 'change')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayonadd--remove--change)|开启显示设备新增、移除、变化的监听。|
+[Display](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)对象中包含屏幕宽高，屏幕可用区域宽高等重要信息，对应的Display区域如下图所示。
 
-  > 说明
-  >
-  > display.on('add'|'remove'|'change')触发场景如下：
-  > * display.on('add')：半折叠态（唤起全尺寸键盘）->半折叠态（关闭全尺寸键盘），展开态->半折叠态，外接显示器。
-  >
-  > * display.on('change')：涉及Display变化，包括折叠状态、屏幕方向、可用区域变化等。
-  >
-  > * display.on('remove')：半折叠态（关闭全尺寸键盘）->半折叠态（唤起全尺寸键盘），半折叠态->展开态，取消外接显示器。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/A8CLGknrSCWhzDo9Ef9hAQ/en-us_image_0000003600081837.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=708CC32892D6ACFA069CEB2204B0FD8F9C268154CCEF37EDF5704E5D0A9B4462)
+
+|API|说明|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------|
+|[display.getAllDisplays()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetalldisplays9)|获取所有的Display对象。不同设备形态下对应的Display区域如上图所示。|
+|[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)|根据displayId获取对应的Display对象。|
+|[display.on('add' | 'remove' | 'change')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayonadd--remove--change)|开启显示设备新增、移除、变化的监听。|
+
+> 说明
+>
+> display.on('add'|'remove'|'change')触发场景如下：
+>
+> * display.on('add')：半折叠态（唤起全尺寸键盘）->半折叠态（关闭全尺寸键盘），展开态->半折叠态，外接显示器。
+>
+> * display.on('change')：涉及Display变化，包括折叠状态、屏幕方向、可用区域变化等。
+>
+> * display.on('remove')：半折叠态（关闭全尺寸键盘）->半折叠态（唤起全尺寸键盘），半折叠态->展开态，取消外接显示器。
 
 ### 相机硬件信息
 
-折叠电脑相机已预设默认的[相机镜头安装角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#相机镜头安装角度)，使用时需结合镜头角度与设备旋转角度进行适配，具体定义可参考[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)。当屏幕方向一致时，前置镜头角度与需设置的预览流旋转角度如下，不同设备状态下的相机参数保持一致。
+折叠电脑相机已预设默认的[相机镜头安装角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#相机镜头安装角度)，使用时需结合镜头角度与设备旋转角度进行适配，具体定义可参考[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)。当屏幕方向一致时，镜头角度与需设置的预览流旋转角度如下，不同设备状态下的相机参数保持一致。
+
+**前置镜头**
 
 |屏幕旋转角度（rotation）|0(0度)|1(90度)|3(270度)|
-|:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/LPsSnfehSdymVvspoS-27Q/zh-cn_image_0000002810491100.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F372C970E147C5706D4AAD8D16BAB4A60EAD0C6FF7668C86072E62A21D9532D) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/osLZ4wS_Tj2k1cr8vSWeqQ/zh-cn_image_0000002838651021.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9123BCCB6B91CBCA933F337F5D50F0B717F7AABDD6000E2FF6394F8115006FDC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YBkQ2ZgHRSim5FiJ-KBStg/zh-cn_image_0000002838771033.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0F58B2B1F128DAA6130C8D2B2B28D5A72665AC13EEB85FE31FC886183A063E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mkpOqtcFQmaG6BcpOEP61g/zh-cn_image_0000002810651104.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C082E49BF798A654D5DECDFC983FFA46571F41F68E79D7E4146658597ED19EAA)|
-|前置相机镜头角度|270°|270°|270°|
-|预览旋转角度|270°+0°=270°|270°+90° = 0°|270°+270° = 180°|
-|后置相机镜头角度|无后置相机|无后置相机|无后置相机|
+|:-----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/VgBEGFfxSpWDangoXb-Akw/en-us_image_0000003600141784.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B33BF8C2AA01FF16CACF94266BBD7D668D8F80DDBDAEB76949E52B13C24A5008) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/T6j8YnxbTPiUoyegALo6bQ/en-us_image_0000003600201326.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D158A89F0D14523132EC1897B31B00F9E026350F2D775E495565771BD2E9D16A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/h-g1FNncQRaZl8yjymCH6Q/en-us_image_0000003600081838.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=82857B4114083C6A7E0D4028F3C56BB3694ABAFAEE0EA57CB53D904B0C7F159C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/nIzd3zQpT8Gu1B7eKqYO0w/en-us_image_0000003600141785.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5836874D49FD34FAF7E4264D8E94EB4738D440C02A619EA20E9A868D934769)|
+|MateBook Fold 前置相机镜头角度|270°|270°|270°|
+|MateBook Fold 预览旋转角度|270°+0°=270°|270°+90° = 0°|270°+270° = 180°|
+|MateBook Fold S 前置相机镜头角度|0°|0°|0°|
+|MateBook Fold S 预览旋转角度|0°+0°=0°|0°+90°=90°|0°+270°=270°|
+
+**后置镜头**
+
+|屏幕旋转角度（rotation）|0(0度)|1(90度)|3(270度)|
+|:-----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/EoM-sAuaTS2BGBnaVUT62A/en-us_image_0000003600201327.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2FF22798097ED72644743891CFEE527D12A7A2EB525547853281F1B900975E9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/aMzr2JMdTCeB9iH0gV0ewQ/en-us_image_0000003600081839.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=079A5ABD8AFBD0788C68911409F05C553FE49F523D5FBCEE7EEA706B5B0C1B74)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/f-fWXgbVSgGW0LXkGytLNA/en-us_image_0000003600141786.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=718E4F81D579EF431236B5B3E5D309B14AAAE848569ED007064B51FD6BA8AF1C)|
+|MateBook Fold 后置相机镜头角度|无后置相机|无后置相机|无后置相机|
+|MateBook Fold S 后置相机镜头角度|90°|90°|90°|
+|MateBook Fold S 预览旋转角度|90°+0°=90°|90°+90°=180°|90°+270°=0°|
+
+> 说明
+>
+> MateBook Fold S产品由展开态->折叠态后，后置相机镜头会变为前置相机镜头。
 
 ### 设备折叠能力
 
@@ -120,7 +146,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 |设备形态|半折叠态（唤起全尺寸键盘）|半折叠态（关闭全尺寸键盘）|横向展开态|竖向展开态|
 |:-----------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/UrWwqqLuS66Eq3GO0jNpvw/zh-cn_image_0000002810491102.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F7846C02C89CE63E0CF0BA9F2CFC2E9F96D0C8F5AA54D3EEC75D0825281EC7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/AtnMvEtaTqa0QkuKUG9URw/zh-cn_image_0000002838651023.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=80722968B54C26195694AFE139EB972BAB0568A336533E0D5008A5A950D842B9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/IsGG5jOoTQ6ZDpOQyxUWUg/zh-cn_image_0000002838771035.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=944EF1DC82507366342079C2AC79B15B300C312944C9173C91DC735AFDF3792A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IL29IMJwQjiKEoTHDsvWqw/zh-cn_image_0000002810651106.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=815485AAE9160440083C49020D94D51FAFAA887F14DE7A35EFBB38775E702178)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NTLAltrHShym93POKdiVeQ/en-us_image_0000003600201328.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=292540DCF1C5300D853331BDB8244A5424C9D34075A06438934820FBF7E175C3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5Od0F89sQ8Gsl3t3iGX9hQ/en-us_image_0000003600081840.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=145A4472924A02EBF6CAFC46E2F9DBBF0CF37025CDEE013A66AA94B156F60E11)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/u4AD-qKiRtiTojzTlSI_Cg/en-us_image_0000003600141787.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1E943DB82DFA3F5F0B38916C2C2A0EC9C9DBCD2942916F0155431230B969B3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/-BBKsJlGT3mFWxFzWPpTgA/en-us_image_0000003600201329.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4F35D2F95CBCB7F1C9D7E01615B324426C22310865778016695847BCE293D1)|
 |isFoldable|true|true|true|true|
 |[FoldStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#foldstatus10)|FOLD_STATUS_HALF_FOLDED|FOLD_STATUS_HALF_FOLDED|FOLD_STATUS_EXPANDED|FOLD_STATUS_EXPANDED|
 |[FoldCreaseRegion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#foldcreaseregion10)|{"left":0,"top":1608,"width":2472,"height":82}|{"left":0,"top":1608,"width":2472,"height":82}|{"left":0,"top":1608,"width":2472,"height":82}|{"left":0,"top":1608,"width":2472,"height":82}|
@@ -140,7 +166,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
   |:---------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   |display.[getAvailableArea()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#getavailablearea12)|获取当前设备屏幕的可用区域，使用Promise异步回调，仅支持电脑设备。|
   |display.[on('availableAreaChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#onavailableareachange12)|开启当前设备屏幕的可用区域监听。当前设备屏幕有可用区域变化时，触发回调函数，返回可用区域，仅支持电脑设备。|
-  |[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)|返回displayId对应的display对象。其中包含电脑设备上屏幕的可用区域宽度availableWidth和高度availableHeight。display对应的区域可参考[屏幕规格信息](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-mate-book-fold#section1379616222284)中的常用接口部分。|
+  |[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)|返回displayId对应的display对象。其中包含电脑设备上屏幕的可用区域宽度availableWidth和高度availableHeight。display对应的区域可参考[屏幕规格信息](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-mate-book-fold#section9491153322214)中的常用接口部分。|
 
 * 获取折痕区域相关接口
 
@@ -154,7 +180,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/GNLbPnvhTjqacKYo4zB-bg/zh-cn_image_0000002810491104.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4754E8FE94D79D78AD95C459B5A143719A4B9277F4A1D97C328B417BC53B7262)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/rLnRuPRzQDuOCj3PkQFTaw/en-us_image_0000003600081841.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C4BE0F3536336E241A2DB59353A4A7FAEB282C999A6AE149055BC9E2383EBD)
 
 ### 开合适配
 
@@ -170,6 +196,10 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 音频焦点的管理机制与其他设备大体相同，主要区别在于系统默认策略不一样，开发者可参考[自定义焦点策略设置](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focus-management#section048671914296)查看电脑与其他设备间的差异。
 
+### 手写笔适配
+
+部分折叠电脑搭载手写笔（如MateBook Fold S），支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。通过系统提供的Pen Kit简介能力，开发者可灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
+
 ## 设备常见适配问题
 
 ### 设备类型区分
@@ -178,7 +208,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 * 页面布局类问题：页面布局由窗口形态、窗口宽高、宽高比决定，无需区分具体产品型号或设备类型。例如：MateBook Fold横向展开态布局应与MateBook Pro保持一致；MateBook Fold其余状态对应lg横向断点，布局需与平板保持一致。因此布局适配只需判断断点、实现响应式布局即可，详情可参考[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)的使用。
 
-* 非页面布局或功能类问题：MateBook Pro与MateBook Fold的设备类型[deviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-device-info#常量)均为电脑。因此，需要通过[display.isFoldable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayisfoldable10)判断是否为可折叠设备，MateBook Fold返回true，MateBook Pro返回false。
+* 非页面布局或功能类问题：MateBook Pro与MateBook Fold的设备类型[deviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-device-info#常量)均为2in1。因此，需要通过[display.isFoldable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayisfoldable10)判断是否为可折叠设备，MateBook Fold返回true，MateBook Pro返回false。
 
 ### 页面异常
 
@@ -190,7 +220,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 解决措施：折叠电脑不同窗口尺寸的页面布局适配思路如下：
 
-1. 使用[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)或百分比大小实现页面布局，当窗口尺寸发生变化时，可自适应调整宽高；
+1. 使用[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)或百分比大小实现页面布局，当窗口尺寸发生变化时，可适应性调整宽高；
 
 2. 结合业务场景，通过[constraintSize()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#constraintsize)约束组件最小宽高，避免内容被截断；
 
@@ -210,7 +240,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 解决措施：使用以下三种方法均可解决该问题：
 
-* 调用[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)，根据displayId主动获取对应可用区域的[Display](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)对象。
+* 调用[display.getDisplayByIdSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdisplaybyidsync12)，根据displayId主动获取对应可用区域的[display](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)对象。
 
 * 调用[display.getAvailableArea()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#getavailablearea12)，主动获取当前设备屏幕的可用区域。
 
@@ -230,7 +260,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
   1. 调用session.[commitConfig()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#commitconfig11)完成配流。
   2. 通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdefaultdisplaysync9)接口获取[Display](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)对象并读取其rotation属性值，获得显示设备的屏幕旋转角度。
-  3. 并根据[相机镜头安装角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#相机镜头安装角度)+[屏幕旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#屏幕旋转角度)的值计算[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)，可参考[相机硬件信息](#相机硬件信息)确认对应数值。
+  3. 并根据[相机镜头安装角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#相机镜头安装角度)+[屏幕显示旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#屏幕旋转角度)的值计算[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)，可参考[相机硬件信息](#相机硬件信息)确认对应数值。
   4. 再调用[setPreviewRotation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-previewoutput#setpreviewrotation12)接口，设置图像的预览旋转角度。
 
   具体开发指导可参考适配相机旋转角度-[预览](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-angle-adaptation#预览)。

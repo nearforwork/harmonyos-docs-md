@@ -6,7 +6,7 @@
 
 本文旨在探讨如何使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qqwEwi7aT_im6BVokPSOrg/zh-cn_image_0000002811006834.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F3512D6E9BBCD2E9EFFC06A3425FCBA9F02C3288DE3C59CA62385A82D7B99F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/E4lVZNp-RoK8WpQobA0jcQ/en-us_image_0000003600201409.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B3A98251A332F22A32F1341FAB0792DBC31F17CF4D63BA68DDD46DDCB47A04)
 
 ## 实现原理
 
@@ -84,7 +84,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/g49KkF4aS3KFiLlV50m5bg/zh-cn_image_0000002839126729.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5712390D14E3AA38DA347CB455D9DB91B4E99ECD46D65CA385B243DF7841FC38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/2oHfP3UeS56t-F05cJM_Lg/en-us_image_0000003600081921.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E72C153F154B5677F7C260B4CF5D02740D88C307FC07E1430D4B6F372D7FBD8)
 
 ### 开发步骤
 
@@ -133,7 +133,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 添加话题、标题与@好友逻辑一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/c5ByCWNPTdqsmDBkjrnwuQ/zh-cn_image_0000002839126725.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08916C8ECFB6CE2E9BEB07774E5DE2A4404308643DCDC34D46A3A8A536E770C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ru0NAINDS_u1gPAlmT9EtA/en-us_image_0000003600201408.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=371133D9FD627A2EE1B2596FAEC15EB5542D7BE5C5EE11E1F4C6211330E0DD72)
 
 ### 开发步骤
 
@@ -181,10 +181,10 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    RichEditor({
      controller: this.richEditorController
    })
-     // ...
+   // ...
      .onReady(() => {
        this.richEditorController.setTypingStyle({
-         fontColor: Color.Black,
+         fontColor: $r('sys.color.font_primary'),
        })
      })
    ```
@@ -201,23 +201,53 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    deletePrevChar() {
      const controller = this.richEditorController;
      const offset = controller.getCaretOffset();
+     if (offset <= 0) {
+       return;
+     }
      const range: RichEditorRange = { start: offset - 1, end: offset };
      controller.deleteSpans(range);
    }
    // ...
    addTextSpan(value: string, type: string, data: ESObject, style: RichEditorTextStyle) {
      if (this.isKeyboardTriggered) {
-       this.deletePrevChar()
+       this.deletePrevChar();
        this.isKeyboardTriggered = false;
      }
      // ...
    }
    // ...
-   aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
+     if (!contact) {
+       return;
+     }
+     const value = `@${getResourceString(contact.name, this.context)}`;
+     this.addTextSpan(value, 'contact', contact, {
+       fontColor: '#5291FF'
+     });
+   }
+
+   titleInfoChange(): void {
+     const value = `${this.titleInfo.titlePicUrl}${getResourceString(this.titleInfo.title, this.context)}`;
+     this.addTextSpan(value, 'graphicTitle', this.titleInfo, {
+       fontWeight: FontWeight.Bolder
+     });
+   }
+
+   topicInfoChange(): void {
+     const value = `#${getResourceString(this.topicInfo.title, this.context)}` + this.topicInfo.topicId + `#`;
+     this.addTextSpan(value, 'topic', this.topicInfo, {
+       fontColor: '#5291FF'
+     });
+   }
+
+   public aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
      if (value.insertValue === '@') {
        this.isKeyboardTriggered = true;
-       this.getUIContext().getRouter().pushUrl({ url: 'pages/ContactListPage' });
+       this.getUIContext().getRouter().pushUrl({ url: 'pages/ContactListPage' }).catch(() => {
+         Logger.error(TAG, 'aboutToIMEInput Failed to pushUrl ContactListPage.');
+       });
        // ...
+     } else {
+       return true;
      }
      return true;
    }
@@ -231,7 +261,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7bvheifyS22gVl0OHXA51g/zh-cn_image_0000002811166820.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3F63F9B6FD80415F9D2B9B077AE14170E96E07BE5A155D945DE751B595FD30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8tjlegdoS269RfK0LSSdwA/en-us_image_0000003600141868.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14065789664F0A37ED44A9C8ED3785E39762C87D942C7D5FE7C7C79F593C528)
 
 ### 开发步骤
 
@@ -242,12 +272,20 @@ updateTextSpans(insertOffset: number, insertLength: number) {
      const textSpan = this.textSpans.find(textSpan => {
        return caretOffset > textSpan.spanRange[0] && caretOffset < textSpan.spanRange[1];
      });
-     if (!textSpan) return caretOffset;
-     if (type === 'start') return textSpan.spanRange[0];
-     if (type === 'end') return textSpan.spanRange[1];
+     if (!textSpan) {
+       return caretOffset;
+     }
+     if (type === 'start') {
+       return textSpan.spanRange[0];
+     };
+     if (type === 'end') {
+       return textSpan.spanRange[1];
+     };
      const disToStart = caretOffset - textSpan.spanRange[0];
      const disToEnd = textSpan.spanRange[1] - caretOffset;
-     if (disToStart <= disToEnd) return textSpan.spanRange[0];
+     if (disToStart <= disToEnd) {
+       return textSpan.spanRange[0];
+     };
      return textSpan.spanRange[1];
    }
    ```
@@ -255,10 +293,11 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 2. 当用户点击@好友内容时，在[onSelectionChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#onselectionchange12)事件的回调函数中重新计算并使用[setCaretOffset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#setcaretoffset10)设置光标位置。
 
    ```TypeScript
-   onSelectionChange: (range: RichEditorRange) => void = range => {
-     // When start and end values are the same, it indicates a cursor position change triggered by a click, with no selected area.
-     if (range.start === range.end) {
-       const targetCaretOffset = this.snapCaretToTextSpanBoundary(range.start!);
+   public onSelectionChange: (range: RichEditorRange) => void = range => {
+     // When start and end values are the same, it indicates a cursor position change
+     // triggered by a click, with no selected area.
+     if (range.start !== undefined && range.end !== undefined && range.start === range.end) {
+       const targetCaretOffset = this.snapCaretToTextSpanBoundary(range.start);
        this.richEditorController.setCaretOffset(targetCaretOffset);
      }
    }
@@ -300,7 +339,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tj6fQWyRQQ6cxSlqX5qJDA/zh-cn_image_0000002811166816.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC61BE9A935B987D463D967DAAF272D602ABB69F57ADA27882FD4A308404FB6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eRc9uvjGR5SpwVJhQZxG-g/en-us_image_0000003600081920.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=07461CC858FD347DEAFA29733CAE5DD40977A4EC68C2B338CBAD73FC17992F18)
 
 ### 开发步骤
 
@@ -313,7 +352,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 4. 更新自行维护的textSpans数据，删除起始位置和结束位置中间所有的textSpan数据，并更新在删除内容后所有的自定义textSpan的位置信息。
 
 ```TypeScript
-aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
+public aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   // when enables pinyin preview on the screen,each input triggers the aboutToDelete Event.
   // in this case,the default deletion logic is directly applied.
   const previewText = this.richEditorController.getPreviewText().value;
@@ -331,7 +370,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   });
   // delete all textSpans in selection
   this.textSpans = this.textSpans.filter(ts => {
-    const isInRange = ts.spanRange[0] >= snapStart && ts.spanRange[1] <= snapEnd
+    const isInRange = ts.spanRange[0] >= snapStart && ts.spanRange[1] <= snapEnd;
     return !isInRange;
   });
   this.updateTextSpans(snapStart, snapStart - snapEnd);
@@ -388,7 +427,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
 
 3. 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XX671ax7SdG1TQ9FvSAhpQ/zh-cn_image_0000002839206741.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6491386E8CE91B00674EA97B1A485CE0C6F312CB24AE296B988590456203328E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KiDrMtKwRoWifbU6Hkv6FA/en-us_image_0000003600201410.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BFFB6AF5E14626F37BA65175B156E4D9330681EB75FBA2B552ADC0E8BF5AC57)
 
    ```json
    [{

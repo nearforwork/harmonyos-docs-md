@@ -21,12 +21,12 @@
 
 * [开发场景](#开发场景)：应用图标主要开发场景有[动态切换应用图标](#动态切换应用图标)与[应用内展示应用图标](#应用内展示应用图标)。
 
-* [上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
+* [上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
 
 在开始阅读之前，建议开发者先了解[应用图标](https://developer.huawei.com/consumer/cn/doc/design-guides/application-icon-0000001953444009)和[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)。
 > 注意
 >
-> 在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-guidelines-general-0000001760708152)与[上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)，准备相应格式的图标资源。
+> 在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-guidelines-general-0000001760708152)与[上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)，准备相应格式的图标资源。
 
 ## 使用DevEco Studio生成图标
 
@@ -56,13 +56,13 @@
 效果图如下：
 
 |设备桌面|应用列表|通知栏|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/vrZ2TFr2QiutJuvd6VrobQ/zh-cn_image_0000002838605287.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06E26664D73FBB52DC77CACDD94390D7F82A2C40C335F9EC3A6906021954FB3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uts8rRSZRrGDhDFJxeaOqQ/zh-cn_image_0000002838725293.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B60AAD1622E372C0D9A6BA3418E2BCC745E6FE21B5812DF7E5BEF661697328B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mdkYAMyqTRuOSdmUkY7CWg/zh-cn_image_0000002810605370.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2C39B19FCFD0AFBC8094A433183F349EFE20572A4F1B8035B63CD77C4D5708)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/N9Lcq99PT4K9RNwdsmV0Ug/en-us_image_0000003600199964.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92013A278DF1447D66AC77AD30B6D8027DAD793C16FEFF9028C7429C69AC097)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/eUsIOCz1TJCTyUismEfaFQ/en-us_image_0000003600081476.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DEB1DC29D62882C4D4104F7AB15BF62B6A8352CD429130CAF2C5052F5D2D08)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oYVkgQvMR9i69soaW_385Q/en-us_image_0000003600141423.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7D2636CA1ED6A3C3F61C2CC6350F47B30F31DF2C95C1EC5ABCD18136287A206)|
 
 应用图标可通过单层图标或分层图标两种方式进行配置，具体操作可参考[配置单层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/layered-image#配置单层图标和应用名称)与[配置分层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/layered-image#配置分层图标和应用名称)。
 > 注意
 >
-> 轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)。
+> 轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)。
 
 ### 配置启动页图标
 
@@ -76,7 +76,7 @@
 
 |应用冷启动|启动页阶段退出到后台|应用主动销毁|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/-xAgeMtXS5aXInIm_G7l3w/zh-cn_image_0000002810445392.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA411C6F12D8265F0277BBC75E49D2FA4399357028D87516D1EA22F3F73FFCA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Wvh76paoQzi49go_w74WpA/zh-cn_image_0000002838605289.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4207C6C6A61F9F17E76D4F99DF2714AD7D72BC506287CDCCCC52FA336FB1AF8A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qsTv78AkSZqlXBvc8tn59Q/zh-cn_image_0000002838725295.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FEDA3B6D0CD5CEEAE67B2BB34B2E4CE6A2C063AACE36E81489F808609B5193)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/eroQQLktR1C1u7kOwZgQ1A/en-us_image_0000003600199965.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C18D2ADC0D3651B954F3099E66CCF72EC447735D4C07EBA89A2C2FCBD86ED9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vT38KJiPQsO-yGuOzhQ6fQ/en-us_image_0000003600081477.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14FC9818C13B2619C100797B7940A9266BB5B036ED0FE674FEC070C69F22AAA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/58XFifLKQTuZ0Xge02fq_w/en-us_image_0000003600141424.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D192D62F1D3995987748A1416A87B58B8A74324C5D6D08F24392ABFE1B82DE3)|
 
 开发者可通过配置简单启动页和配置增强启动页两种方式配置启动页图标。
 
@@ -234,9 +234,9 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 
    app.json5文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2-oOF6vtT3WXFz0SHb6MgA/zh-cn_image_0000002810605372.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEBDE0459D8CA5659FCF3E5DCBF23CDA31F0314F6B7A18C44F75497000D9263)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iuIjJANVTwSr-GebBjExfw/en-us_image_0000003600199966.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2753BD26412DD0287236C413ECBAC75943EF1A003293F84F9F88AC753CDBF02A)
 
    module.json5文件的abilities标签：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KPVXGN4qRYirdxyj7gasKA/zh-cn_image_0000002810445394.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7EEDF42C61308BA9135052F16A77D6D7C784045DC910E63730EC15492979B4E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ZVgnBmd4RWG-pc7tRlZhMQ/en-us_image_0000003600081478.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=603FAE4EAC39A8A8C39B7A5418B604025C8F528EA558D893E00372EAF68F934E)
 

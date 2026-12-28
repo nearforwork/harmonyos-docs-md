@@ -41,14 +41,6 @@
 * openId：应用使用华为账号登录后，会获得当前登录的华为账号对这个应用开放的唯一标识，这个唯一标识就是openID。不同的应用使用相同的华为账号登录获得的openID是不同且唯一的。即同一个华为账号，不同应用，openID不同。
 * playerId：游戏登录使用了华为账号服务的登录授权能力，游戏登录授权成功后不使用华为账号分配的openId作为玩家标识，开发者需要调用游戏服务接口获取玩家的playerId作为玩家标识。playerId可在游戏内唯一标识该用户，playerId是华为游戏中心给每个华为账号分配的唯一标识，支持跨项目、跨游戏。同一个玩家，在所有的华为游戏平台上的playerId都是相同的。
 
-### 调用qg.gameLoginWithReal 接口出错，如何处理？
-
-如果调用后没有任何响应，请检查manifest.json文件中的minPlatformVersion是否配置为1103及以上版本，如果获取到7013的错误码，建议将传入参数forceLogin设置为1，即强制弹出华为账号登录框。
-
-### qg.gameLoginWithReal和qg.gameLogin相比成功回调结果中没有isAuth参数，那么每次登录还需要校验签名吗？
-
-gameLoginWithReal不强制校验签名，由开发者自行决定。
-
 ## 登录游戏
 
 ### 登录游戏出现7001的错误码，如何处理？
@@ -354,7 +346,7 @@ public class GameServiceCallDemo
 
 ### 游戏开通强制实名认证的流程是怎样的？
 
-1. 游戏使用防沉迷接口gameLoginWithReal登录，且manifest.json中最小版本号大于等于1078。
+1. 游戏使用游戏登录接口gameLogin登录，且manifest.json中最小版本号大于等于1078。
 2. 线上玩家进入游戏时，登录接口会先识别该玩家是否未实名认证，未实名认证会弹出强制实名认证框。
 
 > 说明
@@ -370,7 +362,7 @@ public class GameServiceCallDemo
 ### 如何实现快游戏与APK游戏的华为账号互通？
 
 * **方案一：**
-  1. 通过[qg.gameLoginWithReal](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-account-0000002365996984#section73325514166)获取playerId。
+  1. 通过[qg.gameLogin](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-account-0000002365996984#section20934131615911)获取playerId。
   2. 通过[批量查询openId](https://developer.huawei.com/consumer/cn/doc/HMSCore-References/query-openid-0000001452874029)接口，使用playerId获取对应的openId。
   3. 使用[通过OpenID获取UnionID](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-get-unionid)接口获取对应的unionId。
 * **方案二：**
@@ -409,12 +401,12 @@ public class GameServiceCallDemo
      }
      ```
 
-  2. 快游戏在登录时调用[qg.gameLoginWithReal](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-account-0000002365996984#section73325514166)得到playerId。
+  2. 快游戏在登录时调用[qg.gameLogin](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-account-0000002365996984#section20934131615911)得到playerId。
 
      ```screen
      gamelogin(){
          console.log("Sign-in");
-         qg.gameLoginWithReal({
+         qg.gameLogin({
              forceLogin:1,
              appid:"103***5",
              success:function(data){ 

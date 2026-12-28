@@ -2,9 +2,9 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/zfymaqpJRSW1TPV11kU0RA/zh-cn_image_0000002810392066.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6135F3509D324EF75122F82321CDEB7BCF54DDFCE036023C58D4E6EA38673D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/HT-8RWA1RhaiK-uUIkfx0w/en-us_image_0000003600082483.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A25B3C98B2B3A0BE2EC1E9E26643BBF63480CDA3564D67B0486EF26860A118)
 
-本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
+本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
 ## HiAppEvent系统事件订阅能力
 
@@ -43,7 +43,7 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bGQB6H49Q8qD-G2M-UNkAw/zh-cn_image_0000002838552001.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=615E1F9A79A61164AA7070A80E2CA6AD8514898FFB6AF127BC0E2BFBE20F80F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ycN67441RAOo9ZxamYN_mg/en-us_image_0000003600142430.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02974ABC5F31F5394F0A9B640F6D727197D40C790FBFF89FFA5C2F265FF0D67)
 > 说明
 >
 > 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
@@ -92,7 +92,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/aPoQhBKBQ7666nScZ6HXMA/zh-cn_image_0000002838672013.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A81D9EAD5BB8AACEFDAEC1CD7603D0EF46B037236879B22DB8BEA091DFFC6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Iq5bq4KTRi2l2KBQyHzxmA/en-us_image_0000003600201972.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9376557D621D86134E9E34C4CCDC5E096C7C60DB6646C6981F48EAFA6CFFFBFE)
 
 1. APM代码早于业务代码。
 

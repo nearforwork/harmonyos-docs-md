@@ -4,42 +4,47 @@
 
 在实际应用开发过程中，经常需要用到移动终端设备的位置信息，比如查看所在城市天气、出行打车、旅行导航以及观察运动轨迹等。关于位置定位，位置服务提供了两种定位方式，分别为GNSS定位和网络定位，如下表所示：
 
+**表1** 定位方式介绍
+
 |定位方式|说明|优点|
 |:-----|:-----------------------------------------------------------------|:----|
 |GNSS定位|基于全球导航卫星系统，包含GPS、GLONASS、北斗、Galileo等，通过导航卫星、设备芯片提供的定位算法，来确定设备准确位置。|定位精准|
 |网络定位|通过网络进行定位，包括WLAN、蓝牙定位、基站定位。|定位速度快|
-[**表1**定位方式介绍]
 
 利用系统的位置定位能力，可以在多种开发场景中获得实时准确的位置信息。本文将介绍如下四种常见的定位场景，并给出其具体实现方案，帮助开发者更好地掌握位置定位的基本原理和开发流程。
 
-* [当前位置定位](#section15711161035812)：获取设备的当前位置信息。开发者可以根据实际需求将其应用于多种业务场景，如外卖定位、打车定位等。
-* [实时位置定位](#section189692202585)：持续获取设备的实时位置信息。开发者可以将此能力应用于需要实时定位的场景，如步行导航、驾车出行等。
-* [应用后台定位](#section32954110416)：将应用切换到后台仍然可以持续获取位置信息。该能力可以用于实现后台应用实时记录运动轨迹等业务场景。
-* [历史定位获取](#section1920418138118)：获取系统缓存的最新位置，即最近一次的历史定位信息。该能力可以用于在设备网络信号较弱或对系统功耗比较敏感的场景下获取位置信息。
+* [当前位置定位](#当前位置定位)：获取设备的当前位置信息。开发者可以根据实际需求将其应用于多种业务场景，如外卖定位、打车定位等。
+
+* [实时位置定位](#实时位置定位)：持续获取设备的实时位置信息。开发者可以将此能力应用于需要实时定位的场景，如步行导航、驾车出行等。
+
+* [应用后台定位](#应用后台定位)：将应用切换到后台仍然可以持续获取位置信息。该能力可以用于实现后台应用实时记录运动轨迹等业务场景。
+
+* [历史定位获取](#历史定位获取)：获取系统缓存的最新位置，即最近一次的历史定位信息。该能力可以用于在设备网络信号较弱或对系统功耗比较敏感的场景下获取位置信息。
 
 ## 当前位置定位
 
-开发者可以根据实际业务诉求，设置相应的定位策略获取设备的当前位置信息，不同定位策略对应[表1 定位方式介绍](#table1916823418349)中不同的定位方式。
+开发者可以根据实际业务诉求，设置相应的定位策略获取设备的当前位置信息，不同定位策略对应表1 定位方式介绍中不同的定位方式。
 
 **实现原理**
 
-位置服务提供[geoLocationManager.getCurrentLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口来获取当前位置信息，该接口需要用户设置关键参数------定位请求信息。定位请求信息包含定位方式优先级、单次定位超时时间等，分为[CurrentLocationRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#currentlocationrequest)和[SingleLocationRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#singlelocationrequest12)两种类型。两种类型对应的定位优先级分别为[LocationRequestPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locationrequestpriority)和[LocatingPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locatingpriority12)。
+位置服务提供[geoLocationManager.getCurrentLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口来获取当前位置信息，该接口需要用户设置关键参数------定位请求信息。定位请求信息包含定位方式优先级、单次定位超时时间等，分为[CurrentLocationRequest()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#currentlocationrequest)和[SingleLocationRequest()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#singlelocationrequest12)两种类型。两种类型对应的定位优先级分别为[LocationRequestPriority()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locationrequestpriority)和[LocatingPriority()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locatingpriority12)。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)或[应用权限申请](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application)。
-2. 实例化位置信息请求对象，确认当前定位策略。以实例化SingleLocationRequest对象为例，将其定位方式优先级设置为快速获取位置优先，定位超时时间设置为10秒，具体代码如下：
 
-   ```typescript
+   实例化位置信息请求对象，确认当前定位策略。以实例化SingleLocationRequest对象为例，将其定位方式优先级设置为快速获取位置优先，定位超时时间设置为10秒，具体代码如下：
+
+   ```TypeScript
    let request: geoLocationManager.SingleLocationRequest = {
      locatingPriority: 0x502,
      locatingTimeoutMs: 10000
    };
    ```
 
-3. 根据定位策略，调用getCurrentLocation()接口获取当前位置信息。
+2. 根据定位策略，调用getCurrentLocation()接口获取当前位置信息。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.getCurrentLocation(request).then((location: geoLocationManager.Location) => {
      // ...
    }).catch((err: BusinessError) => {
@@ -48,9 +53,9 @@
    });
    ```
 
-4. 调用[geoLocationManager.getAddressesFromLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将位置坐标信息转换为对应的地理位置描述。
+3. 调用[geoLocationManager.getAddressesFromLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将位置坐标信息转换为对应的地理位置描述。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
      if (data) {
        this.address = data[0]?.placeName || '';
@@ -62,40 +67,42 @@
    });
    ```
 
-5. 运行效果如下图所示
+4. 运行效果如下图所示：
 
-   **图1**获取当前位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ipUNlCVJRB6gy0bUdMU8XQ/zh-cn_image_0000002838551933.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=971D32ED2C04F0F4883B025F0D1DA0612B2A9583A23E2161BFB3535815687078 "单击放大")
+   **图1** 获取当前位置信息效果展示
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/6JPquHCXSuezPjkZGdUx_A/en-us_image_0000003600200007.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F32E5804CFC832E96D5088FF93A4C69948ADB943E859863B85977EFB2BD3065F)
 
 ## 实时位置定位
 
-开发者可以根据实际用户活动场景（[UserActivityScenario](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#useractivityscenario12)）或功耗场景（[PowerConsumptionScenario](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#powerconsumptionscenario12)），设置相应的定位策略持续获取设备的位置信息，不同定位策略对应[表1 定位方式介绍](#table1916823418349)中不同的定位方式。
+开发者可以根据实际用户活动场景（[UserActivityScenario()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#useractivityscenario12)）或功耗场景（[PowerConsumptionScenario()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#powerconsumptionscenario12)），设置相应的定位策略持续获取设备的位置信息，不同定位策略对应表1 定位方式介绍中不同的定位方式。
 
 **实现原理**
 
-位置服务通过[geoLocationManager.on('locationChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanageronlocationchange)接口订阅位置变化情况，实现持续获取设备位置信息的场景诉求。该订阅服务需要申请定位请求信息[LocationRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locationrequest)或者[ContinuousLocationRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#continuouslocationrequest12)，并在请求信息中设置定位场景类型和位置信息上报时间间隔。
+位置服务通过[geoLocationManager.on('locationChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanageronlocationchange)接口订阅位置变化情况，实现持续获取设备位置信息的场景诉求。该订阅服务需要申请定位请求信息[LocationRequest()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#locationrequest)或者[ContinuousLocationRequest()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#continuouslocationrequest12)，并在请求信息中设置定位场景类型和位置信息上报时间间隔。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)或[应用权限申请](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application)。
-2. 实例化位置信息请求对象，确认持续定位策略。以实例化ContinuousLocationRequest为例，将定位场景类型设置为导航场景，位置信息上报时间间隔设置为1秒，具体代码如下：
 
-   ```typescript
+   实例化位置信息请求对象，确认持续定位策略。以实例化ContinuousLocationRequest为例，将定位场景类型设置为导航场景，位置信息上报时间间隔设置为1秒，具体代码如下：
+
+   ```TypeScript
    let request: geoLocationManager.ContinuousLocationRequest = {
      interval: 1,
      locationScenario: 0x401
    };
    ```
 
-3. 根据定位策略，调用on('locationChange')开启位置变化订阅，并发起定位请求，持续获取当前位置信息。
+2. 根据定位策略，调用on('locationChange')开启位置变化订阅，并发起定位请求，持续获取当前位置信息。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.on('locationChange', request, this.locationChange);
    ```
 
-4. 在on('locationChange')的回调函数中，调用[geoLocationManager.getAddressesFromLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+3. 在on('locationChange')的回调函数中，调用[geoLocationManager.getAddressesFromLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
      if (data) {
        this.address = data[0]?.placeName || '';
@@ -107,9 +114,9 @@
    });
    ```
 
-5. 在不需要获取位置信息时，及时关闭位置变化订阅，并删除对应的定位请求，减少设备功耗。
+4. 在不需要获取位置信息时，及时关闭位置变化订阅，并删除对应的定位请求，减少设备功耗。
 
-   ```typescript
+   ```TypeScript
    try {
      geoLocationManager.off('locationChange', this.locationChange);
    } catch (err) {
@@ -117,12 +124,13 @@
    }
    ```
 
-6. 运行效果如下图所示
+5. 运行效果如下图所示：
 
-   **图2**持续获取实时位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/i1Bv14N3Sqqd5-6A1fqKyA/zh-cn_image_0000002838671957.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E10579A3CD68841D1CF61B369310D8840078827D31F8E7A644A9F93DDB1EE9 "单击放大")
+   **图2** 持续获取实时位置信息效果展示
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/0nbvfBWURhWxqMIXmbdd3w/zh-cn_image_0000002810552016.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=76A79F93BB4DF38A949A182E29CD624E2684CB4AD31201F4903AD83E579EAF0B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yJ2iKsUaQOWKPCQGAJ69VQ/en-us_image_0000003600081519.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDBCFE0190BB15719B1D44746FD139B3DED1092CD1600969ABA95747AA51256)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/DtcwfpSTTSSXTZZeKN_sbw/en-us_image_0000003600141466.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=512E9BD4BC55B9AD00079DA2389C174CE4EBC25E7774D1B0AA090C07D946D3C2)
 
 ## 应用后台定位
 
@@ -135,11 +143,12 @@
 **开发步骤**
 
 1. 申请后台定位权限，具体内容可参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)或[应用权限申请](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application)。
-2. 在模块的[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中，申请长时任务权限，并将长时任务模式设置为定位导航类型。
+
+   在模块的[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中，申请长时任务权限，并将长时任务模式设置为定位导航类型。
 
    申请长时任务权限
 
-   ```json
+   ```JSON5
    {
      "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
      "reason": "$string:running_background",
@@ -154,7 +163,7 @@
 
    设置长时任务模式为定位导航类型
 
-   ```json
+   ```JSON5
    "abilities": [
      {
        // ...
@@ -166,9 +175,11 @@
    ],
    ```
 
-3. 开启任务模式为定位导航类型的长时任务，在其回调接口中开启位置变化订阅，并发起定位请求，在应用后台持续获取当前位置信息。 开启长时任务
+2. 开启任务模式为定位导航类型的长时任务，在其回调接口中开启位置变化订阅，并发起定位请求，在应用后台持续获取当前位置信息。
 
-   ```screen
+   开启长时任务
+
+   ```TypeScript
    startContinuousTask(): void {
      let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
      if (!context) {
@@ -202,7 +213,7 @@
 
    订阅位置变化情况
 
-   ```typescript
+   ```TypeScript
    onLocationChange(): void {
      let request: geoLocationManager.ContinuousLocationRequest = {
        interval: 1,
@@ -218,9 +229,9 @@
    }
    ```
 
-4. 在位置变化的回调中，调用[getAddressesFromLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+3. 在位置变化的回调中，调用[geoLocationManager.getAddressesFromLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
      if (data) {
        this.address = data[0]?.placeName || '';
@@ -232,9 +243,11 @@
    });
    ```
 
-5. 当不需要在应用后台获取位置信息时，及时关闭长时任务和位置变化订阅，并删除对应的定位请求，减少设备功耗。 关闭长时任务
+4. 当不需要在应用后台获取位置信息时，及时关闭长时任务和位置变化订阅，并删除对应的定位请求，减少设备功耗。
 
-   ```typescript
+   关闭长时任务
+
+   ```TypeScript
    stopContinuousTask(): void {
      let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
      if (!context) {
@@ -253,7 +266,7 @@
 
    关闭位置变化订阅
 
-   ```typescript
+   ```TypeScript
    offLocationChange(): void {
      try {
        geoLocationManager.off('locationChange', this.locationChange);
@@ -263,12 +276,13 @@
    }
    ```
 
-6. 运行效果如下图所示
+5. 运行效果如下图所示：
 
-**图3**在应用后台持续获取位置信息效果展示   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/uNXbQmP8SgOm7Ya5IBgKIA/zh-cn_image_0000002810392010.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D176BD2826F1026668F89E7A0006FFE7032B1716739FCE2817E3C6D69BA2244 "单击放大")
+   **图3** 在应用后台持续获取位置信息效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tKaW_eXQQi-rY8aTo2L1LQ/zh-cn_image_0000002838551943.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=93AFD751149D5F353A022F91E1C9AE177FB2C7C62B9F97C4DDF9526E210C72E3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/9_WO40j-Qk6zCcelLVbIBw/en-us_image_0000003600200008.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CCD650213160CC0900D76493895816E86092BE27913C149D5529CAC08F7D78)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/eHB3YKdfQbihvrAZ3u_mDA/en-us_image_0000003600081520.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB6FF9B96C5C8526C6189DE945FC050113618743D5418D89976EE339A918B60)
 
 ## 历史定位获取
 
@@ -276,14 +290,15 @@
 
 **实现原理**
 
-位置服务通过[geoLocationManager.getLastLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetlastlocation)接口来获取系统缓存的最新位置信息。该接口参数列表为空，返回值为[Location](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#location)位置信息。
+位置服务通过[geoLocationManager.getLastLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetlastlocation)接口来获取系统缓存的最新位置信息。该接口参数列表为空，返回值为[Location](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#location)位置信息。
 
 **开发步骤**
 
 1. 申请定位权限，具体内容可参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)或[应用权限申请](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application)。
-2. 调用getLastLocation()接口获取系统缓存的最新位置信息。
 
-   ```screen
+   调用getLastLocation()接口获取系统缓存的最新位置信息。
+
+   ```TypeScript
    try {
      let location = geoLocationManager.getLastLocation();
      // ...
@@ -293,9 +308,9 @@
    }
    ```
 
-3. 调用[geoLocationManager.getAddressesFromLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
+2. 调用[geoLocationManager.getAddressesFromLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetaddressesfromlocation)接口进行逆地理编码转化，将坐标信息转换为对应的地理位置描述。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, data) => {
      if (data) {
        this.address = data[0]?.placeName || '';
@@ -307,10 +322,11 @@
    });
    ```
 
-4. 运行效果如下图所示
+3. 运行效果如下图所示：
 
-   **图4**获取缓存位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9_L4VluYQQyoGLvEB_K4kw/zh-cn_image_0000002810552018.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82634E0821535E6E87F54D08D30E7944ED7A2D1447F2E7A589744715143B8A00 "单击放大")
+   **图4** 获取缓存位置信息效果展示
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/w1kGMz8mSWeIXCevkl0JaQ/en-us_image_0000003600141467.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B7661440736188BDA4B1C3A0A1248334E662960B10D1D715A571F58E244E87)
 
 ## 常见问题
 
@@ -323,13 +339,17 @@
 **可能原因**
 
 * 定位权限设置错误，例如设置的定位权限为模糊定位而非精准定位。
+
 * 定位策略设置错误，例如设置的策略为快速获取位置优先（蓝牙、基站、WLAN等网络定位方式）而非精度优先（GNSS卫星定位方式）。
+
 * 在获取定位结果后，未进行坐标纠偏就将结果标记在地图上。华为地图在中国大陆、中国香港和中国澳门使用的是GCJ02坐标系，而定位返回结果使用的是WGS84坐标系，若直接将结果标记在华为地图上，因坐标值不同，展示位置会有偏移。
 
 **解决措施**
 
 * 针对定位权限设置错误问题，需要申请精准定位权限ohos.permission.LOCATION，并在应用中授权获取精准位置。
+
 * 针对定位策略设置错误问题，需要将定位策略设置为精度优先，采用GNSS卫星定位方式。
+
 * 针对定位结果在地图上的标记偏差问题，在中国大陆、中国香港和中国澳门如果使用WGS84坐标调用Map Kit服务，需要先将其转换为GCJ02坐标系再访问，详情见[坐标纠偏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-convert-coordinate)。
 
 ### 位置定位失败
@@ -341,25 +361,30 @@
 **可能原因**
 
 * 系统位置开关为关闭状态。
+
 * 网络信号不佳，导致定位超时。
+
 * 系统无缓存位置信息，导致获取上一次位置失败。
 
 **解决措施**
 
 * 打开系统位置开关。
-* 检查设备是否联网、是否插入SIM卡、WiFi开关是否开启等。
+
+* 检查设备是否联网、是否插入SIM卡、WLAN开关是否开启等。
+
 * 移动至开阔地带再发起定位。
-* 在系统无缓存位置的情况下，使用[geoLocationManager.getCurrentLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口获取当前位置信息。
+
+* 在系统无缓存位置的情况下，使用[geoLocationManager.getCurrentLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口获取当前位置信息。
 
 ### 系统缓存位置信息不准确
 
 **问题现象**
 
-使用[geoLocationManager.getCurrentLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口获取当前定位信息后，再使用[geoLocationManager.getLastLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetlastlocation)接口获取缓存定位信息，两次获取的定位信息不一致。
+使用[geoLocationManager.getCurrentLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetcurrentlocation-2)接口获取当前定位信息后，再使用[geoLocationManager.getLastLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagergetlastlocation)接口获取缓存定位信息，两次获取的定位信息不一致。
 
 **可能原因**
 
-所有应用公用系统中的同一份缓存定位信息，有可能在两次接口调用之间有其他应用发起定位，刷新了系统中的缓存定位信息。
+所有应用共用系统中的同一份缓存定位信息，有可能在两次接口调用之间有其他应用发起定位，刷新了系统中的缓存定位信息。
 
 **解决措施**
 

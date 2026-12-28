@@ -14,7 +14,7 @@
 
 |服务号主页（未装修效果）|服务号主页（已装修效果）|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/nnTRyx_IQaWuLwZ39C0HPA/zh-cn_image_0000002589159023.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=865E1D95FA68A8676BFFCD2FD78BA1B4EFA1BDAD2FED952F95B1573A42BC01ED "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/VZTRGlgtTr2Z5zpMU_TIIg/zh-cn_image_0000002558679208.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE86CF6BF38EB9F70F7CBD14AEE0A277D1F0D50AB14C7393151F79B70B49870 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/A4X1cIURROuD8dBx2QHPOQ/zh-cn_image_0000002589159023.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E37B5CE9427B1AE03D5FA691ABAF26296159A236066B319A4A2392FD4A307C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/2PForuy2SZSIrydL63raWw/zh-cn_image_0000002558679208.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAEBEAF9233730CFC8955BC3D310E6FAA4687E13AE91F1ECE6528FF8AB5169A3 "单击放大")|
 
 **二、 核心模块配置指南**
 
@@ -35,7 +35,7 @@
    * 在图片下方的配置区域，点击 "选择跳转目标"按钮。
    * 在弹出的窗口中，设置用户点击头图后跳转的落地页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/6e0bHs5TQV6djqDx2YDhlw/zh-cn_image_0000002558519568.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E5040D0D05D45BB9A862105773C8B9A6EB4E4AFFD665EF619FCFA2A190C54A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cZw9rELcRP-PR4kWiEuBQw/zh-cn_image_0000002558519568.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A4FAD719E906EC9942AEFD35FA506B3014A409E516FCBEF099BFC3E15F618B "单击放大")
 
 **转化引导区（商品组件）**
 
@@ -55,7 +55,7 @@ Tab 是对商品进行分类的顶层结构，用户可以通过点击不同 Tab
    * 当仅有1个 Tab 时，无需填写名称，用户端将不显示Tab 栏，直接展示商品列表。
 3. 删除 Tab：将鼠标悬停在已创建的 Tab 上，点击出现的"删除""图标即可移除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/zzA4lEuSTpezQDQrvU8lMg/zh-cn_image_0000002589079085.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BAB7B4A151CC18FB0DD96853601E64CA5D9EEDE06F96C55FDD4D0D7ED945F00 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/ETDKjUTBR1WMUjzYIUq87w/zh-cn_image_0000002589079085.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=D24C9DD52A9B16CCA515C74987BF46C76FE17D15CC042EDFB7E236331B9DD68E "单击放大")
 
 规则说明：
 
@@ -75,13 +75,13 @@ Tab 是对商品进行分类的顶层结构，用户可以通过点击不同 Tab
    * 商品名称：输入一个简短、有吸引力的名称（不超过6个字符），该名称将直接覆盖在图片上方。
    * 营销标签：输入一个标签名称（不超过10个字符），用于突出活动亮点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Di36ms_NTQmwSktof1V5Jw/zh-cn_image_0000002589159025.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B125902CABD0D412CBB49D12A9EED342737FCF471AB0BECA94F3B78FEC0E3D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LM7zDlt7QPKfnnc9ktuk5g/zh-cn_image_0000002589159025.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C845E7223B48F0271A6227C6AED0A4A13A19C826CAF74FD5B593E0EB73229D4 "单击放大")
 3. 设置跳转目标
    * 点击 "选择跳转目标" 按钮，设置用户点击该商品后跳转的落地页。
 4. 添加更多商品
    * 若需展示多个商品，请重复以上步骤，继续添加新的商品组。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EmO7q_4ZQk6EsUBE32qoQQ/zh-cn_image_0000002558679210.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=E12EA280AE638464688513529AFCD1A43FC4EBF30FD44D452AA4215E37F7307B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/b_m1isXhQIOWgP05fu-8Hg/zh-cn_image_0000002558679210.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F31F4D54DF6DF0495BD50E86518B632CA1EBA866F90A67B4EDA78B7D8446DC "单击放大")
 
 **转化引导区（热门活动）**
 
@@ -96,13 +96,13 @@ Tab 是对商品进行分类的顶层结构，用户可以通过点击不同 Tab
 2. 设置跳转目标
    * 点击 "选择跳转目标 "按钮，将图片链接至活动的落地页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DBxH4AyZSF-_vHnzrEDaxA/zh-cn_image_0000002558519570.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=84EEE4ACF632AC2FE387CF58044C768CDA6BF6EA88A849763740215E373F50C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mEi8dW5PRB2ywFYfeRDzNQ/zh-cn_image_0000002558519570.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ABD55A048B7E48A0891122C6DEAE437F4B8414FE8E5BB8DB2247D8F6BC4330C "单击放大")
 
 **三、 实时预览与发布**
 
 为确保装修效果符合预期，我们提供了实时预览功能，支持在华为HarmonyOS5.0及以上版本系统设备上查看真实效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/kEEVUlVGQzyRT5FGWW9l2w/zh-cn_image_0000002589079087.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B2471DA0A775DE650E70B05D94239277905F833FD43843EC8260FFA6DAF8FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KyFACwbkTaWPXCabD2DayQ/zh-cn_image_0000002589079087.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CE0341AF70ABFB3C026245942D0C43F69C5046FE7AE600A55420F95D0E10304 "单击放大")
 
 预览功能：
 
@@ -114,7 +114,7 @@ Tab 是对商品进行分类的顶层结构，用户可以通过点击不同 Tab
 2. 扫码体验：屏幕上将弹出一个二维码。
 3. 使用设备扫描：使用您的设备（HarmonyOS5.0及以上版本系统）扫描该二维码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/orbLwx9WShqVfTA57gELuw/zh-cn_image_0000002589159027.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D9A888CD7BD10E190DB4FD2A3B96ED3E115F3117E839BF6006C7559E171A8F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-mAyDWhiThWZFdllGov7aA/zh-cn_image_0000002589159027.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=747F492E5FC13C86F6FE39D67651BAE2829B3A2ECF2F66B06FDD6BA5E26B43DA "单击放大")
 
 建议：
 
@@ -126,11 +126,11 @@ Tab 是对商品进行分类的顶层结构，用户可以通过点击不同 Tab
 
 审核通过后，可点击"立即启用"即可将装修效果正式上线，所有访问服务号主页的用户将看到更新后的页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GJmKpL31Tw-44cBJlg5WtA/zh-cn_image_0000002558679212.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=3069942C9623DF91C869F7FFAACECAABD0877CE489725DD38C61E4B30FF9D829 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Klk6gCSuQC6GWu3ic24jWg/zh-cn_image_0000002558679212.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2223E31222F77D3967588CE4E3AD869B3E1F99FB00B92DC0781E475DF76D8B "单击放大")
 
 ## 装修名片模式
 
 平台根据服务号基本信息自动生成名片模式（服务号主页默认样式），无需商家装修。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/JtdjyMuiSN2xYtuVEJfeig/zh-cn_image_0000002651989006.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B764A9034B82450C6E0779EC197FA29AF7D694CF00E4DAB1A7066AD11CDB8FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9mwtFFxRSh6IlUO5jIO9Og/zh-cn_image_0000002651989006.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC9030F9BF2062619EBDBB75CF12F8B0889485B927E1E4B4FE0268A2221C517 "单击放大")
 

@@ -2,7 +2,7 @@
 
 ## 概述
 
-在应用开发中，确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
+在应用开发中，开发者应确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
 
 感知流畅性不等同于系统性能。优秀的系统性能是保证用户感知流畅的必要条件，但良好的系统性能不一定带来优秀的感知流畅性。系统性能、资源调度能力、图形渲染技术、硬件启动速度等指标必须通过界面反馈才能影响用户感知。因此，应用程序的界面设计、交互体验及性能优化应当经过精心考量。例如，应用程序启动加载的流畅性，需要通过用户从点击动作到完全看到界面首页内容的体验来衡量，包括首页是否及时出现、画面绘制过程是否自然连贯等因素，这些都会综合影响用户的感知流畅性。
 
@@ -28,7 +28,7 @@
 
 **图1** 感知流畅性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FBFBEFA838C6573580C53F86FF3D424F912F3E4819DF153C78B6AC91B5C424)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7T9HK3ZQS_iICjdROX3QXQ/en-us_image_0000003600141954.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9EADEE1B22B70CB5A7714AD6E1A7BCCF87B0377883D3D8D042F59D01FF62E7)
 
 ## 用户体验设计
 
@@ -83,7 +83,7 @@
 
 **图2** 应用启动优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59722219885B064FC169E260A8C9BE1C86E3493DEAF8E27D78025AC519FD8D51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_WU7Qk0oQlO3sGVlySZWkA/en-us_image_0000003600201496.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=509BDFAC31A33E446AFA742DDC987A124410D4D38ED49FE276004B7668FF6CE8)
 
 ## 交互流畅体验设计
 
@@ -217,7 +217,7 @@
 
 **图3** 最大连续丢帧数优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7B712A964518B6B973A3C5A6256955DAA81F920D367CEEA3537B37D3582274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KR9_pEUcSyyVzf00oLfkZQ/en-us_image_0000003600082008.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5467C87A19F82D554BDD189B690D255DB6ED3EECADA524C39970287DB5FF841)
 
 ## 总结
 

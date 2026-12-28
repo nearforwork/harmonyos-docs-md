@@ -6,7 +6,7 @@
 > * 当前小游戏嵌入式运行仅支持在系统为HarmonyOS 5.0及以上的设备内运行。
 > * 小游戏嵌入式运行对小游戏有一定的要求，如果需要使用，您需要对您的游戏进行适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KS0ULwPXTyWeJfQ4LnpPBw/zh-cn_image_0000002696106673.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD672B1771AE0B7766B86E1347D681B52F63FA273772F7E2ED2D86123DF7E90F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KS0ULwPXTyWeJfQ4LnpPBw/zh-cn_image_0000002696106673.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=25F91EA4642005B4BAC5EAA37EC21FE5D15E14693D04FACD1D78621AA000855F)
 
 ## 开发指导
 
@@ -14,10 +14,10 @@
 
 2. 上报小游戏加载完成事件。 嵌入式游戏开始时会在后台静默加载，不会露出画面，当您根据游戏内的事件判断出游戏画面已经准备好时，请调用[qg.notifyGameEvent](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-game-event-0000002666430396#section917310297396)接口上报小游戏加载完成gameLoaded事件。若未调用接口上报小游戏加载完成gameLoaded事件，游戏将一直不会露出画面，直到上报该事件。直玩大卡会在接收到gameLoaded事件或首帧渲染完成后露出游戏画面，具体露出时机由华为侧控制，此时露出的画面带有蒙层，效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FTka4DnNR0mD_NWfimnj3Q/zh-cn_image_0000002696303929.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2B1468BE9BAA8DC150180C62E15C4F86513F04D04258682FA2DD6EDA3C6FC5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FTka4DnNR0mD_NWfimnj3Q/zh-cn_image_0000002696303929.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=76695033CC2E92E74B5347138B282A1F207CDD84F92EA1D1B58FAF9CB33D991D)
 3. 获取用户戳破蒙层进入游戏的事件通知。 调用[qg.onRuntimeEvent](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-game-event-0000002666430396#section1942616611537)接口，监听用户戳破蒙层进入直玩游戏startDirectPlay事件通知，当用户点击蒙层时即可戳破蒙层，开始游玩小游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MubSVrHeT4iEsy5iyBYXLg/zh-cn_image_0000002666504582.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43EDA62067A9C197948809B180DD890C8E230F37246315ECA63576D9A1898DF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MubSVrHeT4iEsy5iyBYXLg/zh-cn_image_0000002666504582.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D4347DE22007458A80EE0D91C324B353344EA4DCAEF5CC18DDB1000F12499F)
 
 ## 游戏适配
 
@@ -41,7 +41,7 @@
 
 * 若只有直板手机，可以使用[分屏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-intro#分屏)功能模拟小窗模式，调整分屏比例，检查游戏是否正常适配：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hAscSFUAQ0uX8lQvx8wNPQ/zh-cn_image_0000002687883452.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C2CF304C5B4A95A57B8D1DA3986E05640EBF26A115E39D982CFC4AA8FCDCE2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hAscSFUAQ0uX8lQvx8wNPQ/zh-cn_image_0000002687883452.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B61D7D379052826FAAC64B7AE363248E54A7D8F3EDA0F2A0FF45F3647A657E)
 * 若有折叠屏设备，可以通过收起、展开折叠屏，检查游戏是否正常适配。
 
 ### 功能适配

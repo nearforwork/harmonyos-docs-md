@@ -4,7 +4,7 @@
    >
    > "Client ID"、"Client Secret"和"API密钥（凭据）"信息主要用于SDK接入校验，具体请参见实例/对象管理。其中，"API密钥（凭据）"仅实现语音转文本功能时需要。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/x1UCh7OpShiLXVEDaWPKeg/zh-cn_image_0000002765205928.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=02AFE70B3749ED2EA96B7517F9BD1881BD1775F2097675D188AFF1E2A229EF26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/x1UCh7OpShiLXVEDaWPKeg/zh-cn_image_0000002765205928.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6F3E2412B18F5E23813D44AD1D766AFBDBB4A6BAE9DBDB954B7C20C37A92D8)
 
    |参数|说明|
    |:------------|:------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -16,7 +16,7 @@
    >
    > "APP ID"信息主要用于SDK接入校验，具体请参见实例/对象管理。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/3e1S5YI4TF-BxiuprzRVJw/zh-cn_image_0000002765046008.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D35665606FA52CB7DCB4AD17610131E53FC505D53F523D26F97FE1A1746FD3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/3e1S5YI4TF-BxiuprzRVJw/zh-cn_image_0000002765046008.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=182E97024A6D2AE8844364DD60065C3FC0CBB954EA3A6C5111C63DB65A3F61DA)
 
    |参数|说明|
    |:-----|:----|

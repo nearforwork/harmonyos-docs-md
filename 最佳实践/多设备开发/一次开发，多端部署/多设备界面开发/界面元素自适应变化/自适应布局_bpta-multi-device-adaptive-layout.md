@@ -1,18 +1,18 @@
-# 自适应布局
+# 适应性布局
 
-针对常见的开发场景，方舟开发框架提炼了七种自适应布局能力，这些布局可以独立使用，也可多种布局叠加使用。
+针对常见的开发场景，方舟开发框架提炼了七种适应性布局能力，这些布局可以独立使用，也可多种布局叠加使用。
 
-|自适应布局类别|自适应布局能力|使用场景|实现方式|
+|适应性布局类别|适应性布局能力|使用场景|实现方式|
 |:------|:------------|:----------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自适应拉伸|[拉伸能力](#拉伸能力)|容器组件尺寸发生变化时，增加或减小的空间**全部分配** 给容器组件内**指定区域**。|[Flex布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-flex-layout)的flexGrow和flexShrink属性|
+|适应性拉伸|[拉伸能力](#拉伸能力)|容器组件尺寸发生变化时，增加或减小的空间**全部分配** 给容器组件内**指定区域**。|[Flex布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-flex-layout)的flexGrow和flexShrink属性|
 | |[均分能力](#均分能力)|容器组件尺寸发生变化时，增加或减小的空间**均匀分配** 给容器组件内**所有空白区域**。|[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)、[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)或[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)的justifyContent属性设置为FlexAlign.SpaceEvenly|
-|自适应缩放|[占比能力](#占比能力)|子组件的宽或高**按照预设的比例**，随容器组件发生变化。|基于通用属性的两种实现方式： - 将子组件的宽高设置为父组件宽高的百分比 - layoutWeight属性|
+|适应性缩放|[占比能力](#占比能力)|子组件的宽或高**按照预设的比例**，随容器组件发生变化。|基于通用属性的两种实现方式： - 将子组件的宽高设置为父组件宽高的百分比 - layoutWeight属性|
 | |[缩放能力](#缩放能力)|子组件的宽高**按照预设的比例** ，随容器组件发生变化，且变化过程中子组件的**宽高比不变**。|[布局约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints)的aspectRatio属性|
-|自适应延伸|[延伸能力](#延伸能力)|容器组件内的子组件，按照其**在列表中的先后顺序**，随容器组件尺寸变化显示或隐藏。|基于容器组件的两种实现方式： - 通过[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)实现 - 通过[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)配合[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)或[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)实现|
+|适应性延伸|[延伸能力](#延伸能力)|容器组件内的子组件，按照其**在列表中的先后顺序**，随容器组件尺寸变化显示或隐藏。|基于容器组件的两种实现方式： - 通过[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)实现 - 通过[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)配合[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)或[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)实现|
 | |[隐藏能力](#隐藏能力)|容器组件内的子组件，按照其**预设的显示优先级** ，随容器组件尺寸变化显示或隐藏。**相同显示优先级的子组件同时显示或隐藏**。|[布局约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints)的displayPriority属性|
-|自适应折行|[折行能力](#折行能力)|容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。|[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)组件的wrap属性设置为FlexWrap.Wrap|
+|适应性折行|[折行能力](#折行能力)|容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，**自动换行**。|[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)组件的wrap属性设置为FlexWrap.Wrap|
 
-下面我们依次介绍这几种自适应布局能力。
+下面我们依次介绍这几种适应性布局能力。
 
 ## 拉伸能力
 
@@ -50,7 +50,7 @@
 
 * 当父容器的尺寸小于600vp时，左右两侧的留白区按照"1:1"的比例收缩（即平均分配父容器的不足空间）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EHkhIX-fTL--sU7j7pYSYg/zh-cn_image_0000002838651591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED90FED51F9ED43F14A2B996588B37034D84DFFD383809310412A2704773401B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/B1ta_tBKQGGHG_JzPLO9Rw/en-us_image_0000003600141572.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=49639C54948253F8A4898FED52868B9892DA4B0C09DC1D9A8C0013DD9E036455)
 
 ```TypeScript
 @Entry
@@ -111,7 +111,7 @@ struct FlexibleCapability1 {
 
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/WdROfP1SSGK99yMV1y8JsA/zh-cn_image_0000002838771613.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=92762D9F3ED3797DB90970F9A329D47908016A0BB3F92D73D2FD2DBAB0D2B826)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Hf8fVsUOT0eBDjcG9w9MpQ/en-us_image_0000003600201114.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=56054190A22243BACA643F4D74A037D02740FFD069EBFC47C991DCA20FB84CEB)
 
 ```TypeScript
 @Entry
@@ -178,7 +178,7 @@ struct FlexibleCapability2 {
 
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9Dk_44FDS1G4hzjLLBG6NQ/zh-cn_image_0000002810491682.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=990D5C77B0C61B475205055CC51ADEAA19A3245326B7B108705D6D2592639C23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/eO_uppxMS6-QPJADelnBLQ/en-us_image_0000003600081626.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF614A4F5928E5EAC8EFB734EA88C94B2564FE7B4A4EA584C0B78C6A5112B3E8)
 
 ```TypeScript
 @Entry
@@ -283,7 +283,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
 
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/PQuOVZ9hQsi2oNGISES7Uw/zh-cn_image_0000002810651674.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=564E4BEAA633BDC282FE89E38244B59DC3268D89BED96BB162B241DBD1F2B28F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nN7NzsKqQxeOeDlDzQ0AmQ/en-us_image_0000003600141573.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=372D0D80E1413E6BEBF6B834B0DB90487B1FBE3FA5B11218B0EDEE31700A5CDC)
 
 ```TypeScript
 @Entry
@@ -294,7 +294,7 @@ struct ProportionCapability {
   // Bottom slider - adjust container size through slider drag interaction.
   @Builder
   slider() {
-    Slider({ value: 100, min: 25, max: 50 })
+    Slider({ value: 50, min: 25, max: 50 })
       .blockColor(Color.White)
       .width('60%')
       .height(50)
@@ -356,7 +356,7 @@ struct ProportionCapability {
 
 缩放能力是指子组件的宽高按照预设的比例，随容器组件发生变化，且变化过程中子组件的宽高比不变。
 
-缩放能力通过使用百分比布局配合**固定宽高比**（aspectRatio属性）实现当容器尺寸发生变化时，内容自适应调整。
+缩放能力通过使用百分比布局配合**固定宽高比**（aspectRatio属性）实现当容器尺寸发生变化时，内容适应性调整。
 
 可以访问[布局约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints)，了解aspectRatio属性的详细信息。
 > 说明
@@ -367,7 +367,7 @@ struct ProportionCapability {
 
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/2MpqwE2dTAm7eeqxguL3Dw/zh-cn_image_0000002838651593.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0592E6111B47105777F3483FDBF54FF9310E19967145117F7E19F2CC76C59E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ijr5ySKmR1WaVJHet7slmw/en-us_image_0000003600201115.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9D5087342D3F282D119C9F3E0B138E64D7C762247CB10606929CED59C79F0E)
 
 ```TypeScript
 @Entry
@@ -461,7 +461,7 @@ struct ScaleCapability {
 
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ZSpqysCSImwXigo8kHz1A/zh-cn_image_0000002838771615.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0599242555738866788A6DA4D366A885337100C65C7752AF5803597C92A000)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/sYnAMX-tQbyMMkKYsUEAsw/en-us_image_0000003600081627.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F2E8D52F50E13511CD84500B664E62E7DD0F3C3DDBAD186AC948FAA7146B66)
 
 （1）通过List组件实现。
 
@@ -609,7 +609,7 @@ struct ExtensionCapability1 {
 
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QFM74jhMSo6vcQNXVI_ogA/zh-cn_image_0000002810491684.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B93D7974A546D7D0DA00997460780DEDEE2325613D9C6D83049B45165C8E95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C_RvFIG5QnyMI4K88KMXbw/en-us_image_0000003600141574.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DFF8F09CD3033411C79E0AB5A78A6E3D92D5C4086D8BFC5B11F622C8144EAEC)
 
 ```TypeScript
 @Entry
@@ -703,7 +703,7 @@ struct HiddenCapability {
 
 折行能力是指容器组件尺寸发生变化，当布局方向尺寸不足以显示完整内容时自动换行。它常用于横竖屏适配或默认设备向平板切换的场景。
 
-折行能力通过使用 **Flex折行布局** （将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
+折行能力通过使用**Flex折行布局**（将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
 
 可以访问[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)组件，了解Flex组件的详细用法。
 > 说明
@@ -712,9 +712,9 @@ struct HiddenCapability {
 
 **示例：**
 
-父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
+父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做适应性换行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/05MSqDlKTw2h7cEK8CnFlg/zh-cn_image_0000002810651676.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CAB79D989B32B7CF421598E5EFD83DEFC2BFD29A66AEBAABA8DE29A904374E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/e5Ce7p0KSbqkB1b3iZlK5g/en-us_image_0000003600201116.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C1804A65FC0AF9DF431CE4F689BD499DE39897522B434B7E426E4A742BFDCD5)
 
 ```TypeScript
 @Entry

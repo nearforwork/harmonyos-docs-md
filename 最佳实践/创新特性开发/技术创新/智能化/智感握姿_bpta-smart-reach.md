@@ -2,7 +2,7 @@
 
 随着大屏和折叠屏设备的普及，用户单手握持设备时，拇指难以覆盖整个屏幕区域，尤其是位于屏幕顶部与侧边的交互元素往往难以触及。为有效解决这一痛点，HarmonyOS系统提供了[智感握姿](https://developer.huawei.com/consumer/cn/doc/design-guides/smart-reachability-0000002556657823)能力。该能力能够感知用户当前的握持手势（左手或右手）实时识别用户与设备的交互姿态，并自动应用可据此将核心交互控件迁移高频组件动态调整至拇指的可达范围内，从而显著提升单手操作的便捷性。智感握姿示例图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/YWafj953SrGc7GzvtUMCmg/zh-cn_image_0000002838587071.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACEACE762A0644FF6E9F30331D951D6AE0E73F4EEC7497885524F2C91BB6BB0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/tCpAygNUSMKXQOiAR1EN7g/en-us_image_0000003600201475.png?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D219C3FC7514CC85123EF7D076837281DC90F0AEEFFA8BDD1A296A920492A9E9 "Click to enlarge")
 
 本文将从智感握姿的概念与适用场景出发，结合新闻阅读应用示例，详细讲解如何在HarmonyOS应用中接入智感握姿能力，具体包括组件原生适配与自定义握持交互感知两种方案。
 
@@ -12,9 +12,9 @@
 
 智感握姿是HarmonyOS系统提供的一项交互增强能力。系统通过设备传感器实时识别用户与设备的交互姿态，并将该状态暴露给应用层。应用可以根据握持手信息或者交互手信息，动态调整UI布局，将操作按钮、导航栏等关键交互元素移动到用户拇指舒适可达的区域。智感握姿包括以下两种能力：
 
-* 握持手识别：设备当前被哪只手握着 (左/右/双手/未握持) 。
+* 握持手识别：设备当前被哪只手握着（左/右/双手/未握持）。
 
-* 交互手识别：用户当前用哪只手在屏上操作 (左/右手) 。
+* 交互手识别：用户当前用哪只手在屏上操作（左/右手）。
 
 这一能力的核心价值在于：
 
@@ -48,7 +48,7 @@
 
 ### 方案一：自定义交互感知实现智感握姿
 
-当系统组件未开放相应属性或参数，开发者可以使用HarmonyOS提供的对用户动作的感知能力，包括用户的握持手状态、交互手状态等，详细的接口介绍请参考[@ohos.multimodalAwareness.motion (动作感知能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion)。具体开发步骤可以查看[获取用户动作开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/motion-guidelines)。其中包括：
+当系统组件未开放相应属性或参数，开发者可以使用HarmonyOS提供的对用户动作的感知能力，包括用户的握持手状态、交互手状态等，详细的接口介绍请参考[@ohos.multimodalAwareness.motion（动作感知能力）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion)。具体开发步骤可以查看[获取用户动作开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/motion-guidelines)。其中包括：
 
 * [获取操作手状态开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/motion-guidelines#获取操作手状态开发指导)
 
@@ -63,13 +63,13 @@
 
 ## 新闻阅读界面适配智感握姿
 
-本示例以新闻阅读应用为场景，完整演示了智感握姿适配：通过HdsTabs实现底部悬浮导航，结合瀑布流内容布局，使页签栏能够智能跟随握持手交互手自动切换位置，同时通过通过[动作感知能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion)[@ohos.multimodalAwareness.motion (动作感知能力)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion)中的[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，自定义实现实时感知握持手状态，动态调整侧边按钮位置以提升单手操作体验。
+本示例以新闻阅读应用为场景，完整演示了智感握姿适配：通过HdsTabs实现底部悬浮导航，结合瀑布流内容布局，使页签栏能够智能跟随交互手自动切换位置，同时通过[@ohos.multimodalAwareness.motion（动作感知能力）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion)中的[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，自定义实现实时感知握持手状态，动态调整侧边按钮位置以提升单手操作体验。
 
 ### 底部悬浮导航
 
 本示例通过配置HdsTabs的[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)属性开启底部悬浮模式，同时启用[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性中的adaptToHandedness参数实现智感握姿自动跟随功能。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/GQFJSQk7TPCW0yRoyeR4Ag/zh-cn_image_0000002810587152.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=862919C1F01FEDC57A6C0238B9911AC59BA87BD2439337CC97030DE81F072E40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2vmN03ioTqGMxX4mRK4PCw/en-us_image_0000003600081987.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADDBF96F563856C9432DBDF5950D7F37925232BB16CBB2FE4FD6573443978A1)
 
 具体适配方式如下：
 
@@ -110,7 +110,7 @@ HdsTabs({ controller: this.controller }) {
 >
 > * barPosition(BarPosition.End)：将页签栏放置在底部。
 >
-> * adaptToHandedness(true)：启用智感握姿，页签栏自动跟随握持手交互手切换左右位置。
+> * adaptToHandedness(true)：启用智感握姿，页签栏自动跟随交互手切换左右位置。
 >
 > * barBottomMargin：设置为导航指示器高度，确保悬浮页签栏不被系统导航指示器遮挡。
 
@@ -118,7 +118,7 @@ HdsTabs({ controller: this.controller }) {
 
 本示例中侧边按钮通过自定义感知握持状态实现智感握姿。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/WI87Q9nkSqOEzhCYeSlmpw/zh-cn_image_0000002838707087.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C0187666B9045DA35DBAD6B7BC2B78FE693CFD782BAC1194DC4C2F547620F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/WjHQ2Po0SxaOdBvxw0kN3w/en-us_image_0000003600141934.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6649ADB23113A9FA9035D35D9141C6A36B8E2B1454C729444A2D060C849E40D "Click to enlarge")
 
 具体适配步骤如下：
 
@@ -148,7 +148,7 @@ HdsTabs({ controller: this.controller }) {
 
 2. 订阅握持手变化
 
-   通过[@ohos.multimodalAwareness.motion (动作感知能力)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion)中的[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，订阅握持手状态变化。其中，[HoldingHandStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#holdinghandstatus20)支持未握持（NOT_HELD）、左手握持（LEFT_HAND_HELD）、右手握持（RIGHT_HAND_HELD）、双手握持（BOTH_HANDS_HELD）以及未识别（UNKNOWN_STATUS）状态。
+   通过[@ohos.multimodalAwareness.motion（动作感知能力）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion)中的[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，订阅握持手状态变化。其中，[HoldingHandStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#holdinghandstatus20)支持未握持（NOT_HELD）、左手握持（LEFT_HAND_HELD）、右手握持（RIGHT_HAND_HELD）、双手握持（BOTH_HANDS_HELD）以及未识别（UNKNOWN_STATUS）状态。
 
    ```TypeScript
    import { motion } from '@kit.MultimodalAwarenessKit';
@@ -286,13 +286,13 @@ HdsTabs({ controller: this.controller }) {
 
 1. 首先通过[canIUse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-syscap#caniuse)('SystemCapability.MultimodalAwareness.Motion')检测设备是否支持动作感知能力，不支持时提供默认布局。
 2. 可选地通过功能提示弹窗告知用户"当前机型暂不支持该功能"。
-3. 自定义交互感知方案，可通过
+3. 自定义交互感知方案，可通过以下方式实现：
    * [motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)监听握持手状态，并在catch中处理801错误码实现降级。具体可参考获取握持手状态开发指导的[约束与限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/motion-guidelines#约束与限制-1)。
    * [motion.on('operatingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononoperatinghandchanged)监听操作手状态，并在catch中处理801错误码实现降级。具体可参考获取操作手状态开发指导的[约束与限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/motion-guidelines#约束与限制)。
 
 ### 如何适配兼容性，最低支持哪个API版本？
 
-HDS（HarmonyOS Design System）组件的智感握姿能力最低从API23开始支持。如果应用需要兼容更低版本，应使用自定义交互握持感知方案，通过motion.on('handednessChange')监听握持状态变化。需注意获取握持手状态最低从API20开始支持从API version 15开始，支持获取操作手状态。从API version 20开始，支持获取握持手状态。详情查看[获取用户动作开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/motion-guidelines)。
+HDS（HarmonyOS Design System）组件的智感握姿能力最低从API 23开始支持。如果应用需要兼容更低版本，应使用自定义交互握持感知方案，通过motion.on('handednessChange')监听握持状态变化。需注意从API 15开始，支持获取操作手状态。从API 20开始，支持获取握持手状态。详情查看[获取用户动作开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/motion-guidelines)。
 
 ### 握持手切换时如何避免UI闪烁？
 

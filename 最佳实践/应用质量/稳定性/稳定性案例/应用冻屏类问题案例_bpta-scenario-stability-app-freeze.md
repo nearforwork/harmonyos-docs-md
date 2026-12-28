@@ -85,7 +85,7 @@ PACKAGE_NAME = com.xxx.xxx.xxx
 PROCESS_NAME = com.xxx.xxx.xxx
 ```
 
-3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response! 主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
+3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response!主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
 
 ```screen
 MSG =
@@ -97,7 +97,7 @@ mainHandler dump is:
  Current Running: start at 2024-04-08 08:24:01.514, Event { send thread = 43675, send time = 2024-04-08 08:24:01.514, handle time = 2024-04-08 08:24:01.514, task name = uvLoopTask }
 ```
 
-watchdog 任务位于高优先级队列（VIP priority event queue），如下图可发现：每隔3s就会抛一个任务到主线程去，符合预期。
+watchdog任务位于高优先级队列（VIP priority event queue），根据下方日志可发现：每隔3s就会抛一个任务到主线程去，符合预期。
 
 THREAD_BLOCK_3S、THREAD_BLOCK_6S的队列一致，6s队列较3s队列多了一个event。
 
@@ -354,17 +354,17 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VjRcKNH2SKOFrxxFrsUZdw/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A58E07FFFA709D8B18F2630C8E1CDFDEE08D058FB66EFF88AC45D06D8435EA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/qaapehNkRAmAXrPWUYXzcw/en-us_image_0000003600082477.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=846D5121261FF6F5915140771544F27FC2A7132CF95155491698750DD3FDBBDF)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7JItUYj7Sc2h1MATzJs-Yg/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D24E329C496B89C8B9E99E9984C1665F8DECFBEFBFCE8183F0AA1538AA244EE)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/aHQEHFWeSdmpcHaDEV6buw/en-us_image_0000003600082477.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0850E4ED2AA8B71BFA4A580987C8A0150529B73CDFE6B5B61C69AC81DACE35)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hwwRT6OhRxa8ktOa6oH9JA/zh-cn_image_0000002810391506.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B231D3E9938873F41D9194B85F45B7518E6E19EC2A3B6BB038A48E5A7CBFDD39)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/8kZcXHhiSiW-BKGLd7u5xw/en-us_image_0000003600142424.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6410B7224D8552B82A796CB75C8AFE6A412C06CFEE85D6613E1DB3979FA45134)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pXSAJyI7QDaS-tKjN95ntQ/zh-cn_image_0000002810391510.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66421B7C65A26D122067E619FFA26EE1759C44B0988DEA7DE721C7FCB956146)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/netR01-ZRv-dplJed_oOgQ/en-us_image_0000003600201966.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=64AE3D573829FB38DBA6C83F9E4AC9ED42355EF6323A1BED629DFD2C1E67E48A)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nLPRGoywT_-BJsj9DVVM9w/zh-cn_image_0000002810391512.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E581B143648A5FE26523571C3330815C5B7F4C625AD31AB6500D597C61A04F4)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/m3NVAjIJSwGpp0AzqWWJhg/en-us_image_0000003600082478.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0671043A62875A06897591C2680299E814DCA8E5DCDE498922061222B9424C4)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -392,7 +392,7 @@ Tid:2918, Name:example.sceneboard
 
 在循环中同步获取云图。
 
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {
@@ -537,7 +537,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Nuec72DATDOvaSYbNP9SPQ/zh-cn_image_0000002838551435.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D35AE6077E4EF7CF54CEE001E25673B326EF854F85317955D9E904447ED05D3)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/_V0HVNV6QZy62Fq9kbmZ-A/en-us_image_0000003600142425.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3B71F150F483D3529ACF80F69AE30C70FFE4DF5270925285FDD2C1D212EBAB)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 
@@ -545,7 +545,7 @@ Tid:5235, Name:edialibrarydata
 
 同步加载改为异步加载，并使用标志位标识是否加载完毕，用户界面展示加载中效果。
 
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {

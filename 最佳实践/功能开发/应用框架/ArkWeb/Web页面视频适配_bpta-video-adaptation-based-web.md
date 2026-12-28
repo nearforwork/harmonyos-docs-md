@@ -18,13 +18,13 @@
 
 **图1** 默认情况下进入视频全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/jzOdP9zBQeys47Nv-UF_9w/zh-cn_image_0000002810445376.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1172BB832D968E0F3D8A67A43BA72F77B76DABE85AC833C1680C8DD7875D8946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zornz0gXRxuyGONht1gD1A/en-us_image_0000003600141434.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=791DFBA62B2E347B49ED8C578BAFCC09C1CB08CE835ECF7EAB0B2B60B714DBD0)
 
 ### 实现原理
 
 **图2** Web页面适配全屏播放视频流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/418xpXEFQYanpUqHT9DN9g/zh-cn_image_0000002838605273.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E91F520D3AB3C64D5E80DC01910AC52C92F466B0DA6D7B408425164A16E3D47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/cAG5MsxOR52gKyNIRsxTuQ/en-us_image_0000003600199976.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF93D755E77A831AB35B815578FC728B0F06C4FCA0CCC867831C628C4A08AC22)
 
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-develop-apply-immersive-effects)。
 
@@ -40,7 +40,7 @@
 
 **图3** Web页面适配全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1UEDDkZ1R8eSXYmSgACZdg/zh-cn_image_0000002838725279.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3790299C3281F4320A3DA71B15B279DBCC1D057DF9689E2BD5468A01DAD1A0FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/K_p56ggXQqGjqfl6Z8QPiA/en-us_image_0000003600081488.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C8CB4B36890D7A5456D146F0ECCC46EEAACA9A032FE943E8203EEBAAE7B458D)
 
 ### 实现步骤
 
@@ -164,7 +164,7 @@
 
 **图4** 长按复制视频链接地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/D6qW1oYSTfiLB4Z1961vKg/zh-cn_image_0000002810605356.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA0E0DC742A7E6F2EB0CA9C94E5DC8B38468D3F0F198FE5DAD0CEC39EC9391E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IafsJMC2R2arNeGEpbFyOA/en-us_image_0000003600141435.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED81B2A0B892851526EEF03F36989BB958571F8431A55A8B766FF2C487443524)
 
 ### 实现原理
 
@@ -334,7 +334,7 @@
 
 **图5** 长按下载视频整体适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yn8jOtR5QHqtkGP2VFgIrg/zh-cn_image_0000002810445378.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A79BF10C8EAA6C1DA65836CEFBA7A40787D5973AF9E9FC57F289FAA6B5F5296)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZsKKrq9hTqabKmxSzVPsCQ/en-us_image_0000003600199977.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B709E2C5659A44F51E91F1023FA4D35C5E0C092372F0448882A1C9E93CF9ED4B)
 
 长按视频区域后，可通过在[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)接口中事件参数的[getSourceUrl()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuparam#getsourceurl9)方法获取到视频链接地址。
 
@@ -352,7 +352,7 @@
 
 **图6** 长按下载视频效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UDTlnENqR1K-l4h7dhc3LA/zh-cn_image_0000002838605275.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FCA482FB397850664C83187A8A2BF90F1639923E1933E89A9B31157F6D7DD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1dbFZ9WHQpG0AEJMJrxCWw/en-us_image_0000003600081489.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=594454AE15FA0D617BCFF50BB59C3CE3370AB8913D1307F4920DA900E4B7B2E0)
 
 ### 开发步骤
 

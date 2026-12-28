@@ -12,7 +12,7 @@
 
 图文编创操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MJyaAAaWQCSOa8vazhsT7g/zh-cn_image_0000002811006832.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA448F178FF847DD4E6C52023B5B1D8986BEDA9145EF4A0DA62C46CCBBA0FFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/oHT1mMvUQBGpkTWloXAuwQ/en-us_image_0000003600141863.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=073EB124C6B0B7D67853F89AC309040753985FD8044CDBE85B45EBAEBC98798F)
 
 ## 场景适用说明
 
@@ -93,7 +93,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 长按图片可识别文字并实现物体抠图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3gmU65swRY6adG2Bt3jcog/zh-cn_image_0000002839126727.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E24F52EE12316261E7A54AE16FAC1258426D0058936C674E7C419D0786C1B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HHrhBf9bTNq4VJwrHkzxAQ/en-us_image_0000003600201405.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=511CA2F7024F86A0FB7226A57F0E3EAACBFB9CBD06D304A55CEC10E75FEA8F10)
 
 ### 关键点说明
 
@@ -347,7 +347,7 @@ build() {
 
 跨端相册获取新的图片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_egNfxgmSJ-SZWnN5894ew/zh-cn_image_0000002811166818.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D11EB15AA89BE5BB06A1E3433442CFEA068FCD9A69FD52F181D70EBC9F8EAF63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EQM_F6HnTlGX6LxU75RhjQ/en-us_image_0000003600081917.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=86EDD64970EF408E2672F9C6FBE5741BDE07F0FAFCC6DCAFA768DDAC23743852)
 
 ### 子场景描述
 
@@ -440,7 +440,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/L0aoHjC8TnOZ9hsqaeyHOw/zh-cn_image_0000002839206739.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=10D58A30C3FEC136D6CD57F275AD41C956FBE047F8C16CC21AEC2A5DD9BE7BA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/f3g3rA6ERfKoo_sBeqIIlQ/en-us_image_0000003600141864.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A82FA7914E97E58D32812E8B9647201DF3A956D272DFE0ED27923C882B30058)
 
 ### 关键点说明
 

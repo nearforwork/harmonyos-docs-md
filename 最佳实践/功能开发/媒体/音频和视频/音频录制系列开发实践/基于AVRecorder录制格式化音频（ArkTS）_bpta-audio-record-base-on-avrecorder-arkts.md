@@ -6,7 +6,7 @@
 
 基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)录制格式化音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/u8S9b5oiTPeNfLBg-nVjKw/zh-cn_image_0000002838725311.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9FCE775CEE9115E54DE86B55F3EB500345121261DF8C954368928D36AC3C8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7MRewjs4Qcm3OWxeHliBDw/en-us_image_0000003600199992.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4277884A9F2CF87AC0159AF40EA91BD68C1396025733151AF99AA1ACE08B40A8 "Click to enlarge")
 
 本文的主要内容如下：
 
@@ -22,7 +22,7 @@
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BxBKJqEQS1aZGwkxhvWsrw/zh-cn_image_0000002810605388.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCE2F48A1247932710A494EB623B5086090D48718349E96B0EE329989BB6F09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/oWuQtGzfT_GEwOCSK_uiaw/en-us_image_0000003600081504.png?HW-CC-KV=V1&HW-CC-Date=20261225T101438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75587E1DAC4B3341353C72AF538361C594B05B158C4C68608AD5A2C4B850AD5)
 
 ### 开发步骤
 

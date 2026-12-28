@@ -175,7 +175,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
 **图1** 宫格布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ICTg8x-ISLOHvOCW9DLNHQ/zh-cn_image_0000002838651961.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=875D11BF633E4B0604C2E824CC4BA318758F61FA958E0E656FF40CFFAFF47F33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/T2d0DpAwSSu6riaV6CdJiA/en-us_image_0000003600201121.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F193CDA3E283579FAA7F9D28090419F96521EF7292BC307CFDED785B10E6299)
 
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
 
@@ -232,7 +232,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
 **图2** 示例代码效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DoU29a8LSnu-Z495N5vguA/zh-cn_image_0000002838771985.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD6DB9FF79731819F044ABBE2F00C76F26C52BE0BE7F32C5CE09A711AB56E9C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/CGj7LtMORZik-jPukFtn0g/en-us_image_0000003600081633.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=167FC0E6442CEA90E1B9824D51B8581639D6E26DF2DB1F85537A121A23571CDB)
 
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
 
@@ -242,7 +242,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
 |断点|sm|md|lg|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/D71KzoV1SamR58tjgmO49w/zh-cn_image_0000002810492052.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E410245F58547C5F0B1756AE8CB1823B142F5C40FA45B2F0888603E63D3A032B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z02uTut4Q66k0Wut6E_H8Q/zh-cn_image_0000002810652046.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59377A47AEFE6726F0D56F48F4D9266C0C704E366B18D409264B177A0880AA3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/0NGv6JHfQgyorb6aIY81TQ/zh-cn_image_0000002838651963.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C977DA500A34569C2FF6BB124F30F2293AFE891F8F9E34B69EED1D73EE636C26)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8zCbg4k4Q2S-yphJl_GSew/en-us_image_0000003600141580.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A620B5A64A0180AA6EB5FBF352260EBD07C71708BC21703FC94DDD9AAA9475E9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/DULs2r73SgWxTdj7CifyZA/en-us_image_0000003600201122.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FED643BBCC8657E07A73D9707793BD6C6D5A63FBD45D4F650D29F99717849B4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tvyZHMe5QMq6x4MRllBnLQ/en-us_image_0000003600081634.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AECF98C78CC7E1271372B273C52C95D9CC4A5181C2907347C6866C0B274B2A)|
 
 * 在sm断点下，宫格以4列进行显示，同时行间距为12px。
 
@@ -282,8 +282,8 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 在大尺寸设备上，使用更大的弹窗展示，以避免内容过小、不易看清。通过CSS的媒体查询@media能力，设置不同断点下的弹窗尺寸。例如：
 
 |断点|sm|md|lg|
-|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/VjXtCMIkQ_qD68bNeavsag/zh-cn_image_0000002838771987.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE848BA0716706FC33E96419B826A0007438BFCA8CA52AEE99F6094848629496)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/B-eIQ7t7SYqeoEnrc868aQ/zh-cn_image_0000002810492054.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F641674F4FEC124845586EF85EC1B9CF6995C867F4B52940CF91C99E3D62CB5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GgGfxmLlTY2IdFR-oec74Q/zh-cn_image_0000002810652048.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F094CA9BB26B0063E4BE48D461135350B18F1966FA07965EEEA78B15CFE70F1D)|
+|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tSFoanL2R2mNVgRcLYe_rw/en-us_image_0000003600141581.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9B68DE2842BD4CE776BF6AEC1F2EDABC6EF1D168AFC000E27317748A4E40F8 "Click to enlarge")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1suagcSmS0mMpLSQfias7g/en-us_image_0000003600201123.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=92225C8972D065FABE3E56A8D3E5C7E3AA619A3E0056148DEB3EFDE0B8620866 "Click to enlarge")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/XDYgCZUUTgC0QhQsihJFIA/en-us_image_0000003600081635.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4800AAF4924648D0006DDDD5D20BE8561CBB127419CC319E30D6B8CFB31E8AB "Click to enlarge")|
 
 * 在sm断点下，设置弹窗尺寸为328px*344px。
 
@@ -299,7 +299,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 * 在md断点下，设置弹窗尺寸为360px*378px。
 
   ```CSS
-  @media (600px<=width<800px) {
+  @media (600px<=width<840px) {
     .custom-dialog {
       width: 360px;
       height: 378px;
@@ -310,7 +310,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 * 在lg断点下，设置弹窗尺寸为393px*412px。
 
   ```CSS
-  @media (800px<=width) {
+  @media (840px<=width) {
     .custom-dialog {
       width: 393px;
       height: 412px;
@@ -338,7 +338,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
 |断点|sm|md|lg|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4lUvNU3iRlC2JOYWlWHUqg/zh-cn_image_0000002838651965.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AA85E60919B37C7511753427E483097FA260431D27FBE92F926796386E2F9CC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/6CkoCg9MS4qancJ39adL6w/zh-cn_image_0000002810652046.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A0EF162FB65E3A4C809EDCA45EC65B15EF98CC7444BC90737D77AE49B07F84)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/pvc25jhtTRm-94YL5VFejw/zh-cn_image_0000002838651963.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFAB527D66642FFFDF535C199646D82FDE4C37D9A7A65202706AE26D03A10E8)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/aEqIVJceRpiwlcqtiBi58Q/en-us_image_0000003600141582.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0F96EC82CF7CE8753FA76322BDF0801A86A4DAB4295C10BFE453F5AED3380B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/3cjHOKYHT2uS_apKIIFq-w/en-us_image_0000003600201122.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B9AC3A13AC91DBFB1FD5CC22276855F85A9D62447FB6B2390B7ADB615D287C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4VnKkYkbR7GP4QfEvmVhmg/en-us_image_0000003600081634.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC68B390683AB90C82924438C3DAB46683C6C4487B05223380DABEAB257CD19)|
 
 ```HTML
 const Banner = () => {

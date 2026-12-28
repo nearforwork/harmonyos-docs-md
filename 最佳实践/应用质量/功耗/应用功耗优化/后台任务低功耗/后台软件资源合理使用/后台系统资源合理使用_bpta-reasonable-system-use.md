@@ -4,7 +4,7 @@
 
 ## 约束
 
-接口runningLock.create的type参数BACKGROUND类型已废弃，不建议使用。如果确实需要使用，后台运行时必须主动释放锁。
+接口runningLock.create()的type参数BACKGROUND类型已废弃，不建议使用。如果确实需要使用，后台运行时必须主动释放锁。
 
 ## 示例
 
@@ -22,7 +22,7 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.BACKGROUND_U
       lock.unhold();
     } catch (error) {
       let err = error as BusinessError;
-      hilog.warn(0x0000, 'testTag', `setColorMode failed, code=${err.code}, message=${err.message}`);
+      hilog.warn(0x0000, 'testTag', `create runningLock failed, code=${err.code}, message=${err.message}`);
     }
   })
   .catch((err: Error) => {

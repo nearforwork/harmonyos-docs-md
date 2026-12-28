@@ -23,7 +23,7 @@
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples2-0000001793536901)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FYJ-YLYCRM6wmwyBxNucqQ/zh-cn_image_0000002838771665.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1832AF569238D2A320DBC297D5648C8B1FE8A4407870A85C460165342BB0812F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KOWx8lE-RFCTudarbUcYvQ/en-us_image_0000003600141707.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B542391A9259C7AA3DD29DD65CDDF1FA40E4A11ED8438BF5DF2E8076415121DE "Click to enlarge")
 
 ## 工程管理
 
@@ -37,7 +37,7 @@
 
 即时通讯应用根据推荐的分层架构按照products、features、common三个层级组织代码工程。每个层级的设计如下：
 
-* products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为"pc"的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为"default"的HAP包作为这些设备的应用入口。
+* products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为"pc"的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过"一多"的[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为"default"的HAP包作为这些设备的应用入口。
 
 * features层：即时通讯应用主要包含三个核心业务模块，分别是消息（message）、社交（social）和用户详情（user）。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。三个业务模块相对独立，互不依赖，便于后续维护与迭代。
 
@@ -121,7 +121,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|消息页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-Qc79J1NQ3-MJZte-1DTIg/zh-cn_image_0000002810491734.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A47FD86DD35ACE348955315BCB24B6F01BD6B9120C8F0A1E8E785F5789AC7EE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/yXwqmzJjRJKkzlsMurPbcQ/zh-cn_image_0000002810651726.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08C04CE81CC01CC9EE1770AAEFF7145FB38A1D1577C7911CEED49131A7F22855)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AS7MTlPMQheVPXqJwJeYcA/zh-cn_image_0000002838651645.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43EBC350A7EFB2C5B40E25B4AB75AC6A1019D8C4F7346B8C66E485C5FFA9D90)|
+|消息页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/HOAgf6zCS2CRP2q8DFla6g/en-us_image_0000003600201249.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7B2F6D7B3AB5D9DA2FA611F8A0EB20EBA306739EB151C90FBD4D247201AC89)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/spUjXu8HQFOc44qWYmvXow/en-us_image_0000003600081761.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A058AD5453C85A236644B24C9C3439A5859B4A1F49AD185D632043E882222A13)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hIfBqh-PQH-B0CCET4NQDA/en-us_image_0000003600141708.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD5D213B7704B66F188C53C1A18134FAF286575D274FCA6E18C1437A156DF4B)|
 
 **界面开发**
 
@@ -129,11 +129,11 @@
 
 |区域编号|简介|实现方案|
 |:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|顶部标题栏|使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
+|1|顶部标题栏|使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。|
 |2|消息列表|使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)实现。通过[响应式环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/responsive-env-system-property)监听窗口尺寸布局断点（[WindowSizeLayoutBreakpointInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-observer#windowsizelayoutbreakpointinfo22)）变化，动态调整列表边距。|
 |3|底部导航栏|使用响应式组件[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现。通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
 |4|消息详情|使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，当设备高度小于内容高度时，可滑动查看消息信息。|
-|5|消息输入区域|使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)嵌套媒体组件[image](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-image)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，消息输入框在不同断点下自适应拉伸。|
+|5|消息输入区域|使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)嵌套媒体组件[image](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-image)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，消息输入框在不同断点下适应拉伸。|
 
 ### 通讯录页
 
@@ -141,19 +141,19 @@
 
 |横向断点|sm|md|lg|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|通讯录页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bdNGV1C9SXKPs8BTqIca3g/zh-cn_image_0000002838771667.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC1C5EED7EFBFF0249FEFE15543FD3F18DC78A2031D568F74C16E915BFF5B2C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/h_eX9vvlRfSCxpgvz-tUtQ/zh-cn_image_0000002810491736.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB856F88E99292A00A7958C056B1395AE61CA51BA9697C1278E43A1A7BA4B1D7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HEnPhVx_QseQliyKZWdi_A/zh-cn_image_0000002810651728.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C4DDCA3907AEE29B0ECF23AC8261342997A5D5346DCBB84161E415D5BD0C42)|
+|通讯录页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kRPHSUe4SN6gu5KHf9VBpQ/en-us_image_0000003600201250.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=506A12C8636FE6F20277E2EDE9CFC2FA4BE63C93211D782C1721195FEF2B8F75)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9Xa_dzGrTU2G7PZy2rA7gQ/en-us_image_0000003600081762.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EF0C6D672A1CF6B61BBDF72F1188C00E836FB18296C062C0669CC905E5E12B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/c8BOXpuESrqvT38Ycy303Q/en-us_image_0000003600141709.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBBAA01D923DBB7D04FFC32C94D389689607A4B151C7FDC897F16387077DF2E3)|
 
 **界面开发**
 
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|顶部标题栏|使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
-|2|搜索栏|使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，搜索框在不同断点下自适应拉伸。通过监听断点变化，实现响应式排列。|
+|:---|:----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|1|顶部标题栏|使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。|
+|2|搜索栏|使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，搜索框在不同断点下适应性拉伸。通过监听断点变化，实现响应式排列。|
 |3|通讯录列表|使用堆叠容器[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)嵌套响应式组件[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)和[AlphabetIndexer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-alphabet-indexer)实现。通过监听断点变化，动态调整列表边距。|
 |4|底部导航栏|使用响应式组件[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现。通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
-|5|联系人主页|使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#objectfit)，使得Grid保持3列并横向自适应一屏。|
+|5|联系人主页|使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#objectfit)，使得Grid保持3列并横向适应一屏。|
 
 ### 朋友圈页
 
@@ -161,16 +161,16 @@
 
 |横向断点|sm|md|lg|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|朋友圈页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/RWoMi7MIR9y_A5bh8qKZyw/zh-cn_image_0000002838651647.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E422D30C637DE691254F56463BE10F03CA8147AA7E0060D9056CAEB5E3BC08AC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/OPH0jx7oQ1Gmkhv57lgfmg/zh-cn_image_0000002838771669.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E006E252BE9508766004C1802136F36859445B2B9399DC135D3C0CBBF84BD05)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GlhkG-ktRoK7Buz-Jj4Cqg/zh-cn_image_0000002810491738.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F2322CC2FE09A5C832A86E3C89698FBA0EA5069B2FF384B51921253DF70E0F)|
+|朋友圈页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1JIZLMmAT1aLYAS9SVzPkw/en-us_image_0000003600201251.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6C563DADDB1C62AA7AAE26F14E2945486C918547DC869424078B4108AAEC3A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/WBimibrxQuikn2vaKKnaqg/en-us_image_0000003600081763.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EAE7E8DB318977E9FC3BC1C10BDA99376A4E36A4631CE5E672BB3BD30FC0891)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/31isX91JQ9SRimlCx2eL3g/en-us_image_0000003600141710.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B754C3717798735CE8A6F4C2DDB9722015239D5732714E17E4FF24E14303C857)|
 
 **界面开发**
 
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|顶部标题栏|使用响应式组件[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
-|2|朋友圈列表|使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#objectfit)，使得Grid保持3列并横向自适应一屏。|
+|:---|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|1|顶部标题栏|使用响应式组件[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应性占满一屏。|
+|2|朋友圈列表|使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#objectfit)，使得Grid保持3列并横向适应一屏。|
 |3|底部导航栏|使用响应式组件[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现。通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
 
 ## 电脑端页面
@@ -181,7 +181,7 @@
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/rwzqNSKqTsmUtnPmLAmLGg/zh-cn_image_0000002810651730.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F9E54C765342E3BD21EFD0B59A08713F5D2D4098C8BE6991110B2EB4DC191F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/U3UswoirQ3qZONc5qmYe2Q/en-us_image_0000003600201252.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C77BCBE209B767579C3FD32ABF50595D9BE59DE3C18EC0A808AC1EB691F00C)
 
 **界面开发**
 
@@ -199,7 +199,7 @@
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/v9O-nvi4QleeuDWweYqUzA/zh-cn_image_0000002838651649.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5359598B8BD82F18C45CE8D251165A8BF40A77496D99A1DDC663CD135DEC51A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/k6ur8-3QTuy8JrrSKfEQxg/en-us_image_0000003600081764.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=760E36CFE57873085E667D22F6F2465B158AC9FE14C3F1AE09BBEF7C6AB456C8)
 
 **界面开发**
 
@@ -217,7 +217,7 @@
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3vEz_fgfRGqeJ48Mr2iTSg/zh-cn_image_0000002838771671.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD8D6E668FA5EDE48D6C5B188F09E6CE453A16FF193455FBF0022EDA8582A94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/__cY5uQTRFOfluqyVUJsew/en-us_image_0000003600141711.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8E4E59C01A60D7E54A17927FC919D32DE83B99D939C1094662ED3100E64A4B)
 
 **界面开发**
 

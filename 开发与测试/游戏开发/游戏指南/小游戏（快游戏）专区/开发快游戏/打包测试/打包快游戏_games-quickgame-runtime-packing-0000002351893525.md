@@ -4,7 +4,7 @@
 
 菜单选择"项目 > 构建发布"，在"构建发布"窗口填写发布信息后点击"构建"即可在快游戏项目的\build\huawei\dist路径下生成RPK文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Bv_lHpGHS3Wbe-L4N0qyVA/zh-cn_image_0000002399804005.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F54086C76F9315210DF26FDC4A7B1E856D11E2EC6CD51CFC8972727AB80ADA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Bv_lHpGHS3Wbe-L4N0qyVA/zh-cn_image_0000002399804005.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BFC82F56A44B5F9E926BDAD53016A876A70D9DD609B7C5DE6C8BCD6F0B0247)
 
 ## 低版本LayaAir
 
@@ -24,7 +24,7 @@
      node .\signtool\package\index.js .\web .\dist com.demo .\release\private.pem .\release\certificate.pem
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/xzByfd5CSwOcRUlhrUcQEg/zh-cn_image_0000002399684101.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=863B41FE2D9E73DD9F6888CA0708BE1B7B1EA82A043A74D490030696CAAEA2B3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/xzByfd5CSwOcRUlhrUcQEg/zh-cn_image_0000002399684101.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC2131A88707076708FA7F0780E333CEB80DD8F3F02FEC4E65D211A1B75FA23)
    * **方法二：buildrpk.bat脚本** ：
      1. 将生成的签名文件复制到laya发布后的**release**目录下。
      2. 将laya_project_demo中的**buildrpk.bat** 脚本和**signtool** 文件夹复制到laya发布后的**release**目录下。
@@ -46,13 +46,13 @@
      node .\signtool\package\index.js .\build .\dist com.demo .\release\private.pem .\release\certificate.pem
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_gM-2QdZTyeVqsr0memygw/zh-cn_image_0000002399804013.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F094AB4D0AAECD6173D5542DA2F9A1C02729E6A4ADFAB4B367FE221DD0D641A4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_gM-2QdZTyeVqsr0memygw/zh-cn_image_0000002399804013.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=212689A83DA8101765C4FA7DBBD96A05DA72FAF8600B168650187495AD626F85)
    * **方式二：buildrpk.bat脚本：**
      1. 将本地egret_project_demo中bin-release\web路径下的**release文件夹** 、**signtool文件夹** 、**buildrpk.bat** **脚本** 复制到Egret当前项目的bin-release\web路径下，与build目录同级别。 说明
         >
         > 复制到当前项目中的release文件夹、signtool文件夹、buildrpk.bat脚本需与在egret_project_demo中的存储路径保持一致。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/x66MwfyHQxqAAI12LqIUmQ/zh-cn_image_0000002366004304.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57A576870FD88415F1C7014D3496D3559479AE5DF5FE66DAC03ED2B27BDE278)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/x66MwfyHQxqAAI12LqIUmQ/zh-cn_image_0000002366004304.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1B6FA8B0980A5F91112D9E602147C7ECD598CCC8F1DC288D75A70111D42762)
      2. 双击运行**buildrpk.bat** ，将在**dist**目录下生成RPK文件。
 
 ## 相关链接

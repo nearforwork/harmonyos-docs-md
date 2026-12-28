@@ -2,7 +2,7 @@
 
 ## 概述
 
-本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和自适应布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
+本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和适应性布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
 > 说明
 >
 > 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)相关知识。
@@ -19,7 +19,7 @@
 
 新闻阅读应用的UX设计可参考[新闻阅读类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples4-0000001746657290)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YzBqZKblTmqGDqoGmvG1pQ/zh-cn_image_0000002810651782.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=609F7B02EF4181EC647D7630E5F0040C52D261AF49A8921E9A1B9521411FFDC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/77lkP_fCT_mB0JyOE_-LHw/en-us_image_0000003600141699.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A98BBCD2E2AB6DF6835A6B94B84B0BBBC81AE99D59A24EBC98FB731C837F233)
 
 ## 工程管理
 
@@ -37,7 +37,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 新闻阅读应用根据一多推荐的features、products、common的"三层工程架构"划分目录。各层级设计如下：
 
-* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
+* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过"一多"的[适应性布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
 
 * features层：新闻阅读应用主要包含首页推荐页（recommendation）和新闻详情（newsdetail）两个核心业务模块。在features层为两个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
 
@@ -102,8 +102,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 设备效果图如下：
 
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
-|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页推荐页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fj-U4P5VS4eTOhsJz1czGQ/zh-cn_image_0000002838651701.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B959B14A188E3263E30767566916C381ADE3D7BB2208BC682FF0E3415DF51433)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7KIKVMOCTjSqJ527hT2bBA/zh-cn_image_0000002838771725.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31A0590A25F4A48820C9C8FB8CF64A50BF05CE9AFBBA6E6EC880CAFAEC940D6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/xzUdLsxGQ9mVfb4XrwaJqw/zh-cn_image_0000002810491792.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F868E00963EC954DEA650267D9DB03588611B50832BF76190CD2E0049623290)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/yunR8ld7R6W1BCYB2nVhXw/zh-cn_image_0000002810651784.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF59B9401AFF405036418239A35377FC8C7569308A442CBB23623E46A3D77EF)|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|首页推荐页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/tS5mw4fcRJyIu3GWCvK-lQ/en-us_image_0000003600201241.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6A2D1E77C90F49F75A8EFE3145BAA427D15E726993262D5F0AB797DBB42802)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/H-_rspd5QWGZIcge03NL-w/en-us_image_0000003600081753.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=582A307C6F3B67BF2C43FF169B68C3CB7E57D4CB9C5DB5DEA0BB6EA6AF33CAC5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Jxt070FjTlOg_Pq7vu4Ptw/en-us_image_0000003600141700.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1122F0FC94B34C0B6AEB9AF481BB1E2128E172D7884884785A6F47BF0F1FC98B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iyxz4BzyR0-QRd4Dn1eaeA/en-us_image_0000003600201242.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=653DEE14FAE14E7C0CFD56F1C3783AFF17280AD8BEC57A153A304BC7325CD18B)|
 
 **界面开发**
 
@@ -124,7 +124,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
 |:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|新闻详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/4rt01YrnSBKZbOJdmLbXuw/zh-cn_image_0000002838651703.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B2546EE05C394587ACE21D00B17EF1621FA662A000A8F577A6BD82F22A8C92)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/m6HMk_9MSTCturLce326Ig/zh-cn_image_0000002838771727.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BEAA34F7AB2587602CA40DD95074BEEFEE003FB10B08BBFC77F4C29EE1F3BC0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-Cpwbhn3QLC_wEPr5fZbNQ/zh-cn_image_0000002810491794.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F59E36EDB66FA2A24FCAB7A069C6DA59F9732C06805616274740045AC58485)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/H2jYgjqJSUeGTQKHet81Ng/zh-cn_image_0000002810651786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3834B3141FA69B3B3218BCF2A8304C8B89B2D711E36AD9E1F062D5FF9E66432)|
+|新闻详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KZuJ5dcgSYmRJj9enXwKLw/en-us_image_0000003600081754.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05299C009A11DE66707A64F1CF191C77D28FBE5C8788E4183A0D5BD8CFFC172)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/hoCdzMsvTvOU4jURpemnvQ/en-us_image_0000003600141701.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5949789970D52849B7265FB42FCD3DF34A444F37E1BB2B94512E5DA3382DF489)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/qWd7-gbvTBCFpDnQaXPWCg/en-us_image_0000003600201243.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4275468896507201F41B566AA228E2D168D7B58C38551E30F3C68C0F9ED1C22)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/3zpmt2onTzuGC5nBtMiHWQ/en-us_image_0000003600081755.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE20E8CAC678D9BE60AD556388FED0952434B0ED146B0EF99BA595778E07E2CA)|
 
 **界面开发**
 
@@ -154,7 +154,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZjGYnm0HTVG0DdAl92S6-w/zh-cn_image_0000002838651705.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=807ADA85AF1347AAF69FCFD012062FE229534B71C796875C9E02AB0751C695A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/m_as-VDVQICiF0WeTwUUDQ/en-us_image_0000003600141702.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=071B173931C56A480F25C0AB1786D41D5423C1D0A99E76A0A9C5D302323A0497)
 
 **界面开发**
 
@@ -170,7 +170,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wfsC7IqBQjmXYdABAd03Ww/zh-cn_image_0000002838771729.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7173C724565B85978C1034529D475C67A0E45746AB1E9ADDFDFE843B0ACBA9E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NvtVm8ibSnK1q33MDfmkWA/en-us_image_0000003600201244.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8537B9AC3A323394439909968D848542958864FACA4889C5D0509219C3782CE)
 
 **界面开发**
 

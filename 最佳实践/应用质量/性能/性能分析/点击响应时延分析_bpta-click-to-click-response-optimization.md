@@ -1,5 +1,9 @@
 # 点击响应时延分析
 
+> 说明
+>
+> 本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+
 ## 响应优化概述
 
 响应时延是指直接操作或间接触发请求后，应用程序执行运算处理请求，并更新界面状态的交互机制。
@@ -8,7 +12,7 @@
 
 **图1** 点击响应起止点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/gWwhk-EYQPalID22c8dAag/zh-cn_image_0000002838671145.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5941D1D70BF424C8FCA1C80015B1174DECCCDC727806F09735A37237CA00D7BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/mFB3RkoQTBujBsqqWSSWsA/en-us_image_0000003600141966.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACF4F62ED731E91E71981BAB18F242C71A4781C02734DD4F514A71C6669750C)
 
 点击响应优化指通过分析响应阶段、优化应用性能，加快点击后页面的响应速度，提升用户操作体验。优化点击响应速度，既满足高性能要求，增强产品竞争力，又能提升用户满意度。
 
@@ -30,7 +34,7 @@
 
 **图2** 问题定位流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/p8X0Vuh_RLGfwIQ39uLIiQ/zh-cn_image_0000002810391204.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97E3475571586E1B1A734F6ECCC6E3D74E4C81411B53A93EA82054FC37E701B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d_kOeFjCT9ax2zppLRuuuw/en-us_image_0000003600201508.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9068B9DAD0150C11DBB686D3D565C8417895326C0673B572CB1C4415BB19E20)
 
 如上图所示，分析点击响应时延问题通常需要以下步骤：
 
@@ -52,13 +56,13 @@
 
 2. 点击"手动性能页面间转场体检"按钮启动检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0gNy3XR_R-mVP5VVB-SQ5Q/zh-cn_image_0000002838551131.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=340BB7C8B2542BBD25E950A112DEBDD4586BECF4623A2C7E05AD2FF2429E850A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rJxgeIb4QMOuxN4J6O7LEg/en-us_image_0000003600082020.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F5DCA53433050AD810C4035C541D0A7730C99CC396EA57B1323EBF914A66CE)
 3. 开发者需根据提示，在应用中找到待检测页面，点击工具中的开始按钮，然后在应用中手动执行转场，操作后点击停止完成本次检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/0_RsQyTiRbedseauGjmX-Q/zh-cn_image_0000002810551218.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8BB43A4CC32CDBD0537DDCF75DCFA0AE8397A8F2B83A8B4E5DD0ABFB1B4F6E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wXWUoH1VRNa6g3tK5TToxQ/en-us_image_0000003600141967.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=66FDE5BEB7AAC63D4AE2DBA7BB76DC4379CBC6C4578723471659B43AA5B163B5)
 4. 检测结果分析，点击响应时延应小于或等于100ms。图中存在大于100ms的点击响应时延，判断为存在性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/J7RnddJpQJWkROZ1lUFokg/zh-cn_image_0000002810551210.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A374303AE40E5EE80CD1E137808AC8902880F6E46830A75C0FB990D57B4448B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qgl_Mb7LSMS-x4caQsuDPQ/en-us_image_0000003600201509.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=776DC1AB93548AFF01DABF4C38606788937CBF2945D14B5EDB4F34B8DC353886)
 
 具体使用可参考《[应用与元服务体检](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer)》。
 
@@ -72,7 +76,7 @@
 
 1. 获得检测结果后，点击详情报告中的"点击响应时延"，可以查看UI线程应用自身方法耗时长的检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/H7Mop_hERU2pjFyP1VYzQQ/zh-cn_image_0000002810551208.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=693BFF04327AB6BF9CF10E880112F1CE1DC9E6CAD8150728D68B6F191FACF976)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/72lgjCaGS7e5TAsNaCSMjw/en-us_image_0000003600082021.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D5CE72A520FE999AF059B87BCDB242AC34401DAFFA1ACB86D62A26BBD844CE)
 
    检测结果中，可以根据方法总耗时的大小来判断该方法是否为耗时方法。
 
@@ -100,10 +104,10 @@
 
 1. 获得检测结果后，点击详情报告中的"点击响应时延"，可以查看UI线程应用自定义组件创建耗时检测结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YrsYE_8sS5qdSTV51QE8EQ/zh-cn_image_0000002838551127.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDB502BFF8116B39237DD1A22771175F652807DC62FE7D06DE89ABB4AF60595)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/92e6P6YBQz6SHbO24kVpJg/en-us_image_0000003600141968.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03110C5F96AFCAACB678916B6A51D695526566D1955882E26482C575ED2EC1E)
 2. 可点击源文件定位到创建耗时的UI组件，根据提供的可能故障原因，去对UI组件进行相应优化修改，减少该UI组件自身创建耗时。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/gb_gMAeOR-CkwKz0BaVSEA/zh-cn_image_0000002810551216.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B379414E0C700513E525973AD067DE7DF49F94373BDC6C077E9F4FEFF9DCC56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mQ24Ta_iQ-q09KZYCTTbAw/en-us_image_0000003600201510.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B121D340081FD69EE8F1DF1236A7BA6E39CE3303FB8C2651CC7953A27CE90112)
 
 ## 使用Profiler Frame工具检测和分析
 
@@ -119,7 +123,7 @@
    4. 操作到指定页面，点击"Create Session"创建Frame模板。
    5. 点击Frame模板框中的播放按钮开始录制，操作应用界面进行点击响应，完成后点击结束录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/h0NTlI2CTu2ijq3eI3qA1A/zh-cn_image_0000002838671141.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DFACFD42C54A2C37CB8E050AC549DB9E4E0C834C43D6F0745471B7B5A25A46D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-kiK55yCSIeTD1L_N5HYVA/en-us_image_0000003600082022.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=757EFFE3EFF0C0D86542E63CDB51CB916D26DCD90173CD61881F8D8CF952286A)
 2. 确认响应起点和终点：
 
    1. 根据点击响应的初始位置，找到手势抬起的那一帧，设置为分析起点。该帧对应mmi-service泳道中H:service report的type为up的事件。
@@ -134,10 +138,10 @@
 
    应用阶段（如下图中标记2与3之间的部分）是开发者需要优化的部分。若应用阶段耗时超过25ms，加上机器硬件30ms的耗时，整体时延可能超过100ms，导致点击响应体验不佳，需定位性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/ksBrb0wVQYuRkw2BzvQJcw/zh-cn_image_0000002838671149.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA2C3C9BAA60B84F254C726D57DA302D1403DEC9E6A914EAE5FD25EB7BDE8D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/F1UMOdK-QZqLMYNJH96XZA/en-us_image_0000003600141969.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=42213210EE449E89FD87B6A53C42960AB0E4E0CACCBA719AC63E7AC962ED1AF7)
 4. 分析定位原因：针对框选的应用阶段，分析主进程泳道，观察是否存在耗时长的函数阻塞主线程或超长耗时单帧。如果有长段的ExecuteJs，查看具体的调用栈或火焰图，定位耗时函数。如果是FlushLayoutTask阶段耗时，结合UI组件树分析布局合理性，查找优化空间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/LjfEVRdFRi2Jyx3ompG07Q/zh-cn_image_0000002838671137.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E1649324A557FB973F4627713249A542FDD4B539BC9403D2F93965917EC1B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3QIk_GbUQW-QZWWFVHB2WA/en-us_image_0000003600201511.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF50202EBD47C00D4B427999260A87FF778D0A09BE2AC252DB84164DA1F2B72)
 
 更多使用方法参考《[Frame分析]》(https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)。
 
@@ -167,7 +171,7 @@ if/else条件渲染是ArkUI开发框架提供的功能，可根据应用状态�
 
 **图3** renderGroup使用场景示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GhB8mB2WQzSyr8hIIw13Nw/zh-cn_image_0000002810551206.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=665616AE25412EF80C18D66117EBDB48C76FC495A71A5343693262F3EB6BB321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_qbpOViaSGSqCeMSKRpqnQ/en-us_image_0000003600082023.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA8F36350F1570CDA0D8AA594059A3106E706C600320E152B375512A7E91BA7)
 
 为了使renderGroup功能生效，存在以下限制条件：
 
@@ -229,7 +233,7 @@ Image('https://example.com/icon.png')
 
 **图4** 生命周期流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/geqoKlm5QJ2_Wu_qf8KjHw/zh-cn_image_0000002838671139.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=41706CDDC8E2BA18C2F9179054D6542406107692E4A241A78F717BB1FD3D155E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qd6obDNBQ425st3mK7ReCQ/en-us_image_0000003600141970.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C5114EB9D839513374AB95E41AA7EB5E8DB6D0FB66CB71475DBD3CB22F6727)
 
 通常可以采用的逻辑优化方法有：
 
@@ -263,7 +267,7 @@ Image('https://example.com/icon.png')
 
 **图5** 应用响应的两个视角
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RIp1ceGuSba6ftcWiu-pCQ/zh-cn_image_0000002810391212.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18DE8F18DA03C5812BFF77E1C5BD6FFAFDBF06E8BED24A14E1E0204B7F6463D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/EkKFUWzSQX6aX6iDS2i-Uw/en-us_image_0000003600201512.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6753AB2E09DBA64E39CCEB5202A1FEBB325FD376ED0028EF9AF0A447E5F0748F)
 
 使用连贯的感知元素，可以提供视觉隐喻，平滑地引导用户从上一个页面过渡到下一个页面。交互动画如果友好、有趣且实用，会提升用户的响应体验，使他们觉得应用性能好、反应速度快。
 

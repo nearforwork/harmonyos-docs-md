@@ -31,7 +31,7 @@
 
 1. 特定类型的文件
 
-* so文件，参考关闭so库压缩配置来适配安装包免解压，消除so库存储冗余。
+* so文件，参考[关闭so库压缩配置来适配安装包免解压，消除so库存储冗余](#关闭so库压缩配置来适配安装包免解压消除so库存储冗余)。
 
 ## 减小应用包大小的方法
 
@@ -43,7 +43,7 @@
 
 so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出的应用包更小，但运行时需要未压缩的so库，安装时必须解压到安装目录，导致包内和安装目录存储冗余。非压缩存储时，HarmonyOS 7.0及以上支持安装包免解压能力，通过文件映射机制直接从包内加载，消除冗余。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/MSupmDiVTySiB9saeBrkFQ/zh-cn_image_0000002810392164.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CCB577273FFEA07F4E15C05788BA867369389C23E40D701A3CAFD804DD1594)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/S_nEKRWGTye9L5knpk3RUQ/en-us_image_0000003600142088.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48375DE8D1FBBE171F9FB4A9E74D93996B9E2C196D20CE1676023C1471D18AF)
 
 **配置方法**
 
@@ -60,13 +60,17 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 1. 如果在hvigor/hvigor-config.json5配置了"ohos.pack.compressLevel"，需要删除此配置项。
 
-   ```json5
+   <pre>
+
    {
-     "properties": {
-    "ohos.pack.compressLevel": "standard"
-     }
+
+   "properties": {
+
+   <del>"ohos.pack.compressLevel": "standard"
+
    }
-   ```
+
+   }
 
 **so压缩效果**
 
@@ -79,13 +83,13 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 以一个libs体积约700MB的示例工程为例，配置"so压缩"（左图）因解压产生冗余导致安装后占用更大，而配置"so不压缩"（右图）借助免解压机制仅保留一份，占用反而更小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/CxL0WSFKQhSh2DRiMJDC8Q/zh-cn_image_0000002838552093.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FE1000C02FF015ABC40D9654284CA96616FB2BD328F00E034D7890EA248909)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/JAmbHuktTVa3FhLzkOZ1sA/en-us_image_0000003600201630.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=286F7DE695FD63354E751F7973D7C71DCA62771ABDE71D5D6E7B8A18F1F90671)
 
 ### 解决依赖冲突，减少依赖包重复编译
 
 对于ohpm 1.5.0之前的版本，如果hap依赖了不同版本的har（例如下图中的V1版本的harC和V2版本的harC），默认情况下，V1和V2两个版本的harC都会被打包到hap中。开发者可以使用ohpm的override机制，指定只打包一个版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YHtbuCaLSs2ensu5fUos-Q/zh-cn_image_0000002810392160.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D17012770A08D11A38D13997F305A6022591C518961DC276FB05311E6C7CF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/jwJlCv4XRaOkMqXoLao_Fg/en-us_image_0000003600082142.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E21259DAD6B145C5503BCCAE4C8207B40CE8151A4ABE1B625ACD8553BCD8AD5)
 
 如果使用的是ohpm 1.4.0版本，可以使用override机制，开发者可以在项目级别的oh-package.json5（即项目根目录下的oh-package.json5）文件中添加overrides配置，将依赖树中的依赖替换为另一个版本。替换的版本既可以是一个具体的版本号，也可以是本地存在的HAR包或源码目录。
 
@@ -141,9 +145,9 @@ HAR中的代码和资源跟随使用方编译，多个使用方会存在多份�
 
 如下图示例：应用模块HAP1和HAP2/HSP1都引用了HAR2和HAR3。打包后，HAR2和HAR3在App包中有多份重复拷贝，导致体积较大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/KbOM7op7QBeie62MOnH3_w/zh-cn_image_0000002810552178.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0850A005DF73D7820BBC8C65D2D64EC3C6EAE32BA3E47B8AD3A837E9FE55652E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kSfSX05_QIum48JN93-3hg/en-us_image_0000003600142089.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=16E5B3D0D45604F9DCCA49BE2D9CC6BFBCC45F9AE954D5836BE9B7A8D37AAC43)
 
 推荐使用HSP代替HAR实现代码和资源共享。如下图示例，使用HSP2对原应用进行升级改造，打包后，APP包中HAR2和HAR3仅保留一份拷贝。当HAR2和HAR3的总大小超过HSP时，可以减小应用包大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hWMcfZpMSE22oKHHw4v76g/zh-cn_image_0000002838552091.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D92902EB963B8F5061A3597C35D468D73C319ADC62880980787DBAE7220C14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ljD1Vn6uQZivbjC8wpXrNQ/en-us_image_0000003600201631.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2454C42004DCD1132D795B748854C2B44F1A81AD1E4265EBBB8DAA755A1B64)
 

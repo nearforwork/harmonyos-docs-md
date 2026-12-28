@@ -147,7 +147,7 @@ struct DFXStateBeforeOptimization {
 
 **图1** 修改代码前点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/y7Q67xuMSueub3qHyOEwSg/zh-cn_image_0000002810552184.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CAEA00EF99E20655FA6BF05F668D86DA8B38FE51A6C784B1EC8A9AD2894E2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/xhBg94weSpKrDoXoSZHjOg/en-us_image_0000003600082115.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73A5977C1FF852CC70192CEC638A338080B09FEF459363E392A9FB129B0D90A)
 
 点击Move按钮的时候SpecialImage组件却发生了旋转动画，这就造成了冗余刷新。
 
@@ -165,9 +165,9 @@ hdc shell "hidumper -s WindowManagerService -a '-a'"
 
 **图2** 命令行获取应用窗口Id运行界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/PlyAAZ5xSyuwtDXn38vb-w/zh-cn_image_0000002838672117.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77DD8EFCE8A547FA668E997401946D61CA76172A7C16213B682B1D45713A27C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/S05lSEpgQEqWwwQuKRKKbQ/en-us_image_0000003600142062.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=356E2C1DC533D6D3B60D37871C3D6727350BF77E03702C31134D5FA92E193634)
 
-1. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
+1. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r参数递归打印应用的自定义组件树。
 
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'"
@@ -379,7 +379,7 @@ struct DFXStateAfterOptimization {
 
 **图3** 修改代码后点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/U4PbazL8QFCuVGYuOKuswA/zh-cn_image_0000002838552103.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3942EB58BCD8F4E6B119EF020CA16C119E1069182686E9E88A41921E49C71A61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/_9pq9en3TVKe8ZKpqsJUmg/en-us_image_0000003600201604.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9586CE21033F44FC954B719427E00B44ACC68A81DF14F69ED2340121F8544500)
 
 可以使用上文步骤再次获取ComponentA组件的状态变量信息如下，可以看到ComponentA中状态变量scaleStyle影响组件SpecialImage[8]和Image[18]，状态变量translateStyle影响组件Column[9]，translateStyle的变化不会再导致SpecialImage的刷新。
 

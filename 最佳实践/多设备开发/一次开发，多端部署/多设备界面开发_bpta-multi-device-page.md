@@ -3,7 +3,7 @@
 * **[多设备窗口形态](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window)**   
 * **[布局概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-layout-overview)**   
 * **[界面布局响应式变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive)**   
-* **[界面元素自适应变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive)**   
+* **[界面元素适应性变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive)**   
 * **[弹窗的响应式变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-half-modal-responsive)**   
 * **[特殊界面布局场景](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-hardware)**   
 * **[兼容方案](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-compatible-scheme)**   

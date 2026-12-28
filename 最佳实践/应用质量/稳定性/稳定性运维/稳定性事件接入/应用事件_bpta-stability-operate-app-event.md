@@ -12,7 +12,7 @@ HiAppEvent提供了事件订阅接口，用于本地获取应用事件。
 
 ### 接口说明
 
-API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[应用事件打点](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hiviewdfx-hiappevent)。
+API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hiviewdfx-hiappevent)。
 
 **订阅接口功能介绍：**
 
@@ -154,9 +154,9 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
 2. 编辑"CMakeLists.txt"文件，添加源文件及动态库：
 
    ```screen
-   # 新增jsoncpp.cpp(解析订阅事件中的json字符串)源文件
+   # Added the jsoncpp.cpp source file (for parsing JSON strings in subscription events)
    add_library(entry SHARED napi_init.cpp jsoncpp.cpp)
-   # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
+   # Added dynamic library dependencies on libhiappevent_ndk.z.so and libhilog_ndk.z.so (for log output)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    ```
 

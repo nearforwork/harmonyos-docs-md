@@ -178,11 +178,11 @@
 
 **图1** 圆形子窗口效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7pUa7t1sQWqim4riwxdAIQ/zh-cn_image_0000002810605374.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B66E7C2C66056D6FFAF8BC596DFEB63C7468DCFA4E52794F6E0A7A9ACEAB79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/eRvZ7vNoRSGVmIihHfms7w/en-us_image_0000003600199968.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C936DEF73500094B84E5D77EEB4D68019EE0F071FBD61A6A55FE762A30AEC60 "Click to enlarge")
 
 **图2** 三角形子窗口效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LCpgX1RLQOS7S5eBaQzI1w/zh-cn_image_0000002810445396.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F547FD7DC87453DA4A472201E6DAC6FBDF741E0210456B3D0EFB985CA7825FD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tyMB22LbS76V2iczQzDFYw/en-us_image_0000003600081480.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=79482608C470879CBE9C263D50DE58900E077DA08883C18BA4A668C85672638D "Click to enlarge")
 
 ## 不规则形状窗口
 
@@ -192,7 +192,7 @@
 
 **图3** 不规则示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y460RLq4TeKLfAVvjLtjBw/zh-cn_image_0000002838605293.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA135F15C1A0A65F62353B47493D6DB882407AE222976529A6AA1E0B5FF1B28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/V8mc7uFXRQW2AA6XSoayEw/en-us_image_0000003600141427.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4E2681FED595C55FB79E5667952133922780C1AECB51695D915A49B548FBE6)
 
 本节以上图为例说明不规则形状窗口的实现过程。
 
@@ -318,7 +318,7 @@
 
 **图4** 不规则形状子窗口效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/a8MklwB6QxmZ-EWgIj5PMw/zh-cn_image_0000002838725299.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=506B84B3F5328C18CBB63C740ADE988195CC388891DAE5868DD9EFCC8095DB02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Mb1FP1xuT-G3ryeDPKwTUg/en-us_image_0000003600199969.png?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=689BD5917B8D1F68C6EA925678F9DAC4A93985275C9845EA1CE2D1C354760B53)
 
 ## **示例代码**
 

@@ -40,7 +40,7 @@ int AppFreezeAdvisePositive() {
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
-} // If this logic is time-consuming and executed frequently, the total duration becomes the time-consuming operation that causes app freeze
+} // Frequent timeFrequent time-consuming logic accumulates into app-freezing durations
 ```
 
 ```typescript

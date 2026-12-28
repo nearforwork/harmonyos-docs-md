@@ -8,7 +8,7 @@
 
 华为服务号提供服务号主页、服务号会话页、文章、模板消息、一键关注组件、支付成功页引导关注等营销工具，帮助您进行品牌宣传、用户沉淀、优惠促销、会员服务等活动推广，助力营销转化落地。
 
-### **服务号会话页**
+### **服务号主页**
 
 服务号主页：作为品牌形象的"门面"，主页是一个高度可定制的经营空间。通过视觉沉浸区等[五个核心模块](https://developer.huawei.com/consumer/cn/doc/service/portal_rules-0000001057117474)，系统化地构建从品牌感知到商业引导的全链路体验。
 
@@ -19,7 +19,7 @@
 |主页样式|画廊模式|名片模式|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |条件|需要商家装修，参考[装修服务号主页](https://developer.huawei.com/consumer/cn/doc/service/homepage_decoration-0000002476707102)|服务号创建生效后默认具备|
-|示意|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/KRNLcBwtR56DBIsAmxKLPQ/zh-cn_image_0000002762755252.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2AECC2C081B5FB5094572FBD07C67BFEF05F27BEBBC7E5863EECF71A4173B54 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/S9A-5G6WSUiTGk87IFqPQA/zh-cn_image_0000002792274015.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB66F784FF550967B320C1DBD58E30850938F2E8891CF38DC35310FA7D81A6A0 "点击放大")|
+|示意|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wAv-Ii4OQ92fnnnu88f36A/zh-cn_image_0000002762755252.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34BAEAAF0D00E09E17934A22E0ACF0979974AF8733896D744CAF1092742BAC8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/rSIMpPXqQFK3YtTNRv2GcQ/zh-cn_image_0000002792274015.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C6B415A0541F33B68D0B72440E327DDEA67B1437B7262772114A5DDB640CCFD "单击放大")|
 
 ### **服务号会话页**
 
@@ -29,13 +29,13 @@
 
 会话页图示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/iRXcXlk3QmmQzRGJHM4USg/zh-cn_image_0000002589074819.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=36EA056F4B0D7F2F142D38399F6F5D5097E18C152DEB8098788D3E5C51CF180E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/FY-7U8X0QNeWPLUi_I0cKQ/zh-cn_image_0000002589074819.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4400D4E674B89F9CA26C9CF2D94C5BF8B5EA901B96F0CD642A0B32C20FCED86A "单击放大")
 
 ### **服务号文章**
 
 服务号文章是指由封面图、标题、摘要、正文等内容组成的内容形式。您可以通过群发功能将文章推送给关注您服务号的用户，也可以将文章详情链接放置在菜单、自动回复或其他推广渠道中，可参考[发布文章](https://developer.huawei.com/consumer/cn/doc/service/article-0000002508827071)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/20hWR44mSYyCYJ-31psIwQ/zh-cn_image_0000002792153817.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A87DF576281E7F45525FB69A044765112CFE3DD6B66F1EC4D91F72BB4E3884 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-aJM_YpZQ3KM6SBESS0Z4Q/zh-cn_image_0000002792153817.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C1DF9BF174C38D45E9065030428F58F0CDAFCE3531F71963C247AC4D11A083 "单击放大")
 
 ## 华为服务号触达场景
 
@@ -50,8 +50,8 @@
 探索页面卡片流体验：
 
 |负一屏上滑进入探索页面|探索页面支持服务号卡片|点击卡片进入服务号主页|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/4iqh7LpgTFGV5xizp9OnCg/zh-cn_image_0000002762915178.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBB1A58980F9460D927BF9C7D462B76A3A897137CBFA79CCFF1082BA5A6AB0EA "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QKTpFKpnRNyam1oRtdckzw/zh-cn_image_0000002762755254.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB773EE8F222BC99AF59E0146C877ECB0FBB3D6FB2D708011545647BCBFC498 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/A4ln03GHTtKUA8jOECUg0w/zh-cn_image_0000002792274017.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D67B8250042EFD39FDC97D78C3E42FBD86B4A26B22137D9A9B541564AFAFB0 "点击放大")|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ccLBwWKLSSW8zih656Hc0A/zh-cn_image_0000002762915178.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C5ABFCB4C87514771008C8A7E96A3373C2CE82459D0394B0F8E3D0F149F84A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/LE4UOyJ1QB-Li78APxp-Rg/zh-cn_image_0000002762755254.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF7E99C99ACC9F1A1F2FA4D0DFA4F3BCA1BE4DFC968B52276858A277EB9FCB95 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vvEYVQLOSk2Bz2OMRLuM0Q/zh-cn_image_0000002792274017.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=02216DFBE43DA01395FF3086B2BE9702390C1FB35B878248FC57C5DAE5D40882 "单击放大")|
 
 **2. 服务消息卡片**
 
@@ -61,7 +61,7 @@
 
 |卡片默认样式|有未读消息时的卡片样式|有未读文章提醒时的卡片样式|点击卡片进入服务消息中心|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/vWOsm-eiRbifGvy_01-vrg/zh-cn_image_0000002792153819.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE20FE9C2B25B872EF110F9A956D461A5220FC7FBB3CF410A8AF4CF9ECAF5079 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GY9NnURJRuGaHLuImqxyLg/zh-cn_image_0000002762915180.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=881034E04B26AABA4352A26DD55E60081041211199B47145B3A3C6ECF01E1B97 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/I5_IO8YETaGi8AptUf_65Q/zh-cn_image_0000002762755256.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D43264711A07688AEB21A98A0C4F31B05E877406A8ED0433F40DFF7A34E86E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_ZXuQmhbQ3CdyUtknhOC4g/zh-cn_image_0000002792274019.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C79308D9A13347295BABA3AD90134A76D73DE3A455F386583F3BE53824DF22A "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dR0Qs6UTTPemswEYANGK8g/zh-cn_image_0000002792153819.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF4F433CE51BA85D9528159175BC8E442FCBE77B47ED16FCA5CA6A028D453A3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gecO4asXRJSZMSCt6Gxr9w/zh-cn_image_0000002762915180.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=8662901B3A675D48AE2E25C1B6C0C50025FCF90F52F2279526C1E2A90C37840C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/El-bR07GRJSA8ZWOpYjGTw/zh-cn_image_0000002762755256.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27D3DCE7A1982EDEF754992C10CEF11815152D517AA855072CC118C5671821A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/j0-rQu4OTqyjL7_KzAzPpg/zh-cn_image_0000002792274019.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C3421F52A63D32E0BE044CC7FD6E69630E0A32DBD101EBC2DB16D369105C8E "单击放大")|
 
 **3. 消息留存**
 
@@ -75,15 +75,15 @@
 
 用户通过点击负一屏头像区域，可以打开消息盒子。用户点击"服务通知"下的服务号模板消息卡片可进入服务号会话页或主页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JjD0ahP0SY2aXUea6Z-QXQ/zh-cn_image_0000002792153821.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=C607D2240D3FDCAB0BEA885C05C51A07EB9AD311E16EB558B8132966E4A7853D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qmBez2JEQe2lU7z1JUFklw/zh-cn_image_0000002792153821.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D7CF8B1E7980DFEEAB359BBC2AC47FCFEC4BD78B8F689B9D1F2649711A37745 "单击放大")
 
 ## 服务消息中心
 
 服务消息中心是聚合服务号消息的统一平台，支持一站式查看服务号信息和管理服务号关注，帮助用户便捷获取优质服务，目前提供最近使用列表"最近"、用户关注列表"我的关注"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/C84MFvDOTpWypzflFvJSWw/zh-cn_image_0000002762915182.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=43AD07C3E61F769B03BA333A0A60B1F5985EEE084F764BC792D31CA7A385A4C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3MWstYHcRaqXKgohIOIcww/zh-cn_image_0000002762915182.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=97166355909AF923944DCF762606B215513FE0541FCD0CB54B1AAD454B247391 "单击放大")
 
-(Harmony 5.0及以上手机支持扫码查看)
+(HarmonyOS 5.0及以上手机支持扫码查看)
 
 ### 最近
 
@@ -91,10 +91,10 @@
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |最近|搜索服务建议|搜索服务号名称|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/0LAp61-xTx6bpoT-hfncWA/zh-cn_image_0000002762755258.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2397F1008C4B98458F7B5B13F8C5B1E31D807EB96C4A2A7012B0EF551DE130 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qpyhajObQoe-H5mL8GYh8w/zh-cn_image_0000002792274021.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8FD68622BB9A74EFABCBF3171AF8F6E8E628A1EDE91D58041B1058DDEC808C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/YfMRQlIjQlKa5axIuYEUOw/zh-cn_image_0000002792153823.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF9B4310F521448E15CFE4B8701F2674B5AC6A1402FFA4064241338B12076349 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uOnT6lBGQ-mVdmISBroUzA/zh-cn_image_0000002762755258.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D2A73BE9D0E2F0A9B526055565933D4B908442E17D503F2ACCA8CDCA35940C7 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PUO8Hu04RZCc5aPe9yoLrA/zh-cn_image_0000002792274021.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=878C295037E2C92DE7547113C5AB0C45345929BBDE7A1DFC0A7CDEEAFB7394DF "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Z38x10k1TZuaoHBwfYq6tA/zh-cn_image_0000002792153823.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F278204B47BC2766995072EBED5FDE555508E5056CE9F39C2083862CD2CA810 "单击放大")|
 
 ### 我的关注
 
 "我的关注"列表是用户所有已关注服务号的完整集合，用户可以在此快速找到并进入任意服务号的会话页，以进行查看历史消息、会话等深度操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/fDPXZ75RSW2INZtm1SexwQ/zh-cn_image_0000002762915184.png?HW-CC-KV=V1&HW-CC-Date=20261111T015100Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B5B076655FD3F507E0D564DCEDE4B09E2F85C71C0E1AD20553DAE2CACABF056 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EGSyBAyUReSBMzzKf8GvHA/zh-cn_image_0000002762915184.png?HW-CC-KV=V1&HW-CC-Date=20261223T081500Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDC6B6AF35BC83F8B87CF3F8A1357124035E905D6A5120B90F9B01FC29888489 "单击放大")

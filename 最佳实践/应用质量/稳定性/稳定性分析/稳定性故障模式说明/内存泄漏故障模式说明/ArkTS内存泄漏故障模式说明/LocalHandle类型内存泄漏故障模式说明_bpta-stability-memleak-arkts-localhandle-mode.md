@@ -6,7 +6,7 @@
 
 ## 根因描述
 
-LocalHandle类型泄漏对象在内存快照中的根节点归类为 LocalHandleRoot。由于Native侧napi_value内的LocalHandle强持有该ArkTS对象，垃圾回收（GC）机制无法自动回收该内存。
+LocalHandle类型泄漏对象在内存快照中的根节点归类为LocalHandleRoot。由于Native侧napi_value内的LocalHandle强持有该ArkTS对象，垃圾回收（GC）机制无法自动回收该内存。
 
 LocalHandle的核心作用是管理临时对象的生命周期，确保在方法执行期间对象有效。主要应用场景包括：
 
@@ -33,8 +33,8 @@ LocalHandle的核心作用是管理临时对象的生命周期，确保在方法
 
 创建LocalHandle相关引用的对象的常用方法有以下几种：
 
-* 对象创建：napi_create_xxx()系列接口，包括[napi_create_object()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-object#napi_create_object)、 [napi_create_int32()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-basic-data-types#napi_create_int32)、 [napi_create_string_utf8()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-string#napi_create_string_utf8)等接口，用于在Native侧创建对应的ArkTS数据类型。
-* 属性访问：napi_get_property()系列接口，包括[napi_get_named_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_get_named_property)、 [napi_set_named_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_set_named_property)、 [napi_get_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_get_property)等接口，用于在Native侧读取或修改ArkTS对象的属性。
+* 对象创建：napi_create_xxx()系列接口，包括[napi_create_object()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-object#napi_create_object)、[napi_create_int32()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-basic-data-types#napi_create_int32)、[napi_create_string_utf8()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-string#napi_create_string_utf8)等接口，用于在Native侧创建对应的ArkTS数据类型。
+* 属性访问：napi_get_property()系列接口，包括[napi_get_named_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_get_named_property)、[napi_set_named_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_set_named_property)、[napi_get_property()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-property#napi_get_property)等接口，用于在Native侧读取或修改ArkTS对象的属性。
 * 方法调用：[napi_call_function()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-function#napi_call_function)接口，用于从Native侧调用ArkTS侧的函数，实现"Native回调ArkTS"或"Native调用ArkTS方法"。
 * 异步任务：[napi_create_async_work()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/napi#napi_create_async_work)接口，用于将耗时操作移至子线程，避免阻塞ArkTS主线程。
 
@@ -52,17 +52,17 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 **问题现象**
 
-开发者单击应用"LocalHandle memory leak"按钮两次，第二次单击按钮时剩余内存不足申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
+开发者单击应用"LocalHandle memory leak"按钮两次，第二次单击按钮时因剩余内存不足导致申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
 
 **代码示例**
 
 代码中前端按钮调用Native接口no_open_close_handle_scope()，该接口在UV异步任务后触发AfterWorkCallback()回调函数。在AfterWorkCallback()函数中存在300次循环，每次循环创建一个内存大小为1MB的string对象。LocalHandle持有创建的对象，但不添加napi_open_handle_scope()/napi_close_handle_scope()来管理生命周期，该字符串对象为LocalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-5YOQDYnSXy6ApUExo3hXA/zh-cn_image_0000002810551364.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=330CFA2903CB29D335705F59EA50DB86209564C37092E67C376B84484D2D9A24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/W-nNy01FQpOo00D_Mle81g/en-us_image_0000003600142226.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B447E311D3A970E9F3CF85CDF6E19DBD384255AEA7B7CE836F85C5FFCBA8037D)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BVGkeYyDQk-Lqgiv95T1ZQ/zh-cn_image_0000002810551362.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D88BD393DACABF51C1A818A4E02A708FCD863202988DC13EFB105229827C81D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0pgvzWRiQN6PV4ZDpu1h_Q/en-us_image_0000003600201768.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9610D6DEDE163901E193B7B5B3B970FF2F60907F4CE35C36A722A2587A7D034)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eLA_OGCQSZ61ZQ_IKLK21w/zh-cn_image_0000002838671297.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEDC2659A5EEDCED5B588D2BD0C40CC7B49D66AE22F059544D167A39687E4480)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/8qUcJKG2TaqYqOODK0nyBw/en-us_image_0000003600082280.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=372040C44303DA742B407905D6A573B97BCDA2A2F148EA9F4EE5652BD743DC32)
 
 **问题分析思路**
 
@@ -72,11 +72,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有大量Distance为1的string对象，在内存快照中占用了最多的内存。查看string对象的根节点类型为LocalHandleRoot，说明是LocalHandle持有ArkTS对象导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/lVhOBpHTRkKZehIyzMPoDg/zh-cn_image_0000002838551287.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE83381499FCE30F022249A044C58745F08507834E9851AFE1881770789238A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/062SQ5EcT26_e7hynKd0ow/en-us_image_0000003600142227.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=417DF09F13E9E6F59A22D19A3880018A7CD6A8B053E59EB275C1558DAD7CD8E2)
 
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建LocalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Y0xprYQ3Suy5WPIi56PhDA/zh-cn_image_0000002838671295.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=788C53B99AC7D1F6533FF52AECCBF8FF20AB89F477193968990978FCF6BA579D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CWX5wvY0T264XsckV7Ungg/en-us_image_0000003600201769.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B35D732808BD4630301BCA589257C7CD43E877A447D4A1A65D6632BB6027F7A)
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_open_handle_scope()和napi_close_handle_scope()合理管控napi_value的生命周期导致内存泄漏。
 

@@ -4,7 +4,7 @@
 
 系统会监控应用ASHMEM（Anonymous Shared Memory）内存占用。当应用ASHMEM内存使用超过系统管控阈值且整机处于低内存状态时，系统会抓取维测数据并管控此应用。本文旨在为开发者介绍系统的ASHMEM内存泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供了ASHMEM内存泄漏问题分析与定位实践系列文章，旨在系统梳理泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
 
-* [ASHMEM内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-ashmemleak-fault-mode)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
+* [应用ASHMEM内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-ashmemleak-fault-mode)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
 
 > 说明
 >
@@ -125,7 +125,7 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 
 开发者可以先排查Physical_size较大或者存在大量重复Physical_size的ASHMEM内存，筛选出可疑的内存块。开发者可以根据ASHMEM内存块的Ashmem_name初步排查可疑的业务。
 
-对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](https://developer.huawei.ditamap)和[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.ditamap)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
+对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#setmemorynamesync13)和[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
 
 ### 内存栈日志分析方法
 
@@ -143,7 +143,7 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Kt87z9wbSa25GiUwtPf8Ww/zh-cn_image_0000002838672269.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=287347F707B40D76C059EA4B396447AA248DCC233BA37BE118C7D50578C91FD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ThyH2DZJRu-hxBBtqIs8lA/en-us_image_0000003600082297.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD0250D3DDCED36FA7BA58ED9B839A50E5AAE9BF03E620AC4445B4C4058AB13)
 
 ## 开发态问题分析方法
 

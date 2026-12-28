@@ -5,10 +5,10 @@
 在播放音乐、播放语音消息、语音通话等场景下，经常需要切换输出设备，例如在音乐播放过程中，断开蓝牙耳机连接后输出设备将从耳机切换至手机扬声器，如果不进行设备管理，就会出现断开连接后音乐在扬声器继续播放，造成不良体验。因此，开发者需要对系统的音频输出设备进行管理。开发者可使用以下模块实现音频输出设备的管理功能：
 
 |**模块**|**应用场景**|
-|:---------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
-|[Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)|管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口。|
-|[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)|管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备。|
-|[Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)|管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口。|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+|[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)|管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口。|
+|[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)|管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备。|
+|[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)|管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口。|
 |[AVCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker#avcastpicker)|切换音频输出设备的系统组件。|
 
 本文基于上述模块提供的能力，指导开发者实现获取输出设备信息、切换输出设备、响应设备变更等场景，并对开发过程中的常见问题提供解决方案。
@@ -19,15 +19,15 @@
 
 在开始播放音频前，获取系统的输出设备信息并展示。当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IA5LFC0aSK2wrvoV-MijuA/zh-cn_image_0000002810445424.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BF0202B61F5408A0923571203277CAB5ADFDA289A254CB4D03C8DF08C85CD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/N2XQmnYZQRSJGATG1GQAAQ/en-us_image_0000003600200005.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D5C5CFF247CF63B287538434DEB65C89360A86D07591F42FDDA6FE8A9CBED4)
 
 ### 实现原理
 
-[Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
+[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UFsjdz1yQjmSQ4rAVDkAsQ/zh-cn_image_0000002838605321.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=559BD0A7F49BED802949C41CCC77E390D57811AE071F64E309280B61D68586FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/CP_4Q1OBTQScAYsPGnJYxQ/en-us_image_0000003600081517.png?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=014F5733BA8CF22D75FE39E6A262586D5D566E2D2A3C41ACD17E115D2E081DD4)
 
 ### 开发步骤
 
@@ -181,7 +181,7 @@
 
 音频流类型对输出设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输出设备。例如音频流类型是STREAM_USAGE_VOICE_COMMUNICATION时，系统使用听筒作为音频输出设备。为了提升交互的灵活性，应用可以提供主动切换播放设备的交互入口。下图中底部右侧的按钮，用于展示系统组件的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/VnFStBEhSyGGlsryF7lvYw/zh-cn_image_0000002838725327.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5D9B3EA43223729CE8E0BA69D0466E179B0FC2060C55DA38D95985D8182C4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/D6HHc3C3SlSQBgbp6B6ggw/en-us_image_0000003600141464.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=80303C3509EA2C60C19FBE2AD88BE2C136A80BEE6B7429F142FA258DE2CCC81B)
 
 ### 实现原理
 
@@ -222,11 +222,11 @@
 
 当应用不希望用户通过系统组件手动切换输出设备时，可以使用AudioRenderer API实现设备的切换。例如在应用需要根据使用场景自动切换输出设备或自动设置不同的默认设备时。下图中底部右侧的按钮，在不选择AVCastPicker系统组件时，用于展示AudioRenderer API的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kI5mxURYSKSXZZuVHIiRmg/zh-cn_image_0000002810605404.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB80464D7EB694CEF8E9935B704DB51A3849808B7427DDF59751C38DB3E049B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6qdkIV1BR-qCYjuXrip58Q/en-us_image_0000003600200006.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13AED3C7C979474D05EEB56DB3956F368A9A0B734130E40A9CC5866A41D4617)
 
 ### 实现原理
 
-当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，可以使用[Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的接口切换播放设备。支持听筒、扬声器和系统默认设备间的切换。
+当音频流类型为语音消息、VoIP（Voice over IP）语音通话或VoIP视频通话时，可以使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的接口切换输出设备。支持听筒、扬声器和系统默认设备间的切换。
 
 ### 开发步骤
 
@@ -251,7 +251,7 @@
 
 当系统出现音频输出设备的上下线、用户主动切换设备、设备抢占或设备选择策略变更等场景，导致音频流输出设备变更时，应用可以根据需要做出对应的处理。例如，在音乐播放过程中摘下耳机，输出设备将从蓝牙耳机切换至手机扬声器，此时应暂停播放，以避免音乐外放。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/e_1C4gBIRd2kJ0L2lAf3dg/zh-cn_image_0000002810445426.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FA1789EAC58C0B5BE6BF0D13994ADC4D3593492E65575EDE9115F6D3AD13F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/an4yBX9iRqmcsQt1uYWKPw/en-us_image_0000003600081518.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E409DA310C7FB2937F828B7B42DB1D319B643853F2BD9C6F47F9052A1CC9D9 "Click to enlarge")
 
 ### 实现原理
 
@@ -306,13 +306,13 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 ### 场景描述
 
-当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#通过api切换输出设备)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface（AVPlayer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool（音频池）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
+当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#通过api切换输出设备)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool (音频池)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vV16h-D6QFCqOYOGp5OR2A/zh-cn_image_0000002838605323.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6740B64D290BD1292EEB20A6929DA4C03467917C75E785F913EA7B0C16228315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CpXBmsPRTiWzNT51qwGNvw/en-us_image_0000003600141465.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD16E358534A4004C8FC3E7DC18FBC12102B852E2143F060F41A5D0BBE43A3F0)
 
 ### 实现原理
 
-使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
+使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
 
 ### 开发步骤
 

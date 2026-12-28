@@ -27,13 +27,13 @@
 
 某应用首页的业务逻辑如下图所示：首先从网络端获取数据，解析数据，生成数据类，随后与业务对象结合以渲染页面。上述业务逻辑均在主线程执行（耗时100ms+），由于主线程阻塞时间较长，导致出现丢帧现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ls9fAaGnStWbYewExCtaOw/zh-cn_image_0000002838672609.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=11E60A74542BEFD9CE81A948A3F1C2624DF97779EC573B668D13F84D47A831CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/33J8If9zSHW8ot71ymSoQQ/en-us_image_0000003600082163.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0077232B90236E1EC063A5180ECED19C21B3A22AECF4271BB41747AEC782B6F4)
 
 ### 实现原理
 
 **逻辑迁移到子线程的改造**：上述业务逻辑中，网络库下载JSON字符串、解析及生成Model数据类这三个阶段均涉及数据操作，且无需在主线程中执行，因此可将上述业务逻辑迁移到子线程中。优化后整体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ZxPArMYWRXebH_4JSO7H3A/zh-cn_image_0000002810392670.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB20F93D3475834A486E10A99825A3894FF422BCE3FB53C4B984A38D7A04E79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nS1aaap9QLWAVVPhvcd0lQ/en-us_image_0000003600142110.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A73C3CA24A94505A2EE00A4F6272F0931825962571741C36573731B2FFF0E9)
 
 **数据进行线程间共享改造**：业务逻辑迁移到子线程后，为避免跨线程通信导致的数据拷贝消耗，可基于Sendable思想，将通信数据改造成多线程间共享对象。由于UI逻辑无法在子线程中执行，实际操作中需将数据结构解耦，分离数据与UI。将数据抽取为Sendable类，剥离UI相关部分，从而在子线程中完成数据的请求、解析和生成。
 
@@ -43,7 +43,7 @@
 
 应用业务逻辑为：首先生成LightArtDocument对象。该对象作为组件树的上下文，包含树结构和方法等信息。接着，通过LightArtDocument记录的节点和方法，递归生成树，即对LightArtUIComponent填充数据，形成数据模型。最后递归生成LightArtViewModel。因此，数据结构中存在互相持有及数据与UI耦合的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/AiLV57LvQU-43LzbLjGpng/zh-cn_image_0000002810552676.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=634079C72B85750BB34EFE79EAA93CBAA69C8CCFA52F1EDDA04B27C67DFCC0D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/32LvDKUeROK-WWiSZSbVWA/en-us_image_0000003600201652.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=687B340CD2D91B87EE2B11AAAC7595F1137F388861764CD377C546749D6E09B8)
 
 针对上述三大主要结构的整改，主要是将数据生成部分迁移至子线程，在子线程中完成数据下载与解析，并封装成Sendable数据，返回主线程后将数据组装到UI中进行渲染。
 
@@ -117,11 +117,11 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 
 优化前，数据下载至解析生成Model数据类的耗时有130ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ugfyiH5BQMKT7JX1LzAYxg/zh-cn_image_0000002810552678.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C899668CDD334A98C7A5C84BBFFF1ADB004A0FD341B95E548C041952F411FCAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/947BXtsmT46vozu59l57gg/en-us_image_0000003600082164.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74C7B5333E1F039B1630BEC69738A229B6E0E5AE1D20DA3A4D3DEB78C1B9C25)
 
 优化后，数据下载至解析生成Model数据类的操作已全部移至子线程执行，主线程耗时下降至40ms，共优化90ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/JSLqrvHUQ0yfUNQvfVbvpw/zh-cn_image_0000002810552680.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9BB6582F6C8828CFEB802936A5901FC1F79B569114F8F53833A5B480049680)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/rI4qdXMZTXuJLKOyAryTvg/en-us_image_0000003600142111.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2927726B5D05B68661BEF05763126B13B2D8A5D072409A92AD8DF356C25CC60A)
 > 说明
 >
 > 1. Sendable对象及其成员必须均为Sendable类型。
@@ -142,7 +142,7 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 
 2. 在子线程范围2进行改造：在此改造范围内，网络请求需在子线程发起，因此网络请求所需的全局对象数据必须在子线程中可访问，这部分数据需进行相应的Sendable改造。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qI0AzQ6NQZaWAJT8IjAsbw/zh-cn_image_0000002838672611.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3DB2958E590B04B1BC9F0EED6289DB476D24DA3B33D613FF4FCE2FF5329D6BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/sDxMTHVlSc-s9zthe3lMVw/en-us_image_0000003600201653.png?HW-CC-KV=V1&HW-CC-Date=20261225T101436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8482BE0F5A4DDB475E7CDF8775ED218A053C0479DF36F678BBCFD36B308C992D)
 
 其次，在改造过程中，应先尝试并行化改造，再考虑Sendable改造。仅在需要跨线程传递方法或传递较大对象时，才需进行Sendable改造。
 

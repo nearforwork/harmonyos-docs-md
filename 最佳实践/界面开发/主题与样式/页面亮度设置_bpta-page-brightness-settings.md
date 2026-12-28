@@ -109,7 +109,7 @@
 
 **图1**视频播放页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tA4tXB0AQ0iiT_a6j5ioag/zh-cn_image_0000002838585769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CFF1B48FA545030AD4A2174B474CA02074B96A5E888DE50DA2AD0550B0704EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/F5XGPogVTiCcn89LnisgfQ/en-us_image_0000003600081472.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4B9D510B25CCD51596C348180A517971E636CC3C1A6F347F9C912CB65AA1B57)
 
 注：录屏无法录制亮度变化，以真机为准。
 
@@ -220,7 +220,7 @@
 
 **图2**付款码页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2mqgDYtjT6ui8qzNQHA7hg/zh-cn_image_0000002838705785.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F02BFDC63F273568585417507DF9271B0D54F14816BC9A11863FDAB9623054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lop41CW_QRmwpEGafVAt7w/en-us_image_0000003600141419.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101434Z&HW-CC-Expire=31536000000&HW-CC-Sign=069AEEFBF1EE0AFE8CD8A96D45054558D6DD53FD4BDD75DDC2A57DC01D83AFCF)
 
 注：录屏无法录制亮度变化，以真机为准。
 

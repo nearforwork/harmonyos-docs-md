@@ -11,7 +11,7 @@
 
 ## 用户体验
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/EXgSCHDOQCGL5qMykjFR_A/zh-cn_image_0000002757582558.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A2601F2C5C9DDBE6761FCEF7ADB3B2C4E2DC7E51EA052341D9F252F533B94E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/EXgSCHDOQCGL5qMykjFR_A/zh-cn_image_0000002757582558.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=02CC92F0B6CD6B1F6A96F2CEFDBCF0CFCDAF108F69FD54BD89EC7C042D10B4B2)
 
 1. 打开激励广告，进入蒙层状态，倒计时开始，时长为30s。此时游戏已经启动完成，但用户尚未开始游戏，不会进行注册上报和计算用户活跃。
 2. 蒙层戳破后进入游玩状态，此时快游戏会将用户计为注册或活跃用户，退出时会进行注册上报，并会将戳破蒙层的行为视为广告可转化点击。
@@ -64,7 +64,7 @@
 2. 将新的快游戏版本提交上架审核。
 3. 前往[鲸鸿动能广告平台](https://ads.huawei.com)创建直玩投放任务，并按照要求填写对应的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ObejKsFhSAaw5hurOfNpaw/zh-cn_image_0000002787181443.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E0A7B4F5ECC402E437A4EC892F079EE0806F046E75D48B77C15738F071C0C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ObejKsFhSAaw5hurOfNpaw/zh-cn_image_0000002787181443.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19FBBB237D21AE66ED600617A08556EDEC1AFBB3B950C22CD6A136EE2C57D49)
 
    |配置项|说明|
    |:--------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

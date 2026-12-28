@@ -6,15 +6,15 @@
 
 如下图所示，为一个UI空跑的trace示例，图中应用主线程powerdemon以90Hz刷新，但在高亮框选区域，render_service线程对应的帧未刷新，表明期间应用主线程powerdemon未递交有效绘制指令给render_service进行绘制，产生空帧。这些空帧通常由应用注册帧回调但实际无节点脏区引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/PH8AVQW1TEC35CjM9qHtVQ/zh-cn_image_0000002838551259.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2262ABE5C2606DC17C683F03B0F8623C0E77E235EBD8BBF7B4E1C5D81592E43C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/FfPG6kZhQEGh5YxRxal4XQ/en-us_image_0000003600201666.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6176A78BE059188E01A801C5EF065495E7D2376C5A1708E0D28D973F7C34A8)
 
 开发者可进一步在空跑帧中搜索"FlushMessages"，如下图所示，当"FlushMessages"下方存在"UI skip"时，表示该帧未递交任何绘制指令，属于UI空跑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2gSfejqSTxi1ixNKT24RXQ/zh-cn_image_0000002810551340.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=751B86FC768EB69D12A16A78A92E83060C33A2813E021F03FF391242F3854AF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3mgJn_QjQu6mi6bOHKu9EQ/en-us_image_0000003600082178.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8471094607CD628A401C267FA957CF7D81107D5D9F8830551D35A73DA9A098F)
 
 对比下图的非UI空跑场景，"FlushMessages"下方发现"H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]"字样时，可确认该帧有绘制指令递交，将引起下一帧render_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，"cmdCount:2"表示绘制指令数量为2，有两个arkui节点在该帧被标脏触发脏区刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/kneolk0OTHqfd8uejUXTqQ/zh-cn_image_0000002838671275.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEB857BB452ECE8193117C081237250104028475D7849C4374A06B77718EA61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/diBPCxn5Qi2DMl5X4dYYWw/en-us_image_0000003600142125.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8357410E878BF5076EA490919B916F6791B639F3E49B4E0AD6895209053C993)
 
 ## 分析思路
 
@@ -28,7 +28,7 @@ Type[0]：Animator
 
 Type[1]：Xcomponent
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/WFHSO8yORPOi1vfEgTmWVA/zh-cn_image_0000002810391338.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B33ADA822A1B4383A0BC15A6CBE89D7FB2E4644EEF784E1D5E8981466A5403F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/zz_jho26QwOEQTBHIuUEAA/en-us_image_0000003600201667.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D72C8FDA43777A88CFA6A563BB891D78D023F83DE39D312F3CF5D4FA970F4E4)
 
 ### 使用Profiler的Energy工具分析（推荐）
 
@@ -43,12 +43,12 @@ Type[1]：Xcomponent
 
    图中① AnomalyType: 异常类型，② Anomaly Reason: 异常原因，③ Anomaly Count: 异常帧的数量，④ More: 异常帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7jUSCTiCQsSYuCAZcfyzuw/zh-cn_image_0000002810551344.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72707169FA69A362419D6164ECE1842E6C5C7CA219F554CDBDE5BE4605D39F3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/woYO7l4JRh61uIR8SyvnGQ/en-us_image_0000003600082179.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=968E61A32B0E276D751F7FB3C1C817C3C863BE506A361F4BADC24C9548B45C17)
 3. 查看单帧详情信息
 
    在More栏，点击其中一帧，在应用的主线程泳道，查看H:DisplaySyncId关键字的Trace，依据Type确认根因类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/r_OJVKmzTRGa7Ze-8Queqw/zh-cn_image_0000002838551261.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3CFB89DDA31861E96E41EE6B41FEF79944888F7CEDA29EBD182347D7EA174ED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/zNpAy1fcQESX0bgEccsP5w/en-us_image_0000003600142126.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=758E2263F96A824DAD1702B85339E6E7897A13F558138386438D8D9DCF9BF4B9)
 
 ## 常见故障根因
 
@@ -56,7 +56,7 @@ Type[1]：Xcomponent
 
 Animator是一种依赖DisplaySync机制产生UI刷新的动画机制。如下图"1"处所示，"jsAnimator onframe, duration: 5000, curve: ease, id:1"表明，该动效持续时间为5000ms，动效曲线为ease，Animator的ID为1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/5MIaOrQ3QjmDVaojaZAnbw/zh-cn_image_0000002810551342.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA62CCE39CC4B85834B00293483C0BB280435B92ABDF38A7FA16532DD56F8949)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Ycy0AR3wS1Kecn6QOXhgtw/en-us_image_0000003600201668.png?HW-CC-KV=V1&HW-CC-Date=20261225T101435Z&HW-CC-Expire=31536000000&HW-CC-Sign=402D90A6E162737CF83D888C1BBCEAB401B8D9A001C9DF486725A0788C7307D2)
 
 开启hdc shell param set persist.ace.debug.enabled 1开关后，如果该Animator导致实际的组件属性更新，下方会有打印信息如下：
 
