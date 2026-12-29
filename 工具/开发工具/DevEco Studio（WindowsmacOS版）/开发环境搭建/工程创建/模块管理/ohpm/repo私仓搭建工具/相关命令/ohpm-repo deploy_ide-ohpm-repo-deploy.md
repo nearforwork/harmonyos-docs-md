@@ -73,5 +73,5 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Lo0Hbit1SRy8ieTpy0U_gQ/zh-cn_image_0000002838590019.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39C81A914A998A953DBD006B56473B90771B16D281BBEB155A7381D40CAFB49 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Cf2jrRwdSDS9-KIehaCHYg/zh-cn_image_0000002793023514.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5700DB3449FB11F412ADEC3468938CBA1AACC1A481E67A51C60938FA44DA91EB "单击放大")
 

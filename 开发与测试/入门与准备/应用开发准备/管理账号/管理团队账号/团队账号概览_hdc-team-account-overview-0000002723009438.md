@@ -6,14 +6,14 @@
 
 * [团队账号相关角色](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-introduction-0000002761886459)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/HqRN7YBlRNOLRbt41g8e4g/zh-cn_image_0000002759650521.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C217BAB308EE63EE59B02A7D349B4069A2303692311FC361649414653D663C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/HqRN7YBlRNOLRbt41g8e4g/zh-cn_image_0000002759650521.png?HW-CC-KV=V1&HW-CC-Date=20261229T023630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F1CF70E017B1799077B25DC121B75FC95120FA0C32861FF5E25AFB447DF732)
 * [系统管理角色](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-admin-0000002732287028)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1wjLN2IFRBy3e4elmPyujA/zh-cn_image_0000002759553847.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=320A0E23148ADF9A0B1A562962F3BF47A74D564B3EF2F51BC6559595851292E2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1wjLN2IFRBy3e4elmPyujA/zh-cn_image_0000002759553847.png?HW-CC-KV=V1&HW-CC-Date=20261229T023630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DBF869DF9C2451A8FDFEBF4CEBB7A56E9D78690E11909F56C7CE979AD2EC938)
 * [流量变现服务角色](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-flow-0000002761766589)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eaTkDsGaSYOZWZXeEjgGwQ/zh-cn_image_0000002759571153.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=503A3284320B6A2D1724AF4B81D2A6B512921DD6474444CEB4F05DA37EFF508E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eaTkDsGaSYOZWZXeEjgGwQ/zh-cn_image_0000002759571153.png?HW-CC-KV=V1&HW-CC-Date=20261229T023630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA0B1C8359D5DB09BC8D89C983B7F4375301C22F74E8D3D05D4230D04BF45AF)
 * [主题中心角色与权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-theme-0000002761886461)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/04gMaZJASzC1DXHWnjRmFw/zh-cn_image_0000002759573193.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5D39740003AC7B5534EB24F1E58A9FCF2DDD8B5519881ADDF4753D59F2D5D90)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/04gMaZJASzC1DXHWnjRmFw/zh-cn_image_0000002759573193.png?HW-CC-KV=V1&HW-CC-Date=20261229T023630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB22A868156B670ADE1CE679DDDAC565586D9B6A467A0C93B603C454C2855BA1)
 

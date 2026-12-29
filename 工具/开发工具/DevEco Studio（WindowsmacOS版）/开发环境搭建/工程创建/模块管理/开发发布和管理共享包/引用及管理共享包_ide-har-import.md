@@ -127,15 +127,15 @@ ohpm install
 1. 在菜单栏点击**Tools >** **OHPM Index**，进入OpenHarmony三方库中心仓。
 2. 在左侧搜索框可查询三方包名称，或点击目录树，根据分类查看不同分类下推荐的依赖包信息。选定所需要安装的三方包，点击右上角蓝色按钮**Install** 进行安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/i3MVdI3tQU6OkXW0mXLEig/zh-cn_image_0000002838591593.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C59CB2AAB4A029A90F090B19969CEB5E7D31E8B1641728D55A1EDE3547EF359)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/t9s97kLgSeWPeLV4lLVhIA/zh-cn_image_0000002793022872.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=54EAAF2D928C4A00CD6A3B2085DA92748269795E510AA847CC60C1CBC71E9185)
 3. 安装过程中，如出现下方弹窗，点击**Add** 按钮，将OpenHarmony三方库中心仓地址添加到.ohpmrc文件中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/muVV8z45R-WOutO8Cg8Nvg/zh-cn_image_0000002810591678.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DCA5045ED9E8F45A18BA0658B82EAB95234B627025320806EF8819A07B766DF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/uMy1vPGoTmqkGMAUnSGMdw/zh-cn_image_0000002821742817.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=30926E1231B97C8D9E4D389E7E04AC6FFE63CA3F29C5395B629ECF00E3EFC5D0)
 4. 三方包安装完成后，在工程级oh-package.json5文件中可以看到已安装的三方包名称及版本信息，oh_modules中将同时添加该三方包。
-5. 点击页面左上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ONjOnFvASjSsOSmpudppYQ/zh-cn_image_0000002838711605.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE12147C0240A45B8F4D50462E07CB805CB71BACF14AECA858D3FF30CA1DD5E6 "单击放大")图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角**Update** 按钮，更新至最新版本；点击**Delete** 按钮，可以删除当前已安装的三方包。
+5. 点击页面左上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zbrJEMZSRaSidFrMEPw8OQ/zh-cn_image_0000002821822819.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2BF9DCC1C99D5A2AB654506A1CBE4F6EE41112E543A873A9D46871426C5000A "单击放大")图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角**Update** 按钮，更新至最新版本；点击**Delete** 按钮，可以删除当前已安装的三方包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7P6HHVqjTe-iW9gwc-py1w/zh-cn_image_0000002838591587.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A737DB6D6D983D35A0337B6C39563FE99C642F2822DCF1C01DE3A0652A4F41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YzlMk-QvShKp0J-GmD1j0Q/zh-cn_image_0000002821822825.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C830820A15E92A6C1F28E10257FB1DB2AFB4C9EA50C2956DCEB905707665BE4)
 6. 若对于已使用的三方包依赖存在推荐的同类三方包，可点击编辑界面中黄色灯泡图标，在弹框中选择**Replace selected with recommended library** ，将当前依赖替换为推荐的三方包依赖；或选择**Replace all with recommended libraries** ，一键替换当前文件中所有同类推荐三方包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/pqZbOqVISVW4CtxXjx917Q/zh-cn_image_0000002810431674.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AB1D6EAB75E2A36AA80028B9321A7F71034D1CCE0D1A347F4567AEF035775D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8baPRiKqRUOtdqeI43Xj2A/zh-cn_image_0000002793022876.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B06EA6B4CCB279F4FAEF24B330F664A81AEC57B35A020117BAD05F08E255B4AE)
 

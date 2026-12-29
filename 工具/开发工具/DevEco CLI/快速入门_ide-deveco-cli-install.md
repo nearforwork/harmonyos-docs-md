@@ -147,7 +147,7 @@ devecocli update
 
 ## 首次使用
 
-1. 初始化。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zikpCnU8S1uAwfdQR7eGgA/zh-cn_image_0000002810431830.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD0353CB882B0507365A4F2F38FCCF7FBE5C06B95585BE3A44CF586774AC4773)
+1. 初始化。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/qpIEaLdFSLmhMEDi7GueCQ/zh-cn_image_0000002821743485.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1E0E99BE1EA86D4D8027D84779F6CA0B6FC1C920A9C61278CD863CD75334F5)
 
-2. 创建一个HarmonyOS应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vna3zyrrRZ2bH8cIrrLHmw/zh-cn_image_0000002838711759.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F82256EA360E8A551E9801D0542C7E4A15BB2FD8E77743DFB94D9C888817CE1A)
+2. 创建一个HarmonyOS应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/sqAEMfvBRKmAf6WR3lK2sA/zh-cn_image_0000002792863576.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC62707CB6EB3B736BE3F5DBE72E1251C0BD08EDAE96A50B1EDE373EBE2B397)
 

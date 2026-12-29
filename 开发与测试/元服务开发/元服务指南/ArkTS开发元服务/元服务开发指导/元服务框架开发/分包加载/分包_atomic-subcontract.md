@@ -23,7 +23,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包（.app�
 
 **图1** 元服务架构设计示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/hr_lY5xXTNekVRdOhhNbfw/zh-cn_image_0000002834468309.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB2485A1D28155EDFE9D3E58C9CE806C1698AB3F1657AB7093EB81B918BDC64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vWLQnpUuSjKnwvCeH6nkRQ/zh-cn_image_0000002810527070.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=D383066061C877F4517C04E290D81B89D6E084F370E6ED4ECE954DBC6D599F9E)
 
 设计原则：
 
@@ -41,7 +41,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包（.app�
 
    **图2** 元服务分包的工程目录结构图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/F92M_irDQ6ObajjgJAm4QA/zh-cn_image_0000002806148552.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=755F20EA451BC48D22F6BB4C00371F40F6C5752E77CFA2030D0F796D3CC2BE1B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qBWATt-dTuWHTF1sXoCBaQ/zh-cn_image_0000002838487003.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7A45D76A8B8C836411B479B35C4184091D235E2CBF10D60FD30D37BCF9B4A7)
    * 其中entry模块为元服务的"首包"，type字段为entry，以下是entry模块的module.json5文件：
 
      ```javascript

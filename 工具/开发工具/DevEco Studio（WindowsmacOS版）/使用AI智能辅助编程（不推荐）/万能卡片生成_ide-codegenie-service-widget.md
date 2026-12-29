@@ -21,25 +21,25 @@
    * 在对话区域输入"/"调出命令，选择**Service Widget**。从DevEco Studio 6.1.0 Beta2版本开始不支持。
    * 在输入框左下角的下拉框选择**Service Widget**。DevEco Studio 6.0.1 Beta1版本新增。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/qnQhAzr0RKStnQdvdQZnkA/zh-cn_image_0000002810431790.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4D8153C4764D0B405FF5BF16A66066894D5C7BC621BBBC4C371A3F9BC608D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hUbfDQAASuySWC1tC-w_VQ/zh-cn_image_0000002792862918.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4146D63E7BB45C08D878D0F260496A1FBAD30EDDCA00C99FFF49B8FA8D43A305)
 2. 需求描述完成后，可以根据提示信息进一步细化卡片尺寸、用途、展示元素等，以及预览卡片效果图。生成效果示例**：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Yzo6RM4kTiGBrq2Q7bXaPw/zh-cn_image_0000002838591705.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78F1616E7CFD91FA629FE7D8DEDC0CCFB9F1F9C260DFA71932546C5B0B3C7AA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/owMD_VvVSBC_sAeQSlP0Dg/zh-cn_image_0000002821742823.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C645100511FC928011863128B0D3FD89AAC70D44210010D2033D4CC8238A5002 "单击放大")
 
 ## 万能卡片保存
 
-1. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rSvVFh8RRiWFr-zVRCfiNw/zh-cn_image_0000002838591707.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E909F0620E33E9B97A55C1732B295B032EB50AA1A9B0768AF59E1FED444A633D)，可查看生成卡片的UI代码、配置信息和下载静态资源文件。
+1. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nVS5YZT4Q3--eU-YevLkxQ/zh-cn_image_0000002793022878.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6D2B5BF4309DB19782F085CAE80C9EB9EE653F342D110F83865EB4ECFFE7AC)，可查看生成卡片的UI代码、配置信息和下载静态资源文件。
 2. 保存卡片工程有两种方式： 方式一：使用代码/配置查看窗口的"复制"、"插入"或"创建文件"等按钮，手动保存卡片代码和配置信息。
 
    方式二：点击"保存工程"按钮，自动保存卡片工程，卡片代码、配置、静态资源文件等会自动保存到工程对应目录中。默认勾选保存逻辑代码，逻辑代码用于配置卡片事件及卡片数据等信息，具体请参考[自定义配置逻辑代码](#section17840955102711)。
 
    **流程示例：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/gPxm8L9SQeaQIURtSvp3LA/zh-cn_image_0000002810431794.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C4280C700A6585419D44FB3A7374403395800E5667766FC80CC6DC54D8E6CAC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Qh8FX2m6QjyG5o5dQM22Tw/zh-cn_image_0000002821742815.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B7F82A58671A5C5FA6A0712AFFED379DC475457C97B6FEE12A92FD124E5F2B "单击放大")
 
    工程保存完成后，工程中会新增如下卡片相关文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vWIXjdBARMagsAfxSESpXg/zh-cn_image_0000002810431788.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14D4CB963B8129E38919F9969C43224EAEA948B60C96E4DDAD266B695A8B7C1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pLahR2B5RU6WeIe3GGjB-A/zh-cn_image_0000002792862908.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=792F0187B4FCF0EF5226F8C04FFA88FC7D8268C97586C25481A725C0BFE24BAB "单击放大")
 
 ## 自定义配置逻辑代码
 
@@ -52,7 +52,7 @@
 
 在module > src > main > ets 路径下， formcommon目录用于存放生成卡片的逻辑代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LN4-ZaT7Qky6Mi5rQO2aSQ/zh-cn_image_0000002810431792.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0C36C4C4EF9A94C13C37A5267B52196FBFB1002515C8D889882C668CE9D86A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Z5ljiILjRUiL3WaotyOXGQ/zh-cn_image_0000002821822823.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=26BE9016E84431F767011AA0CD2DD381E7A297A7CD383AB57C8A62724A0FD719 "单击放大")
 
 * formsetting：存放用户可配置的文件。
   * formsetting > formdbsetting：自定义配置以数据库方式进行卡片刷新的相关参数。
@@ -70,13 +70,13 @@
 
 ### 自定义配置卡片事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hpPs8SVaTziGoRDD51VZBg/zh-cn_image_0000002838591699.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EFCEE8D0C7A2A78237A102B1D3AB3ED0DAA21815D462D2C7BFD9D22B39DB44C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sPf_uXYqTeueQHhpfKVHYg/zh-cn_image_0000002793022884.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E606C0F5AD2B811F27D83C6C988540E3E6C54BF8664805DF5E9A481E889A2D)
 
 1. 在FormAction.ets文件中，配置触发卡片router事件时具体的页面分发规则。
 
 2. 在EntryAbility.ets文件的onWindowStageCreate方法中，会插入页面分发接口的调用，示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/CSfcbDjqQYiD1Npt21Z9EA/zh-cn_image_0000002838591701.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65AD3000C2F2466D1A766489A0DC44A6CB9E84FAA25E4BAF9327788536B42FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/NJu3-X4kSi6CmANyAIpX1A/zh-cn_image_0000002793022880.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28E444BCFB5A0FC35C2C1E4028579E2A8E13C3067BB2A681A57CD5EE17756B1)
 
 此接口默认插入到方法开头，开发者可根据当前工程onWindowStageCreate逻辑来将此接口移动至合适的位置，保证页面能正常跳转。
 

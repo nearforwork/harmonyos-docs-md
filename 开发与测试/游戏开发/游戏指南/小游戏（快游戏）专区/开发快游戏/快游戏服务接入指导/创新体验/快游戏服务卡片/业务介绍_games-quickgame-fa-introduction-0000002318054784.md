@@ -17,14 +17,14 @@ HarmonyOS是一款面向万物互联时代的、全新的分布式操作系统�
 
 元服务上线后可在服务中心搜索并长按后，您可在快捷菜单选择不同的功能：
 
-* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=940A49FFC9F56BE327153D560050553EBBBC07379BD29DC0DADD0924F97ADF72)
+* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261229T054030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B73A4B6B4FB56750750C4DF0DEC2ADCEBE96741BB40A4B649B816638F028ADC8)
 
 
-* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FBB7737731B809E71419C38B6EF3C26B50627B7F9C833029C55CC0580D64E70)
+* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261229T054030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1198151F1575389BBF6157D297BEC9AC6C8D13A01156FD64DDB7DC1E5D6D581D)
 
 ## 服务卡片资源位
 
 服务卡片可以常驻在手机负一屏、手机桌面、小艺建议等流量阵地，为您的快游戏拉新促活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=417D9D5D361CFB661C149BFB0ECB2FA111E269FDE69844482D27E71CAC747E88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261229T054030Z&HW-CC-Expire=31536000000&HW-CC-Sign=663B6A0A8B709AA95D50D3DDCA16714C874C7B56F3D1AF00013CDD403B69FD21)
 

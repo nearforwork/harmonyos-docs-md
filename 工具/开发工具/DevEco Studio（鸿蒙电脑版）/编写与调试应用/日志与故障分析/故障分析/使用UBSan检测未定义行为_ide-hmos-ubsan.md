@@ -19,12 +19,12 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 
 ### 方式一
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/J_xid0GGSoGHtfrQvE_G_w/zh-cn_image_0000002810167132.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA15D40C4076269CDA983B19EBC79CE30B095F2B73B84842BDEE62645CF5D5AC)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7_bn_WwlR_6NFncplW2uig/zh-cn_image_0000002810327112.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6D04253076EE0CB07A07A72C1A791ADE7345AA78E78B139A9EFA1F70C8A1293 "单击放大")按钮打开配置界面。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/hgJYZq75SR-c2WrcCNa3Ng/zh-cn_image_0000002810167132.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE1DD7159959788B4F752329CE8415E917C5E39254DD5BF3B15976302EE15C3)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ijcepqUSQSmFanFoxYc5cg/zh-cn_image_0000002810327112.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC8B5AA3CC42AE8CEB3E52880A72D2F92EE9062E4ABE4874C67B11D4C9E010B "单击放大")按钮打开配置界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/e5lSc2yaTuyOvNbo_UXLrg/zh-cn_image_0000002810167130.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AD11518E06D6F845AF66D5ADD589DDA024963FA27DAFDE684DABC77FF239C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Vag310GmTWKrZnTZ8dBrfQ/zh-cn_image_0000002810167130.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7258C4DDA80B6A09AD98079004FBFCFF35327007634E60D57D8AFAC001BC4F65)
 2. 在配置界面点击**故障分析** ，勾选**未定义行为检测** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/f9Jf69_cQYO3v_QImCw0fQ/zh-cn_image_0000002810327116.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9634027219BC7846EECF26B1C942FE5C8CC213EAD57760EDAAD09CB4768E6D11)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/o2irmX4CSeytcDj1fg0wXg/zh-cn_image_0000002810327116.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4F06E0531C73E173312D434C010D87375304464D9BAA9EC8FAC831980E3951)
 
 ### 方式二
 
@@ -34,19 +34,19 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
     "ubsanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qLxTDAYPST2KxwLB5WcsAw/zh-cn_image_0000002838367049.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C866C601516AA44E484AAC2910D53971BC738265BFD5B4394A540457DF44C9F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XCUlepbCSJCJJCVtlI8YZQ/zh-cn_image_0000002838367049.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E546D0800B7A20FFD942FCFF7156C78B8B461E1DE7BA1EDDF42939F203087994)
 2. 在需要开启UBSan的模块中，通过添加构建参数开启UBSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
    ```screen
    "arguments": "-DOHOS_ENABLE_UBSAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CY3PSoNzSQG_6NKr29OQ-Q/zh-cn_image_0000002810327114.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE676DA50E678D559DFED2317A4E76439AD41EF1844EF28059C60E6C7D96B60D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1AjMAayxRTiVdXawCe6HwA/zh-cn_image_0000002810327114.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5314CFA16C58B9C2033D87518BE5430224EB4346C3F5860CC08693614072F0)
 
 ## 使用UBSan
 
 1. 运行或调试当前应用。
 2. 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ubsan-detection#ubsan异常检测类型)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/bX0-0Z7hQDy8luFB68ALPw/zh-cn_image_0000002810167128.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=76660F67771668897AA16C4BBAE1971BED0BADD52E7167B68CCED2FFC36BD633)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9QeD5lKmRkWIRfYvqnu7RQ/zh-cn_image_0000002810167128.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA5C0C91527C3A6A31243749B4890A2865FB965616772E2AB9A6AC9234D591E0)
 

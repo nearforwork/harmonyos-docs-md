@@ -6,15 +6,15 @@
 
 1. 连接真机设备或模拟器。
 2. 在DevEco Studio底部切换到**Log**页签。
-3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/vk5YBKWNQbmLOM_2a-dY6A/zh-cn_image_0000002810430900.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=408DC42062DAB3481BB5E3C6C3F65A977382A3672F88B8D69859EB4DC8E72A21)，即可截取屏幕截图。
+3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jGzKXxbXRZu-5k8rMQJ4CQ/zh-cn_image_0000002793023534.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DA3A7720B77FCC33FF5E2EF48B40A513EF8D1D253FB33D15643EFFE522E4F9)，即可截取屏幕截图。
 
    截图的图片将直接显示在DevEco Studio中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/EvCrbbdxQTu1ZBJLFLvzXg/zh-cn_image_0000002810430902.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A945C0F948A453E5F182B151893185A62133BBD49A4D8970DC8E3F3C35D6F73D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hGRzKE_FQ_C8HssiTEdvtw/zh-cn_image_0000002821823475.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=20279D4A2B71BE3A3A7F344F9176387D10F962F36869A5D08B0F371452473179)
 
 4. （可选）在图片显示区域右击，选择**Copy Path/Reference...**可以查看截屏的本地存储路径或者在菜单栏下方查看本地存储路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/L_yiLyxzTeCOZIvfFEvTsA/zh-cn_image_0000002838590811.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6ABFF0D162BB98DE827BF995DC22702306AC7282BF36F7ACEACE38F57F04A17)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/-hnSreZkQIqPgDXR22PDcA/zh-cn_image_0000002792863566.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FFE655A3589E05B8E917F521EF36E8ADB9FDC9C79811BB47BFB4F88A69EB3EC)
 
 ## 通过命令行方式截屏
 

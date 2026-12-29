@@ -10,5 +10,5 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"版号"区域，根据提示上传提前准备好的版号材料。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Vh0cLwd3SkStM3JEh8EDTg/zh-cn_image_0000002719090130.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=207C7FB33ED9E757F7ACFCD0DF70C87FA996BE504D5FEF82F1400EE4EB3BE243)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Vh0cLwd3SkStM3JEh8EDTg/zh-cn_image_0000002719090130.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F1EBED3FE48D54EAC98738CBE139A67D7A4338FFC918D1765087174D6DC52B)
 

@@ -5,7 +5,7 @@
 >
 > 阻断式更新接口依赖手机rom版本，从HarmonyOS 6.0.0(20)开始支持。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bAKPxbFVQ0mtO_2GPC4siQ/zh-cn_image_0000002835582923.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BBC6E11FB0B4310DBB521F21DE1993588B157B2C55C289472071B358086883 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ReSMy9bxQse_QTMedLELsw/zh-cn_image_0000002839205611.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=186B337874FDFEDF933DAD56918A5E53FB0EC6A2CC8E39AE12ADB35BA9DF5965 "单击放大")
 
 1. 开发者通过[has.getUpdateManager](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-updatemanager#hasgetupdatemanager)接口获取全局唯一的版本更新管理器对象。
 
@@ -29,7 +29,7 @@
 >
 > * 只有用户在更新弹窗中选择确认更新，才可以进行更新操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/7B2h09oKQ42yHzF1bcGVig/zh-cn_image_0000002807143278.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2B37935EF536500BF13CBA7AEBC56FE4A125A4D52DDFD11F4944241EA3C6A9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/FVCoTx-HQkKo6XvvzqiAJg/zh-cn_image_0000002811005708.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71E246E94820D8D5B8BABFB8FE9FED1B26AB21FE3BD68109DC9E70028D5A2B0 "单击放大")
 
 ```js
 const updateManager = has.getUpdateManager();

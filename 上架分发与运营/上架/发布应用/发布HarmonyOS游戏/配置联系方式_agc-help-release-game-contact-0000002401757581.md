@@ -4,7 +4,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
-3. 进入右侧页面的"联系方式"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3TPPS5iRRROB1qhSbmOaDQ/zh-cn_image_0000002748609787.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA700D799F0744469D17364138B6C932B627C25CF7551631884C5DE3F706D045)
+3. 进入右侧页面的"联系方式"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3TPPS5iRRROB1qhSbmOaDQ/zh-cn_image_0000002748609787.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C9E8A4AF06AE00A662731275E282694DE0F7492937044A5B4685CF7C48D9DA)
 
    |配置项|说明|
    |:--------|:------------------------------------------|

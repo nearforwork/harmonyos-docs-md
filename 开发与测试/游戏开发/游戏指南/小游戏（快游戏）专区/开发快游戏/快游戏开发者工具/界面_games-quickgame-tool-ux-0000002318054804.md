@@ -7,13 +7,13 @@
 * 打开项目：打开快游戏项目。
 * 新建项目：新建元服务项目。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/U59s0XwDTBGcD5z-G-s6dg/zh-cn_image_0000002366176886.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6510B9A553BDB3971BFC49643D3FE38D1D372776A769CC39784DD9FCE12E0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/U59s0XwDTBGcD5z-G-s6dg/zh-cn_image_0000002366176886.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF8C6DCA27CC267EB277B40EFE50A07F478B0840B0C50F363B7BB4D33485546)
 
 ## 主界面
 
 **快游戏开发者工具**主界面包括菜单区、快捷运行区、资源区、编码区、控制台区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RyF9vhLtT9yq-nwuLC-h-A/zh-cn_image_0000002399816565.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAF1EFCCCBEC2F92D6C5E44D59D7DCBAA6BBBD711C6354E467A5836CD78C58D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RyF9vhLtT9yq-nwuLC-h-A/zh-cn_image_0000002399816565.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=05652FF6D746D148431EB380AA2BDA2AF9F9794D736EBB2DEC41A89CB4C6AB79)
 
 其中**菜单栏**包含如下功能：
 

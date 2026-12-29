@@ -88,7 +88,7 @@ ohpm version
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/9UZUOaKHQp-VXree9aX0qw/zh-cn_image_0000002838711697.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E90E8C594DD7CCD575A3761FA4B1A2B348B0CD7009DC40810ACA86286F0E57B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/lWNmGRwzT-mWQkExJjXf0Q/zh-cn_image_0000002792862738.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CEDCCE51C87D7173A82FF971A8E81338DEFF6567D2023BC811AE3B9C685641B "单击放大")
 
 接着执行：
 
@@ -98,7 +98,7 @@ ohpm version 1.0.1-beta.1
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/bhLsDUxFSZSa4jcyuAA9HQ/zh-cn_image_0000002810591768.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2EC86BBD0D46BCECC74EE0E13DD3D272CDE0E2DACA3C14515D519353739E94F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FqkMV21YS7m-TwtrXSItQA/zh-cn_image_0000002821742645.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3895434E42BF46A29EC3B59E8431CBB3D4C1457EA6FAC29A5C681737CDEA47 "单击放大")
 
 接着执行：
 
@@ -108,5 +108,5 @@ ohpm version major
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/xIQCSj77QYCGWdtdvZSwAA/zh-cn_image_0000002838711699.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B0D5260E1D07684C9AFFFFBA2F7165BCB20AB110B88C9120941EB0DE5E1D05 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1BcGNMdOSf6wNapatsBLyw/zh-cn_image_0000002792862734.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=86FA721F7E3174844FE8D5546918F433E80062C621DB48A4AFD0907688E4E62C "单击放大")
 

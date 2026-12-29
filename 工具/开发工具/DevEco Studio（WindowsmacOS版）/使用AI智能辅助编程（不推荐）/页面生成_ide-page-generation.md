@@ -14,25 +14,25 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
    * 在对话框左下角下拉框选择**Generate UI Code** **。**DevEco Studio 6.0.1 Beta1版本新增。
    * 在模块右键选择**New > Page** **>** **Generate Pages with AI**。DevEco Studio 6.0.2 Beta1版本新增。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/VKBiMrx2TueiVQZ2DjGSXA/zh-cn_image_0000002838711969.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=507D830471772EFA71FD9E7C9946FB38FD056C948FF61AD18F2F2D8A62FB4ECE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/zAIYwWoWRHu18tvEIY9B1A/zh-cn_image_0000002821743921.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=450707B81658636D0AA22FD2F00BF997D50DE6652BF8AB8BADCEA02F0ED35216 "单击放大")
 
 2. 可以通过如下方式生成页面：
 
-   * 在对话框输入页面主题要求，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Q3V-n5Q6TP2yjtGycf-Crg/zh-cn_image_0000002838711967.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEBE80CA8AFCC3C514B4FBC6CD3B350BEA8983AF7FE11DB684D47B333D2AADE6)图标，等待生成页面；
+   * 在对话框输入页面主题要求，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/CE8UHMXXQaqbZZcsP6pd9w/zh-cn_image_0000002793023980.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED537EA80EA78C66B3CE2A4537455F98202B19FD0FE2E7842D1C52316DB8975F)图标，等待生成页面；
    * 勾选模板中的APP分类（APP Category）和功能模块（Feature Modules），点击**Generate Prompt**，根据提示信息生成页面；
    * 点击对话框中**@Add Context** **> Add Image**，直接上传一张页面参考图片，等待生成页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/r8ejURV9TSyu4WW-ykjGfg/zh-cn_image_0000002810592034.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=18F78384B83F3664B330AC0356D65E3115EC02CAA63D00597BDAC6335BDC3D69 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9WkFl6LLToKVv1awj2CZvw/zh-cn_image_0000002821823925.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B95258807F4C4922DAC105F05EE7B08BE8FB1ED5706F12CF2820ECF26C56B7 "单击放大")
 
 3. 对生成的页面进行预览，预览时支持切换亮色和暗色模式；点击历史对话中的**Back to Current Session** 回退到之前的页面；点击**Generate** **UI files**查看生成的UI文件内容；新增和修改页面/页面中的关键信息，通过多轮对话完善页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CdaFVQP3S4-01XrkM_utVA/zh-cn_image_0000002810592038.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4E718C6F306A2DF5F2E02220ACEF371D4A31C8657973C23FFAA7667768A48E8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/eBuzcWHaTTaHfmw8wtUwGw/zh-cn_image_0000002793023978.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E08241E3914A16210394374D36E5D8E1775FED2C617F5E8357A693FA17946B "单击放大")
 
 4. 点击**Save to Project**，在弹窗中设置页面名称及指定页面所保存的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/XVR14u8-Q_qhT8iv6MlPlQ/zh-cn_image_0000002838711971.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0CFE8E0B0C2AB3D584C9E170ADF7EAF04D209CF8FCFD6DFE9F973EC2DF612C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/32LezBuRTG6yWycv7kyY3A/zh-cn_image_0000002792864018.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=65A4E9046F85E8C5FE0B85FED1B893F12976E09C3FCDC7BFC55A8C343EDE8472)
 
 5. 点击**Next** 将生成的代码文件及资源保存至工程中。弹窗中绿色文件为新增，蓝色文件表示该文件存在更改，点击**Finish**完成添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/kVxaMMU3Sa2k--4bFS7cbQ/zh-cn_image_0000002810592036.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D5662B94D99288DA7DCA41024CF11B2EA98F9BFA2FF069E7EF71E572CD541D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/cG9VwKDuSh-VGJdFw8ypgQ/zh-cn_image_0000002821743923.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8532E5EB0DA3E8DB9F0F36BCC4AC3E41FCEC5919CC0A73F08FAFBF8EBF68315)
 

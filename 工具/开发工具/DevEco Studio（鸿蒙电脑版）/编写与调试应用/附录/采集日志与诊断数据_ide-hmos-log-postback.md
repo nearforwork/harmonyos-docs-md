@@ -6,14 +6,14 @@
 
 点击**通知** 弹窗中的**发送报告** ，点击**确认**后向DevEco Studio回传日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/U_BsPlKjSs-4laKmcXJNdw/zh-cn_image_0000002810327264.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2812EBE659C4B08059D34480426F080CAB907E8F327AF46B620D43293F142145)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/TpZKkVVBQWGQZu9yPuwdYQ/zh-cn_image_0000002810327264.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A376FA7C7FD7F6E380C7E15D72B4D73D80A1FA3F606AC0200D5056550E1F4832)
 
 **方式二**
 
 1. 请在**文件 > 设置** **> 应用程序 > 数据共享** 设置界面，勾选**发送使用统计数据** ，开启数据采集开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/axTKDtDXSLCn5bTL0u_iHw/zh-cn_image_0000002810167280.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF08023F3030B842E1A36C8B311A00AA78DD2B79FA4122EFFD040C82398C432 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-uttM_vOQia7kbQx3RsZ0w/zh-cn_image_0000002810167280.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4432C812EF6367A4404E495D96EC3D89735412734B7AA5A0314F1E3F6077E303 "单击放大")
 2. 在菜单栏单击**帮助 > 采集日志与诊断数据** ，选择并上传相关日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/Dm6F1RORQgyJUr_zVtbwgg/zh-cn_image_0000002838367195.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=878B77E854C48004B39F9CBA951E55BABEB444566F0649BCF4D279BEC6C6D00E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/EB32JP3qR2-WhGDNITzO9Q/zh-cn_image_0000002838367195.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35AD93C5005946DB7B3656EF0B39B62E552CBC6E1709AF610913C10B01EC332 "单击放大")
 

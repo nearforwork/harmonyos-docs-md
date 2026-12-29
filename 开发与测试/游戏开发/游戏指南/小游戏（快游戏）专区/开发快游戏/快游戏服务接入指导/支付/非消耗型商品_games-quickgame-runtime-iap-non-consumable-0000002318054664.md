@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OB2FeXpnS-yJlb_ilfrHfA/zh-cn_image_0000002399684053.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC6D586EBF81B6C937A6D1D92F0743E4E3BAA9F9A4F0754944DC3AEEFF3E42B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OB2FeXpnS-yJlb_ilfrHfA/zh-cn_image_0000002399684053.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3412943A004A1A6BCA4D8F559031704BEC1D5B28C01CB53CDF3B853C08BF12)
 
 1. 用户发起商品购买请求。
 2. 客户端携带商品ID、商品类型等信息向IAP SDK发起购买请求。

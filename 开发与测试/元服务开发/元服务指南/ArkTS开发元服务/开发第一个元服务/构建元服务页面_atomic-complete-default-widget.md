@@ -164,7 +164,7 @@
 
 4. 将真机与电脑连接。具体指导及要求，请参见[运行应用/服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device)，第一个页面效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/zjTYuc4oQFWqPNVDE2aeUg/zh-cn_image_0000002743963515.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD456FE5BE8F6996065F2CA1139E6D07403A800D707C3556C60797A399FF2185 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/qp4YLakoT2-jApqWfqh8Cw/zh-cn_image_0000002743963515.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5890ACDD37923E3495E8EFE2FAC598D083956F75EAAFD4B1EC8448158CDD70 "单击放大")
 
 ## 构建元服务的第二个页面
 
@@ -172,7 +172,7 @@
 
    * 新建第二个页面文件。在"**Project** "窗口，打开"**entry > src > main > ets** "，右键单击"**pages** "文件夹，选择"**New > ArkTS File** "，命名为"**Second**"，回车。可以看到文件目录结构如下所示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/kmV0NggQQgqBxSPY5IGYLQ/zh-cn_image_0000002744123487.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5200364522FBF7399BE7FB885793CA5B66A91C76BCDB56B28F66D0F48B928C5B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gyUTQfs5TAKTL9Qub1g4nw/zh-cn_image_0000002744123487.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3C32C446187F5CFFEE0FDA5C5EE7AC88F2BCC3CFAB28CF945016C61FBC624A)
    * 配置第二个页面的路由。在"**Project** "窗口，打开"**entry > src > main > resources > base > profile**"，新增router_map.json文件对"routerMap"进行配置，示例如下：
 
      ```screen
@@ -399,5 +399,5 @@
 
 3. 效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/nBRTWGbCSMmEZxQIFvdhNg/zh-cn_image_0000002743963517.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=470A43B0F6782937EAF4992CB271CF3EAA0B3C57FEF2153D7416ACE8042379E7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/lbTUjv_ITN27INUk3-HM9Q/zh-cn_image_0000002743963517.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=81B34A16B029FB3BF0C36D85E17271E0D45159A5C38484400FEDBD391A8BB91D "单击放大")
 

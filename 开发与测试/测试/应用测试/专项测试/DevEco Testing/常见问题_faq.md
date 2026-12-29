@@ -23,7 +23,7 @@ A4：请确认Mac版DevEco Testing客户端是否按照以下步骤安装：
 
 步骤1：DevEco Testing 客户端下载完成后将出现下图弹框。将下载的 DevEco_Testing_for_App 文件拖拽至 Applications 文件夹。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QPrP3gXNQCGsIPvVOZpRIg/zh-cn_image_0000002633533182.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAD995F2442DF74DF477037A1BCE08CFEB0636530BF1FE609FA9BB46928D2C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QPrP3gXNQCGsIPvVOZpRIg/zh-cn_image_0000002633533182.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8691E3C3E6B6FE8C5C90B500A4684A9BCEF4F1E5EF670FD3E3E3599353892C2 "点击放大")
 
 步骤2：在启动台找到 DevEco Testing 图标则表示 DevEco Testing 已正常安装。
 
@@ -41,17 +41,17 @@ A6：请先重启电脑，再重新覆盖安装。
 
 A7：如当前电脑仅有C盘，需要在客户端将数据目录设置为 C:\Users\...\AppData\Local\Temp\Deveco Testing 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hDlvIOI3SOCG-L3BTLlB1g/zh-cn_image_0000002633533180.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B8CCD4871DE9A19EB5D9E51B735A8C549DFDFDCA81AD944FF113F1580CBE6F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hDlvIOI3SOCG-L3BTLlB1g/zh-cn_image_0000002633533180.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=08009848F4BFC7E878218301D013B4BBBC25B32D3515A5A5E2F9616E6BEA1DAA "点击放大")
 
 **Q8：如何通过客户端反馈日志** **？**
 
 A8：（1）在客户端导航栏点击设置------选择问题反馈
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/qjrf1CVLQXStjEtlXWblfA/zh-cn_image_0000002678748202.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CDC83FD783C3D53E643FEF3C3B1133D1A0438C3ABBE5F1C78453D7C046915A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/qjrf1CVLQXStjEtlXWblfA/zh-cn_image_0000002678748202.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=445DF03F60901C72506562C4BCC3E97883BDCF711240629DC73A4605B11C96DC "点击放大")
 
 （2）根据页面提醒填问题反馈的信息，勾选"上传日志"选项；如果想反馈某一个任务的日志及执行情况，在"选择任务"栏点击对应的任务即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yi7rRxCnSn6YHpcJf76Gvg/zh-cn_image_0000002708349369.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37F0888C87242F9B93CC4A903875223400120722AE13200F3F714DF189C7689 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yi7rRxCnSn6YHpcJf76Gvg/zh-cn_image_0000002708349369.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99F055472BF2737A33FB916A39AAE30B95D2748FA15C137CB43EF163C317039 "点击放大")
 
 **Q9：为什么 DevEco Testing 进行稳定性压测时，相同版本应用包，使用 7.0 版本 ROM 测试发现的问题比 6.1及以下版本 ROM 变多了？**
 

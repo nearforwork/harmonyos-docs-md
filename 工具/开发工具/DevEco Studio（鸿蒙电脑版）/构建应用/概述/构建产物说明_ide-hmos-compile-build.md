@@ -4,7 +4,7 @@
 
 以HAP为例，release模式的构建产物一般包含以下文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/WdVttKWAS8ypDDQOw_JQeA/zh-cn_image_0000002838447197.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=168DBE9E6DE663766A3609F8C079C99766A38D42BC03DA07BAE613D90C8A9690)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Cohk0ygiTyCYTR4vmDHf8Q/zh-cn_image_0000002838447197.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC7D51161082AD578DDFDC4CC76C16D93BCEC302458CDF4B6A5904BE3FD0E3B)
 
 * resources：构建产物中的资源文件目录，如图片、媒体资源、配置文件等。
 * modules.abc：构建产物中通过源码编译出的字节码文件。
@@ -27,7 +27,7 @@
 
 APP构建产物如下，其中包名取决于个人项目中的模块名，与下图可能不同：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Gwxp1mM7RV2C2fxfUtDwyA/zh-cn_image_0000002838367189.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE94E1B065E892BA98CD342808CA17292BA5774073C9C2A0E9BE4DA34F00720)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/S6DQklp2Tiiq2EkVd9BFNA/zh-cn_image_0000002838367189.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E3FCC8CE37213C54A4F7A1940F251F5561033E31055206487B8DEE2A3FAD58)
 
 * entry-default.hap：由字节码、资源、三方库、配置文件等打包生成的entry类型的hap包，是App应用安装和运行的基本单元，application-default.hap是feature类型的hap。
 * library1-default.hsp：由字节码、资源、三方库、配置文件等打包生成的动态共享包，可实现代码和资源共享。

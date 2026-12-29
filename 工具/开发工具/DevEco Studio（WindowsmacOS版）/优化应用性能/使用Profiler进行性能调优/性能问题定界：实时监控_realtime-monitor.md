@@ -48,13 +48,13 @@
 
 实时监控页面展示各个维度数据的瞬时值以及时间窗内的变化趋势外，还提供了多种交互方式以供您更加便捷、快速、细致地分析您的数据。
 
-* 启停控制 点击会话区"Realtime Monitor"页签上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Nr2Ra5BCT6amsEe-yrF98g/zh-cn_image_0000002838591943.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=229DC610A5F8A47F43F034FF0A477B14929C876BE07ECB7EFED09CF9AB87BDE9)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NOjs-jQlRa29jHJci-0KDw/zh-cn_image_0000002810432026.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12855BDFCCE157159229EEA8C4FC71590973CDFF788EED6097276452BE36A05)按钮或工具控制栏上的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/md0YnqkfSBm5Uq7gefLw9w/zh-cn_image_0000002810432028.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBF3A6A30224CF1DA2F5722CC17F59A84C48AB6EC655574C474DAD6ABA8C0A0)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/n0U7-qrSRXejos8cSmxP9w/zh-cn_image_0000002838711953.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A8AD67ADA7B5B388B9A6761CD9288C3764376AEC32B14175480974B0D4FF273)来即时控制实时监控界面的录制状态。
+* 启停控制 点击会话区"Realtime Monitor"页签上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1KgFx5bWS62N6QUUQw5wJA/zh-cn_image_0000002792863820.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6DF0CE587AB1A1C82EB8EF1986407C112364F5E8E6E5F05E72C5E31262585BB)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/6RQFkygWS2ChUzLq1VEZOw/zh-cn_image_0000002792863818.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8954CF41D441060EA1304A221E01820299A7CD329B46B335128A9ECD3B5EC94D)按钮或工具控制栏上的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/pOBAPINoT6W-QoZ50P1nyQ/zh-cn_image_0000002821743723.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CF35BFFD2F62F4FFE616E16D5FD07BED6D3AD66C4B6E5C55F85B1CF2AC3488)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/UeCaNilDTa2qKo4EjNqLTA/zh-cn_image_0000002793023778.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E3741EDB2B6F0F7228B81ED66E8E7E4FA89F13C268B4D39E0E9A658E6D3FC0)来即时控制实时监控界面的录制状态。
 
-* 泳道筛选 点击工具控制栏上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gTa0LtSYSQ66_-RD9Q4i3g/zh-cn_image_0000002838591941.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=17AD9DADAC97392B74F0FFB585C3DC9E337618CA1A793B691DCFC1DB9B3A7DFD "单击放大")按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
+* 泳道筛选 点击工具控制栏上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/mzbkufyiSYyzDIou6L2ANg/zh-cn_image_0000002792863816.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEBF4DCBF94659218652CD272F74CC1782BEF4E4282A9D0F92099AC83923B74 "单击放大")按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
 
 * 详细数据展示 将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/K44uYuRKQDSzRX2uHAHyMw/zh-cn_image_0000002810432022.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA22911CF4D36699797D91E91F72C76AC031D89F8A4DAE0F3B001A16F5E7DF2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wN2gvg2WSgGRUJrMsbfKRg/zh-cn_image_0000002821823729.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E48301BA3522A39F2234E810EBA8F33E57C98404F61F24E6D1359F1BF88DE8 "单击放大")
 
 
 * 图例选择 实时监控界面部分泳道内的图例均支持选择/反选来增加/去除泳道内这一数据的展示，能够更加专注地分析所关心的数据。
@@ -68,5 +68,5 @@
 3. 在设备上启动您想要监测的应用。
 4. 在DevEco Profiler界面左上角选择调优设备、应用、进程。如果您的应用不止有一个主进程（还存在Extension或者Render进程），那么需要手动选择一个想要监控的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/AB_kDP_RSxmiJ6IGHlWcHg/zh-cn_image_0000002838591939.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8CA7E06E8AC1B9917811D38841475F4E3FC347F5FEFEDA43776FE22A7C2A3D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-GKYa-pXTduxb2mfwayvGg/zh-cn_image_0000002821743721.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB36FE933CF1170434F68D304515DF74E1EE14635E473F9228B73DB4432DF537)
 

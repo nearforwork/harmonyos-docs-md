@@ -20,7 +20,7 @@
 
 **图1.单元测试框架主要功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ucFmxFpYRAqwrEdxkCviwQ/zh-cn_image_0000002701641036.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=291CC5B711F5699F3F258A987810A6ACADC4858A93913BF1A163E76FE34E7BC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ucFmxFpYRAqwrEdxkCviwQ/zh-cn_image_0000002701641036.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2A4AC83A95178E099A750F1ECA95B2EB40FD368AAC16C48F74A277FCB22D73)
 
 ## 单元测试框架发布方式
 
@@ -100,13 +100,13 @@ export default function abilityTest() {
 
 下面给出测试类级别即测试文件执行示例，其他请参考[运行模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section1574003717165)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/5WMrmkoXRAe83x2F4t8s9w/zh-cn_image_0000002731360255.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5965B744E80F591EED00D77CC73F30B3185B80E6BEB1DFDF3B0FB6DF0B8CA4BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/5WMrmkoXRAe83x2F4t8s9w/zh-cn_image_0000002731360255.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A53F573840A8E97F0B3369B2719D1EFFE2E5E690CD34EF5924CD2509ADB6B73A)
 
 * 查看测试结果
 
 测试执行后可直接在DevEco Studio中查看测试结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/OdaNdS0uSXuvBh4LP30WaA/zh-cn_image_0000002701800952.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF513C61CDEEB589A9C0EBAA6ECECA95D6C36E91544A677A22357110AD7653C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/OdaNdS0uSXuvBh4LP30WaA/zh-cn_image_0000002701800952.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C501B3320A9A39C7DA17A36D8AF10874DB9E788E54F22DAB45DE08CE880A00D)
 
 * 查看测试用例覆盖率
 

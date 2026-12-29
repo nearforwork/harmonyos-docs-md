@@ -22,11 +22,11 @@
 
 ### 应用市场
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PXCyJLEnTKKWYLQR_LjbqQ/zh-cn_image_0000002399682869.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B74E4992EA17051231B7ACD39224FE7E238224B5431685DDA0D4CCD9917C9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PXCyJLEnTKKWYLQR_LjbqQ/zh-cn_image_0000002399682869.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C9C9560483FB12EE124DA486FFAD3FCC8EB692A8E0302F6F1BB947D6C10849)
 
 ### 快应用中心
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wATlYzjATXisqngAvdb2Gw/zh-cn_image_0000002399802761.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=68162C67BC9C92EA7FACB61C68E7A90931D6B4F8047AE4CCC0F27D8084314CF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wATlYzjATXisqngAvdb2Gw/zh-cn_image_0000002399802761.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08B380652892221057FA41DDA8E9D6B4B25159EAE9349E00FED93848FC52FD6)
 
 ### 花瓣轻游
 
@@ -36,9 +36,9 @@
 
 用户搜索关键词时，关联的快游戏将出现在搜索结果中，点击"打开"就可进入快游戏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gLH6MxrQSPK2CDzS9Gacbg/zh-cn_image_0000002399682873.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D685F70DEA5A5B46E6B32DD595D09663B2D271408D93E22269A8A9D71BDE24B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gLH6MxrQSPK2CDzS9Gacbg/zh-cn_image_0000002399682873.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5B4A534D449862DA284FCC43B5EEFB5A00A8A32FBB725C9C6CE5E353BE4AE5)
 
 ## 流量资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qnD4QxhUQwiem9GHmKyVmw/zh-cn_image_0000002399802769.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7943BF3F9B5FC242254C931A48C060CFEC1D59C4D7E3BA9FEC39C897658C0AD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qnD4QxhUQwiem9GHmKyVmw/zh-cn_image_0000002399802769.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D336C129C76E445204BC9DECD1621E413FF8ADF6A9629C88E5D368BD27E8F151)
 

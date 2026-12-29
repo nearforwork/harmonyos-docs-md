@@ -8,13 +8,13 @@
 
 ## 操作步骤
 
-1. 选择"RTM实时信令"服务类型，点击"上传聊天记录"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Zy6-bzBSQm6efcHdp7Lbog/zh-cn_image_0000002510954548.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B56EE9505C9C9D525AAE5F0FF4BD0D7891D55BC910B82BFE51EFABDFD22BE88)
+1. 选择"RTM实时信令"服务类型，点击"上传聊天记录"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Zy6-bzBSQm6efcHdp7Lbog/zh-cn_image_0000002510954548.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AA74AFCF7DAE80604EA2940F3E5F75913E9F4706A5A5EB178A689F54FB22B29)
 
 2. 点击"上传文档模板"下载模板，并按照模板填写相关内容后保存。 说明
    > * 当前，批量上传聊天记录仅支持.csv文件格式，请将已填写好的文档模板保存为.csv文件格式。
    > * 由于csv模板在编辑时，纯数字信息超过11（不含）位时，会自动转换成科学计数格式（例如输入123456789102，则会自动转换成1.23457E+11），造成数据失真，建议您在每次编辑前全选csv模板内容，并将单元格格式设置为文本格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/u5ZLKUDVSya5Sihl2woo_w/zh-cn_image_0000002511114552.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B5B7EEDCB459F95B79F1B903DD7C91DABDDF1FE195031299C28BDCA3B872D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/u5ZLKUDVSya5Sihl2woo_w/zh-cn_image_0000002511114552.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C59D50CFA0A2F974CED723042CDC28EE0555EA26B4258C7D772FA041741328)
 3. 点击"上传聊天记录"，选择已填写好的文档模板，并点击"上传"。 说明
    >
    > 批量上传文件最大支持10MB，上传完成后10分钟内即可出具检测报告。

@@ -4,7 +4,7 @@
 
 点击菜单栏**文件** **> 项目结构**进入配置文件可视化界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/buMbKWNSShSAUwYIH4kKpA/zh-cn_image_0000002810167268.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52F032A2EAFD7A853D602F65A4A874B2825D1D9C70BBFEBC0F188D5382DF050 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jXj9RyMaRI6pgIckpTgh1g/zh-cn_image_0000002810167268.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=099CD9D92885119813616E0679E788E2EB783CB8FA89864F6D7991B3BBE83BED "单击放大")
 
 ① Project可视化配置：配置应用信息，包含基础信息、构建信息等。
 
@@ -16,7 +16,7 @@
 
 在可视化配置界面，点击文件名称跳转至对应映射文件查看配置字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/N4dEmYh2S_akyabn7fzXeg/zh-cn_image_0000002810327254.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1BE0B71FF627858488BE5E70ACE30E47A3DE3B61755C0EFBBC83CB8A47B1CEB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/8eyq-UtZR9ma63Wr72TNGQ/zh-cn_image_0000002810327254.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2119DCC6E0F3DA4AE54F551898B18EA8AFFFA9175D72C85D116DB263B06DE4 "单击放大")
 
 可视化配置内容及映射文件如下表所示：
 

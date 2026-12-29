@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Hg724h8ETU6tERE5qMQ0pQ/zh-cn_image_0000002838592153.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=5227AB293F6E014BA21CB05F522131462DD3EF659861D55FF9EFEE0A6522AB39)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/sSO2io7qQT-6akaUnGMjBw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=074E9395AE5E8435EBB20AF382D1B1DA63119F25174D6DF335653F9BFB674244)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/76SleWeBQ2q1zFWX2Pe6Gw/zh-cn_image_0000002810432240.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD7AA677042D949A445D4E5EC62BD8C1FA858DF4CCC304064948B088CF68E54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/uAUyAd8BQpC6EM-oN9LR5w/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9B8989797F64E3E4A0ADEAB189BD2EAC33370DA5403A4B0265E735FA16F27C)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RpOJAIUbTy-PuwM5p-oRrg/zh-cn_image_0000002838592151.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A75F9B136566CF254BC4FA84265605DD4FB0145EB75605F57252173FA6D031)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/8Er2UZHpR1ayu9DG1kYxRA/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFF15C6EC62D2200C586E46E1465BB75F75DD142FC759B7BAA8054946DDF6CD)
 

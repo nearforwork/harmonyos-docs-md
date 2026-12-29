@@ -30,6 +30,7 @@ app
             └── appWithSignedPkg
             └── enableIncrementalSoCompress
             └── deduplicateSo
+            └── installerMode
         └── debuggable
         └── generateSharedTgz
         └── resOptions
@@ -429,6 +430,7 @@ packOptions是打包相关配置项。
 |appWithSignedPkg|布尔值|可选|构建APP时，除了默认的app包之外，是否额外生成产物名称带all的app包（xxx-all-unsigned.app和xxx-all-signed.app），app包里的hap和hsp都是签名的包。 * true：除了默认的app包之外，额外生成产物名称带all的app包，包里的hap和hsp都是签名的包。 * false（缺省默认值）：只生成默认的app包，包里的hap和hsp都是未签名的包。 从DevEco Studio 6.0.2 Beta1版本开始支持。 > 说明 > 要生成xxx-all-unsigned.app和xxx-all-signed.app，除了appWithSignedPkg配置为true之外，需要确保已配置签名材料，并且hvigor-config.json5中的enableSignTask未配置为false。|
 |enableIncrementalSoCompress|布尔值|可选|构建HAP/HSP时，如果工程中包含大量so并开启了压缩so体积的配置开关（module.json5的compressNativeLibs或hvigor-config.json5的ohos.pack.compressLevel），可以开启此开关复用上一次构建已经压缩好的so，加快打包速度。 * true：开启增量压缩，如果so包内容未改变，HAP/HSP将会复用已经压缩好的so包。 * false（缺省默认值）：不开启增量压缩，每次构建对所有so重新进行压缩。 从DevEco Studio 6.1.0 Beta1版本开始支持。|
 |deduplicateSo|布尔值|可选|构建APP时，是否去除HAP和HSP中重复的so文件，以减小APP包体积。 * true：去除，so文件只保留一份，并且随机打包在HAP或HSP中。 * false（缺省默认值）：不去除。 从26.0.0版本开始支持。 > 说明 > OpenHarmony工程不支持配置此字段。|
+|installerMode|布尔值|可选|构建APP时，是否产出[本地安装应用包](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)。 * true：产出本地安装应用包，包内为Contents目录结构，不支持上架应用市场。 * false（缺省默认值）：产出上架APP包。 从26.0.1版本开始支持。 > 说明 > * 仅PC/2in1设备支持本地安装应用。 > * 一次构建中，本地安装应用包与上架APP包只能产出一个。 > * 本地安装应用不支持配置fastBuildApp、buildAppSkipSignHap、appWithSignedPkg、ohos.align.deviceTypes。 > * 本地安装应用仅支持app.json5的bundleType配置为app。|
 [**表15**packOptions]
 
 ```json5

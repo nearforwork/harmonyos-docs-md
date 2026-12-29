@@ -14,7 +14,7 @@ wukong是系统自带的一种命令行工具，支持Ability的随机事件注�
 
 wukong部件架构图以及部件内子模块职责如下所述。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/wp9uZbctRnWK5yWXbE__QQ/zh-cn_image_0000002701641040.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3B543273821D64834A2DE143348C718F2FC53AACB639093E8D0EDB8D3847B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/wp9uZbctRnWK5yWXbE__QQ/zh-cn_image_0000002701641040.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCA3E5801BA47CA7AB37CCBDFA4152CCE91FC6EE77A1759B6F9AE478D1B3796)
 
 * 命令行解析：支持命令行获取参数并解析。
 * 运行环境管理：根据命令行初始化wukong整体运行环境。

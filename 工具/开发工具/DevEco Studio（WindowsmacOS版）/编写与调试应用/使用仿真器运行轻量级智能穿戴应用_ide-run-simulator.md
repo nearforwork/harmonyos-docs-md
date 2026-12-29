@@ -6,17 +6,17 @@ DevEco Studio提供的**Simulator**可以运行和调试Lite Wearable设备上�
 
 1. 在DevEco Studio右上角的设备框中选择**Huawei Lite Wearable Simulator。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/1tzErbcVSIeznqwTMpuo9A/zh-cn_image_0000002838711303.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF2412FBAC45D3BFFA08D7DB8134D7BCEDEC0A0CEAB981240C42750E9DC9E383)
-2. 点击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/gCZDKFUJQPehe73vXapjFQ/zh-cn_image_0000002810591370.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFF1A92BBDC1570795B56DEC46C552D552AD26CE924A1887D82BB2105F5A592)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/2VHrg9RjRtaPWn2pqEDSwg/zh-cn_image_0000002838711297.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A81DABA39C00D3D8FD1DBF38101A74FAA30A1FE4E9BA1024ED4416AB7D25BC2)按钮，在弹框中选择设备形状和分辨率，点击**OK** 按钮，开始运行或调试应用。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/vuvtbdAqT82kFgMtN7faTg/zh-cn_image_0000002821822589.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6A11D7FC1045BEE577EAEAB34DD584621095769A8E72D66916D77B9182B71F)
+2. 点击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/YtXE4HnVRDydn_G25t_Ygg/zh-cn_image_0000002792862698.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2019607331CFE992AAAB6FEC9E53C62B1DA5F586A4E6BD862FE7DB2E51C2B1D2)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WkgOt0D-Tr29VxSx1UdSIg/zh-cn_image_0000002792862688.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D00FB2A33F2A7150A0F420E9636DE7ED2E86AE18BC6E9FFE06762F1A69B5D0)按钮，在弹框中选择设备形状和分辨率，点击**OK** 按钮，开始运行或调试应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OPmfi4M4RSSL2IVS_onArA/zh-cn_image_0000002838711291.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3176E7B78C8D47A5017CB9FA375469AD6BC14171C988C0E1701B030F25DC0526 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/MxxGKdcCRE6HhP2bnmeDRg/zh-cn_image_0000002793022652.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEEA26CA0329132E1DAE8DE8CA187ACF2481A1EBCD11F426EE1D68C957371FF4 "单击放大")
 3. DevEco Studio会启动编译构建和安装，完成后应用即可运行在Simulator上。
 
 ## 功能介绍
 
 在Simulator界面中，点击设备上方的**More**可展开更多功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/JWuLBc0hQ9qsc4tJES5uog/zh-cn_image_0000002838711299.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5470C49D01BE894617521F6FE36BB4CF758C9A03E6BD03384EBB6A72CC35154D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BE3c4HawSJ63HfxNvYZR-Q/zh-cn_image_0000002793022658.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A5B6FE5E81390539B4B4D5427DC6EEF1B6A26953B3A51BDFC2430533E5A050)
 
 ### 屏幕
 
@@ -25,7 +25,7 @@ DevEco Studio提供的**Simulator**可以运行和调试Lite Wearable设备上�
 * **Brightness adjustment mode：** 调节屏幕亮度。
   * **Manual：** 手动调节，可拖动滑动条，或直接输入亮度。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/EhfNvN3zRqC1aPBwb9kmlQ/zh-cn_image_0000002838711293.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A3F2E51B49C5CAA1A8DFB137C8167852564893CBFF8F967213BED5E5FF6F56)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/gQPRUPnGRbuGkpFecKF8kg/zh-cn_image_0000002821742603.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A75CFD529DE37F244E290B2E677EA13C4C97355503BBD904C0F9B76C119B44)
   * **Automatic：**自动调节。
 * **Resolution：** 运行/调试模式下暂不支持调整分辨率，如需调整，请停止运行后，按照[操作步骤](#section1332819367496)选择分辨率。
 
@@ -39,7 +39,7 @@ DevEco Studio提供的**Simulator**可以运行和调试Lite Wearable设备上�
 * **Step count：**计步传感器用于统计行走步数，拖动滑动条，或直接输入步数。
 * **Geographic location：**输入经度、纬度，模拟设备所处的地理位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MdlzaMFLQcKBBaTM6hCzrw/zh-cn_image_0000002810591366.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5713BD781FF9588B50551AFA9E744FF1754F0673A21A1B1EBD3522799E2CE157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/BzKJEdR7QAWP-i6MOopFow/zh-cn_image_0000002792862692.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6CFAAEE385819587CB364E48E3B20C153D4BE55056FE137F1E9274353685FF)
 
 ### 电池
 
@@ -49,20 +49,20 @@ DevEco Studio提供的**Simulator**可以运行和调试Lite Wearable设备上�
 * Charging：正在充电。
 * Wireless charging：无线充电。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VXCF_tbeTsCIrNfH4m1Yrg/zh-cn_image_0000002810431364.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C51FB30AF7DD36FB40D5CED7BF1EA5DA1ED171C8F4CF4CCD7C0FA9CEC10C0C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/vj2uiQlpSEuXDEVD1_Zryw/zh-cn_image_0000002821822591.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9A10131AC0990DAA4769556BA97F20187F128DCBCDC7AA3461020707314790B)
 
 ### 设备设置
 
 您可以更改设备的语言和地区，当前仅运行模式可以更改，调试模式暂不支持。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/RVUfgaAbQLi9LyGE4PpHSw/zh-cn_image_0000002810591362.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7D68C86E8045F266F342E36A93DD34B66FAEEA8963784631A37260BB4B8419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zrYjiLhzTKaMwyojOVjLWA/zh-cn_image_0000002792862686.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF129DDBA7855609B042DE7E3728EC996799345264A3F2A3B02AE31EA4283835)
 
 ### 调试
 
 * **Screen coordinate system** **：** 开启屏幕坐标系后，将光标移动到表盘上时，会显示屏幕坐标。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Shp6PV1PQYSjVlhp7jMhFw/zh-cn_image_0000002810591374.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5487582EB870D8B56D22E4DF688BEE1DB4A21E12BC1B3FA9DA70CEC7BA8025BC "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/NXthFthWTi-c0rTXtLhxEg/zh-cn_image_0000002821822601.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD6E75496821E38E6B443B520F93992F2F60862B45CFC152AD909F5349FCC1A "单击放大")
 * **Show device mask** **：** 关闭开关后，表盘周围的表冠颜色淡化。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yLb_sqblTluLxhDehggdcA/zh-cn_image_0000002810591368.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2389300167BAA442E7E30ABDA130BB18DED0463EABCDBE7F46579567CFC084 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/v-5Xn_eMTbOiTNIUxhJQaQ/zh-cn_image_0000002821822597.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B57EF112DDE5A1559000B1ABDC432E93F78971F1890E74203CE2DDD5FAEBB19 "单击放大")
 

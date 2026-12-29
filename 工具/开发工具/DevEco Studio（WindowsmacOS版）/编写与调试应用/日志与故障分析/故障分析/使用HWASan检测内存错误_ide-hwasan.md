@@ -21,7 +21,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 
    从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选**BinXO check**，开启无源码的so文件的HWASan检测插桩。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/M63CtcVPQ2-8lY5KZ6kRXQ/zh-cn_image_0000002838590957.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE02CAA79640D3CB9D53621B8041CCA5D0BAF8ACB97EF95ECCE70DAFA1643CB3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9KrTjjyIRLW6p4gdgloYAA/zh-cn_image_0000002821823197.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A82084056FAB97498257951C03B67C15C976503505D432489558B48C6D2A0D)
 2. （可选）如果部分无源码so不需要进行HWASan检测插桩，可以在工程级或模块级build-profile.json5文件中，配置excludeSoFromBinXO字段，填写需要忽略的so列表，支持正则匹配。
 
    ```json5
@@ -40,7 +40,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/vjnb_AZNSFqMLnqt_mhNpw/zh-cn_image_0000002810431048.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEA9078AD7F1D4B03DB921898FA8FA595B2934825B01D9296196168D1A5D61F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/rV1Qs9CDRfuMiRuAHqvvqw/zh-cn_image_0000002793023252.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F4BB47C695B78B93C9D80427AAE37FDDDA1AF549D52194EF250658F2376EA2)
 2. 在需要开启HWASan的模块级build-profile.json5中，添加构建参数开启HWASan检测插桩。
 
    ```json5
@@ -77,8 +77,8 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 
    为确保正确解析堆栈，需保留代码中的调试信息，具体请参考[注意事项](#section1665820539148)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yiBs0Fe6RGKVOqhPrU366A/zh-cn_image_0000002838710973.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=171816CAB4BBDB633211736E62DC3586E95476DC7DB227E6C2D87BCC30DEEC9E)
-3. 如果是release应用，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MzX5weKyQOGaBQpYSQZOng/zh-cn_image_0000002810591044.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=E543B1AF554E377E8BA4F8463751E74AC9B5CF2F0601343282E20A4EC74FE0C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/MOeVs-RvTNaXcfFtY1X3jA/zh-cn_image_0000002793023250.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=70670BE32B37FABDDF365CA885CADF61366F5D3A624BC1529C661F51EC812C8B)
+3. 如果是release应用，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7cyguFz3QciuzjI6R0D76Q/zh-cn_image_0000002821823199.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=716167FC65B7A7DE907CDF9E1D9B510E4B94B047F492A0517355491CE4D23DFE)
 
 ## 注意事项
 

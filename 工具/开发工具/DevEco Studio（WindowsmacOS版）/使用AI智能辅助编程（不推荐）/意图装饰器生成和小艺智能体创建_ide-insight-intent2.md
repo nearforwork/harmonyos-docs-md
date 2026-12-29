@@ -25,15 +25,15 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 1. 打开module.json5文件，配置**abilities > skills > uris** 字段。uri格式要求请参考[应用链接说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-uri-config)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/sMC8JXg6S26BeS-qTJ_UVA/zh-cn_image_0000002838710851.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A8EC2C46BC2ECD21B84FE4FB4217B265D75B231BB2934C7889BF521E9502BD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/-DvyiuK7T3yUf8ul2r_GLg/zh-cn_image_0000002821823203.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A62103576E7606E4C82DD911741E11934BB31DA93D95554D90BEFF8E252A818 "单击放大")
 2. 在class头部或内部位置，右键选择**CodeGenie > Insight Intent > Link Insight Intent** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/iUunpBXmQv6WfxzbN_C9nA/zh-cn_image_0000002838710837.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A959FCB259FA29698230685F2B221BCACA306155DC6FEFB8EF0142A690A691C "单击放大")
-3. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Jkv-SfOvR0iyVEi8L6rxbQ/zh-cn_image_0000002810430908.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0774ECEB252629699E9D733F55A25FECC91767516DCB4E130997702906FB9D7C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/RTxdWETxQ_S3OEIChMpyAw/zh-cn_image_0000002792863288.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FB2C9190C6CBC39B651E8C34AB918259984E3A51448ECF190B8F3D724CD502 "单击放大")
+3. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/TOaTNHnwTOqtbId_mGp1XQ/zh-cn_image_0000002821823195.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC74A33F4F906E740BEBA6E9752984FEE4B08FCBA153D804774E47F55D3A9CC "单击放大")
 
 4. 生成结果后，点击对话框中生成代码块右上方的**插入** 按钮，在class上方插入生成的代码。开发者可基于结果微调，实现意图调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/k5dMK9rDTgGcrdifa-wIrw/zh-cn_image_0000002838590839.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F72FD251DABD9E121AE3102C2DDEBB1EE876D3B317AA8604ED3D30A3134205 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/dskaa4N8R5SF5l_8X-cIVw/zh-cn_image_0000002821823201.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2BC7A5BED8BF1B3471E7FBBEF0F652CA6827FE53B07FF140904C855A32FB0D "单击放大")
 
 ### @InsightIntentPage装饰器
 
@@ -41,55 +41,55 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 1. 在@Component头部\struct结构体内部\选中整个结构体区域，点击**右键 > CodeGenie > Insight Intent > Page Insight Intent** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/p32-kKEJQwSeCb6nhyK5jA/zh-cn_image_0000002810590906.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=90738DBC84DEF993475C4AE820142A06576BD41771865450E1E8E588E6C71340 "单击放大")
-2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/69DpKkD3QhWiT8B6WD7lGg/zh-cn_image_0000002810430936.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=05A739D480FF373412F0D8F54BEE26F1F5213D9C74908AE377729DC16E5C309F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/_ojxGglzTNGZqH48BvAqmg/zh-cn_image_0000002821743211.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=61395B04F15B92B98628D54AF0B2B0AD4E279C73AE799877D18507B2CE3AF89C "单击放大")
+2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/1KtO4-qaTOOI-0R3oV2wLQ/zh-cn_image_0000002793023260.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AAA16651D7F5E6BC92378DDD75C8A666F57C637534468EA9B6D0E37D1A1682 "单击放大")
 
 3. 生成结果后，点击对话框中生成代码块右上方的**插入** 按钮，在@Entry上方插入生成的代码。开发者可基于结果微调，实现意图调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/gwJ43XCXTX-dz7ElS88Utg/zh-cn_image_0000002838710835.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF9E0A840DB7520796808BB948C164EB19EB5F52C5B9C0F0776DBEE2C4115EB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/G261csm5SLmwppXQxsHD1g/zh-cn_image_0000002792863302.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C71B8659039039E3BEFA780E882D12525EBEB7E31CB3A42E2D38ED7E21177E9 "单击放大")
 
 ### @InsightIntentFunction装饰器
 
 1. 在类中静态方法区域，右键选择**CodeGenie > Insight Intent > Function Insight Intent** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ANDE6T1DQ1-fPKvIqXlXRw/zh-cn_image_0000002810590910.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AC77BBCC270BFA76E1E135707CD9A7834B376F08B49BAE3B87E9056F188E14 "单击放大")
-2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/TK551dTWQ9Kyw-JJ0tQGHA/zh-cn_image_0000002810430924.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=615F47D992C2D9E5BFF316F755FA48A2F692813D8D23F1709659BC5CBB0442A1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/X-lDL20NRXWokL7Aw5jKfQ/zh-cn_image_0000002792863300.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76185D0DAF23B10A36A459548D1D1CE1431C85A807C43F938DCB6B58B81FADAE "单击放大")
+2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/8sWn8eh4TyuNAJa6yiyR6w/zh-cn_image_0000002793023246.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9885A465D70D113C6354EEE1790F8072C16C4ADF4763A34AD9E42BCB06BF69 "单击放大")
 
 3. 生成结果后，点击对话框中生成代码块右上方的**插入** 按钮，在class上方插入@InsightIntentFunction，在class内部插入@InsightIntentFunctionMethod生成内容。开发者可基于结果微调，实现意图调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bZC9_SnARlq75V0WtD0dJA/zh-cn_image_0000002838590849.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B8958D50F3382B52775C2D276F5168F58AB4C619D25490ED96ADE4FAE98CB5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/HhvhSW-4S4WkgLh93_TxGg/zh-cn_image_0000002821743195.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=232726C8A48B09A720639BC77B5B222DF8F3E4AD7F8EA3FAC0774E41D67DBE51 "单击放大")
 
 ### @InsightIntentForm装饰器
 
 1. 基于FormExtensionAbility使用，在继承FormExtensionAbility的class头部或内部，右键选择**CodeGenie > Insight Intent > Form Insight Intent** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VbBKiTdaRuyVawspgK7ezA/zh-cn_image_0000002838710869.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5456FFFC3B18C832FA9A31DA8B8B10C69BD07CC7F378BE604A487C210ADD9830 "单击放大")
-2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/yRv9RvA9RcO3nz05WszKGA/zh-cn_image_0000002838710839.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9157B2B9B998C1C0E79B612AABD21E6E1D8DDA34AE29296972632DB6716F76A8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Z97wGFM-QI-CgnVp_-Nf2Q/zh-cn_image_0000002792863290.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5455995593E24C6AB2C30A4970E77E802163D33FE1D6A1A722B36C7F12878169 "单击放大")
+2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/KqH6BdDGS1Gvua1Nl7ywLA/zh-cn_image_0000002821743205.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=66EC3DDB7BB5F9A6D33606A154F54F4DBFFAC44100EA69C7DB5485E9F57782DD "单击放大")
 
 3. 生成结果后，点击对话框中生成代码块右上方的**插入** 按钮，在class上方插入生成的代码，开发者可基于结果微调，实现意图调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/j02McGKPTi66BhVBsFyP_g/zh-cn_image_0000002810590922.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A48DE50E1CA9FE39E3537AC73E29B4369FD5C05D013BEE99027A6A24FEC921EE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Z6nTObcrQ0qpazaaqq2dyA/zh-cn_image_0000002821743213.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF3C8D28B549ABDB123D7EEE36917788658CF04FE4D6BEC2528EEDAD9DC1CA6 "单击放大")
 
 ### @InsightIntentEntry装饰器
 
 1. 基于InsightIntentEntryExecutor使用，在直接继承InsightIntentEntryExecutor的class头部或内部，右键选择**CodeGenie > Insight Intent > Entry Insight Intent** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ke8UBAJfSJCOtj275-eWuA/zh-cn_image_0000002810430934.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C04734A798889D55D53B3AD3C9EEFB9472FCE96735DD6959317CF8F475D9A77 "单击放大")
-2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hqit7XzDTciQTnHsn51s_A/zh-cn_image_0000002810590914.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5BCABFEBCDEAF6753F40AD25DC2071C987BA04EFD3557D6733CBE5A2B4DA9A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jeLYK2tcTuGUR2hSApIw5w/zh-cn_image_0000002821743197.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=73457352096ACBF6EEA5F0FD36F92396FB3B58FB1D73A4D90842AE3E9FDA7EF7 "单击放大")
+2. 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nZuvh-qyTSWHsMe06CV2rA/zh-cn_image_0000002793023254.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC13272FCB6043FBB9CA4F97C00FF4B938A1A4468C6FAE875A49DFC8D3289815 "单击放大")
 
 3. 生成结果后，点击对话框中生成代码块右上方的**插入** 按钮，在class上方插入生成的代码，开发者可基于结果微调，实现意图调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/SO22fbOQSU2Q74MIbQFtpQ/zh-cn_image_0000002838590845.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=973A6BEA8D6139C11014EF39D6AA282B35FF3F4DDBC2D48E587380DB43A387BB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/MNFWafdZTXS1SlkeYWNCqw/zh-cn_image_0000002792863306.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=43CAD8E36BB6170FE0943BAC0EED419454717CAC1351760F9BDCA953042C5AA0 "单击放大")
 
 ## 生成意图插件和创建小艺智能体
 
-1. 点击DevEco Studio右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/al7Y2zH9QPG7AHoRojYG6A/zh-cn_image_0000002810590908.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=567E72B5ED543F1CD0DA7B3AB2C6E85E59B2B10F58DD87D99D0EDD543EB50250)图标登录个人账号，再切换至个人所在的团队账号。 说明
+1. 点击DevEco Studio右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NXzBx5BYSjC4jp5tzNNLOg/zh-cn_image_0000002793023258.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA93FEB2D6232597BF85FD8687CCB06A505DAB823BA652165C4DC187A84AE86E)图标登录个人账号，再切换至个人所在的团队账号。 说明
    > * 个人账号需要完成实名认证。
    > * 如下企业开发者账号为某团队账号名称，仅供参考。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/eWci2y7yRxSz19-72uDzHA/zh-cn_image_0000002838590829.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A1A6EA595A21B7B067BC0788427F795ADD6CFE9D060CD4696CED3CBEBFE18C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lBRr8RA2S42KOpIuXjPnUw/zh-cn_image_0000002821743215.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26628B16466EC53134AAC1CF03435E3A4D515AFE5A102C82E9D5A5F0A0DDB38)
 2. 在意图注解代码块内部任意位置，右键选择**CodeGenie > Add Intent Plugin** ，生成的意图注解插件将注册到小艺智能平台中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o5AvdtXnQiKmFLuDzqHUhg/zh-cn_image_0000002810430942.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F23CBA83D4DDB9CAAF8F66498942970A2BB8F981ED42C9BBE44F6C730AF2D7F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/y8vKBnASRy-GCvDUEU0R8g/zh-cn_image_0000002821823209.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72F8A17FA590F8BE88377247E65C0C91D95B5F37BE4475F035DBE17C04BB290 "单击放大")
 3. 在DevEco Studio菜单栏点击**View > Tool Windows > Application Agent**，打开内嵌的小艺智能平台新建智能体和添加插件。
 

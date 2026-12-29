@@ -4,24 +4,24 @@
 
 ## 创建函数
 
-1. 右击"cloudfunctions"目录，选择"New > Cloud Function"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/4_rhtPIeS0u5r8BN4Iv5rQ/zh-cn_image_0000002383015060.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1C57823C1BF2BF2A35937A050E0184486ECE3DC8B435082FF21D7F844D1B32)
+1. 右击"cloudfunctions"目录，选择"New > Cloud Function"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6Sgy_xH-TGO38jy-QFaBtg/zh-cn_image_0000002383015060.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D17A24CCD9101D42848045460207126EF9EEC003CA10B9FA326E6D14F8EF41)
 
 2. 在"Select the Cloud Function Type"栏选择"Cloud Function"，输入云函数名称（如"my-cloud-function"），点击"OK"。 函数名称长度2-63个字符，仅支持小写英文字母、数字、中划线（-），首字符必须为小写字母，结尾不能为中划线（-）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/X9XVzmH4TAS61tjCIBLb1Q/zh-cn_image_0000002214858969.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5BE86F8680BD6D145EF7BBFE25188C35F3D5E6EDAE485E863786589BD208FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8kPlYBXNQqyolYiUtJHNnw/zh-cn_image_0000002214858969.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA95A4AA08BA42A05A68D0CDFFD4384859745CD50F816610678EC4AF085C9DD)
 
    "cloudfunctions"目录下生成新建的"my-cloud-function"函数目录，目录下主要包含如下文件：
    * 函数配置文件"function-config.json"
    * 函数入口文件"myCloudFunction.ts"
    * 依赖配置文件"package.json"
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/TDeOOog4ReWV7VWVHn72fQ/zh-cn_image_0000002179338652.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C2E3105EBA749F551747FD4CF01DCC56EBDD6AD3E6FF2E9778B4783786CE81)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5WPwVRDtSBeh4EdM4uWWcQ/zh-cn_image_0000002179338652.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3699994BFC53D45641DE9D03867BCCD9E4D808839B717413E5DE989A0F9425)
 
 ## 配置函数
 
 函数创建完毕后，您可在配置文件"function-config.json"的"triggers"下配置触发器，通过触发器暴露的触发条件来实现函数调用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/G54fcJM8RT62cBa_O6Jsbw/zh-cn_image_0000002296067548.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1A181ECA7E0DC90CB7E1D20AFC681F70C10313006001040F57243D81FDCEE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/inF4PunKRAqLSDYbSj9yNg/zh-cn_image_0000002296067548.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0F4B9CCA570DF0468858507CBFA295F8658FC36E03961E6D5D1AFE5636DE9B)
 > 说明
 >
 > * "functionType"表示函数类型，值为创建时自动生成。"0"表示云函数，"1"表示云对象。

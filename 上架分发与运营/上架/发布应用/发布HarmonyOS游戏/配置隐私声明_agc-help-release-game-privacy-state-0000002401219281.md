@@ -8,7 +8,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
-3. 进入右侧页面的"隐私声明"区域，选择"自定义隐私政策"，并分别填写网站地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9C-vCu0AQ7WHw9YOFMkxYQ/zh-cn_image_0000002748609165.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84FB6E876F24E9823BD64111CF52057EBC1E85A7F849D397AD86B343CB28BE9)
+3. 进入右侧页面的"隐私声明"区域，选择"自定义隐私政策"，并分别填写网站地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9C-vCu0AQ7WHw9YOFMkxYQ/zh-cn_image_0000002748609165.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=440869488A87272A8580ED8D9C47730898433943CE21B4481ADDF5711EF40F9C)
 
    |配置项|必填/选填|说明|
    |:-----|:----|:-----------------------------------------------------------|
@@ -28,5 +28,5 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
-3. 进入右侧页面的"隐私声明"区域，选择"隐私托管"，分别选择对应的隐私政策和用户协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8MgIpcs1RGGIs0aRgFRhZg/zh-cn_image_0000002719089182.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AE68B1733E7FEA1FA240C5685D459A43AA30F046589293A602DAE90B33B16F)
+3. 进入右侧页面的"隐私声明"区域，选择"隐私托管"，分别选择对应的隐私政策和用户协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8MgIpcs1RGGIs0aRgFRhZg/zh-cn_image_0000002719089182.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45DE7E68B4C1D8311C0D02EFABE49BB96BC2E47523BD8EF77F921165DF05D91)
 

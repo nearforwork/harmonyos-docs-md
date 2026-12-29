@@ -4,26 +4,26 @@
 
 1. 构建应用前请参考模块级[build-profile.json5文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile)，增加strip字段并赋值为false（strip：是否移除当前模块.so文件中的符号表、调试信息，配置为false代表不移除）。采集函数栈解析符号需要附带符号表信息，无符号表信息可能采集不到函数名称，因此请录制模板前按照下图进行配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/mDhD7ZR2TOaRARmLMO1P0Q/zh-cn_image_0000002810327100.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AF4322CB2C177957682B4ACFA04CBACFBFAB467D3B148A78770811497BA9CF2)
-2. 创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-profiler-session)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/HvFg6H_gQpWvf15jlgzkJw/zh-cn_image_0000002838447035.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF47534622B11C586A64084CE839F3692F5F29D5D0EB12D8459053B59C8BAF2)图标，导入历史数据。在录制前单击录制按钮旁![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/d1bJyTs0SnaXbDg1FkEOcQ/zh-cn_image_0000002838447041.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=11169714C190076168646875E1381B0842811204930F97412247F9C0E079D900)按钮，点击**录制设置** 指定要录制的泳道。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5YBXfuFoRyqFRDq-1OgZMQ/zh-cn_image_0000002810327100.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D5B209D1FABD137686D65F048ADB417C5FB232A804B99D0D3446F81A8C62E0E)
+2. 创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-profiler-session)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_PnaHrqSQ2ymH-YG9lF9Uw/zh-cn_image_0000002838447035.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CBD2C801B0F287EBB2A33101206AED8BC160EF82ABC16214B07A2398B282F1)图标，导入历史数据。在录制前单击录制按钮旁![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6lgfwibQQw6b5OR6raOESQ/zh-cn_image_0000002838447041.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2D3A50F998F83243E593E4FFE6CBADA0CA8A10CD540801A9819CC5EAE64946)按钮，点击**录制设置** 指定要录制的泳道。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/HwgEaswUQRO_1LX0i33fDw/zh-cn_image_0000002838447045.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DC2FB772962EC8427722BFB4E890A108A662EDEAF236E46B37A3613CB038F0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_Tmz9G4uQPqNm2EJ91qMeQ/zh-cn_image_0000002838447045.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0932A939E610AE58BF36F62797576604FA300884B42DBDB326B604C7AA996DCB "单击放大")
 
    * **Memory泳道** ：显示当前进程的物理内存使用情况，其度量方式包含：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HOB18ewgTJa08S1ZAIfFmw/zh-cn_image_0000002810167098.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E091F126D3E53C55A7132FF728C306D3B572B98D80E9BE684FD22D15C3C065)PSS：进程独占内存和按比例分配共享库占用内存之和。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/2k1bG8R9S8q9KRuUDc6oaQ/zh-cn_image_0000002810167098.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=24128ED64A77A183EAAED8FA6082D4E43A8290A45BB86C65757D786AA3DF9374)PSS：进程独占内存和按比例分配共享库占用内存之和。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ElgbmTqnSSuCBpQu3k1KuQ/zh-cn_image_0000002838367017.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB5E721DDE60BF37EC87B44E67786D400003EA55B82B13E7E5FEC8104EF20F34)RSS：进程独占内存和相关共享库占用内存之和。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/SldVaJ3VSE-RGiEZcfqCpQ/zh-cn_image_0000002838367017.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC2CB76016D918B0F3C64310295484FECB45D3EE70A916BB9D5E6FFD32A22F3)RSS：进程独占内存和相关共享库占用内存之和。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-IgbSZqWQh6DmiOzpqYJGQ/zh-cn_image_0000002810167100.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CDAFF35E46A5F6CBD73442698D260B09C761BC955CB24C2E02D3CEB05D9B45)USS：进程独占内存。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/J43-s5TuSo2tI7TxOw7HzQ/zh-cn_image_0000002810167100.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCD5154B4119DBA58553EAC36E5B32C86C12C543673601AB99B869A5E216CE8)USS：进程独占内存。
 
      默认只显示PSS的统计图，如需要查看USS或RSS，需要在Memory泳道的右上角点选相关数据类型。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/WOl0962kSjayZOn1pNrfCA/zh-cn_image_0000002810327102.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDAA7E6A8A2A7DC77CF6AF27FFB505D3A4BC8776B1F3C866E22B95CAB6BB882 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/GXnPJkMTS8iLfdfPcrRluA/zh-cn_image_0000002810327102.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F8FB9E9121C18921405A86176A08748AD6F919086078442919CFF0F249AC786 "单击放大")
 
-     展开Memory泳道，子泳道展示的是按照内存类型将进程PSS值拆分开的各个维度的内存信息，类型包含ArkTS Heap/Native Heap/GL/Graph/Guard/AnonPage Other/FilePage Other/Dev/Stack/.hap/.so/.ttf。默认展示其中的五个子泳道，如要显示其他子泳道，可以点击主泳道的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/HLo8yDnjQj6yrN2gEloCrQ/zh-cn_image_0000002810327092.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A3D79FD8DB036E8F16156C492A9DDC293C74E255A9CAB770DA2C5446C2A93B "单击放大")图标并勾选其他泳道来查看。
+     展开Memory泳道，子泳道展示的是按照内存类型将进程PSS值拆分开的各个维度的内存信息，类型包含ArkTS Heap/Native Heap/GL/Graph/Guard/AnonPage Other/FilePage Other/Dev/Stack/.hap/.so/.ttf。默认展示其中的五个子泳道，如要显示其他子泳道，可以点击主泳道的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2VyGZxEARMSXHkwuoDMbOw/zh-cn_image_0000002810327092.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75F8FB35C287106F5E915633D9708BD4B72C74B80C2B9588258BB4F6CAA2034 "单击放大")图标并勾选其他泳道来查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/bY1EnKIvTuq_349lrcfJ3g/zh-cn_image_0000002810167116.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFAC85C328F6B34C82B98B24B32E858A0D4D3E7EFF688D638F76B233597D51C4 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/OJe47x8wS5yOxlJ7zVMrhA/zh-cn_image_0000002810167116.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7D97C9C23C288E62CDB39AF89EB80E622FA0011608E7DCB64D8508FB9AAE8E "单击放大")
 
      |子泳道|说明|
      |:-------------|:----------------------------------------------------------------------|
@@ -42,7 +42,7 @@
 
    * **Native Allocation泳道** ：显示具体的Native内存分配情况，包括静态统计数据、分配栈、每层函数栈消耗的Native内存等信息。由于隐私安全政策，已上架应用市场的应用不支持录制此泳道。
 
-     点击录制按钮旁![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/CImg3A-zQyeFrlL4J-HzaQ/zh-cn_image_0000002810327098.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9F4BA52B1C41A5CEAD7B94F8F1A2EF9A81A16D5C71E4826637518DAE732A85F)按钮，选择**录制设置**，可以设置是否为统计模式、统计间隔、最小跟踪内存、回栈深度、回栈模式。
+     点击录制按钮旁![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/V4hf2r5DTNikxIUEniFpzA/zh-cn_image_0000002810327098.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9273A3298D98BF0DFAF5D132FD53C63F693D36C093DF4B6CBC484C8EB81BCBB0)按钮，选择**录制设置**，可以设置是否为统计模式、统计间隔、最小跟踪内存、回栈深度、回栈模式。
 
      |**设置项名称**|**说明**|
      |:--------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -57,19 +57,19 @@
      > * 统计模式用于不关注单次分配、关注应用较长时间的内存变化情况的场景，将指定的采样间隔内的数据做合并统计，以达到降低处理数据量，提高录制效率和时长的目的。设置的采样间隔为近似值，即尽可能地在接近这个时间内做统计汇总，存在一定的偏差，偏差不超过1s，这个偏差不会对内存分配的正确性产生影响。
      > * 使用统计模式时，录制的结束时间需要是采样间隔即采样周期的整数倍，例如当采样周期是10s时，停止录制时间建议在11s+/21s+，以此类推，留出余量给系统做数据处理与传输。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/FU3_2SuASLCSrqsoUdH8dA/zh-cn_image_0000002810167108.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=09E09BEE6EE4950548B6604B94ABF905E62FE4279AB3253A5DA5AD131BF5D8A9 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/m0SGpZE_RvCpxMWUY5kLcQ/zh-cn_image_0000002810167108.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB14295C48C1A5D809625ACE8F7A81C61E4AA50D8710F903D1C4B16AE356845 "单击放大")
 3. 在目标泳道上长按鼠标左键并拖拽，框选要展示分析的时间段，Details区域中显示此时间段内指定类型的内存分析统计信息。
    * **Memory泳道：**
-     * 主泳道的详情区域显示当前框选时间段内各采样点的应用内存PSS总和以及各种内存页面状态的内存占用总和。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/OTbPATZLSzCq3e2HPpBZ7g/zh-cn_image_0000002810167112.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E918EAFAD9251D99C69125B98D002A896B3EC80F8B2627702A27665030D553C8 "单击放大")
+     * 主泳道的详情区域显示当前框选时间段内各采样点的应用内存PSS总和以及各种内存页面状态的内存占用总和。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/F6J6LOJ6TpW6FU2uQFnj0w/zh-cn_image_0000002810167112.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C5A552B2060023A86A7D07AEBD10D69789617BF39C5C4F78AC870EA2F48200 "单击放大")
 
      * 子泳道的详情区域显示该泳道所代表的内存类型的框选时间段内各采样点的PSS总和以及各种内存页面状态的实际占用情况。 注意
        >
        > Graph字段统计方式为：计算/proc/process_dmabuf_info节点下该进程使用的内存大小。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4pEOFRBeSaiM48R3hvGYNA/zh-cn_image_0000002838367027.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=24563137CBA3631149B702930CAC573A7B2FA971D6D37C97AC2966942AF8A0F1 "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/T8bwuQMURWix7XGZoX2PIw/zh-cn_image_0000002838367027.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8110737E47AE94F668B6902EA08515E0BA6A1D55257CFF01DF26FBFAF03F0AA1 "单击放大")
    * Native Allocation泳道：框选子泳道后显示具体的内存分配，包括静态统计数据、分配栈等。
      * Statistics页签中显示该段时间内的静态分配情况，包括分配方式（Malloc或Mmap）、总分配内存大小、总分配次数、尚未释放的内存大小、尚未释放次数、已释放的内存大小、已释放次数。
      * Call Trees页签显示线程的内存分配栈情况，包括函数地址或符号、分配大小、占比以及函数栈帧的类别等。单击任一行栈帧，**More**区域将显示经过该栈帧的分配内存最大的调用栈。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/vorkCxMkQp6GRPaigj2pMw/zh-cn_image_0000002810167102.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC7EEC78BE82EF6E9A10D832F4FF5CCF4B8A3650DB2F947DD622D3F6881D4EB "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/c2XOVh6OSWKcq6e92MpVZA/zh-cn_image_0000002810167102.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E81864B4F116E7494D18D04ACBC514EC5B16DAD56B0858ED65282DBE8755837 "单击放大")
 

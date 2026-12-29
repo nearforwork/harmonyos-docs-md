@@ -11,7 +11,7 @@
 * **[JSVM_Env API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_env-api-not-paired)**   
 * **[JSVM_EnvScope API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_envscope-api-not-paired)**   
 * **[JSVM_Reference API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_reference-api-not-paired)**   
-* **[JSVM_Reference_Conut API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_reference_conut-api-not-paired)**   
+* **[JSVM_Reference_Count API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-jsvm_reference_conut-api-not-paired)**   
 * **[Malloc API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-malloc-api-not-paired)**   
 * **[MemoryMap API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-memorymap-api-not-paired)**   
 * **[NapiPromise API Not Paired](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-napipromise-api-not-paired)**   

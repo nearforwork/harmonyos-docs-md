@@ -8,7 +8,7 @@
 
 ## 帧同步
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qBlOKqCsSwaBbWn-SNuiQg/zh-cn_image_0000002395350805.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95089E4FC42294593A1D51EB43CD3F01E7AF1F7E5F4E48B3A689B44426E5067)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qBlOKqCsSwaBbWn-SNuiQg/zh-cn_image_0000002395350805.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C309D38D418EA2776F5B7498179FD43FF42A8CF168DA5819AD93D43991F3A913)
 
 玩家进入房间后，可通过如下相关接口，实现帧同步。
 

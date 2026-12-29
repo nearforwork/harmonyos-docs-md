@@ -2,7 +2,7 @@
 
 1. 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/home/101653523124949886)平台，进入"开发者管理 > ID、证书和Profile > APP ID > 项目管理"，获取客户端ID中的"Client ID"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/lUOJr_WLRDy9ILX9wtI9ug/zh-cn_image_0000002834388329.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1D6F42E96C035F1059BBB31C168823680A4D76BA460EEFBC6418F190A22A091)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/1D7Nhj5fS8y9rFBTmPSHcg/zh-cn_image_0000002810367092.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2FFCF9400ABCD9CDCAB1C4E11B0759BD3E657C75856C3AAA0C7B45BA665DED2)
 2. 在工程中entry模块的module.json5文件中，新增metadata，配置name为client_id，value为上一步获取的Client ID的值，如下所示：
 
    ```json

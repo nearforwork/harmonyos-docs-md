@@ -2,7 +2,7 @@
 
 集成游戏联机对战C# SDK进行代码开发后，如果帧同步过程中使用UDP协议，您需要在游戏引擎导出的Android Studio工程（UDP协议当前仅支持Android平台下arm64-v8a架构）中进行如下配置。
 
-1. 将SDK中"Plugins > Android > libs"路径下的aar包，拷贝到已导出的Android Studio工程xxxxxLibrary/libs中。如已自动添加，可跳过此步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/q0nYPE2JRlCZI1Ae8Um9WA/zh-cn_image_0000002361511052.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB1702CFF703F04CC40A93DE06828C05884A8EE9F8DD327062518E2B16A0604)
+1. 将SDK中"Plugins > Android > libs"路径下的aar包，拷贝到已导出的Android Studio工程xxxxxLibrary/libs中。如已自动添加，可跳过此步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/q0nYPE2JRlCZI1Ae8Um9WA/zh-cn_image_0000002361511052.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDFAAC5572E662D207B912E0FC5392BBBDCF2B10D054C57FC81B238E9103944)
 
 2. 在工程的"xxxxxLibray > build.gradle > dependencies"中，添加如下依赖。如已自动添加，可跳过此步骤。
 
@@ -17,7 +17,7 @@
    >
    > libc++_shared.so文件可以在NDK的安装目录（例如{NDK_HOME}/sources/cxx-stl/llvm-libc++/libs/arm64-v8a/libc++_shared.so）下查找。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/XrXyAg1aSGKSHTVDRttr9A/zh-cn_image_0000002361670912.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C485D15D7BAB223640D1847A6D39D32224471B189CF2C93E628D03E94D29162)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/XrXyAg1aSGKSHTVDRttr9A/zh-cn_image_0000002361670912.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5EFF6120D277E14A72299EBA20B1CF286D4CEF82AD159FD2B6878BC39429363)
 4. 在XxxxxPlayerActivity.java中添加如下代码。
 
    ```screen

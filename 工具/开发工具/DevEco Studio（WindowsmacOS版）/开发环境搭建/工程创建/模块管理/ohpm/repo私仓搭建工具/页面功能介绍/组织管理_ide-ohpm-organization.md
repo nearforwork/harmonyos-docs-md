@@ -4,45 +4,45 @@
 
 在ohpm-repo中，只有组织成员才能上传该组织的包，如果一个包没有组织，那么后续版本更新只能由该包的首个上传者上传。组织管理用于管理组织信息。
 
-* 管理员用户的组织管理页面：可以查看所有组织的信息，编辑任何组织的管理员信息。此外，还能添加新组织、搜索现有组织，以及编辑和删除负责管理的组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/d5-6p4kWRSmWDHOdXRuwVA/zh-cn_image_0000002838589899.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C833FBA4CCC879E47492201F8991C90B3797EF00CE5A05E7295660E81B4C8373 "单击放大")
+* 管理员用户的组织管理页面：可以查看所有组织的信息，编辑任何组织的管理员信息。此外，还能添加新组织、搜索现有组织，以及编辑和删除负责管理的组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OHFdtbqdSdqFRYe-GQIzHQ/zh-cn_image_0000002793023536.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EB0919C7ACB97B4F54F8512574508FED4C6D812419A6029D7E004044D3C0817 "单击放大")
 
-* 普通用户的组织管理页面：只能够看到当前用户所属组织的信息，能够查看和搜索组织，编辑和删除所管理的组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qqV1hc1uSaWtPIms160N-A/zh-cn_image_0000002838709881.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=74457082C2C4CAABB05082C894C2F7FC8E323B21374614B227275F1232B167D2 "单击放大")
+* 普通用户的组织管理页面：只能够看到当前用户所属组织的信息，能够查看和搜索组织，编辑和删除所管理的组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/OdkofewjTzGUvlp6WEYX0w/zh-cn_image_0000002821743473.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98EA241A40878EEEA074A2A3AD00DF2D06ADB475A13BC836F565009CD0D711A "单击放大")
 
-1. 点击"新增"组织按钮，需要管理员用户权限，弹出添加新组织面板，可以新建一个组织，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fL0Aqpk1SS-IGylp6Fd0Ow/zh-cn_image_0000002810589988.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2D489020866F9FED5679FDF9DEE29160AA479F85E57252A9C2954B5659CDF5 "单击放大")
+1. 点击"新增"组织按钮，需要管理员用户权限，弹出添加新组织面板，可以新建一个组织，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/RvG-651mTCS5tgbYOAgNKQ/zh-cn_image_0000002821823463.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF936B2DA3338D8FF1A21836F72FA4220C19543BDD7B1E3A464A285D11D8B2A "单击放大")
 
 2. 点击"详情"按钮，进入组织详情面板。包含描述、包、成员三个页签，其中描述页签是展示组织的基本信息；包页签展示该组织下仓库所上传的所有包信息；成员页签用于组织管理员对组织内成员的管理，可以输入用户名去添加成员或将成员移除出组织。
    * 描述：展示组织的基本信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/dxmrY5srTX6zcZv4TJ5Upg/zh-cn_image_0000002810429982.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=76990D0BC9E7D7B50D7D10D7959789260EAFE1E511ECD4E6BA8B713199AA1200 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cAvAIcqVSKOtb3UsyjW_Pw/zh-cn_image_0000002792863532.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1EAA130D62B9E014874E308CA2FB271EF3607C77861976987B5B0C742AA5B5 "单击放大")
 
    * 包：展示该组织下仓库所上传的所有包信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/KvwpOGprTIOtCC3SSq0oMg/zh-cn_image_0000002810429996.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E38EE1B8B5F5F34EAE32B7E066586A56F465968B0AEF4582CB019CEBB246874 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5MyhLyd2TVqqq8b1ZFYUTw/zh-cn_image_0000002821823443.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=172064BA1911B392F7A3105DDFA09C1D9F3FB0262E5F0D772B94DD55B8E86055 "单击放大")
    * 成员：组织管理员对组织内成员的管理，可以输入用户名去添加一位成员进入组织和将成员移除出组织；组织成员只有查看组织成员列表权限。
-     * 组织管理员页面： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/YDaGW0y9T9GE_JBFK7wBwg/zh-cn_image_0000002810429960.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43DA3E8136C57DF916CF965721DF22714A2610C742286DB0E450343C9385C2D "单击放大")
+     * 组织管理员页面： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wgBaMd7mTNCCWJegl6PLgw/zh-cn_image_0000002821743455.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC1359BE75950C0A250306EC90075B4B850CDA3BC3A60CEF96840A5E49C2C87 "单击放大")
 
-     * 组织成员页面： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/I25WNgSgRj2J5oh-zvJn2A/zh-cn_image_0000002838709925.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=22834347C1779D0D9D5834B64324352ACA7BB0CF63F4EC3FEF0ACA7071450394 "单击放大")
+     * 组织成员页面： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/R8BBaNGMRfCmDzQAQPLPLA/zh-cn_image_0000002821823449.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2253B055263EC7ECE1413ED78A57E45E8F0DDA660039031E4C8D65E989E6E9BF "单击放大")
 
 
      * 点击"新增成员"按钮：需要组织管理员权限，输入用户名，能够把该用户添加到组织中，成为组织成员。当组织成员添加后，成员用户将自动具有组织下所有包的维护者权限。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fQY3hgWCRE6bf6FDhpoGjQ/zh-cn_image_0000002838709931.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC64EA978B0A4CB76CBAA66539B999D88B11B9BD13279CDC8E704F9F9CAC5D5C "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/C5PfC-UsRlSkINE1IjVzqA/zh-cn_image_0000002821743459.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=604386AB4DE9CB2FF2530FBB7D12AF2903440EB2D049433589D2DE882E8A14C3 "单击放大")
 
      * 点击"删除"组织成员按钮：需要组织管理员权限。如果删除的成员是组织管理员，且没有其他组织管理员，则不允许删除，一个组织必须有至少一个组织管理员。当删除组织成员是普通成员时，如果当前用户对组织下的包具有维护者权限，权限将被删除；当删除的组织成员是组织管理员时，如果当前用户对组织下的包具有所有者权限，权限将被删除。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oJlviY8NT0WiZCCE4vE-5w/zh-cn_image_0000002838709887.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D682AFC2AC52618F361F56EEDE529BDFCD629C5D4D02D9A0574D14C80673F9FB "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/16bRz-IKQmiWgMHcTz0x3Q/zh-cn_image_0000002821823473.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD2ED31555A981AA89C16158152E4EFD14DCC94190713C07C7C031939551AB9 "单击放大")
 
 
-3. 点击"编辑组织"按钮，需要组织管理员权限。进入编辑面板，可以修改组织的名称和描述，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许修改名称： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lCZcMQFqQRy23eJudxGbyQ/zh-cn_image_0000002810429966.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=70679C80E68141700CA778646F6F0E7CDD51E99F8FF3355DB10A2BAF8F68A800 "单击放大")
+3. 点击"编辑组织"按钮，需要组织管理员权限。进入编辑面板，可以修改组织的名称和描述，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许修改名称： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_6INnpfbRKOqfhOKeV7TNQ/zh-cn_image_0000002821823457.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=84185D4A963940B1239C35FE3A0181C45C74441B0462853408DB277E94374967 "单击放大")
 
-4. 点击"编辑组织管理员"按钮，进入组织管理员详情页面，需要管理员用户权限。能够查看组织的管理员列表，并且对组织管理员进行新增或删除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/jx_6QPTtQHuoPnJCdC5g_A/zh-cn_image_0000002810589972.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DC42722F7257A26279ED545A8603CD7F747551B010D3BABE9B15F62108D455 "单击放大")
+4. 点击"编辑组织管理员"按钮，进入组织管理员详情页面，需要管理员用户权限。能够查看组织的管理员列表，并且对组织管理员进行新增或删除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/aK_XEzEeRf-_46U0iGYkTA/zh-cn_image_0000002793023516.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3C022CA1E3637C37AA0B2D68ECBA2476580E7E0EF3A6200426522B604583B2 "单击放大")
 
-   * 点击"新增组织管理员"按钮，输入用户名将用户添加为组织管理员。当成功添加组织管理员后，当前用户将自动具有组织下所有包的所有者权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pmQTGLVwQeWYD7LntABmsA/zh-cn_image_0000002810429948.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A86C5042903F93C865FBA4A3D563BFF3D60EA225D497E77466683DED027D5470 "单击放大")
+   * 点击"新增组织管理员"按钮，输入用户名将用户添加为组织管理员。当成功添加组织管理员后，当前用户将自动具有组织下所有包的所有者权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7Ln_69YWTp-NZcx0FTORRA/zh-cn_image_0000002792863544.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FCD95B9A5E97AFC9A30B02EC286C578336F724886FCCB3D16DC83368B7C48C "单击放大")
 
 
-   * 点击"删除"组织管理员按钮，当组织管理员只有一个时，则不能被删除，一个组织必须有至少一个组织管理员。如果当前用户对组织下的包具有所有者权限，权限将被删除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/vXQrNQNIRn-L2JiVmhEWnw/zh-cn_image_0000002838589883.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B71E7EAD4B8DBAF596787DBA5F20A50DEF65E2784988D6EFBC8E06A22FB0B7 "单击放大")
+   * 点击"删除"组织管理员按钮，当组织管理员只有一个时，则不能被删除，一个组织必须有至少一个组织管理员。如果当前用户对组织下的包具有所有者权限，权限将被删除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-GblSaOcT0iv1YcdYrl9jA/zh-cn_image_0000002821823439.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C340DECE35981F30DF1AEAEDD3574BDB222EF0D06A19874E01345A8115F30FFB "单击放大")
 
-5. 点击"删除"组织按钮，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许删除组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qkA614oZQTOeIHAWBPTxIA/zh-cn_image_0000002838589873.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE95F1FB661EC159E5BE69CCB436C1519E5C1FF78CD27AA2A178B9F1487B0DC3 "单击放大")
+5. 点击"删除"组织按钮，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许删除组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/x_N8JuR-TliMbEEfXClzUA/zh-cn_image_0000002821823453.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE367C0D4850A62D56A5C2EB36C8848D29FA5AFB7238034FF16F2763117A5194 "单击放大")
 
-6. 点击搜索组织，组织搜索可以根据组织名称和组织管理员名称搜索。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9x4d9WhmSwa7pGgbkwydXg/zh-cn_image_0000002810589986.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A75DA72AD3FDBFEE04ACD1A624D99C8544E0F128CA6385F31E678B5F54207B "单击放大")
+6. 点击搜索组织，组织搜索可以根据组织名称和组织管理员名称搜索。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/SYzyASsiS46nqJTxxCapQg/zh-cn_image_0000002821743463.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=069F4AC48959C1CF66B755524C633DE6B64450406A969FC2A6850CF5CF62576F "单击放大")
 

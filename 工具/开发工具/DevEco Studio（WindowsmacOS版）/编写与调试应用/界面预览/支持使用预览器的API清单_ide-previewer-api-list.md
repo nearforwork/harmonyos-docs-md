@@ -215,7 +215,7 @@
 
 从DevEco Studio 6.0.0 Beta5版本开始，仅支持在预览/预览调试Stage模型的HAP/HSP时，使用文件管理的相关API，并且需要先打开**Enable file operation**开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/CIcN3WuOR3qpnNZkFtnXyw/zh-cn_image_0000002838712045.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EAC101749B6587E7E9F4465A119BEE3C08F0435E96A8B8C9EB44BE6273DED4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zmQIIeKLSyiga5VOspS-Nw/zh-cn_image_0000002793023858.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F360D015BA296C9A71CB0470396B577CD8AB00964765DD46898F2F629100F138 "单击放大")
 
 |模块|API|
 |:-------------------|:-----------|

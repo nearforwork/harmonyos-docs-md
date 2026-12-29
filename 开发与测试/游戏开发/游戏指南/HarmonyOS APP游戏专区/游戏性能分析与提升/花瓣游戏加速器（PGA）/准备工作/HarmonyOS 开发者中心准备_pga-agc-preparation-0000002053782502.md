@@ -14,8 +14,8 @@
 
 ## 获取游戏信息
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"开发者管理"，点击"ID、证书和Profile > APP ID > 项目管理"，在项目列表中找到需要获取参数的游戏所在的项目，记录**Client ID** 、**Client secret** 信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KgDoRuIvQbmQ3B50gdRrow/zh-cn_image_0000002762661764.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B12E4688BBD1747A08D9D5A2CCC1ED0D380D7E0BDEA2CEC43926B448BEA61E)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"开发者管理"，点击"ID、证书和Profile > APP ID > 项目管理"，在项目列表中找到需要获取参数的游戏所在的项目，记录**Client ID** 、**Client secret** 信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KgDoRuIvQbmQ3B50gdRrow/zh-cn_image_0000002762661764.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5D5CD4CBBEA838EBE48E8916E73C9FAA9FFF08798A33696C151DAD470AA042)
 2. 点击"ID、证书和Profile > APP ID > APP ID列表"，在APP ID列表中找到需要获取参数的游戏，记录**APP ID** 信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dEKFIMcHRuuXbhIizOL62A/zh-cn_image_0000002792178019.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0337B60B0D694357F3D22CCA77418FF137ACC43D6448DE3A1ACBC315F86CA5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dEKFIMcHRuuXbhIizOL62A/zh-cn_image_0000002792178019.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38B79A9E59FBCBDCA2CF3C632CF3C565F91E63DCF02D06DD6B36D62E9B77B25)
 

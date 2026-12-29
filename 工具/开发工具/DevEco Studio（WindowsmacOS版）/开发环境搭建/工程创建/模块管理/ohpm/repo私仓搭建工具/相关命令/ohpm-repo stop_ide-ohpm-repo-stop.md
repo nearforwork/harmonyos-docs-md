@@ -22,5 +22,5 @@ ohpm-repo stop
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/xXi2O-xESYGkZ2Yvo_3m2A/zh-cn_image_0000002838589855.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A481CEC4694C85115F9B5B4DC62A3F7459FFDA5393F3BCBE5ACB3C650D1164DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/DLO8qy0TTcihtNjxiReOWQ/zh-cn_image_0000002821743449.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B4B5E1EC74B5753A177704E5C42AC705B3C0EE44F8B1FF872D019986439555)
 

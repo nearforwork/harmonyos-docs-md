@@ -12,7 +12,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"应用管理"。
 2. 在左上角选择待升级应用或者元服务，进入应用详情页面。
-3. 点击右上方的"催审"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BYDLMxF_RZCYvRLEx4-9Tw/zh-cn_image_0000002767559835.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=882F82B4C2385D6F13410A7063EDAB3B76759C645DCEF3B3D55253A4AE4AA3A2 "点击放大")
+3. 点击右上方的"催审"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BYDLMxF_RZCYvRLEx4-9Tw/zh-cn_image_0000002767559835.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A8981093EA3C0FF21E35CDB5B7FB2DE5EE943BCD24D56C8E1070F53E21A22D "点击放大")
 
 
 4. 在弹出确认框中，点击"确定"。
@@ -39,7 +39,7 @@
 
 1. 点击[审核加急](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/developerService/expeditedReview)，进入"审核加急"申请页面。
 2. 在"应用信息"区域选择需要审核加急的App名称和版本号。
-3. 点击页面下方的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/sQBwHU9DSiiC4_a0mjFJgQ/zh-cn_image_0000002748529819.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B0517637C70E6302B357001395E827EA0C43CA2D0191A4CA84DF7948C9C472 "点击放大")
+3. 点击页面下方的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/sQBwHU9DSiiC4_a0mjFJgQ/zh-cn_image_0000002748529819.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF51FB72CF9604AE0F1F3CFE87A910D51651F02F557B6DCD36A5E3C82D28A0B9 "点击放大")
 
 ## 撤销审核
 
@@ -56,7 +56,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"应用管理"。
 2. 在左上角选择待升级应用或者元服务，进入应用详情页面。
-3. 点击右上方的"撤销审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/fbU2rzQCSG-LhWF5gMAuNw/zh-cn_image_0000002765158771.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB39A9E9FF22574CC3346DBCBD6A4A705A4D3F6B88820C2912F97DDCA082851B)
+3. 点击右上方的"撤销审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/fbU2rzQCSG-LhWF5gMAuNw/zh-cn_image_0000002765158771.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8FD37058B08E1AB695B730487DD8EE44A50AAFD830CBFB66823058EE1C7D2B3)
 
 
 4. 在弹出确认框中，点击"确定"。

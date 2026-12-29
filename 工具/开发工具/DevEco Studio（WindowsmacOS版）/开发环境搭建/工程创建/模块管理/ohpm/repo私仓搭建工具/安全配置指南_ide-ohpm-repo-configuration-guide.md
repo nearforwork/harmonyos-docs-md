@@ -71,7 +71,7 @@ store:
 
 在默认设置下，ohpm-repo仓库中的所有包信息均可供任意用户自由查看，且包文件也支持任意用户下载。为了避免不相关的人访问ohpm-repo，我们建议在ohpm-repo管理界面的**系统设置>系统安全** 页面，关闭匿名访问功能（默认保持开启）。关闭后，只有在.ohpmrc文件中正确[配置仓库只读或读写AccessToken](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-certification#li168806431480)的用户才能够通过ohpm工具下载三方包，只有登录ohpm-repo账户，才能够访问ohpm-repo管理界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oaSVAYSlQKmXaf5JBqs58w/zh-cn_image_0000002810430038.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41BF15529F41835FDC68537B58477BC7789B3BEA44E807401D7824F6F6A5C9A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/pWtN1lsRTru4aX8fHnsa0g/zh-cn_image_0000002821823445.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2756A465AB28488AE85C0F634D2D1767EDA410022A96BAF2A093CEC74F22FCD2 "单击放大")
 
 ## 用户访问频率控制
 

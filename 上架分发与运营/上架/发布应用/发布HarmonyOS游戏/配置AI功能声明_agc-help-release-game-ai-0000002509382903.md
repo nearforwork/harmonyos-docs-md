@@ -10,9 +10,9 @@
    * 若游戏中不包含AI生成合成内容："AI生成合成服务"选择"不涉及"，配置结束。
    * 若游戏中包含AI生成合成内容，"AI生成合成服务"选择"涉及"，继续配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QshEzKBzT4ipG-OeWwzNUQ/zh-cn_image_0000002748609969.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB3A263DDE6D40590A45700E58C2446CCF50821D59933110EEAE21B1F7775FB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QshEzKBzT4ipG-OeWwzNUQ/zh-cn_image_0000002748609969.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=23DFF6E51E864FF2DEB78C0CEAF89E0077DB830D168ACEBD15423EE8911F7094)
 
 4. 选择游戏中涉及AI生成合成的服务类型，并在[上传版权材料](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-game-copyright-0000002401259413)的"授权书及其他材料"上传AI生成标识材料和相关资质文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-837vybCTROUdywrli-73g/zh-cn_image_0000002719089988.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1231F65DA78B1D6486BD0D24C5341BA43C761A00D87E923D44F1D72D278888F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-837vybCTROUdywrli-73g/zh-cn_image_0000002719089988.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=94664C772992BCE6A1FC2E13B6F734DD2E6F7F8B073BF64B634C2DF0484D26B8)
 

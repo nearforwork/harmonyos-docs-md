@@ -17,9 +17,9 @@ HarmonyOS 开发者中心提供了调查问卷，根据游戏实际情况如实�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
-3. 进入右侧页面的"内容分级"区域，点击"设置"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NuYxGxtCSky_lOneF-luuA/zh-cn_image_0000002748609949.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CC91B31C6E32D45E88FC4363E5BEA03A2DA0EFBAE5807D989E8F0B18932255)
+3. 进入右侧页面的"内容分级"区域，点击"设置"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NuYxGxtCSky_lOneF-luuA/zh-cn_image_0000002748609949.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C55065CCBA3F11CA57803B25A60DE0AD1E86D94A47EAB89199D0CAC7954306)
 
-4. 在弹出的"华为年龄分级标准"窗口中，点击"填写问卷"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WY85_hPkQYCAsXhMv7jfAQ/zh-cn_image_0000002718930054.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=91908E29548A6EE206478A3346EF85DC91C11D531A9C911EBB8FCB4FBDE2C3AD)
+4. 在弹出的"华为年龄分级标准"窗口中，点击"填写问卷"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WY85_hPkQYCAsXhMv7jfAQ/zh-cn_image_0000002718930054.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A357B7AA08FD8F309D3271B6371C88582CAD0078F51892A3F9752DBF6F769EA)
 
 5. 在弹出的"内容分级"窗口上如实填写问卷。
 
@@ -27,17 +27,17 @@ HarmonyOS 开发者中心提供了调查问卷，根据游戏实际情况如实�
    >
    > 务必如实填写问卷中的问题，虚假陈述游戏内容可能会下架或冻结您的游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/NduGW62YQbyBH3Tg7A6pgA/zh-cn_image_0000002719089964.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E454969D64686EEC4B45B64B6A749B3FC74D681799D8E88ED1003037EEDF860)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/NduGW62YQbyBH3Tg7A6pgA/zh-cn_image_0000002719089964.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4BD25E018481DD8A714043B74D7EEEEE4A50B69B0098B99C0CDE1322C92200)
 
    全部填写完成后，点击"验证"，获取年龄分级结果。
 
    若点击"验证"显示"拒绝评级"，请查看详细原因，并在修改不当内容后重新上传符合规范的游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Z4CUu552QjWBT1z6JA9itg/zh-cn_image_0000002748529877.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE90E5DC9580C5E6C88EB9EEC8623C42B714BA35B9E04149316A5C35C67B3F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Z4CUu552QjWBT1z6JA9itg/zh-cn_image_0000002748529877.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3978C3D700A78F730A12A9F4F07CB23D24D14433780742CCC00C321A896970C6)
 
 6. 根据问卷计算出的最低年龄分级结果，且不低于游戏内基于《网络游戏适龄提示》团体标准标注的适龄提示标识年龄段，重新选择适合游戏的年龄分级，完成后点击"提交"。 例如，问卷结果的年龄分级是"3+"，但游戏内的适龄提示为"8+"，应重新选择"中国区年满8周岁，其它区域年满7周岁"年龄分级。在游戏上架后，华为应用市场将展示游戏适合的玩家年龄为"8+"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/oI6bTi41S3uuDikrCvBntA/zh-cn_image_0000002718930046.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=340BCEB8B781747D5A1C8CDFD5ADF0E1DC548016B37D2E0063934C2F3D536EC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/oI6bTi41S3uuDikrCvBntA/zh-cn_image_0000002718930046.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=129F8EA06DF1F87B315D2DDA0DD697B5D5D88EACE5A66603F528F4FC62ACA9D2)
 
-7. 成功提交分级后，即可查看年龄分级结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eIGorefcQWiMh4NRlyU6mg/zh-cn_image_0000002719089974.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B18BA93BC34603E94ECF1A5BFEEB998BA6EE06E826A993E46E583A432B293C5)
+7. 成功提交分级后，即可查看年龄分级结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eIGorefcQWiMh4NRlyU6mg/zh-cn_image_0000002719089974.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=938EC462D7750363473B85A3AA571493401CC5CBEFE46625AAFBBD7A1911BD89)
 

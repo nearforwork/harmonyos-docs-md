@@ -20,7 +20,7 @@
    ohpm i
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Oa8HY4ezRpuxKMBdOKRFgA/zh-cn_image_0000002835582925.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A2346C78078C29179401EB57920575DAE3A08F3AD796A06DB8DC73948316223)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/CmrMAPLDQOm1T2VAPOvcRA/zh-cn_image_0000002839205613.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB3B55C7861758EC15B3D283C1D352B5EA7A98A2BD9B884F2113A2C61A5F0F7)
 
 在设置完最低运行时版本后，需要对部分接口差异进行适配。如下示例：[has.chooseMedia](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-video#haschoosemedia)接口返回值属性duration在ASCF运行时2.0.1版本之前单位为毫秒，2.0.1及以后版本单位为秒。
 

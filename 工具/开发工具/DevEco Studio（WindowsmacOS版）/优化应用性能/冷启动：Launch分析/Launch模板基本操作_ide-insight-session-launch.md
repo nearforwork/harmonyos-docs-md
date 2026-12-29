@@ -22,7 +22,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 
 ## 启动模式介绍
 
-录制前应用的启动模式分为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AAKjp0QUQSCOBlg88JU8wA/zh-cn_image_0000002838591713.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9E276897F0AC610047CDE146C6AF8E08B3BA1A3C02D7555344051CD895BCA29 "单击放大")自动启动和![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/4VZrY70dSYGSAGiPsxe1ZA/zh-cn_image_0000002810591794.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6A0E079DFC513211B06E32B06009696D682B2B645E26D01AD43A064BEAE591 "单击放大")手动启动，可点击图标切换两种不同模式：
+录制前应用的启动模式分为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/UjHahyR_TBG5O7C5gblfXw/zh-cn_image_0000002792862870.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=08478ACFE92618938C57AF81865B0F5D8B867D88F976390F9C885DC5407559F6 "单击放大")自动启动和![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iVoZNCvZQC-RnLTMIOH6rA/zh-cn_image_0000002793022840.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A874C49C7B1D5CCB042E47B771C9AB8F5964D16E42D25A54E2D446752A18E31D "单击放大")手动启动，可点击图标切换两种不同模式：
 
 * 若选择自动启动模式，当用户使用Launch模板并开始录制时，将自动重启所选应用。
 * 若选择手动启动模式，在开始录制时，只会自动终止所选应用，等待界面出现弹窗提示启动应用后，开发者需要手动启动应用。
@@ -33,7 +33,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 
    展开各阶段的统计信息折叠表，可以看到各个任务的具体耗时信息，单击跳转按钮，可直接跳转至相关线程打点任务中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/gv1wTWLSRIujXm35m0Ctjg/zh-cn_image_0000002810431800.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=15C222E026CC8529D71C2332F54D01ED103E2764F7AB7CA2615A886BFBB44DA3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/TtOe7z4SQU-NLdBfNCsPFw/zh-cn_image_0000002793022830.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9BA1B43A611601343234653CC2B5DD509DC3FB155FCD0F4696EA1BCFFA480F "单击放大")
 
 2. DevEco Studio 6.0.0 Beta1版本新增**Load ETS Files**区域，支持查看冷启动过程中.ets文件的加载情况。各字段含义如下：
 
@@ -44,11 +44,11 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
    * File Name：该.ets文件的名称。
    * Path：该.ets文件构建产物的路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/w6zGbgXtQy-fed7WMmmDGQ/zh-cn_image_0000002838711729.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3082464CE6622E9847D0729CAD5FA1C0A7C8C1A215E5B5CAC70F18D207494382 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/tJ_81JI7RFOL2qGOT-m4jA/zh-cn_image_0000002792862866.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=128BC8091E03FAAF7E3218FE8CC62D9B771B4288139D00431047D609566B824B "单击放大")
 
 3. 切换到**TOP Redundant**区域，可查看冷启动过程中TOP 100冗余ETS加载文件信息。若File Name字段显示为蓝色，双击可快速跳转至对应工程源文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fkKqstCSS6--Q7hHiDIVFg/zh-cn_image_0000002810591796.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE27098F2177F7C6ACE755FFF461E7DC14CDD5BBB9223F05D9F1717FE3E5FA30 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/9_IXeeTVTOiL58Xc_PaFkw/zh-cn_image_0000002793022832.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF91A11A37CC19C8654791D846BAC4547319F4ED963DFD12BBAA45E57A622EB9 "单击放大")
 
 > 说明
 >
@@ -61,14 +61,14 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 
    针对耗时超过预期的加载任务，可单击跳转按钮，跳转至相关线程打点任务中进行深度分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/IytVHlO9QHm7IvHUj1V35A/zh-cn_image_0000002810591800.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=76101AA2C318760FBA99117D991A2B0442C216A6FD85CBFEE9C68C174CD5B47A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/YfKVRAmcS7qY4GHucSlDag/zh-cn_image_0000002793022836.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F35809DB9828374478CFA9B24CE569E90E9CF81EBD2A25B51844CB3D836250 "单击放大")
 
 ## 查看核心线程在CPU Core的运行情况
 
 1. 展开**Launch** 泳道，其中的**Running CPU Cores**子泳道展示启动过程中的关键线程具体运行在哪个CPU核心。
 2. 单击单个进程色块或框选多个进程色块，下方的**Details**区域展示所选对象的运行情况统计信息，单击CPU的跳转按钮，可跳转到CPU Core泳道查看详细的调度信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CFDNKRscR9CC0szjrcaPjw/zh-cn_image_0000002838591715.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1500661AA13C480D7416AA775DCAD2CA264D1707349C2BDFF93C28C376167E9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/6jCgwcFpTjucvhNhaoRTeQ/zh-cn_image_0000002792862874.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=87AFC5C695F0013388707B722AC4F66A356DD05A5777C1823A8581FBED47AC72 "单击放大")
 
 ## 查看启动过程相关的线程Trace数据
 
@@ -81,5 +81,5 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
    * **Slice List**区域展示所选对象的切片统计信息。
    * **Load Statistics**区域展示所选对象的中载和重载信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/WPBp2KLlQzO6-Wmn1mb1rQ/zh-cn_image_0000002810431802.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=519C150E167365817BD86075E8632474F9BEDCE119987A68100BA9FD7B06B564 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2T0Wgr9FQOmmRbwtOER04w/zh-cn_image_0000002821822777.png?HW-CC-KV=V1&HW-CC-Date=20261229T071832Z&HW-CC-Expire=31536000000&HW-CC-Sign=831804FA318E7619D2417D89CC5A234833FB61D22A2B0CDC930F4FFCB16F1EB5 "单击放大")
 

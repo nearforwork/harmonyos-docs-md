@@ -297,7 +297,7 @@ devecocli run --module <module> --device <device> --product <product> --build-mo
 |--module|可选，模块名称，多个模块用空格隔开。 如需指定[模块的target信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app#section1961794812219)，使用module@target形式。 当工程中只有一个可运行模块（entry / feature / shared）时，可缺省。|
 |--device|设备的名称/序列号，单设备时可选，多设备时必填。若名称中带有空格，则名称需要添加英文引号。 * Windows/macOS/Linux：真机或模拟器设备的名称/序列号。 * 鸿蒙电脑：真机设备的名称/序列号或多设备预览器的名称。当前支持的多设备预览器名称包括Pura 90 Pro、MatePad 11.5'S、Mate X7、Pura X、Mate XT。 > 说明 > 在鸿蒙电脑上拉起多设备预览器的前提条件：开启DevEco Studio，以及鸿蒙电脑需要在**设置 > 系统 >** **开发者选项** 中，打开**无线调试**开关。|
 |--product|可选，产品名称，默认为default。更多请参考[products](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app#section45865492619)。|
-|--build-mode|可选，构建模式名称，默认为debug。更多请可参考[buildModeSet](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app#section137297344398)。|
+|--build-mode|可选，构建模式名称，默认为debug。更多请参考[buildModeSet](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app#section137297344398)。|
 |--ability|可选，待启动的Ability，默认是模块module.json5中的mainElement。|
 |--uninstall|可选，安装前先卸载已有应用。|
 |--skip-build|可选，跳过构建操作，直接安装应用。 > 说明 > 使用该参数时，需确保对应模块已有构建产物。|
@@ -656,8 +656,8 @@ devecocli emulator image remove --device-type <type> --os-version <version>
 
 |参数名|说明|
 |:------------|:-----------------------------------------------------------|
-|--device-type|必选，模拟器产品类型，与[下载镜像](#section7190115134818)的--device-type参数一致。|
-|--os-version|必选，模拟器镜像版本，与[下载镜像](#section7190115134818)的--os-version参数一致。|
+|--device-type|必选，模拟器产品类型，与[下载镜像](#section1440920311048)的--device-type参数一致。|
+|--os-version|必选，模拟器镜像版本，与[下载镜像](#section1440920311048)的--os-version参数一致。|
 
 **示例：**
 

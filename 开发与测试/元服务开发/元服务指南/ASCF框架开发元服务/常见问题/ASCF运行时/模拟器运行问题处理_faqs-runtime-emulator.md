@@ -30,12 +30,12 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
    hdc shell bm dump-shared -n com.huawei.hms.ascfruntime
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/FEFw595mT_O8YkJEvD-TQg/zh-cn_image_0000002807143286.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=124DBF89260ABE53CA312A84DBC617E6EED39AC6281CA437538423611EF5AA14 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/uyRsYj0SQtC415i9tD-tBQ/zh-cn_image_0000002811165686.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3D80A38824167197ABE0A12E2D58630E66435FB7697615AA0F20EC6007E09F "单击放大")
 2. 修改项目配置。
 
    例如此时的versionName为"1.0.10.300"，则需要将entry/oh-package.json5配置文件中的版本字段"@atomicservice/ascfapi": "^1.0.6"改为"@atomicservice/ascfapi": "1.0.10"，然后同步项目即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4idv2N-eRfqUj6VSnQqEzw/zh-cn_image_0000002807303220.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE62293815F198CD974176435AF47D6A6014A7F120D7FCAAA560625AC3DAD8D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/A_hizoEmQSOubXTW74C9ZQ/zh-cn_image_0000002839125603.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=017D362B3B860531C41807BCCE95E7DA587616D806AC7BCDA030A31072D59967 "单击放大")
 
 查询当前是否是模拟器的方法：
 

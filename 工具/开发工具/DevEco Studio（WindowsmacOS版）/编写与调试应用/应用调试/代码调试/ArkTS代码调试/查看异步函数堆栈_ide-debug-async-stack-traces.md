@@ -12,8 +12,8 @@
    * 勾选**Enable async stack traces**打开异步堆栈跟踪开关。
    * 设置异步调用链深度**Async call chain depth**大于0，才能在调试堆栈时展示调用链对应层数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gvM8mGQ8THKjgSi_owUm8Q/zh-cn_image_0000002810432102.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=800EA07E6AFFAF4159B522C320409547602EB64688A976C5F8DA72DECB228D1D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GrgCJd3nTQqJfMvmar0Hbw/zh-cn_image_0000002821743833.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D257C753B7C9C3732BB1A30B3C0D299D53D2ED7D39A84AACB39D3785EAC66EA9)
 2. 在异步调用链中设置断点，启动调试，命中断点后，堆栈列表将展示对应调用链层数。如果实际的调用链层数比设置的异步调用链深度小，则只展示实际调用链层数。每个异步调用链以**Async call from** 分隔，后面是调用函数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8EROn6QwQCuXrZwFVHnp1A/zh-cn_image_0000002838592013.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACD30E808DA6488AF81EF60D8C0102309A439B6F1032C87CBFDF5B36C7422C7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/tHe0bd3mRrOiZAjn9WjqqQ/zh-cn_image_0000002821823839.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFADD1D34999723731C5DB8B510FED6BD71A8CB892E613DE2F7B74C69DB654B7)
 

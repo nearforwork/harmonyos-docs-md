@@ -68,7 +68,7 @@
    * Profile file：选择准备好的In-house发布Profile。
    * Certpath file：选择准备好的In-house发布证书.cer文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_eijhPieSJC-HXE_0XJaNA/zh-cn_image_0000002806517400.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=20ADD5E85766FEC2CF0E21B97DC060F8F06332DBCC4C1A25241093534D584945)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_eijhPieSJC-HXE_0XJaNA/zh-cn_image_0000002806517400.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=822AD52AD3BAE5618AA5E85E7C27AA0A5CF326245CA6E9A7E344F5C8DD2DF9D3)
 3. 分别将应用工程下的各个module进行编译打包。**In-house应用仅支持编译HAP和应用内HSP包。**
    * 编译HAP包
      1. 菜单栏选择"Build > Build Hap(s)/APP(s) > Build Hap(s)"。
@@ -181,9 +181,9 @@
    3. 如果服务器提供的HTTPS下载链接使用了自签证书，还需满足以下条件：
       * 用户设备需要安装服务器自签证书对应的CA证书。
       * 自签证书有效期不超过13个月，超期请及时更换。
-   4. 配置服务器支持分片下载能力。建议您在配置后进行验证：构造下载请求头包含range字段，返回码为206（如下方示例图），表示服务器支持分片下载；反之则不支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/unC_6HgqShmUNru7G3bToQ/zh-cn_image_0000002834837075.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=070E197B6BDEFDE2C784272CC2F05157B0543981C61E89C1525EE78FC1A7D194)
+   4. 配置服务器支持分片下载能力。建议您在配置后进行验证：构造下载请求头包含range字段，返回码为206（如下方示例图），表示服务器支持分片下载；反之则不支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/unC_6HgqShmUNru7G3bToQ/zh-cn_image_0000002834837075.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB9A093704F3F84E328404C1F57E1C9F36DFED8807E126176C7275F8B18417E)
 
-   5. 配置服务器返回的响应头（如下方示例图），使得应用描述文件和应用包可正确传输下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ejhl9FMYTv25YEbE4E1Y_A/zh-cn_image_0000002806517402.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C290E9BAE41C991B94DE4C47C5565C77DC425DA622BCDC652191B522CE399D7)
+   5. 配置服务器返回的响应头（如下方示例图），使得应用描述文件和应用包可正确传输下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ejhl9FMYTv25YEbE4E1Y_A/zh-cn_image_0000002806517402.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AA9D2E4CAA6A8D8CBB1A88D69AE7F6DA4F6DF2F00E03BE27F161A9ADC84AAD)
 
 6. 在分发页面实现下载功能，使华为浏览器解析Deeplink，触发应用的下载安装流程。
 
@@ -207,7 +207,7 @@
 
    下图为示例分发页面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/RzlNZP-xR6qix9pHfup9SA/zh-cn_image_0000002806677332.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E66460D4BD453A122993CAE20FC686FE8B0815A4102B58C0287CD1242768D1E3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/RzlNZP-xR6qix9pHfup9SA/zh-cn_image_0000002806677332.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E2EBB1529217DFBC20DF08E4D2881346331BC2135E04A6D2D969260324E50D "单击放大")
 
    对于应用更新场景，可以使用[openlink](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#openlink12)方式直接拉起下载安装。
 
@@ -228,7 +228,7 @@
    > * 普通设备：若应用尚未进行联网验证，点击"允许"时检测到无网络或内网环境，会提示需要先联网验证才可运行。请检查网络设置后重试。
    > * 纳管设备：若应用尚未进行联网验证，点击"允许"时检测到无网络或内网环境，应用可豁免联网验证，直接完成信任授权即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/DrArdppgSLqwiXB6KjQ3sA/zh-cn_image_0000002834877059.gif?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A48BD29252211E492838381C23157FF399115E4206E05E5000A115577132BE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/DrArdppgSLqwiXB6KjQ3sA/zh-cn_image_0000002834877059.gif?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0135628335EF1F1C167540FF71575E095F6630B381901A0A489AF3523C56A712 "单击放大")
 
 ## 错误码
 

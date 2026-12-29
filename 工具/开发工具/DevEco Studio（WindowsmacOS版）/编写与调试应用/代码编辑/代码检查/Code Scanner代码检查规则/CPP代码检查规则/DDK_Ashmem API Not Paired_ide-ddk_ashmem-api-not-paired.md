@@ -3,7 +3,7 @@
 使用OH_DDK_CreateAshmem()创建的共享内存，使用完毕后，需及时调用OH_DDK_DestroyAshmem()进行销毁，避免共享内存资源无法回收，造成内存泄漏。
 > 说明
 >
-> 此规则要求使用2in1使用设备。
+> 此规则要求使用2in1设备。
 
 ## 规则配置
 
@@ -75,28 +75,5 @@ void CreateAshmemWithoutDestroy()
 }
 ```
 
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-line-codescanner)
-
-## 反例
-
-```screen
-// 反例代码
-#include "web/arkweb_scheme_handler.h"
-void CreateResponseWithoutDestroy()
-{
-    ArkWeb_Response *response;
-    // 创建 ArkWeb 响应
-    OH_ArkWeb_CreateResponse(&response);
-    
-    if (response == nullptr) {
-        return;
-    }
-    
-    // 使用 response...
-    
-    // 未销毁 - 内存泄漏！
-}
-```
-
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-line-codescanner)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-line-codescanner)。
 

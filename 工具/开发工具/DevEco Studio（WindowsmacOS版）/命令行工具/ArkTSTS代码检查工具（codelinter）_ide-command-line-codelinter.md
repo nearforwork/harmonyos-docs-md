@@ -28,7 +28,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
 
 1. 进行codelinter代码检查与修复。若您的工程存在多个product，请使用--product/-p指令，指定生效的product和执行检查的工程根目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vm47fZGxRSitd1tDnZr6XQ/zh-cn_image_0000002810592054.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B3B498FE5295CD1759744877B75314E94E2F21F868D8B68987C7BE5FF0DAD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ctgyrwWlTF2Oi2zINw_hNQ/zh-cn_image_0000002821823877.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC65111F9BD707318101B593D26805B6C3FC629165F10EB02BA26ED5403F29F)
    * 在工程根目录下使用命令行工具：
      1. 直接执行**codelinter** 指令。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -36,21 +36,21 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter // 进行codelinter检查
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oVeKFXHmSFyTxJZISCgWGQ/zh-cn_image_0000002838711979.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99022D7DBB54987E0DCB404DFC7C3A5AD139C1D9DF9A83BD11EE6A2657A2873 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_0gu0VV7T928hSgcPceJBg/zh-cn_image_0000002793023930.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=52778D3E7CEB518F733D8BEA465D75E6E8108FA304F93F5B0DDD187DE82B8FF5 "单击放大")
      2. 执行如下命令，指定codelinter检查所使用的code-linter.json5规则配置文件，并进行代码检查。
 
         ```bash
         codelinter -c filepath // 指定执行检查的规则配置文件位置
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ZqZYY5B1RhG_NZAp_EyBgg/zh-cn_image_0000002838711983.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D7CF949BA91CB4EE64416C9EDDA88F9B43E9646708FFFDB73820E1E13CE560 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/PxAwtNSDRByHxU-0fbWbng/zh-cn_image_0000002793023928.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD15054614A16D94019F28BB3A71EF9E4418301CF204A809BCE289080ED606FA "单击放大")
      3. 执行如下命令，对指定工程将根据指定的规则配置文件执行codelinter检查，并对部分支持修复的告警信息进行自动修复。
 
         ```bash
         codelinter -c filepath --fix // 对工程中的告警进行修复
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P_kDamS8Ts2jysaypxLkwA/zh-cn_image_0000002810592050.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF6C8AB578FDA7BDCFC1DA572611132F1C5858F8078CDA9553CE45F0E9F886E)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/wZ2bvK0gTaalrP1mLQQgYg/zh-cn_image_0000002793023926.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38AF4DB8F29EDF629E2EC3A1FE34F4B6D527436F71A3DA28DF3EB94DDC12A0D)
    * 在非工程根目录下使用命令行工具：
      1. 执行如下命令，指定需要进行检查的工程目录或文件路径。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -58,7 +58,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter dir [filepath] [dir1] // 指定执行检查的工程目录或文件路径。支持同时配置多个文件/文件夹路径。 filepath为待检查的文件所在位置，dir、dir1指定待检查的工程目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xV40RmjASqGPYOUXsngf1g/zh-cn_image_0000002838711981.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=581F3E522F27672585C03BB67D29F27CE61F5453C5D85F3F041168EF9446F4B4 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OUpf74v7SOOPSgfBCk7wYA/zh-cn_image_0000002821823881.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C616572B813BA82ADB8B49FD899B1367A8F3CFB89A09654B83EED214FE040605 "单击放大")
      2. 在指定的工程目录下，根据指定的codelinter规则配置文件进行代码检查。
 
         ```bash
@@ -71,7 +71,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。支持配置同时多个工程路径
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0RK-mT2vRiCmaQbP6ud0uA/zh-cn_image_0000002810592052.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9F848AFAAB99E58BFA2E1A62E62F548740422C7052DD179C45EE3E4731A61E "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Qv7yDSxtTo-zpro10limzA/zh-cn_image_0000002821823879.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59C6326C9B7C8FB7A7821FB9F688A402F121C88075681A1A4755EE045CB6340 "单击放大")
 
 2. 如需指定检查结果输出格式（以json格式为例），执行如下指令。检查结果将在命令行窗口展示。
 
@@ -79,7 +79,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
    codelinter [dir] -f json  //[dir]为待检查的工程根目录             
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/T2dHbCT-QXeKXSCh3F0KQg/zh-cn_image_0000002810592048.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B6E23203760A9F5BA3B3FA8357C52C3A034B592677CD0D1B1790C43C1912B23)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/FrFOEB3bT16dhmIKWqyzGw/zh-cn_image_0000002793023932.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F172B50238DE3655FF6A0B76AB4E3386E11F7736F1FD429D087C445F9D7A0A2D)
 
 3. 执行如下指令，指定代码检查输出格式及结果保存位置。此时将不在命令行窗口中打印检查结果，可在指定的文件存放路径下查看。
 
@@ -87,5 +87,5 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
    codelinter [dir] -f json -o filepath2     // [dir]为待检查的工程根目录，filepath2为指定存放代码检查结果的文件路径           
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/zXyGWOAyTfuxnDrYgORiwA/zh-cn_image_0000002838711985.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F4924E778CBA47B31F476EBCC5A3C54DFCD497E4C8115AB3C365FBE85F4E08)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ZG-7XcW9S7KY6Vbj9zWm0A/zh-cn_image_0000002792863976.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E561DA289D42267AAEDF6E5D217AA0D041E88B461DF668FFF269D956832568E)
 

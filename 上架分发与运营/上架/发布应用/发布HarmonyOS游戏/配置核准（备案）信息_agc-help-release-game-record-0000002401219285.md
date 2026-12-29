@@ -13,5 +13,5 @@
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
 3. 进入右侧页面的"备案信息"区域，根据实际情况如实填写。 信息填写指导请参见[APP核准（APP备案）指引](https://developer.huawei.com/consumer/cn/doc/app/50130)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/wFLa3O87ROK5nMVKB_5UUg/zh-cn_image_0000002718929346.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=51611FAB3A05BD2E6AB1AE91DACE278C60FDE0085BD24BF5EBEA1F3F5FBA8658)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/wFLa3O87ROK5nMVKB_5UUg/zh-cn_image_0000002718929346.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3AA066399A2ADA6661844D14128E6C9352679C2CAC3D20ADD993CF6D2A3811)
 

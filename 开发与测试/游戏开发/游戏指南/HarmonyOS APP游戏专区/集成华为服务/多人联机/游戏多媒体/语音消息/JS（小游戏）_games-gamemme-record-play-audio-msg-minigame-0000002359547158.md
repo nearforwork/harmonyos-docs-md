@@ -11,7 +11,7 @@
 
 ## 录制语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/bqTJR5lzQ62ojeP6mnopiw/zh-cn_image_0000002360490860.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCA2D894A4FEF5A4567F8A87E5BBBEB337C5D840D04ECA0BE5879F48A938392)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/bqTJR5lzQ62ojeP6mnopiw/zh-cn_image_0000002360490860.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=652681C7584FCBBA8ECF653735041C2F26AC59313CE483A5214DF5282BBADE2E)
 
 1. 玩家可通过调用[GameMediaEngine.startRecordAudioMsg](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-gamemediaengine-minigame-0000002392643589#section415117411091)方法，开始录制语音消息。
 
@@ -80,7 +80,7 @@
 
 ## 播放语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SH0Wd9MgQISrrEid4ITdYg/zh-cn_image_0000002394170845.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6D6D4327E2FE8721FE0340E6D4601C9057F33AD7D7CFC678A33EB1D3EE55D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SH0Wd9MgQISrrEid4ITdYg/zh-cn_image_0000002394170845.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFEFA7B5829D76CB5D097A2D9660FE7542CA21E7191CFBCC20E42AA9F5A53A5A)
 
 1. 通过调用[GameMediaEngine.playAudioMsg](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-gamemediaengine-minigame-0000002392643589#section1972154910919)方法，可播放语音消息内容。
    * 当玩家通过IM通道获取到其他玩家传递过来的语音消息文件ID后，可远程播放语音消息。

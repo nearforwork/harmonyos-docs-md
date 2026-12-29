@@ -10,9 +10,9 @@ SKILL卡片高度可根据业务内容实际情况自定义，**最大高度不�
 
 大屏设备卡片宽度支持加宽适配，**最大宽度不超过392vp** ；高度默认采用wrap-content自适应布局，跟随内部内容自动撑开，同时受全局高度约束，**最大高度不超过476vp**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/c5LAKwgkSceWn8BAeNaskA/zh-cn_image_0000002811993079.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F6D4A0B669BB353A9A78EF1F160904DA428182677154626969351108533C99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/NEwZ-WuFSHGsJGonqTWMYw/zh-cn_image_0000002811993079.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=49163576448C0FC2AC0E1705674E55F040FC8E3C9153B2342366E548C9EB9A4E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wpQT1WLMQa-bAKnI3mAIvg/zh-cn_image_0000002812072975.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B57DC6C7338F5670AE96373F97C1DE3878777829EC4576886DF58509AED9591)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9J3NGVgIRaywyxYtjkGmTg/zh-cn_image_0000002812072975.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B712382000810F001BE028627449C086227F4934DF2D5F918EDAF0385E8126)
 > 说明
 >
 > 业务可在上限范围内自由设计卡片内容；内容过多时，开发者需自行做内容截断、滚动或折叠处理，禁止卡片渲染后突破476vp高度限制。
@@ -26,9 +26,9 @@ SKILL卡片高度可根据业务内容实际情况自定义，**最大高度不�
 * Light（浅色）模式：卡片背景色 #FFFFFF。
 * Dark（深色）模式：卡片默认背景色 #2E3033。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/g9UU62zPRxSD1ADsSKrNDg/zh-cn_image_0000002782793452.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F741B9D299EC071E7BB9B3F894BBC63A5E745B96E40C4DA43A421BBE970685F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/PrgY9B7USdyOM_kJg_C6IQ/zh-cn_image_0000002782793452.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E39FB307DDE3662078B4FF7CB9ECDF18F3D0D43E169C08C18E847E365E4AD7)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/adOOivlFSg6akSod9dd7GQ/zh-cn_image_0000002782633516.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBBF463795514CD8D3C61BA9A90423C2F1BE2ADFD414E3D9FC891609DE3C005)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/j2NG15ESSHSrkxmWM3qQKA/zh-cn_image_0000002782633516.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3E7AA1FAE37F5B0D3E7A4429B61F3D483257C92B557AE9EEB8B745C8CAB6DE)
 > 说明
 >
 > 内边距、圆角为平台统一基础样式，无特殊评审通过场景不可修改；背景色建议直接使用规范色值，如需自定义背景，需保证深浅模式下可读性与对比度达标。
@@ -37,7 +37,7 @@ SKILL卡片高度可根据业务内容实际情况自定义，**最大高度不�
 
 调用 openDetailPage 接口，可以**半屏打开元服务详情页面**。半屏弹窗保留底层卡片上下文，适合查看详情、次级操作场景，在手机、大屏、折叠屏设备均可生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/9Op4p86TQueGmN3srUfSiQ/zh-cn_image_0000002811993081.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD04A6220628FA1E7302DB2FD00B4FE1FF669C9CF20350E11ECB3F1085281A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vqf4Z4jWRTeXo9DsifSq9g/zh-cn_image_0000002811993081.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE24AB374C081DF7C2FDC888C69CBF622BD2E55813EBCBEB4C340919859CA62)
 
 ## 折叠屏设备适配
 
@@ -45,9 +45,9 @@ SKILL卡片支持折叠屏多形态自动适配，在折叠态与展开态下自
 
 折叠屏显示效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/-on-2sxgT-yueb3dsa_4DQ/zh-cn_image_0000002812072977.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=387821F8A093CCEA23616C493DE8DB869ABA15A2060AFD92F2FE6FC299C70B76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/IqrK3sjwRXS4rHJ-9uyxyQ/zh-cn_image_0000002812072977.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=5047D28DBFD946E570D1CD3861851DEC001EA5170DE5F7B562C0DAB00F1DBBDA)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/HQUOzM6LQ5-QHR_jLhbwFQ/zh-cn_image_0000002782793454.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=641CF82DFA8C253178CE743F778A909FB4DD03C16A1DEDC5D137BCA5B0369CB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/q4Z1gcSvT-WaH9CgVED9zQ/zh-cn_image_0000002782793454.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=760ECC0D087D6950FCAB0B982165D2A9EA33D86D921E02E920B86AEB7FCD1D8D)
 
 ## 约束与校验规则
 

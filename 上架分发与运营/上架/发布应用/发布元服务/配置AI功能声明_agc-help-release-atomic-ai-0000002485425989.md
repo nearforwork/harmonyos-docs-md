@@ -9,5 +9,5 @@
    * 如果软件包中不包含人工智能生成合成内容，"AI生成合成服务"选择"不涉及"，配置结束。
    * 如果软件包中包含人工智能生成合成内容，"AI生成合成服务"选择"涉及"，继续配置，选择涉及的AI生成合成服务类型并前往"分类标签和资质管理 > 添加标签 > 授权书及其他材料"上传AI生成标识材料或相关资质文件，具体要求请参见[配置应用分类、标签和资质信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-atomic-class-tag-0000002293651518)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/TIxBs3avS_G3ehUBD5CPdA/zh-cn_image_0000002748608997.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DD8321F2FA00E8B850B51598588D3D00CE75D0F0E4478F59692A1E23859A6B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/TIxBs3avS_G3ehUBD5CPdA/zh-cn_image_0000002748608997.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C4A25B89672C4598C75CDE17531B0E2012DEA5E374C9C00693715151668705 "点击放大")
 

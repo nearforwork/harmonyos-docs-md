@@ -10,7 +10,7 @@
 
 手机号和邮箱必须能收到验证码，同一个手机号或邮箱只能注册一个账号，不支持同一个手机或邮箱注册多个账号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/c6CU5gQ5Tv-3OChX3bcB-g/zh-cn_image_0000002763976114.png?HW-CC-KV=V1&HW-CC-Date=20261228T084630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF9B29D58C746D6F3B794D3733FCA0F39597A8FDA42A7484C90FCD144F286FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/c6CU5gQ5Tv-3OChX3bcB-g/zh-cn_image_0000002763976114.png?HW-CC-KV=V1&HW-CC-Date=20261229T023630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC75B5552472F35485EEF70BE5CE5B55FE5FD862E666229A1A333EA6C5F71C9)
 
 ### 如何取消登录验证码
 

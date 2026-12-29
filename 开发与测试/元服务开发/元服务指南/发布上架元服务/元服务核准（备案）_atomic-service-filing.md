@@ -6,7 +6,7 @@
 
 元服务核准（备案）的整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/THOKZyQ7QnOWMr6-6JYW5g/zh-cn_image_0000002276836438.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=787D141066842F5EF2EEEFBCAC85E07BFE978862811C57D4AD8EDDF218CE2630 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UUdJb3xdQb6ii84aWwSkDA/zh-cn_image_0000002276836438.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=6998689F68322B691ACE47AA4FC6B74479F77F347BA5F6CCE78FF82E28CF694A "单击放大")
 
 您需要做的元服务核准（备案）步骤如下：
 

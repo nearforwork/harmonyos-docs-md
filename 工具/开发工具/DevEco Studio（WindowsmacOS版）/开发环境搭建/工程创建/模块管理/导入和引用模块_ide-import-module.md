@@ -9,17 +9,17 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
 
 1. 在菜单栏单击**File > New > Import... > Import Module。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vkK3AU-aQJ6bzSNOrieuqw/zh-cn_image_0000002838712175.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9DB96125EC662C9142A2CA71987E8179F0B4840F00479EAC3A5A9839340A03)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/APojU8nBSHORwSpsBulexQ/zh-cn_image_0000002821822977.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99CCD2288A0A22678B2CFBDF476A2E4C73EE87E6F03896B84D023183EAE59CBF)
 
 2. 选择导入的模块。
 
    在指定路径下，选择导入的模块，单击**OK**。导入的模块可以为文件夹，也可以为zip格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/MTNSb9AvR36KKSmNkJilPg/zh-cn_image_0000002838592157.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDECAC8260FFCF9F7646BD8007283602415EBE4605AE613248F37AD04BDB825)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/seaV8gqHRg-7cmX4tdJOiA/zh-cn_image_0000002793023030.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C8A19F3B9ECD6164805C85FAD4AC0B1BDDCC616D3F18FD5D76011C97AAE074)
 
 ## 引用模块
 
 在工程级build-profile.json5文件中，如下图所示在modules > srcPath字段下配置工程外模块的相对路径，即可引用模块相关信息，不会将模块代码完全复制至本工程中。当前支持引用其他工程下的HAR和HSP模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S7g9ImQqQDOvSR-ZtwqV0w/zh-cn_image_0000002810592240.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F38E27AE350081C42BEC3E92E79D493E2D90999944A68E139A233D93A7E8C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BBVXHVcJQuST_9nAmvRm1A/zh-cn_image_0000002793023026.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F20CE12155C796DCB0F94C3B51A2458756899BB43CF296F0E915C5A0BBCBDC29)
 

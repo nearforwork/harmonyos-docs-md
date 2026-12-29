@@ -12,7 +12,7 @@
    * 备注：提供有助于审核人员更准确、高效测试您应用的额外信息，比如在审核时需要的特别设置等。
    * 自测文件：若应用内的功能需要在连接设备或特殊运行环境等场景下才能使用，请您提供自测文件，以提升审核通过率。自测文件必须为.docx（不超过15MB）或.mp4文件，最多可上传5个，总大小不超过500MB。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/jVHzK4vhQSiJ08caTwLqLQ/zh-cn_image_0000002718930132.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB01DA3DAFFB117ECB305B3576A608EA5FCC10990DC931C3A82F4D100653662)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/jVHzK4vhQSiJ08caTwLqLQ/zh-cn_image_0000002718930132.jpg?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78C7AF34F128C0FB9EBA18E6E55FC6ADA008298AB6159FDB5AAD00ACFD30059)
 
 ## 填写联系方式
 
@@ -27,5 +27,5 @@
    * 验证码：输入手机验证码，要求验证通过。
    * 姓名：用于沟通核实负责人身份。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/NVJWrbGJRWC5bDGGmiQuTA/zh-cn_image_0000002719090052.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B0A1172975FF0256685BE12909ECAE18D7EC10195609C7832FDC11F70B77C6D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/NVJWrbGJRWC5bDGGmiQuTA/zh-cn_image_0000002719090052.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=167DFB6692D534CBD5B3C9EBE09DD7C817EB702E6C11126ED34B127A2BCDAECA "点击放大")
 

@@ -204,29 +204,29 @@ struct Index {
 
 选中har模块后点击以下按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/B4w4v72VQouhvQOsO_hQIw/zh-cn_image_0000002838592001.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A010C5787868E5435DDDE289BCCF8B9C203EE802966AC9E011672A924A1861A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/xuGszXMET8uCVvErX8Isow/zh-cn_image_0000002792863622.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3E1DA2EB48C5107EFEE59323776EFF8B3E21BDC3CF7A8F2D11B9043FB362ED)
 
 default模式下初始化的message为defaultMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/3ekrGm71QFyVlXWyM0TlSA/zh-cn_image_0000002838712013.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F072738F259A8D4800C5818CA561720A911908185598A63A76CB176BFBAD26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/SnCcXAmOSnOCkCEa5rCPAw/zh-cn_image_0000002821743531.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=717110D605B2A1F31243DC78FBA6CB9DFECFFBD40D24906D10D7211A59212756)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/XC1D5Jh1TLqkItblyVKHdg/zh-cn_image_0000002810432090.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BE362E64424C665D7FA3D1A342F6B4653803C1F2DC3F09B5D5EECA781F9B81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/S-hn3irQQPSE4GAPraKzXg/zh-cn_image_0000002821743529.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=29EF8ACBAAB0EE1FFD1E0D22FF603DF4D4B8F3A838B4952D4C6175472BB854A9)
 
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
 
 切换product为mirror。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/VkoAyw9IRumdYZjN3slJHA/zh-cn_image_0000002810432088.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=924438954D7FE4E0A080E320EEADC10A82D932A4CB3C0599838F717E51197D33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/TYRdb1xRQb2CUbm1iQplgw/zh-cn_image_0000002821823527.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=777C9B6F5BF5F3633148645FB2FE221ECFEA93A83392E3517929DF98DA21CD8F)
 
 可以观察到初始化参数为mirrorMessage：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZpE5fJeySr2XUh_V015wew/zh-cn_image_0000002810592080.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BB2638414FB0FA6030CF3DDD8D8A49A99230654842F27D254661847BA269F3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Z6GLYwMIRlWQKuHs4Q9bcQ/zh-cn_image_0000002821823539.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C83AA731F94628569E33461D2AFFCA0BE59B4A1190BC01D253CE8F1DF58219)
 
 点击不同的Button，message会变为对应的自定义参数：
 
 **图1**点击Button1   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cnYPWjnEQXO9d2wb3jk-_A/zh-cn_image_0000002838591999.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF72957F239AFA2A1AB31A8C702B5D44481496C16CC14BC14904BB53774EA429)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/1cSSNRnrTYOnY7HdLYu5Cw/zh-cn_image_0000002793023594.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=91934B06421070C19F10410BC9B42EBBAEAE0AB9728BEAA5744629CEEB096FC1)
 
 **图2**点击Button2   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ylzsKXGpT6O5ffUuAdoEmw/zh-cn_image_0000002810432086.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6CC920D38E22AA564BCC983950A764364628FCBE9996A6FA9447BB8F6116606)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/U3Ofs84vTSi4F1SVm3R-9g/zh-cn_image_0000002792863618.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=76170BE8B56F910BE5005219E49145E27F232D2F9F43BE8A0B7A5EE1012E9E08)
 

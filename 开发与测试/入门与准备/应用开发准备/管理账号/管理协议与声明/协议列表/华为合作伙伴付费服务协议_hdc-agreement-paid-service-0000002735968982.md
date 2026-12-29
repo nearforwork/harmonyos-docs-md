@@ -2,21 +2,21 @@
 
 点击查看：[协议变更点](https://developer.huawei.com/consumer/cn/doc/agreement-changes)
 
-下载查看：[《华为合作伙伴付费服务协议》](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1010&country=cn&language=zh_cn&version=2026101204)
+下载查看：[《华为合作伙伴付费服务协议》](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1010&country=cn&language=zh_cn&version=2026120101)
 
-更新日期：2026年10月12日
+更新日期：2026年12月1日
 
-本协议是您（以下又称"合作伙伴"）与华为订立的具备法律效力的协议。本协议为您与华为已订立的[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)，的补充协议，与其共同确立您使用华为的付费服务（定义见下）享有的权利和负有的义务。您点击本协议下方的"我同意"按键（或类似按键）或使用本协议下任何服务即视为自您接受或使用之日（"生效日期"）起对本协议的充分理解和完全接受。如果您不同意本协议，您应当停止使用本协议下的服务。
+本协议是您（以下又称"合作伙伴"）与华为订立的具备法律效力的协议。本协议为您与华为已订立的[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)，的补充协议，与其共同确立您使用华为的付费服务（定义见下）享有的权利和负有的义务。您点击本协议下方的"我同意"按键（或类似按键）或使用本协议下任何服务即视为自您接受或使用之日（"生效日期"）起对本协议的充分理解和完全接受。如果您不同意本协议，您应当停止使用本协议下的服务。
 
-本协议未尽事宜，按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)执行。如本协议条款与[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)发生冲突的，仅在华为合作伙伴付费服务的范围内，以本协议条款为准。
+本协议未尽事宜，按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)执行。如本协议条款与[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)发生冲突的，仅在华为合作伙伴付费服务的范围内，以本协议条款为准。
 
 ## 1. 定义
 
-除非本协议另有规定，否则本协议中的术语与[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)中的含义相同。如无特别说明，下列术语在本协议中的含义为：
+除非本协议另有规定，否则本协议中的术语与[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)中的含义相同。如无特别说明，下列术语在本协议中的含义为：
 
 1.1"合作伙伴"或"您"：指任何使用付费服务的开发者。
 
-1.2"付费服务"：指华为在本协议项下通过华为平台提供的有偿服务。付费服务属于[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)定义的"服务"。付费服务包括但不限于应用市场应用推广、鲸鸿动能服务、HarmonyOS 开发者中心服务、快服务付费推广和联运应用及联运游戏营销服务（目前仅在中国大陆地区开放）。
+1.2"付费服务"：指华为在本协议项下通过华为平台提供的有偿服务。付费服务属于[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)定义的"服务"。付费服务包括但不限于应用市场应用推广、鲸鸿动能服务、HarmonyOS 开发者中心服务、快服务付费推广和联运应用及联运游戏营销服务（目前仅在中国大陆地区开放）。
 
 1.3"注册地"：指合作伙伴注册的国家或地区。
 
@@ -48,9 +48,7 @@
 
 （2）充值付费方式。您可以随时登录华为平台，根据相应指引向您的付费服务账户充值。充值付款方式根据您所在的国家不同，线上或线下支付均可。付费服务账户可以用于指定用途（仅限用于某一项付费服务），也可以设置为公用（可用于所有付费服务）。完成充值后，您可以根据您的需要消费华为平台提供的付费服务。
 
-（3）信用卡付费方式。华为根据其规则在部分国家提供信用卡付费方式，按邀请制向合作伙伴开放。受邀的合作伙伴可在付费服务账户下增加以合作伙伴名义开户的公司信用卡，并用于消费付费服务，如果因为您的账号使用了他人银行卡因此带来的盗刷、拒付等损失，华为有权利立即停止相关服务，您需要赔偿华为因此遭受的相关损失。为验证该信用卡是否有效，华为将向该信用卡扣款1个货币单位的金额，该笔金额将在您从付费服务账户下删除该信用卡后退还。您成功开通信用卡付费方式后，华为将在您的消费金额满500美金（或等值币种）时或每7个自然日（两者时间在先者）向您的信用卡扣款。
-
-（4）消费付费优先顺序。系统将优先选择付费服务账户的充值余额付费，若余额不足，则通过信用卡付费，假如两种付费方式均失败，您将无法使用付费服务。
+（3）消费付费优先顺序。系统将优先选择付费服务账户的充值余额付费，若余额不足，您将无法使用付费服务。
 
 2.4付费服务账户的支付安全
 
@@ -92,21 +90,21 @@
 
 ## 5. 协议终止
 
-5.1任何一方终止[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)后，本协议将自动终止。任何一方终止本协议后，[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)并不自动终止。
+5.1任何一方终止[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)后，本协议将自动终止。任何一方终止本协议后，[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)并不自动终止。
 
 5.2华为有权在提前至少三十（30）天通知您后自行无理由终止本协议。
 
 ## 6.分发区域与签约主体
 
-按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。
+按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。
 
 ## 7.法律适用和争议解决
 
-按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"法律适用和争议解决"执行。
+按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"法律适用和争议解决"执行。
 
 ## 附件A 国家和地区列表
 
-即[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)附件A。
+即[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)附件A。
 
 ## 附件B 国家和地区列表
 
@@ -124,11 +122,11 @@
 
 2.发票的开具时间按下表执行。
 
-|-|-------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|---------|
+|-|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | |**合作伙伴注册地**|**分发区域**|**华为签约主体**|**开票时间**|
-|1|中国大陆|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)附件A第I部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。|充值完成后30天内|
-|2|欧盟、瑞士、塞尔维亚、阿尔巴尼亚、列支敦士登、沙特阿拉伯、加拿大、波黑（未来可能根据税法变动或纳税身份变动而新增）|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)附件A第II部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。|充值完成后7天内|
-|3|马来西亚、沙特阿拉伯、阿联酋、南非、摩洛哥、墨西哥、智利、欧盟、哥伦比亚、阿曼、瑞士、泰国、格鲁吉亚、列支敦士登、柬埔寨、巴林（未来可能根据税法变动或纳税身份变动而新增）|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/start/agreement-0000001052728169)附件A第III部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。|充值完成后14天内|
-|4|俄罗斯|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)附件A第IV部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。|充值完成后14天内|
-|5|除上述匹配场景外的其他场景|/|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539)的"分发区域和签约主体"执行。|消耗完成后次月|
+|1|中国大陆|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)附件A第I部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。|充值完成后30天内|
+|2|欧盟、瑞士、塞尔维亚、阿尔巴尼亚、列支敦士登、沙特阿拉伯、加拿大、波黑（未来可能根据税法变动或纳税身份变动而新增）|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)附件A第II部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。|充值完成后7天内|
+|3|马来西亚、沙特阿拉伯、阿联酋、南非、摩洛哥、墨西哥、智利、欧盟、哥伦比亚、阿曼、瑞士、泰国、格鲁吉亚、列支敦士登、柬埔寨、巴林（未来可能根据税法变动或纳税身份变动而新增）|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/start/agreement-0000001052728169)附件A第III部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。|充值完成后14天内|
+|4|俄罗斯|[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)附件A第IV部分|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。|充值完成后14天内|
+|5|除上述匹配场景外的其他场景|/|按照[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/app/hdc-agreement-service-0000002765328539#ZH-CN_TOPIC_0000002789794612)的"分发区域和签约主体"执行。|消耗完成后次月|
 

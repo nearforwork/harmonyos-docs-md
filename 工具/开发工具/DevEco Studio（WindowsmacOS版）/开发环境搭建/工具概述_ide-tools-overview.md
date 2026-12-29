@@ -4,9 +4,9 @@
 
 ### DevEco Studio集成开发环境
 
-HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.huawei.com/consumer/cn/download/deveco-studio)，以下简称DevEco Studio）是基于IntelliJ IDEA Community开源版本打造，面向HarmonyOS应用/元服务开发场景的一站式集成开发环境。提供AI辅助编程、编译构建、UI实时预览、代码调试、性能调优、模拟器等功能，帮助你高效开发HarmonyOS应用/元服务。
+HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.huawei.com/consumer/cn/download/deveco-studio)，以下简称DevEco Studio）是基于IntelliJ IDEA Community开源版本打造，面向HarmonyOS应用/元服务开发场景的一站式集成开发环境。提供编译构建、UI实时预览、代码调试、性能调优、模拟器等功能，帮助你高效开发HarmonyOS应用/元服务。
 
-* [CodeGenie AI辅助编程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie)：提供HarmonyOS应用开发智能知识问答、代码生成&补全、万能卡片生成、UI界面生成等能力。
+* [DevEco Code](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-code-overview)：一站式HarmonyOS应用AI开发工具。覆盖代码生成、问题修复、编译构建、功能验证、故障定位等开发旅程，快速开发HarmonyOS应用。
 * 智能代码编辑：[代码编辑](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-edit)功能为ArkTS、JS和C/C++编程语言提供代码智能补全、代码重构等能力，帮助你高效编码。
 * 多端双向实时预览：[界面预览](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer-01)功能帮助你在UI编码时快速预览界面在多种设备上的显示效果，查看组件布局，提升UI开发效率。
 * [Hvigor](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor)轻量级构建工具：支持源码、资源、构建流程的自定义，可以灵活构建差异化的多目标产物。提供Build Analyzer帮助分析构建性能，提升构建效率。
@@ -20,7 +20,7 @@ HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.hua
 
 开发一个应用/元服务流程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/akYpwiSdTDaqtZYRBzMXXg/zh-cn_image_0000002838591009.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA9A02C1DA7DAC5A87D6CF6D949248FD60A92EA72BBF29B0B4CBAB3346B8040)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oFbCwSLjT8SJs-wbqz29pg/zh-cn_image_0000002792864002.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=51210A18906AFC72863B12AEFA6999EDA4DC712589C210C31692C0282D2D6676)
 
 **一、开发准备**
 
@@ -66,9 +66,8 @@ HarmonyOS应用/元服务开发、测试完成后，需要[将应用/元服务�
 5. Collect Logs and Diagnostic Data日志回传功能
 6. Operation Analyzer运维服务
 7. AppAnalyzer应用与元服务体检
-8. AI辅助编程工具DevEco CodeGenie
-9. OHPM Index OpenHarmony开源中心仓
-10. API变更查询
+8. OHPM Index OpenHarmony开源中心仓
+9. API变更查询
 
 ## 文档声明
 

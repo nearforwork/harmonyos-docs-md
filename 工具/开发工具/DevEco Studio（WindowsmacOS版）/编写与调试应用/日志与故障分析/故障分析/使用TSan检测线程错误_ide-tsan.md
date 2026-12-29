@@ -16,11 +16,11 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
 
 1. 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Thread Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/j0asTGS8RM2a570cFL4L-g/zh-cn_image_0000002838711837.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD22EA2B26F2D0CCF740A9B8A26F82E9308B544BCC83371657A3D15DC8A3343)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/7dxUZV5fSsmqc0ycwOZgkg/zh-cn_image_0000002793023756.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F9E4BB8CAD0861828B969B048717173B57F0691A617469D230472BE079D53D)
 
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_TSAN=ON"，表示以TSan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/lZe3MVBITTS3vaqWNgH3Zw/zh-cn_image_0000002838591823.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=648A913E3554B047E0A9B7DA2249915240EA6E0302864A334F690E2007CA2797)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/HdMasSDWRy6MzpoVMgZmqQ/zh-cn_image_0000002821743707.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CFE218A3940AAAC0B063E5F82E51AC4D41F1C8052CC223DB963F3255E92974)
 
 ### 方式二
 
@@ -30,7 +30,7 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
     "tsanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/gUvtFSIWRvmpkvygnKEpfw/zh-cn_image_0000002810591906.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E9BECBE979600ED6EFC5FF0C46BDF82BF50C9E1053B1A5A91A72BD1CE74080)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/hfLBqzakQtONJ70trcGUSA/zh-cn_image_0000002792863800.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93CE8326462C047132D2ADBD48E771127398E91C915B7F56BBF1BC69B66F7EF)
 
 2. 设置模块级构建TSan插桩。
 
@@ -40,16 +40,16 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
    "arguments": "-DOHOS_ENABLE_TSAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Zr2_pHH-SzWrVgRj5E-oeA/zh-cn_image_0000002810591908.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D2F10708D5CCAA3BF3DC5047B2673932E29D5F52DB7D88BD5FB6B671E710CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/eVYfmVdGRaiKLzmQga9Siw/zh-cn_image_0000002821743705.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0252A613AED68118E450B4D37249C4235B1FD2BB7A9AE6E2E49F804A90DA5D0D)
 
 ## 使用TSan
 
 1. 运行或调试当前应用。
 2. 当程序出现线程错误时，弹出TSan log信息，点击信息中的链接即可跳转至引起线程错误的代码处。日志中的异常检测类型请参考[TSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-tsan-detection#tsan异常检测类型)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cUwbD-IdTcW-s3Jd3Pupgw/zh-cn_image_0000002810431908.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCC16203FB717D04722834EFCFE2F97ABFA727B4044EF68E6215F2F360EA0E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0C0BIUmSQUO_wDcQ21BR7Q/zh-cn_image_0000002821743703.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E3CA68116C01ED7CC6840245645C68648297BC5E511AAF62FDDE9F7D51CCECD)
 
 3. 如果是release应用，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Fgdj6doITRyuOHvlJc0R4Q/zh-cn_image_0000002838711839.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A31FB3D013C33744214400CB139067504C67D37DB3DBD2243880E16DC3D1B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jl_W7PhFSf67IOiwSp7LOA/zh-cn_image_0000002792863798.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D685EF404748B2C44EFA7821B24E07A044A60D45B4E6CE581337513247BBDE)
 

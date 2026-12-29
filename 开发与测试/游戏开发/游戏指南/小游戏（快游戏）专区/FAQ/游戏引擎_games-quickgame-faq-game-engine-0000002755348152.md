@@ -37,7 +37,7 @@ egret.runEgret({renderMode:"webgl"});
 
 从Egret 2.5 版本开始提供了不规则遮罩的功能，可以通过将一个显示对象用作遮罩来创建一个孔洞，透过该孔洞使另一个显示对象的内容可见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/svRmFISlSN6C8BwNy-uguw/zh-cn_image_0000002757795992.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A66149FC76E174E8A20057547F5BF1D7DE5D43EDE0126BD8D0A060691876E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/svRmFISlSN6C8BwNy-uguw/zh-cn_image_0000002757795992.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=861A60145202FD2DC106E0974118AAC63F7DCCD2991C05F7FEBFCB0F3710B14B)
 
 示例图中100*100的红色正方形和半径为25像素的蓝色圆，红色正方形被蓝色圆遮罩，由于被遮罩的对象显示在用作遮罩对象的全部不透明区域之内，所以显示的正方形部分只是由圆完整部分覆盖的那部分，即遮罩后只有红色圆可见。
 
@@ -210,7 +210,7 @@ class HitTest extends egret.DisplayObjectContainer
 编译调试后，效果如下图：
 
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TPHSHuHZS2yyjMvE88v4gg/zh-cn_image_0000002787354769.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F9D9F1AA34B2A2EDC108B48A986FB6F311D6A3F11C8FBC421A45F527371FD1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bWL7I4zJQJe9L1ueFB4FrQ/zh-cn_image_0000002787234971.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9559E850450B07125A987D3955951AD473E112AECFE2E7A180D6103A28C8C8C4)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TPHSHuHZS2yyjMvE88v4gg/zh-cn_image_0000002787354769.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3450BA0E2DF993C0B3ED48DDF96E4D4B98E0BAEF7E6F6A6F63168A6125F016)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bWL7I4zJQJe9L1ueFB4FrQ/zh-cn_image_0000002787234971.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=43153CF7CF28BB953D54A0DE4BCDD336087B99A880627DE23E5C8C029582B513)|
 |矩形碰撞检测：文本中返回碰撞的结果，显示为 true，表示发生了碰撞。|像素碰撞检测：文本中返回碰撞的结果，显示为 false，表示没有发生碰撞。|
 
 > 注意
@@ -222,9 +222,9 @@ class HitTest extends egret.DisplayObjectContainer
 
 ### 如何使用LayaAir IDE实现快游戏的分包与加载？
 
-1. 在LayaAir IDE发布设置处，勾选"设置分包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/dpv-J7KGTJeoWSlX20Ml7w/zh-cn_image_0000002757636108.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC87C66E98A25E37ADF29A14583A4EA33823AAADD32211C96724D9B4C6BEA518)
+1. 在LayaAir IDE发布设置处，勾选"设置分包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/dpv-J7KGTJeoWSlX20Ml7w/zh-cn_image_0000002757636108.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90A042EE85689B93FDB8592A89508722A6C12E52571BE5F49BF9095B503685A)
 
-2. 点击"分包选项"，在如下页面设置分包名和对应的分包文件夹。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nypAo1PVQrC6c9g7tsW_HA/zh-cn_image_0000002757795994.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC888670157D24BDE5C8E205753C655B129B3FFFD08BE14D2F2C597C2A63492)
+2. 点击"分包选项"，在如下页面设置分包名和对应的分包文件夹。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nypAo1PVQrC6c9g7tsW_HA/zh-cn_image_0000002757795994.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62F3F79EA6E1A1680297B65BD73277B78D10C30C9FBB50158D93729C246D5B0)
 
 3. 在manifest.json文件中，声明subpackages分包字段，格式如下：
 
@@ -268,29 +268,29 @@ class HitTest extends egret.DisplayObjectContainer
 
 ### LayaAir IDE如何清除缓存问题？
 
-1. 在IDE导航的帮助菜单里点击"打开编辑器本地缓存"，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/SUtJUVEKQIiHqxPQdZ7miQ/zh-cn_image_0000002787354771.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87A17C2AAF0B1F56EA95FC6246B4E6BF2A885C319768485440D2AAF83F953B3)
+1. 在IDE导航的帮助菜单里点击"打开编辑器本地缓存"，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/SUtJUVEKQIiHqxPQdZ7miQ/zh-cn_image_0000002787354771.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=00708DCA1D94726FF0FF97CC68CCA52BCC8F27C6A1D6F2E5390BE90F629388E2)
 
-2. 打开缓存资源的目录，如下图所示。如果是布局问题需要清除缓存，则删除layout目录。如果无法确定问题，也可以删除所有目录和文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/44D0zeFzQPKtQ_GH5E0IWg/zh-cn_image_0000002787234973.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=309FDEB90113CF4ACBC694FEC0CAF1D4228EE61D4034327FA22943B7ED8E07ED)
+2. 打开缓存资源的目录，如下图所示。如果是布局问题需要清除缓存，则删除layout目录。如果无法确定问题，也可以删除所有目录和文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/44D0zeFzQPKtQ_GH5E0IWg/zh-cn_image_0000002787234973.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF11355FF7044C3F6AAC8B4382E31DD1739117025634A7DA327898CB357A1FFF)
 
 ### 在Laya引擎中，无法移除Dialog遮罩层，如何处理？
 
 可以有两种方式实现：
 
-* 直接使用Laya.Dialog.manager.maskLayer.removeself()进行遮罩层的移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Y11W8ZvkRluKA5AHskrMvg/zh-cn_image_0000002757636110.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=269F597699CB3335C0D692D3E309F36B8DD6F4299C0B17DC31D08DAF554C0A93)
+* 直接使用Laya.Dialog.manager.maskLayer.removeself()进行遮罩层的移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Y11W8ZvkRluKA5AHskrMvg/zh-cn_image_0000002757636110.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C84E3B7446474A3534F4B6C774DE242220B86839F5AFD210DE8233E2F27AF6)
 
-* 如果自己调用close方法，则需要将close中的第二个showEffect的布尔值设为false，否则将无法进行close()方法中的判断效果，从而造成关闭无效，或第二次启用无效的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/c1u1x_onR8G5VF-darLOww/zh-cn_image_0000002757795996.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB598139D601D98B46469F539F88F076F448B0121E6F9412FBD7B9AE343CBCC)
+* 如果自己调用close方法，则需要将close中的第二个showEffect的布尔值设为false，否则将无法进行close()方法中的判断效果，从而造成关闭无效，或第二次启用无效的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/c1u1x_onR8G5VF-darLOww/zh-cn_image_0000002757795996.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=82015F8164123BB287DA12C6867BB514E8DDBD808A0B91AC9DB11EE39EA52C49)
 
 ### LayaAir开发的快游戏如何生成签名指纹？
 
 1. 访问 [Laya官网](https://www.layabox.com/)，获取用于华为快游戏编译的LayaAir IDE。
 2. 打开LayaAir IDE，创建项目后，菜单选择"项目 > 发布"。
-3. 在发布页面，"发布平台"下拉框选择"华为快游戏"，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/C5-jeARMQmaONg36QZ_Iag/zh-cn_image_0000002787354773.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=122981D2CB967CBCF5FA9598FC41B5A2179D56085086F315C3788B46CC5C90B0)
+3. 在发布页面，"发布平台"下拉框选择"华为快游戏"，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/C5-jeARMQmaONg36QZ_Iag/zh-cn_image_0000002787354773.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBAE04630ACF8B552D9437ABEC81BA592FD2355CF3DD8D312DEE80A64CDBAE7A)
 
-4. 点击"生成release签名"，所有信息需填写为英文，"国家"需填写所处国家的国家码，比如中国填写CN，美国填写US。填写完成后点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/uYKeO-4LRGul7K-rfp5-WA/zh-cn_image_0000002787234975.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=66F312DE3AB8CB1ADF27BBC308CEA93D75DCC8A0BBD1E685C0A7DE4D099452B1)
+4. 点击"生成release签名"，所有信息需填写为英文，"国家"需填写所处国家的国家码，比如中国填写CN，美国填写US。填写完成后点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/uYKeO-4LRGul7K-rfp5-WA/zh-cn_image_0000002787234975.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF1F8611D8CD3660014FF464281AB76B3EBE80911C41D2C5696DF7A111568F0)
 
-5. 点击发布后，LayaAir IDE会生成签名文件，并放置到Laya项目根目录sign/release文件夹中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/bENvfQ1aTZelsAPAQGcMDw/zh-cn_image_0000002757636112.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FC5CFE238B27B9B77CF8573B355B28243CF9B775C1E01E6532D4BC14A2F776)
+5. 点击发布后，LayaAir IDE会生成签名文件，并放置到Laya项目根目录sign/release文件夹中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/bENvfQ1aTZelsAPAQGcMDw/zh-cn_image_0000002757636112.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0857E4C2D8927766ADA4C6733DC4452D061B4AA882ACD8B9220F14A4D01A422)
 
-6. 返回发布界面，点击"打印签名证书指纹"，可以查看生成的证书指纹，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/LUmeWNJSQR6oeqO93ET_VQ/zh-cn_image_0000002757795998.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5857D0F5EABD92C02EB6BE7CBCFE2353CD8E650BB8A2C771B6A5DEFF90078AE6)
+6. 返回发布界面，点击"打印签名证书指纹"，可以查看生成的证书指纹，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/LUmeWNJSQR6oeqO93ET_VQ/zh-cn_image_0000002757795998.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8AD6ABDCF5270D94ADB70D5DAFDC3F01C5129EE53648EAE177E5E41B9FC27D)
 
 ## laya游戏打包成华为快游戏无法满屏
 
@@ -298,7 +298,7 @@ class HitTest extends egret.DisplayObjectContainer
 
 laya游戏打包成华为快游戏后，出现游戏屏幕无法满屏的情况，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/--_a1yrLQO-UWxPdonDsbA/zh-cn_image_0000002787354775.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D910479278DDCEF20D07205D0E9F98EE37FD34332865862ED82BABB8CF7EF345)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/--_a1yrLQO-UWxPdonDsbA/zh-cn_image_0000002787354775.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=254F3F17EA70B7BFA60FE1854FDAEE198ECA853A5D12F7B60C1017C45E58A444)
 
 **问题定位**
 
@@ -413,7 +413,7 @@ if(typeof qg !== 'undefined'){
 
 适配后，游戏正常全屏的效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0M5-hBa6RL6mQLUWSuwUSQ/zh-cn_image_0000002787234977.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=44353086419CE81C10F979DDAD990D1640394819082CAC4141CB0C828E4001EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0M5-hBa6RL6mQLUWSuwUSQ/zh-cn_image_0000002787234977.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF842BA5F7729150F9286AB60F397689098517FFAF0AC54C55B683ED155DFA49)
 
 ## Cocos引擎
 

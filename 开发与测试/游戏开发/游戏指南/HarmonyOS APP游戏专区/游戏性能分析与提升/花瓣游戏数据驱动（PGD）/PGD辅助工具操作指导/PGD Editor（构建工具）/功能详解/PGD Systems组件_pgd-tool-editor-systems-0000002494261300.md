@@ -13,7 +13,7 @@ PGD Systems组件为系统操作模块。
 > * Systems需要注册World对象才可以运行，否则会出现运行时报错。
 > * 当前一个Systems仅支持注册一个World。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/6yHBqWM3SFGGKyONWc0Akg/zh-cn_image_0000002497286950.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC7C4525726C7EC66191D694E19C8588CEAC7716D133B1B703F282664AD8DA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/6yHBqWM3SFGGKyONWc0Akg/zh-cn_image_0000002497286950.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E904ADC613399C4B6A861DC1629A0383AC2CACD4CBC6BE7DCAD06A5120F5BF30)
 
 |界面|说明|
 |:----------------------------------|:-----------------------------|
@@ -22,7 +22,7 @@ PGD Systems组件为系统操作模块。
 
 ### PGD Systems组件的Systems配置界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8hLMyLOfSZWqldyXnHmDDA/zh-cn_image_0000002497289468.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=069E548CF39FC7BD93572748A8FBD18A88A4DE89A89D419EE7A95154F37F3320)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8hLMyLOfSZWqldyXnHmDDA/zh-cn_image_0000002497289468.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=065BA35BF37B82327D64C2F8C10D12095D0CB460F2FAEB8D1A69E258F6B2A80C)
 
 |界面|说明|
 |:-----------------------------------|:----------------------------------------------------|
@@ -38,7 +38,7 @@ PGD Systems组件为系统操作模块。
 1. 在场景中新建GameObject，或选中已创建好的GameObject，进入Inspector。
 2. 选择"Add Component > PGD > PGD Systems"，添加PGD Systems组件，且每个PGD Systems组件会自动创建一行System Manager。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/CaP7fzR3RcifpAS0XRAOqg/zh-cn_image_0000002529155831.gif?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B988049BD1D3BD7BC9C36C3C70A78BE84425AF8E45FD7F09413DA8E69CC1F95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/CaP7fzR3RcifpAS0XRAOqg/zh-cn_image_0000002529155831.gif?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D76CF5B2ED78F9DD3F4358E3B7D05FC3669EFF21767BD2E3300781915D84D6C "点击放大")
 
 ## 添加PGD Systems中的System
 
@@ -55,12 +55,12 @@ PGD Systems组件为系统操作模块。
   |PGDEditor_FixedUpdate|其对应MonoBehavior的FixedUpdate()函数调用时机。|
   |PGDEditor_LateUpdate|其对应MonoBehavior的LateUpdate()函数调用时机。|
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/4_ea98YVTXKxRpi8XIZWRg/zh-cn_image_0000002529161875.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=55330DE99F16285725D641BC903D9456C74126DB95DD9604887DB607960FE344)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/4_ea98YVTXKxRpi8XIZWRg/zh-cn_image_0000002529161875.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA79D175E72640785E978AF6ADD18B93D2C04E19829C6BC06F9DAAEF12CFBAAB)
 * **方式二** **：针对SystemCollection**
 
   您可以继续添加SystemCollection，或单个具体System。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/mLEoJ9SZS26BgjhG4_jZ7A/zh-cn_image_0000002497321890.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAFD4CC144BA90CFC9D2C9BB6FC9265E0ECA81F18FE30091B7E318EF5C184CA0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/mLEoJ9SZS26BgjhG4_jZ7A/zh-cn_image_0000002497321890.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B59704EE6DF63F6DEDB626A14ED993C0AF2E5A7FEEF5B43B044599D98AD3BFC)
 
 ### 添加对象
 
@@ -113,21 +113,21 @@ PGD Systems组件为系统操作模块。
      }
      ```
 
-  2. 点击SystemCollection右侧的"+"按钮，选择"Add System > script > CustomSystem"，选择新增的自定义System。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/fXAE6yBXSo-RbMdD-1Qkqw/zh-cn_image_0000002497162540.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC0A298146305863A0181249EE6C545D0156897C2394BAFB06B8E7A3F65D2B7)
+  2. 点击SystemCollection右侧的"+"按钮，选择"Add System > script > CustomSystem"，选择新增的自定义System。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/fXAE6yBXSo-RbMdD-1Qkqw/zh-cn_image_0000002497162540.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E19B2C8A6E1B6CCEDFD6D1481CC14B87FBFE56C49BA1542BA33179354C1C694)
 
-  3. 新增后，展示序列化的具体字段。在编辑器/运行时模式场景下，您可以为对应字段进行赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0vhXWa6qTmKMWt_T0zBXKQ/zh-cn_image_0000002529162985.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BAF706195CB867D5296709F2BB681BA68E41D7535238267F312E2D0DAF9824)
+  3. 新增后，展示序列化的具体字段。在编辑器/运行时模式场景下，您可以为对应字段进行赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0vhXWa6qTmKMWt_T0zBXKQ/zh-cn_image_0000002529162985.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF207EF77E28278DFC66E40030B255C4E2157FF72772787B6FE4BE2B7D4F70D)
 
 ## 删除PGD Systems中的System
 
 点击右侧的"-"按钮，删除一个System，或删除整个SystemCollection。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ePeCiT7-TvGTFuaUkOG64Q/zh-cn_image_0000002497165910.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B3D8B81D61550D65EC147712551308D328532A3845139AED61880836FF143B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ePeCiT7-TvGTFuaUkOG64Q/zh-cn_image_0000002497165910.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5F8D4D478DBD34AEC959A573B3FAA36F66EDAE49DC3E82A9564010C718C347)
 
 ## 重命名PGD Systems中的System
 
 右键点击System Manager或SystemCollection，选择"Rename"选项，重命名System Manager和SystemCollection。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lk5nQGDRQj6DGO0IuGvSMA/zh-cn_image_0000002529046707.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0108344C462D1C04F9A8061E9C09DEA35C5F93BD741B2A2417293E2DA27A14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lk5nQGDRQj6DGO0IuGvSMA/zh-cn_image_0000002529046707.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=579113F6D254DFA982DACC01BD6CAE2C219AC63A4F7EF9979B64C3126C63D0ED)
 
 System Manager下创建的被引擎自动调用的SystemCollection不支持重命名。
 
@@ -137,7 +137,7 @@ System默认执行顺序是从上到下。
 
 除System Manager外，您可以任意拖拽单个System和SystemCollection，调整PGD Systems中System的执行顺序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/G3bUjyweQQiZTgv5uQrkIg/zh-cn_image_0000002529049299.gif?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=68498805242806AEA887E97A692D141740A0024B3340DB35EFD1760CD5A3DCDE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/G3bUjyweQQiZTgv5uQrkIg/zh-cn_image_0000002529049299.gif?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ACA648964B3B8CE56EFD03B1AF9137458156883B7794C33EBA67DA7DB5343DD "点击放大")
 
 ## 快速查看PGD Systems中System的具体定义
 
@@ -145,7 +145,7 @@ System默认执行顺序是从上到下。
 
 默认打开的IDE为引擎中设置的IDE，且工程中需包含该定义的脚本源码才可以进行跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/9gQvBw1USNu38WB3eVBzBg/zh-cn_image_0000002529050011.gif?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF56277ED7949FD04AC4279E29E44D5EC26ABE63E39C2C861BFFFDCA9B96FF17 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/9gQvBw1USNu38WB3eVBzBg/zh-cn_image_0000002529050011.gif?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=495F782F424E5133D727F7C44FBC998EB05C5E04E1B99F66FB1FE95B5680BDA5 "点击放大")
 
 ## PGD Systems组件的运行时状态展示
 
@@ -153,5 +153,5 @@ System默认执行顺序是从上到下。
 
 您可以在运行时修改System的字段值，进行实时调试，并在Inspector中实时观察每个System影响的Entity数，以及执行的时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/vaAgisc5TrCG1K5QaIW4lA/zh-cn_image_0000002529055553.gif?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97405487CDADBA1724E48E9D8B286983C8B258A793563369770E3B3923FF05A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/vaAgisc5TrCG1K5QaIW4lA/zh-cn_image_0000002529055553.gif?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2181F79FF9E2E2315A909DD2C5BA6B9CC1A76885CE18E9377158A7177B5A37AE "点击放大")
 

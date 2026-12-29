@@ -1,12 +1,12 @@
 # 堆栈可视化
 
-在native调试窗口中，点击**Layout Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Dh1U3aNATF-RKUAKMNfuOw/zh-cn_image_0000002810592134.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E7CCB3C70A896FD1A0E6730A681B8EAA46D51DAE7913CB113E2E14A6FCEF4E)，勾选**Parallel Stacks**，打开并行栈视图。
+在native调试窗口中，点击**Layout Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/mbYhtA4bTkiYrlGWiZ5N9A/zh-cn_image_0000002821823051.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5F36BFDB1ED96D812E1A937AF8DFEE63E44179D4ABEC7449830D0F95A04A48)，勾选**Parallel Stacks**，打开并行栈视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/7QZYHV9iRqe1GieTJxtlDw/zh-cn_image_0000002810432140.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D18E31CA48AF48E47C429110E4EAE5E1E7784413452A81ED614CFE410C43DE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zw0ySN_XSI-jRwaBK62yTg/zh-cn_image_0000002821743049.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=297D40BD9203BA2AE1D34201FC4C651044BDF740373613A05AC804A3EBA07AB2)
 
 在程序停下时，并行栈视图可以同时展示多个线程的调用栈信息，合并重复调用栈，帮助您更好地理解程序的并发执行情况，以及发现潜在的多线程问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/2yUSd6SMTIKvNKmMeauvNQ/zh-cn_image_0000002810592136.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A2E2790EA274B839514853EB51270363F50B2F9988300FF961955094C56E1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/buupNgU_SVqFyHH9bhWurw/zh-cn_image_0000002821823047.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=631911521AE615925C456FCFD7A04C8AF39F08B0A41205A592DF4582E9C43C66)
 
 ## 调用栈跳转
 
@@ -16,5 +16,5 @@
 
 在多个线程合并的位置处悬停鼠标，可以显示这些线程的具体信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/96znux8CSmCiEUsVhjNLqg/zh-cn_image_0000002838712069.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B77E598685F6238EDFDE3677A0108BFB0E24045B9DC9707935C0E8881ABB98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/MLuwOkDQS1SKVS1dU8qwbQ/zh-cn_image_0000002793023100.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAA1ED95052E74D1D95B35C71FFC883F1D6BFD4D87BCD49A9F686C8C321ED982)
 

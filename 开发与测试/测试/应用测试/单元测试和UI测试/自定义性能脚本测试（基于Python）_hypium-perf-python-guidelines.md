@@ -42,7 +42,7 @@ Hypium基本API接口功能介绍，请参考指导：[Hypium框架-API使用方
 
 1）打开DevEco Testing客户端-测试服务-性能测试-场景化性能测试卡片，点击获取安装包，打开安装包目录，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/S7QbCaJDQwuPKC-i0GWxZg/zh-cn_image_0000002633533164.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB5EC716DCDD97D6C495167223F0AA60BDCCD3116DFD833B33F46220F00469F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/S7QbCaJDQwuPKC-i0GWxZg/zh-cn_image_0000002633533164.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD67BC805D6B52CE7A2F4DA40263C33B8D830055F02872FFA2CF9E35F13799C "点击放大")
 
 2）由于存在依赖关系，需要依次步骤1目录下的hypium、hypium-perf、perf_analyzer等安装包。
 
@@ -70,15 +70,15 @@ pip install perf_analyzer-6.1.0.12b0-py3-none-any.whl perf_collector-6.1.0.12b0-
 
 1）打开DevEco Testing客户端-测试服务-性能测试-场景化性能测试卡片，在测试前准备中，点击创建工程模板按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/g_lKSiEBSlaOfvkjEJzhpQ/zh-cn_image_0000002663932247.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DC59A206C2471B768F7912BC8194B23CC088E5D41763BDAF08CAB3F78DA2E0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/g_lKSiEBSlaOfvkjEJzhpQ/zh-cn_image_0000002663932247.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3918F5E5F8CADC0430379F7508D5086B3CE73C74CC25680485D86936C796940 "点击放大")
 
 2）填写工程项目名称，选择工程存放路径，点击开始生成按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a8t2ug-uQUOflvDHT2-Wcg/zh-cn_image_0000002664012301.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29F2194AABD0EFC46E4FF613512617EF117BAA0E8F821A7D5DBA39DE4B5ED92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a8t2ug-uQUOflvDHT2-Wcg/zh-cn_image_0000002664012301.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD5ADB6B241136F1B93778B5E827133D6079376DA6C19394B480395CBE9A43A "点击放大")
 
 3）在步骤2中填写的项目路径下，将自动生成用例模板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/6JxDLs6RRbK4sZhzvsNQhQ/zh-cn_image_0000002664012295.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CA1A39276261213D35B1528D27370526FABB0979C86F777B0C28B8E30288FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/6JxDLs6RRbK4sZhzvsNQhQ/zh-cn_image_0000002664012295.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5AC0FBEE57055905DB6D4732B116F7394373C78080B2BF1A9C792C030095A4)
 > 注意
 >
 > 已创建的工程模板可在PyCharm中直接调试，或根据实际测试场景编写脚本。调试成功后，即可在DevEco Testing上执行性能测试。详细步骤请参阅本地脚本调试及测试执行章节。
@@ -310,7 +310,7 @@ class BrowseHuaweiVideo(ModelBase):  # 原子用例统一继承ModelBase
 
 使用DevEco Testing->实用工具->UIViewer工具，辅助脚本写作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/artfNtdWR0e91X81X31cbg/zh-cn_image_0000002663932241.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D705916BA37CA7BFC989D16D39C767EBCCE4E8C2CA7699A88F0E5C63BD7022)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/artfNtdWR0e91X81X31cbg/zh-cn_image_0000002663932241.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=096ECFEB8747644A541C3E13AF424D6D144679951B1E0B6844A17A03FC9DC030)
 
 ## 测试框架介绍
 
@@ -729,7 +729,7 @@ self.driver.touch_perf(BY.text("视频"), tag=watch_tag)
 
 **方法一：**在 main.py 中修改 cmd 命令，将参数替换为本地调试的场景用例名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/_7a8XGIoSOmA8lKdNPXBJQ/zh-cn_image_0000002633533170.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E45A1B023E2C9F9E7F8E82F353ACFEC0EC1662B6EBD00CBE8CEC844097127CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/_7a8XGIoSOmA8lKdNPXBJQ/zh-cn_image_0000002633533170.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C895129EF9691C2158E757039361B256D78C477B4719A04C3CE6535E881DD6 "点击放大")
 
 main.py示例
 
@@ -751,7 +751,7 @@ if __name__ == "__main__":
 
 **方法二：**在 main.py 同级目录下，新建一个 json 文件，命名为 action_testsuite.json，并在 main.py 中修改 cmd 命令。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ZzPORFlqQBKxOce8SYiUjQ/zh-cn_image_0000002633693082.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E12BBD737309CA19BA7BD27C27135099C68FF20F7C71E76D7CAF674CC58F910 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ZzPORFlqQBKxOce8SYiUjQ/zh-cn_image_0000002633693082.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D15E780F3562B5E7AF24ADD7C6585394C61DB2E361948F8A6F7A297AA76F2B "点击放大")
 
 action_testsuite.json 示例
 
@@ -780,11 +780,11 @@ action_testsuite.json 示例
 
 **方法一：**在 main.py 的 cmd 命令中指定多个 case，用";"分割。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Ji4THDxIQvSerPclJ12Vew/zh-cn_image_0000002664012307.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=43C36D3F540D0EB38874548B94729BFFD8922B3EF057C1FF5DF40EBC459B0DF7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Ji4THDxIQvSerPclJ12Vew/zh-cn_image_0000002664012307.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=245B458DF15F328FE4B2FCD67A605B343F7093ADD21EA1C41D90815385A47A38 "点击放大")
 
 **方法二：**在 json 文件配置，并在 main.py 的 cmd 命令参数中指定 json 文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Dhx1cOAkSrOvUcQKyKrDmA/zh-cn_image_0000002633693088.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=326F062063DC181F6F21CF42E1D5D6ADDCCCB9BD73BA7D6EC34D64D3814876D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Dhx1cOAkSrOvUcQKyKrDmA/zh-cn_image_0000002633693088.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF0537B27DB31D7F938424C445CB39DB51E7CAB0E33607E21E5DFE512CAAB39 "点击放大")
 
 action_testsuite.json 示例
 

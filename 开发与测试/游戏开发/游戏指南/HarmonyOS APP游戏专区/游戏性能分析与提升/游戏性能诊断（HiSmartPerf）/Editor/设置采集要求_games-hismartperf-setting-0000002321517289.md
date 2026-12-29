@@ -6,7 +6,7 @@
 
 ### 数据项设置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/474_avjXSpyZ1NDbTZCsDw/zh-cn_image_0000002487419197.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC5806C1B4E96BA08283775BE35B8A5D00DCF7D994A99F6BD5A8F5171EF0DBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/474_avjXSpyZ1NDbTZCsDw/zh-cn_image_0000002487419197.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A4F51F7057185EB692C80EE2BC4F33ED713F531BD96674B7BAB8EB35698F01)
 
 CPU trace配置项如下：
 
@@ -20,7 +20,7 @@ CPU trace配置项如下：
 
 ### 通用设置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VjjjQDqVSzqJmvm0aUaGkQ/zh-cn_image_0000002795331213.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA8A9380AB109D4F21A39F37E35C643965FAE5C2747F4E843F090478AA82AE86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VjjjQDqVSzqJmvm0aUaGkQ/zh-cn_image_0000002795331213.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F271B09EA714F0075D871EA59EF602B88D677DB0B2443B255FC7DBB2C618391C)
 > 说明
 >
 > 测试报告**上传云端** ，即工具本地的测试报告**上传至** **HarmonyOS 开发者中心**。
@@ -32,5 +32,5 @@ CPU trace配置项如下：
 > * 当前仅HarmonyOS 6.0及以上设备支持使用抓帧功能。
 > * 抓帧功能需使用debug包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ABjI7DnjTzWtoiiD8tsQIA/zh-cn_image_0000002454419526.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5B85B8559275F1462C735D9B8D5742EA5CD729B64074FA8FD76F4873DA0E32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ABjI7DnjTzWtoiiD8tsQIA/zh-cn_image_0000002454419526.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=68DB8145E6D6F8C7665B07E967531BB15F650B366E14D1AECAB512CEB6C721F3)
 

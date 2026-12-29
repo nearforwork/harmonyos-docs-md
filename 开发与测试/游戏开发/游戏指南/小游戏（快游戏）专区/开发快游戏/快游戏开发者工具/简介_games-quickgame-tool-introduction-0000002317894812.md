@@ -17,7 +17,7 @@
 
 快游戏开发者工具界面友好、操作简单，更多工具界面说明请参见[界面](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-tool-ux-0000002318054804)。快游戏开发者工具还提供了生成签名证书、调试快游戏、发布快游戏等能力，详细使用说明请参见后续章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/DbV2pmtPRO-28jyCLFLruw/zh-cn_image_0000002366003160.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1562F5517ED9EE71DD861E3728E79E73D1218DF10B4DA0CF98F76974D9D008F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/DbV2pmtPRO-28jyCLFLruw/zh-cn_image_0000002366003160.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8569CBF63E9BAF3AEB0E0A6F3628FEFCA334CCE30B2E9AE6A87827D22B71869)
 
 ## 快应用加载器
 

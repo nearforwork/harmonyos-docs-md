@@ -19,6 +19,7 @@ Windows/macOS版DevEco Studio能力进一步增强：支持开发API 26.0.1工�
 |**软件包**|**发布类型**|**版本号**|**发布时间**|
 |:----------------------------|:-------|:-----------------------------------------------------------------------------------------------------|:---------|
 |API版本|Release|26.0.1 ****注意** ：设备系统支持的API能力范围请以**API版本*** *为准。*|2026/11/30|
+|DevEco Studio（Windows/macOS版）|Release|DevEco Studio 26.0.1 Release (26.0.1.470) （Patch版本）|2026/12/29|
 |DevEco Studio（Windows/macOS版）|Release|DevEco Studio 26.0.1 Release (26.0.1.450)|2026/11/30|
 |DevEco Studio（鸿蒙电脑版）|Beta|DevEco Studio 26.0.1 Beta2 (26.0.1.223)|2026/12/17|
 |DevEco Studio（鸿蒙电脑版）|Beta|DevEco Studio 26.0.1 Beta1 (26.0.1.222)|2026/12/01|

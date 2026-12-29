@@ -21,7 +21,7 @@
 
 单击"元服务分享"按钮，拉起分享页面，选择分享的方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VGjxvkJfS9aDBjKUgA7KpA/zh-cn_image_0000002834468365.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B73B0E94B1760134F78FE4E5C15783E612AF34499A6E5AAB2F61F9DFDE8F8E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eQMZAkFITmW9NastTLafCg/zh-cn_image_0000002810527126.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC2E1E4532CFB2F3C98EFC29382086CF9C6D0F4665947BAE3764E87199B8CAD)
 
 ## 开发步骤
 

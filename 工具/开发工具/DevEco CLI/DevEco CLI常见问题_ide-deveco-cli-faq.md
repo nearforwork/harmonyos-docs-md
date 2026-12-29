@@ -6,7 +6,7 @@
 
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b-gN6igiRUuvSPa1s4Pk2Q/zh-cn_image_0000002838711207.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=216027C9165A441D6C46309BD354AD1811AABE2A27A0BE007D6288FD8DFF8810 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/odLSxoWvS1G6qcvzVj7Cag/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=156094B83A860BC1527EE1FF60A06BE2D60D361C8E7EA727ACA3E08D52CC28AF "单击放大")
 
 **可能原因**
 
@@ -22,7 +22,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HgOZWk1aRw6MkBPmEnKDWw/zh-cn_image_0000002810591280.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2241088FE54EBC395A708FAD7B9F74B5B0A3D3E7F90151692C2B3A65C60BD74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/JYPKpXwhSayu6pH22A7AsQ/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C66409AF9C1075C0523BD7E176D0E118C96E961DEBC2848165535F1D80FBAD1)
 
 **可能原因**
 
@@ -42,7 +42,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_JhKmQdlT0i1NoJDoxUj9Q/zh-cn_image_0000002810431284.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E11F7A5123CCD55E9BB0A00AF5375D5046D458EBC1E8E2D156AEE0336FC66FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NXl5AIK5QNCrUPbgI6vLSA/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE64BA80CA2469D0103C420BB428FC88D41EED3B0D0F416DDD782B904FB5246)
 
 **可能原因**
 

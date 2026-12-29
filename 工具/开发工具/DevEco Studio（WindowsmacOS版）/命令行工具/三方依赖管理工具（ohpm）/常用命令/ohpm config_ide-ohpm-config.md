@@ -183,7 +183,7 @@ ohpm config encrypt [options]
 
 **首次使用**：
 
-* 必须在 config encrypt 命令后面配置 [--crypto_path <string>](#section313318216424) 生成新的加密组件，并用于数据加密。
+* 必须在 config encrypt 命令后面配置 [--crypto_path <string>](#section427372543) 生成新的加密组件，并用于数据加密。
 
   **示例**
   1. 执行 encrypt --crypto_path <string> 命令，指定的路径为空目录。
@@ -210,7 +210,7 @@ ohpm config encrypt [options]
 
 **非首次使用：**
 
-* 若不指定 [--crypto_path](#section313318216424)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
+* 若不指定 [--crypto_path](#section427372543)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
 * 若报错提示加密组件错误，可重新执行ohpm config encrypt --crypto_path <string> 命令。
 * **示例**
 

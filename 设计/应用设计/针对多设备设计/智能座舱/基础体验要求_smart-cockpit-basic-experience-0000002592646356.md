@@ -8,7 +8,7 @@
 
 在视觉设计方面，需充分考虑座舱内多屏系统使用距离的变化，以及车辆行进过程中环境光照变化对驾驶员视觉加工能力的影响。考虑到行车安全，驾驶员通常会将足够的视觉注意集中在前方道路上，只会短暂地瞥视座舱内显示屏。因此，结合用户"一瞥即览"的视觉特征，界面元素与布局需要合理设计，以提升视觉信息获取效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1RWIEOD6Ro67WT0Gt1eatQ/zh-cn_image_0000002622974015.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF1DB80FE421779779E5313C8BB7438618A29119A1227DBAC96DB8711E6A5B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1RWIEOD6Ro67WT0Gt1eatQ/zh-cn_image_0000002622974015.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=848A00D8F11C9B502F4172F9D435E6145D0E3FB646BD780CAADA089363E07EA1 "点击放大")
 
 ## 交互操作要求
 
@@ -20,14 +20,14 @@
 
 中控屏点击类控件需放置在易操作区内，满足主驾操作效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/EDXiHE8KTDybA3dcZb0fMw/zh-cn_image_0000002592494590.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F2FE402E90E09BF3A029EDC1DFDC7AFA73D7773B03735A108D235B27D33BA4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/EDXiHE8KTDybA3dcZb0fMw/zh-cn_image_0000002592494590.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E87D0137733AB3787089CEFEF687CD92E00397392A56293E11D2B407060606 "点击放大")
 
 ### 界面内按钮布局规范
 
 界面内存在多个按钮时（场景包含但不限于弹出框、全屏界面、气泡提示等）：
 
 * 若其中有强调按钮，则强调按钮居左放置，以便驾驶员操作。
-* 若没有强调按钮，则高频核心操作按钮居左放置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/y0Ds8eefSfOmbH7TdCJYkw/zh-cn_image_0000002623094147.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=1588AD57992FE3AB8D963AC8A2EB26E1D0F83480A842889373A22CEB6B148CC1 "点击放大")
+* 若没有强调按钮，则高频核心操作按钮居左放置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/y0Ds8eefSfOmbH7TdCJYkw/zh-cn_image_0000002623094147.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=D99561C2EDFEC5D8FE5A51519E19E11C6BD3BDCF01012ADB345A256EEE2C20C7 "点击放大")
 
 ## 视觉和信息呈现要求
 
@@ -35,7 +35,7 @@
 
 驾驶相关的关键信息建议呈现在靠近驾驶员的中控屏左上角区域，避免呈现在右侧远端区域或左下角方向盘遮挡区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/8vc4sWuOQuy1-SUYbZnggg/zh-cn_image_0000002592654500.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90AB330F08E8035963F7C80D82199297244CCB5EDC6F03BE1DA1E4923BB7D92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/8vc4sWuOQuy1-SUYbZnggg/zh-cn_image_0000002592654500.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC20D0EA89E80A37B0C5CC5754BEE8C2CA4CF1A76738A04E477F32A720172223 "点击放大")
 
 ### 文字易读
 

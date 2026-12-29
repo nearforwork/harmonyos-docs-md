@@ -7,13 +7,13 @@
 >
 > 2in1、Tablet设备不支持查看APP_INPUT_BLOCK和THREAD_BLOCK_6S类型的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/McRyXz0jTbmfF2qjz1TvxA/zh-cn_image_0000002838592195.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDC044EFE46FA23187DE46E492DDA497F00915EB86EA87584650287F5DAD987)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/3JRqjPw6Q8-EXFPUJWT1qg/zh-cn_image_0000002821743511.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C66E003685753951F09F2E459E4F0DECC7D0CA0869532A65148DE2130A8B81)
 
 支持按设备、应用和异常原因对信息进行过滤。从26.0.1版本开始，新增按类型批量过滤和按时间范围过滤。将不同的异常退出原因分为三大类，用户主动行为类、系统管理类和应用异常/崩溃类，点击大类名称可以全选该类别下的所有类型，默认会选择系统管理类和应用异常/崩溃类。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FScIWu9rTRy5TRvaZ_JAhw/zh-cn_image_0000002810432284.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF69E2906D3BC15FF70BD61724CE1803C6590E93CA73ADDD461751F70E6EE054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcM8FvVlSumYCOCeU9xSmg/zh-cn_image_0000002792863608.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A822EDC0D206BDC729021190D050F5B6589120BA19184CAFA0EF7F1CB3B3C03)
 
 当设备产生新的异常退出记录时，DevEco Studio会弹出消息提示框，点击**Jump to Log**即可跳转至AppKilled窗口查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/CjBCPE6qQYONh4FLxm8eaQ/zh-cn_image_0000002838592197.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B9ED525C091298E5BDF10F9BEB9BDFA1FD8A70B047924BFEAB07BFEC454F506)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/txsAPlwFTA6tgVR_4ypSMQ/zh-cn_image_0000002821743515.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F053C68E24D2473E76C5C98BAAA1396F0C3B44BDC7F4D87670B4EB92E97E194D)
 

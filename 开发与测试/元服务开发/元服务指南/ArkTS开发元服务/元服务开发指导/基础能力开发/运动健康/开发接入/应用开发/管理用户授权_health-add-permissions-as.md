@@ -6,7 +6,7 @@
 
 应用所能操作的用户数据，是用户授权和运动健康服务审批通过的数据权限的交集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/-3KaDMDjRpmEThCTxUzlgA/zh-cn_image_0000002805988636.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB95DD226B22C429DA9ABD0147F8D222AAA60F46448FEA92E0F2945F8F4F7B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HUjbClnHS-KdnWu7fU0YuA/zh-cn_image_0000002838526991.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=00802700F0CD579800A195F702150C47F0473D543198BD7F14D9A369A41B26CB)
 
 ## 接口说明
 

@@ -52,7 +52,7 @@
 
 2. 在**Choose a Template for Your Service Widget** 界面中，选择卡片模板，单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3kjW4tNUQ0yJOt6tKyE4mA/zh-cn_image_0000002810592104.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=80103DD475216FF69AD101F6EFB9BB24C3439C92FE4EECC06551740752EDFCF1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/1D5sKDSvQiejNqC65nv6Pg/zh-cn_image_0000002821742473.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A718B5B93AA176F2777E8F13F5114CFBF8D5CD7488078BA80DC47DA7351DA4)
 
 3. 在**Configure Your Service Widget**界面中，配置卡片的基本信息，包括：
 
@@ -65,7 +65,7 @@
    * **Ability name：**选择一个挂靠卡片的Form Ability，或者创建一个新的Form Ability。
    * **Module name：**卡片所属的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-AwW6pEaQJyx3TW37UTI0Q/zh-cn_image_0000002838592021.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74B3C5455DC183C24353C138C129D8870DB73829115E013F67B343EA8FA9CF8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/tkSxIMYnQwGIRY4kV0Y-yQ/zh-cn_image_0000002821822467.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=79AC69F573BA4A14D86EBBDDDD4F39FE40B924A8F354D602304F977C64BBFAF2)
 
 4. 单击**Finish** 完成卡片的创建。创建完成后，工具会自动创建出卡片的布局文件，并在form_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-configuration)。
 5. 卡片创建完成后，请根据开发指导，完成卡片的开发，详情请参考[服务卡片开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget)。
@@ -74,7 +74,7 @@
 
 在开发卡片过程中，支持对卡片进行实时预览。卡片通过ArkTS文件进行布局设计，在开发过程中，可以对布局文件进行实时预览，只要在布局文件中保存了修改的源代码，在预览器中就可以实时查看布局效果。在Phone和Tablet卡片的预览效果中，每个尺寸的卡片提供3种场景的预览效果，分别为极窄（Minimum）、默认（Default）、极宽(Maximum)，开发者应确保三种尺寸的显示效果均正常，以便适应不同屏幕尺寸的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/7f_6eSU0SsWisHKAZg3xYw/zh-cn_image_0000002810432108.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF10FCDA72E6F4133DADBEA2FB9E6C9841F8A5C18B2586E13B2858E082619098)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/1RGv83HnSuOpG7oF-L8KpA/zh-cn_image_0000002793022532.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F37CC9EDAB2ED32F35FC511AD64934FECE0F8B19C233E56A1276D12221316C8)
 
 关于预览器的使用详细说明请参考[界面预览](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer-01)。
 

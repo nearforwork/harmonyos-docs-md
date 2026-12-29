@@ -4,9 +4,9 @@
 
 ## 进入构建分析器
 
-构建分析器会在每次构建应用时默认生成一份报告，并在构建分析器窗口进行展示。可以在构建完成后点击左侧边栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/QJ82AQbWTHuQCyr0QVpdxg/zh-cn_image_0000002810167236.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4BA44FE02B302BF55DD5B0690080E62927B6F2DE9A92FC61B5E0547B8BB3947)按钮打开构建分析器窗口。
+构建分析器会在每次构建应用时默认生成一份报告，并在构建分析器窗口进行展示。可以在构建完成后点击左侧边栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iBqBg7LIQVOjRUjue9_Hdg/zh-cn_image_0000002810167236.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4F19B9A7F71C1BCFF7A425E06FF41E97DFF00AF004B2DCF93115311A569184)按钮打开构建分析器窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/u3yFdRcCR2i38FpbSJTx2w/zh-cn_image_0000002810327210.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF164AD5CF5E90E7312F13A5A1AD9159478C15467CE7BE8B57AF15F07A9E580)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7P9aggKbRle8oik6Of1XZQ/zh-cn_image_0000002810327210.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC75BE0BD4DE941D7DF4F8FD81022E9DD8E59F5CE2A14B2581572349B950730)
 
 ## 查看构建历史记录
 
@@ -15,21 +15,21 @@
 >
 > 本工程的构建历史数据保存在.hvigor/report目录下，超过10条记录后，最早的历史数据将会被自动清理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/yiRMPPxTTo2FpprUwVNh7w/zh-cn_image_0000002838367141.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7124F06980C99DCAECD4FDB7A799B33FEF86D4C629CD6FEA9424C68A8AE383F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/85ULkQZ4QyKwVte6bR3iCg/zh-cn_image_0000002838367141.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A097733624240DD5C6A84E1F46F69C9CA6FD480DFF1FFFF0250B04D0CFC75D)
 
 ## 查看构建任务时间图谱
 
 完成构建后首次打开构建分析器时，窗口会显示构建分析概览，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RgrrUlnIRnqJL-5Apd1pRg/zh-cn_image_0000002810327216.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FB4A346690947FE1FD88BBAA34DB7A215023905C3135D934CA74EC959055B18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/z7moVjX9RNe1_tTgChYISQ/zh-cn_image_0000002810327216.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=785A9AB51F49B6A10A51F3F60B79D60005EE86F6B274DEAA1C120FB868BD9324)
 
 如需查看构建任务时间图谱，点击下拉菜单选中并点击**任务视图**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/W-QfqoSbR_arYGqv6XSp_g/zh-cn_image_0000002810167226.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C0F3F82729C62C9CEE03CB1D22188F85B267602675B17B3BCDA08FE25E62D53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HRijG0FrTzKRgag1q8F-jw/zh-cn_image_0000002810167226.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3ED299F6E5FE81D139B386A21689A4D806F31A097F6C35CD096F33F0711FD12)
 
 默认进入时间图谱界面。该界面会分块显示构建历史记录、构建任务时长图谱、构建日志以及对应的日志详情信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5riHupYEQtK5F3-u7uKDRA/zh-cn_image_0000002838367151.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2ABD44C8F4CB8A30F46A7E5FBA6C83A3985817D9B522732F21BD11EDC9AA45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/YVRjhnL1QceWJoUo2elO9w/zh-cn_image_0000002838367151.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50DF963BC063AEC9F9AC5E7D192B87E82A8D137A2D0FCF40B513DBBFB5A03B4)
 
 图谱中的构建任务展示按照各个任务总时长占比，以相对长度进行展示。可以对时间块进行缩小放大，查看具体的任务名称及耗时信息。
 
@@ -42,17 +42,17 @@
 
 图谱下方日志模块，展示每次构建的所有日志信息，并按日志级别（Info、Debug、Warn、Error）进行区分，并提供日志搜索功能。点击日志，可与上方图谱和右侧**详情**模块，进行联动显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6I4sJhfURwWP8I8FmyV9Kg/zh-cn_image_0000002838447163.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D350BCF253938E5DA6290AF259F8F3CAC12C731389008243239F63D51E54D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/iHvF-8nTQvOpu536m4XngA/zh-cn_image_0000002838447163.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A0BF460BFFED8C9BE2F3AC3B0E70690CF168D9E0D87645181ED62863201915)
 
 ## 查看构建任务占比图谱
 
 如需查看决定着构建时长的任务的占比细分数据，请点击概览页面上的**本次构建通用视图**下方链接 ：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/iQ-ItnkxQOqXhGqgCdbr9g/zh-cn_image_0000002810167230.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F59CF6CEAE80CD6C4E6DA1C9EF652F258EADE1921A8BC07301B6A7F3DB20F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qmt8CJjtRaCw9iFzcrlx9A/zh-cn_image_0000002810167230.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9651EC814BC9D8A8251B2A35FF5B9562CA257DB3A29381221F501591D9DEA08)
 
 也可以从下拉菜单中选择**任务视图**并确认您要的任务分组类别。任务以模块、业务类别、Target以及同一模块下的Target、同一模块下的业务类别和同一Target下的业务类别进行分组。图表中任务按照时间占比从大到小排列，点击子任务可详细了解其执行情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Dc6YwnH7ToaFVGKN27EQWQ/zh-cn_image_0000002838447157.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3356856B7D1BAF0EC7D897FBC4A7241D46C98599DA22CAB5D48491A2CDB8FD98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DKwTrkggSwelgikAMFC21A/zh-cn_image_0000002838447157.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBED84D120B0FA936C660617EE9CE8B48BF262993E6087E43B90C4A2CCBCFCDE)
 > 说明
 >
 > 1. 由于并行线程的存在，分类任务计算时间可能会比实际总时间长；
@@ -65,7 +65,7 @@
 
 点击概览页面上**本次构建通用视图** 下方的链接**构建过程内存使用** ，也可以从下拉菜单中选择**任务视图** 和**内存使用**分组，查看内存消耗曲线图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/dB54WZdhQ5Sy3j0uknHWEw/zh-cn_image_0000002838447151.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38DF356CFF7A3DEEAB50B87443182A30F3255DCCB39FC44F0D3F4AE343375B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/QyAvJ7MJTZ-_9QB_t8j0Uw/zh-cn_image_0000002838447151.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BFCEE054E32BB8599E74450594FC73E1D096E2381A4A7A7D6BBBA500790A7E3)
 
 ## 设置构建分析模式
 
@@ -76,7 +76,7 @@
 * **Advanced**：高级模式，记录详细打点数据进行分析。
 * **Ultrafine**：超精细化模式，与Advanced模式相比，在ArkTS编译阶段记录更详细的打点数据，但开启后可能导致编译构建时间更长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/AqUkDfBLR6yt19cA1pdQWw/zh-cn_image_0000002838367145.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9E19A2CAB621B99FAF32EA7D0E05EEBF3FA2893EEC2B5A9BDCA4831F4D8F1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/51G47tXRTNGkWpAvRSL3Dw/zh-cn_image_0000002838367145.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3C45F5C2EEE07E5EFE63435F2016FD64C2F1F34B060DA405422266B54E849D)
 
 ## 生成构建可视化html文件
 

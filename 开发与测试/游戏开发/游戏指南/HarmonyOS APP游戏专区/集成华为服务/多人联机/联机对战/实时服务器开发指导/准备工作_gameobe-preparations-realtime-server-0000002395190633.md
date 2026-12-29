@@ -8,18 +8,18 @@
 ## 开启实时服务器
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"。
-2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/HeF_uZwbSIC41z8zvBDGqQ/zh-cn_image_0000002765398706.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD4190D40475F2A6CDD81C291F13B43FA4E86063C148BDE31BE073DBD5D0CA8)，在列表中选择您的游戏应用。
-3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/885jpsBjTya5vpFZIch5og/zh-cn_image_0000002794597287.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F3A8A855A7FA2A6F83D3D8EE54427D5842BFE28892ECCFFDD860C3EBB4FBE01)搜索"联机对战服务"，进入联机对战服务页面。
-4. 选择"实时服务器 > 托管实时服务器"，点击"开启服务"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vW-CUDtmToabMAL4wuy21A/zh-cn_image_0000002510959662.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B758BCA404A31A506270A7951214401F781129E88508F77AC48B0C466A5171)
+2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/HeF_uZwbSIC41z8zvBDGqQ/zh-cn_image_0000002765398706.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB5F108572024B16EF4044FB2799FDFBAC49B32B3F9AB5D48B4B1FED1BC91F4)，在列表中选择您的游戏应用。
+3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/885jpsBjTya5vpFZIch5og/zh-cn_image_0000002794597287.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=636FA78DEB79F416119826A7E0AA652C213FF5A9963E11E0A92BD61BE5346BA4)搜索"联机对战服务"，进入联机对战服务页面。
+4. 选择"实时服务器 > 托管实时服务器"，点击"开启服务"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vW-CUDtmToabMAL4wuy21A/zh-cn_image_0000002510959662.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B23D232A8F3768FCC5D7616930DA527F4E076E0D9F02F0656AD147601074EC)
 
 ## 添加测试账号
 
 测试账号主要用于后续本地代码调试过程中，创建本地实时服务器测试房间。
 
 1. 在联机对战服务页面，选择"实时服务器 > 托管实时服务器"。
-2. 点击"生产环境"对应"操作"列的"测试账号管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4vgL8txcTzSElI_Nqq3aww/zh-cn_image_0000002511119664.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=07AA4FBC5F8B5CB6E08915DF74F0DD66B2B270062533AC3604B9EC24B2040935)
+2. 点击"生产环境"对应"操作"列的"测试账号管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4vgL8txcTzSElI_Nqq3aww/zh-cn_image_0000002511119664.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BEBCB7570C2AFFA759D85133635208C604C0C71E7A09AC99F7DB83E491A1407)
 
-3. 在"测试账号管理"弹窗中，添加测试账号（即联机对战初始化接口返回的playerId，仅支持纯数字），并点击"确定"。如需新增测试账号，点击"+"，最多可同时管理20个测试账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/DaJGoLaNTWy3Egwx7-ik-g/zh-cn_image_0000002361670876.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5A7B36234B43A30CD837DC0398905B6142DCC6BBD780503DC541F00D9D93C2)
+3. 在"测试账号管理"弹窗中，添加测试账号（即联机对战初始化接口返回的playerId，仅支持纯数字），并点击"确定"。如需新增测试账号，点击"+"，最多可同时管理20个测试账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/DaJGoLaNTWy3Egwx7-ik-g/zh-cn_image_0000002361670876.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AB694C4119ED92F10E5F5E4C5F4E4E7051B14D15379648FC08BBAF2747E7727)
 
 ## 下载SDK
 

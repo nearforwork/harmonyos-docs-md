@@ -10,15 +10,15 @@
    >
    > 如需批量部署多个云对象，右击"cloudfunctions"目录，选择"Deploy Cloud Functions"即可部署该目录下所有云对象。如"cloudfunctions"目录下同时存在云函数和云对象，云函数和云对象将会被一起部署到HarmonyOS 开发者中心。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/knKH6thsRZ6pd9ZcPYMlzQ/zh-cn_image_0000002179338528.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB593E63F310D40EA1E80FB59AB20FB8AFE6099918FE6CF8C732739ECC29EDF2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Dku6yg2zSq26Sp24aAaTKA/zh-cn_image_0000002179338528.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=31727C7211F526B1A562728300447410F45F026082E42BE64C15D6391ECC798B)
 2. 您可在底部状态栏右侧查看云对象打包与部署进度。 请您耐心等待，直至出现"Deploy successfully"消息，表示当前云对象已成功部署。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FNDPHK2KRoW3N0gkfH8D6Q/zh-cn_image_0000002214704473.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=429850492D3F04BAD8015FBA02151B892F477DB5CAF7B0729256176621233A4F)
-3. 在菜单栏选择"Tools > CloudDev"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/gkng-3moSY-MmstgROgG_w/zh-cn_image_0000002179498224.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF387013FB482E6891B8F27D4E106DAE723981C35212B6F9A213A3AD65E715C2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/vwlHtDU5S5K38xJk7_MIEA/zh-cn_image_0000002214704473.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD004594540A81B93B8A59C2154E189AA86B0352D63A75BFE690EE14D291D2C5)
+3. 在菜单栏选择"Tools > CloudDev"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/4fc1gPVmRqeBpzHZDXWtVg/zh-cn_image_0000002179498224.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=52CD3F9259C9C97ADA1B7275C261EEBFA3153E638E66131A1A4E880A0DEE1B81)
 
-4. 在打开的CloudDev面板中，点击"Serverless > Cloud Functions"下的"Go to console"，进入当前项目的云函数服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/RgRXBA5ETGuO-9Zzh8Bjog/zh-cn_image_0000002214858857.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5CAFACA9BADF51D8F82B868D1E56E315CDB3084D00A2704ACBE4B564651F05C)
+4. 在打开的CloudDev面板中，点击"Serverless > Cloud Functions"下的"Go to console"，进入当前项目的云函数服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Zy3MscwjTeWZMhK1yzdH-g/zh-cn_image_0000002214858857.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C84DD66975A952461C1CE16A822E17F01EF5E6280BF6BA1972432C1C1181B09)
 
 5. 查看到"my-cloud-object"云对象已成功部署至HarmonyOS 开发者中心，云对象名称与本地工程的云对象目录名相同。 部署成功后，您便可以从端侧调用云对象了，具体请参见[在端侧调用云对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-invokecloudobj)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6f99LiXYQH64uWIW_-JaJg/zh-cn_image_0000002179338540.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FB2DECD0ABAE1A1EB5A715F89D2423A28DAAF34DFEC1761D3327EC9015C8B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/CdJjeg99T7yL9GcXWaN3-w/zh-cn_image_0000002179338540.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7166F1534EA3EC242D059E33E173660AE53383B3D562E08A4F5102ECC5D226A)
 

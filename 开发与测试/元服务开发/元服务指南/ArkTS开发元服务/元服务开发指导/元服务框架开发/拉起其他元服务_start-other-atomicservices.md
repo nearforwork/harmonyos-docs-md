@@ -57,7 +57,7 @@
 
 1. 在HarmonyOS 开发者中心上创建元服务链接。如果需要在拉起目标元服务时，跳转到指定页面，可以在此阶段配置静态自定义参数，具体请参见[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-applinking#section48651523147)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/-xUMRgodSvSvT9kEJSUMQw/zh-cn_image_0000002834388313.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=366C5963C4CEE3B2FC92299882D905DFADEDDF979D57799EECADB838D8283403)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/biLs2BNoSr6SEo5GCcbtcg/zh-cn_image_0000002810367076.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D1F2D946EBE120D7A5CB7D465CBAD1583263B24526020E15C82AD000F027643)
 
    例如，打开menu页面，在自定义参数中填写页面路径：
 
@@ -156,7 +156,7 @@
 
 3. 如需直达指定元服务页面，需要配置[options参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-atomicserviceoptions)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/JhKA1B6WRW-JE9qgsQlUUQ/zh-cn_image_0000002805988620.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3604D861E09C87414F64DC1C06BA0C5BA22AAD2AA299A215E8D3E8E9D941E6C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/DmlKL6uWQCGXU0vqsITWbQ/zh-cn_image_0000002838526975.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7A908549EBF2459F84F42AB79AADEE8C28D0D27D146BCED51CEA651DFDFBB0F)
 
 **拉起方代码示例：**
 

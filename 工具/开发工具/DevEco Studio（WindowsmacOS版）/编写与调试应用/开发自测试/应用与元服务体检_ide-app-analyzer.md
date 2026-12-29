@@ -8,4 +8,5 @@
 * **[导入DevEco Testing的检测报告进行诊断](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-testing)**   
 * **[导入上架检测报告进行诊断](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-check-report)**   
 * **[管理体检报告](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-history-reports)**   
+* **[应用与元服务体检常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-faqs)**   
 * **[附录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-appendix)**   

@@ -9,12 +9,12 @@
 3. 左侧导航选择"元服务上架 > 应用信息"。
 4. 进入"可本地化基础信息"区域，配置语言。 默认展示创建元服务时设置的默认语言，点击"管理语言列表"，在"语言选择"弹窗中勾选需要添加的语言。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/f3lB1uVjQHimj1k48G1Kxw/zh-cn_image_0000002727642000.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF899AF3142A593891625170BD6CF163B3E4432D245AD95849A85F56136C0C77)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/f3lB1uVjQHimj1k48G1Kxw/zh-cn_image_0000002727642000.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7846A2C24A014E8261C465C6FF809858A709C36452EFCA4E753D20935DFE16B)
 
    当您配置多种语言后，您需要在"语言"下拉列表中依次选择配置的语言，为每种语言配置对应的应用名称和应用图标。如果您没有配置，则系统将使用默认语言配置的信息。
-   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/EY5pcKzJRQ2XuOJqbwt-Mw/zh-cn_image_0000002748609815.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2812DB477DE44081B915CEBCBA089ADA82F7F29D846D14A763336891C58AECF)
+   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/EY5pcKzJRQ2XuOJqbwt-Mw/zh-cn_image_0000002748609815.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3A3C9FF4BCB2CD605615C4F44E4D16C1C8720CD4DBEAFE679CA9B2EA2C85AE)
 
-   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hewki0fCTheuMVvlAmnlNA/zh-cn_image_0000002748609819.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=292A69D1EB031A76471C0892422490188109F005959D68A6C20DEAA62DE918E1)
+   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hewki0fCTheuMVvlAmnlNA/zh-cn_image_0000002748609819.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A671B513891C1963405F945483E660BD07A983F2F52987E13F93BA0975D20A81)
 
 5. 填写元服务名称。 元服务名称默认为创建元服务时设置的应用名称。若修改元服务名称，元服务名称必须满足如下条件：
 
@@ -29,5 +29,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WERTgxc8T4C4sVAEGPmH9g/zh-cn_image_0000002718929922.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C5F54EFD901488B10A504D9896FD4AAD870DA1896936425DA03C7944DE10A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WERTgxc8T4C4sVAEGPmH9g/zh-cn_image_0000002718929922.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CE6A09C46C266136B38589C483C25B387BB1087C51463502509B1CF39896F22)
 

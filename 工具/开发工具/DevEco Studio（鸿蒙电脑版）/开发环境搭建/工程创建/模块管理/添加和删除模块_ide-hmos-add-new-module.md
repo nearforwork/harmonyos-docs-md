@@ -21,7 +21,7 @@
      * 勾选（true）：可以被其他应用/元服务调用。
      * 不勾选（false）：不可以被其他应用/元服务调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/eKWoL7CET_K3BzfJvuSryA/zh-cn_image_0000002838446989.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=93348298DC12B438382CE4785247BDD2C69A770F7DC90EAA55FB71B64FBAACEF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/map2eiWHSd6oponkmL04Dw/zh-cn_image_0000002838446989.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D87900637CFABDF15842140DCE8519BA157D428C5165ECEE0BDBD507CEC2E9E "单击放大")
 3. 单击**确认** ，等待创建完成后，可以在工程目录中查看和编辑新增的模块。工程中所包含模块的信息可以在[build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app)中modules字段进行配置。
 
 ## 删除模块

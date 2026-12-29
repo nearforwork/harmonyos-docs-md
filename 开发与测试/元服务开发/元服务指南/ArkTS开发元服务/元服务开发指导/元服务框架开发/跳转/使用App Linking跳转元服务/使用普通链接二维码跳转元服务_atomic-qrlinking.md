@@ -55,13 +55,13 @@
 ### 将元服务关联二维码链接
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
-2. 选择目标元服务后，左侧导航选择"基础服务 > 元服务链接"，进入"元服务链接"页面，点击"立即使用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/w1CjAVL9RIe3UijIoP1Nhg/zh-cn_image_0000002779725507.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D091EDA619BEEB0B1DFF8FB3103047EE4258C3677043D3359057D1CDB2444F7)
+2. 选择目标元服务后，左侧导航选择"基础服务 > 元服务链接"，进入"元服务链接"页面，点击"立即使用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/zjwK3qo2SOuKoogMQ00VOw/zh-cn_image_0000002779725507.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ADA32345BF9A6636E348F5F6B4687B32B0970D67604E81E30AEE8723151057C)
 
-3. 点击"元服务链接"首页右上角的"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5GGIN_KwRWSnAgFbpEsvxg/zh-cn_image_0000002779605365.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B839507DF3F96E2E3ED6129B892517F6C8814046D2A20207F81095CC2CC4BE)
+3. 点击"元服务链接"首页右上角的"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F0ws1rF_Rgu7IHbBjA-NDA/zh-cn_image_0000002779605365.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD3321FAD15D21E215710B766073E2AD663671E292C069F034F74D09B45D35A)
 
 4. 创建元服务链接，点击"保存"或者"发布"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/tDZHVckcRzOGEnWdugYezg/zh-cn_image_0000002521580436.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0522B76B017B76FC1A6312AC3EC2BCD2064669E67898A9A0F47557F68DD3889F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/qCBqs-wtRBajg9qccbi7EA/zh-cn_image_0000002521580436.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=079A47BE3FC8BE162929A79B5FC34E9743F0D9F6531774D935A0179D31AA696D)
 
    |参数|说明|
    |:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -80,8 +80,8 @@
      >
      > 如果您填写了测试链接，可以通过扫描配置的测试链接对应的二维码，验证是否能够成功跳转到元服务，以确保元服务页面的路由逻辑准确无误。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/37ulNKxrTkuj_FKQ8BCUFg/zh-cn_image_0000002521420442.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED042408ED31D6B7760D8D6B791D38544C4A055EDF45C8EE0B6E9BC1E6639776)
-   * 点击"发布"后，元服务链接会立即生效，您可以[查看元服务链接](#section1622082711157)或者[修改发布态元服务链接](#section541460111110)，但不支持删除。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/rOm8lEWtQzqING8LJDSYMQ/zh-cn_image_0000002521580438.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=874773BDD791D9A4983F85146FCD45A486D639AFF6A1EE9B11C02654619B38D3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AVQk8Gz5QxOwk6Boqfjxfw/zh-cn_image_0000002521420442.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0D178B418DD9A6709046F18FE043207B25A0078B9C77FAC79BAFD78BE2943E)
+   * 点击"发布"后，元服务链接会立即生效，您可以[查看元服务链接](#section1622082711157)或者[修改发布态元服务链接](#section541460111110)，但不支持删除。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_l9t0z5YQd6XSdNC0urd9g/zh-cn_image_0000002521580438.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD3DD7DD9B8FF5905B2EEC8CB724E8A1161E29255FCC41D92339C04CE3C6364B)
 
 ### 查看元服务链接
 
@@ -89,36 +89,36 @@
 
    支持在元服务链接页面的搜索框内，输入链接名称或网址可以进行模糊查询。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ueJ2VV2YRGygmpALYGs97g/zh-cn_image_0000002521420444.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA9127ADCC34DD5EAD741ECB65E574E6A2412EB75E9424D67D10B71F9F572B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/2ORN5nGjSVCsO7rliN0aPQ/zh-cn_image_0000002521420444.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF5716BAA439B5809BBE5AF5FCB246790FA9BC377BDF2E5183B3EFD1307A53C)
 2. 查看元服务链接信息详情。
 
    点击目标元服务链接"操作"列的"查看"，即可查看元服务链接的基本信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/t3cNgNkOS0uuB6wm2SpRBg/zh-cn_image_0000002521580440.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=532EEAAA59EE7E9F56CE121E8F7FBFBE83D66FECB8556AD5D6ADC0F812E55A72)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/sEeIVqDrTlOJZvTo2_N01A/zh-cn_image_0000002521580440.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC07229AED0262A2964D0C8DCDA3A89B59E7BE9260DD08458E68D7345A366C31)
 
 ### 修改草稿态元服务链接
 
 点击"操作"列的"编辑"，可进入编辑界面进行内容修改，完成后选择"保存"或者"发布"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/lSB4BuMgQo6EA9q612w1fQ/zh-cn_image_0000002521420446.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=491D10EEBB533EB143CEE772969A29C9DB9F449A448DAD7A1DB0B3A48F4C0322)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/mlkC1scpQk-cRhSzLzEDXA/zh-cn_image_0000002521420446.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA4CCD586E972A1BAAF755D08DEEDF9E62B93282615F5F6B9477C794200F057)
 
 ### 修改发布态元服务链接
 
 如果您的元服务链接状态为"已生效"，则支持编辑操作。
 
-1. 点击"操作"列的"编辑"，进入编辑界面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/W3oMm6cJSC65kPaA04eAfg/zh-cn_image_0000002521580442.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB13F75D73100D7E9AA87404F613195F45EA4AE5DDBCD530F8F0CC964B141B3)
+1. 点击"操作"列的"编辑"，进入编辑界面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/M-isKfAwTeWWCMLT152v6w/zh-cn_image_0000002521580442.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76F18E93B3C310BA94C1A8131A2009DBED2CAF3F2733BA691E6B45F670951F4)
 
 2. 修改元服务链接相关内容，完成后不可保存，只支持点击"发布"，发布后立即生效。 说明
    >
    > 仅支持修改"自定义参数"、"链接匹配规则"、"测试链接"和"前缀占用规则"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3RkBleRLRRagIXjFmWedrw/zh-cn_image_0000002521420448.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE3E2C06AEEBE0F64FF3DF4608DA7C4D4817F32302EECF4ADDD96F87CCCAA99)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0yBAHRoSTKeLi38z65D1xg/zh-cn_image_0000002521420448.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=09228FF4D36954B556C65ACF8B790A48DC5943368DFDB9817C150096BB575133)
 
 ### 删除元服务链接
 
 仅"草稿态"和"已失效"的元服务链接支持删除，点击"操作"列的"删除"，在弹框中点击"确认"，即可删除元服务链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/vduYL9Z1Q_S7yEapZzzcXg/zh-cn_image_0000002665896993.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FC9B5B3FE94055091C6DEF070E3FF5F68928CD0867DB4CE1F0DE4D77B3B6B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ev6PR6FtRWmzeSWCjP_YIQ/zh-cn_image_0000002665896993.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D94BC011361B5AAE3147B1E5A60EBE3EC2143A3413864C7FF570B459C53F1EE)
 
 ## 使用普通链接二维码拉起元服务
 

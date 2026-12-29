@@ -1,5 +1,9 @@
 # 版本说明
 
+## DevEco Studio 26.0.1 Release（26.0.1.460）
+
+* 工程级build-profile.json5文件的packOptions下新增installerMode字段，用于指定构建APP时，是否产出本地安装应用包，本地安装应用包不支持上架应用市场。具体请参考[工程级build-profile.json5文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile-app)。
+
 ## DevEco Studio 26.0.1 Release
 
 * 工程级和模块级build-profile.json5的abiFilters字段支持配置为armv8m或riscv32，仅支持Lite Wearable设备使用。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cpp)。
@@ -194,7 +198,7 @@
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k0dNS49fS7qL_Q-NhrBA3Q/zh-cn_image_0000002838591807.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E5761D12D2562A9E7B37A62E154B6DAAEF561F69BA01F47472B8FE80A7B9A89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/YugOX-M_QnSFghddzqEjwg/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=06DEB473869FC7A1BDB9ABF0D133ED8AF2D3AD4EA7A6BBFF7608467634F3EA5B)
 
 **适配指导**
 
@@ -221,7 +225,7 @@
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3uOFOiWISYKSPLuDU2awhQ/zh-cn_image_0000002810591892.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31916CAA6696964820C47589D40E9D65CCC8D82DDFACA1790DF3B2A61224D88 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ToSLtLGJSu2aJTdQTbHbWQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9B0E8FB67ED4E6C30904A389C58ABD7A64B0B016E28889157D57D1E7B0732C "单击放大")
 
 **适配指导**
 

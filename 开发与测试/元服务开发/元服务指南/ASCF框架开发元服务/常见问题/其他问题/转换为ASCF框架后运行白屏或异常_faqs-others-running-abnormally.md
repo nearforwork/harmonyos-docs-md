@@ -20,10 +20,10 @@ ASCF对比小程序有一些已知的不支持的接口，调用后运行会导�
 
     2. 点击DevEco Studio底部的Log。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/PmQPFBIGQMG8RRcs1X6lvg/zh-cn_image_0000002835582933.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BD3AC018062FC1D71ADD24E77D2C0E419F49AACF6EAC93D98EDA35193D4BC3 "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/DBUaZ4gvQL6Y_6tu1COBFg/zh-cn_image_0000002811005718.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=75135C91F163281B84D89CB92CF8EC7DF6073E4B4347A6016371CC45A3CFF7DA "单击放大")
     3. 在搜索栏搜索JSVM，根据报错排查代码，比如根据Cannot read properties of undefined (reading 'height')排查height。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/uNZ2GpYvSeuOxBV1PUiynQ/zh-cn_image_0000002807143288.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B51C37137E6534253FC5DCD1DB2F143254B5E80DEE569499DD6F73C4957E79C "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/cEslLz6CSp6x-BrWE5MblQ/zh-cn_image_0000002811165688.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=7216CAB975E43BAC6BFDFD9BF5621A8C483E228B56F4973BB470BA05BD3D5C9A "单击放大")
   * mock具体参考示例代码如下：
 
     ```js

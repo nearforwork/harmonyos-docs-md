@@ -4,7 +4,7 @@
 
 横幅广告又名Banner广告，是在应用程序顶部、中部或底部占据一个位置的矩形图片，广告内容每隔一段时间会自动刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/sTtMsQ0uRpqHfcNisSK9yA/zh-cn_image_0000002834388363.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E34B13947D6295E7B2B0E4B8C470649809BE2177D222DD82B4A09F31E6F30A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GuihGI__SzOmtevEt7pWbA/zh-cn_image_0000002810367126.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=C43F20824A7D7205417647928C21E8EF112581561D9A33B478598B75FECBB58F)
 
 ## 约束与限制
 

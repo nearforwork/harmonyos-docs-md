@@ -6,7 +6,7 @@ Entity窗口支持实时展示被选World下的所有Entity列表，同时支持
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/hvdOgdF9SO6x2Ntnka9qyw/zh-cn_image_0000002526382741.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4650F7CCA0BD25547435CEA46C19DB2E1124A21E5A59B624BAB2D804F3D844 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/hvdOgdF9SO6x2Ntnka9qyw/zh-cn_image_0000002526382741.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B0176953CE9906CBF0484C1F683F23119C9AB1934B491E7011152FD31BFAFA "点击放大")
 
 |界面|说明|
 |:---------|:------------------------|

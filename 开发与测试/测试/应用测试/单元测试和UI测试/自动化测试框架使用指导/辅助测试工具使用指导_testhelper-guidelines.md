@@ -10,7 +10,7 @@
 
 testhelper功能架构设计图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/AtVkXqi8RiGvVYNIXRV_yA/zh-cn_image_0000002701800954.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65BEFCAA92E3CF3324CBA9C10A63DF4972EB43F97611F43B3DC1197599F632D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/AtVkXqi8RiGvVYNIXRV_yA/zh-cn_image_0000002701800954.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A1DDA6D8ABE85517E8DD21EBF23490A0EC7F7DF2F3DE29C118BAA4B086C786)
 
 testhelper分为命令行工具层和核心能力层两部分，依赖底层系统服务提供功能支持。
 

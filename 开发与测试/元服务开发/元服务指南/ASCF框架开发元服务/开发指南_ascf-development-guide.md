@@ -10,7 +10,7 @@ ASCF框架支持复用小程序代码资产，支持通过转换工具转换为�
 
 通过小程序转换成ASCF元服务的流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nZBoKjitQky74rqUsg8Ilg/zh-cn_image_0000002807143274.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B9CC0097DCA7DFAAF60B1828B935D273EAFE2D5457AB62CCAD5B296F046569 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Ogwl7frAQTaX8pUvUEmQzg/zh-cn_image_0000002811005704.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52CB7365D48B7365B126E0E5356E42643C60ADE2648BBAF0CEEF7ED6EF16DAF "单击放大")
 
 从小程序转换到ASCF元服务后，需要对转换后的工程文件进行处理：
 
@@ -28,7 +28,7 @@ ASCF框架支持复用小程序代码资产，支持通过转换工具转换为�
 
 **图1** 转换报告位置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/gMsMJ7UwQj2yoBqf_K__pA/zh-cn_image_0000002807303208.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CA70F4164563B8E76E961AFD1C8BC3E1C84A00ADB210189A403CB47B6AE263 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FhJBTBV4RIGZobRRozavwg/zh-cn_image_0000002811165674.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FCBAB3217A32F950FF7335A96D5FF093E853A1EC51F57C94A39EE63F0A8A76 "单击放大")
 
 具体框架、组件和接口请参考ASCF的[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-references)使用。处理完transform.log文件中的提示信息后，还需要作如下调整：
 
@@ -61,7 +61,7 @@ ASCF框架支持复用小程序代码资产，支持通过转换工具转换为�
 
 三方平台通过框架适配转换为元服务的流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qPQyzYRgTNObJM5WmDSo-Q/zh-cn_image_0000002835422939.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=897A0957BA639E8C52D4CC569ACBA20084EABCC8C38ECEDDF0EC5F4171CADB30 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/wnofreSjRMyppb0zqBjQng/zh-cn_image_0000002839125591.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D3564564A267B2F42B80678115C5F9081D971271B93B8263FBAF8116071530 "单击放大")
 
 三方平台代码导出ASCF框架源码，由三方平台自行处理。
 

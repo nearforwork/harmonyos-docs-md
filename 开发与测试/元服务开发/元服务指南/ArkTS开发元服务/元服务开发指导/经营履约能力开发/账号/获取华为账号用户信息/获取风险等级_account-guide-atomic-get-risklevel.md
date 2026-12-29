@@ -24,7 +24,7 @@ Account Kit提供的风险等级如下：
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Okb_nuElSSe6ZpMJMyoxfg/zh-cn_image_0000002834468351.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=575CF26341F4B30538F183F8B70C94D1A7F15444C17CCD91EF688D2ABAB91275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/i43VGH_jTySIpa8OgNv25g/zh-cn_image_0000002810527112.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=562755DBE0BB1CD71C8BE5F60BB3E30F12F4AE20062D6C1180F7C6D7428EE5D2)
 
 流程说明：
 

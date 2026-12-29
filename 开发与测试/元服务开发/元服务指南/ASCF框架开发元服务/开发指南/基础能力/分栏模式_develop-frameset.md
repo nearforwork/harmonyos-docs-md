@@ -20,7 +20,7 @@
 
 ## 分栏结构示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NtKt-k8nTPyB4LM_eQwlBw/zh-cn_image_0000002807143276.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A3DFB82A76297416C98B3CFF4233F0D1B159A082B5BFA9D8CBCFB361D86EA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/EW0TFH-VRkOo7KIj-qZiiw/zh-cn_image_0000002811005706.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF5E459F1C3989480DD95A412EC238BA78E28AD9B3E9A79BF588931E4DD45587)
 
 ## 支持的设备与窗口比例
 
@@ -91,7 +91,7 @@
 
 当右栏无任何页面展示时（如元服务刚启动、仅有一个首页），右栏会展示默认占位图。开发者可自定义占位图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/4wiZx5qdQJyW0f9R3aWYSA/zh-cn_image_0000002807303210.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ECD809591A7D90F993CCCFE2303C2FB7D59E5D569E0FF9818B3C5C948A02663)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/N7Ec5TyCRTWbY_NWKY2JYw/zh-cn_image_0000002811165676.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=71116C231D3D2AD3C443B42EA225575F6EB5F168D8156FB1FD48B308E9B49985)
 
 * 文件路径：frameset/placeholder.png
 * 展示位置：右栏正中央

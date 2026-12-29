@@ -10,13 +10,13 @@
 2. 左侧导航栏选择"分发 > 应用上架 > 应用信息"。
 3. 进入右侧页面的"应用分类标签"区域，根据游戏玩法选择游戏分类。 全部游戏分类请参见[游戏分类](https://developer.huawei.com/consumer/cn/doc/classify-1#section1276035018285)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/IYHJsnyGTxexPjjJzclElQ/zh-cn_image_0000002718930062.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=148AC547F1097AD12E340D169870AE5D234DC4FB800FBD09A23981B4E9B1E31E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/IYHJsnyGTxexPjjJzclElQ/zh-cn_image_0000002718930062.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE74A049A750ACFBC129206F6A2D68326A2324476CE2EB8E06F4AAAC68469D7)
 
 4. 根据版号类型圈选"休闲游戏"或"网络游戏"：
    * 休闲游戏：主要指以休闲娱乐为主的游戏，如休闲竞技、体育竞速、塔防、沙盒、模拟经营、动作肉鸽和独立游戏等。
    * 网络游戏：包含多人在线实时对战或协作的射击、MOBA、角色扮演、卡牌策略、战争策略（SLG）及二次元题材游戏，具备社交、养成、PVP/PVE等玩法，强调联网互动与持续内容更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/EHiIWdMQRu2r0g5O1qLd_g/zh-cn_image_0000002748529887.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F49CFBDB947DD5740A2542CDFFDBB3319ACD61818683C6E538B630DF09C88AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/EHiIWdMQRu2r0g5O1qLd_g/zh-cn_image_0000002748529887.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1CD77A6149E7BAC42544BEE1B722F3F808B2E0538E78DB7C18EDDBCFC24063)
 
 5. 选择游戏标签。 点击"管理标签"，请选择与游戏内容强相关的标签，最多选择5个，要求至少选择1个与游戏分类相关的标签。
 
@@ -27,5 +27,5 @@
    >
    > "运动手表"仅需设置分类，暂不支持设置标签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/aJQOqyzvSP6KVFMhMonkNQ/zh-cn_image_0000002719089986.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DF98147CA02F2AA7BE5CCD3AF01CBD8BECDD9532D0AC2716A96AD55C0ABCAC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/aJQOqyzvSP6KVFMhMonkNQ/zh-cn_image_0000002719089986.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F466FE54ED9E5567A2D540268EA3860D82998EBCD857DBB38A924EDFF0A54E62)
 

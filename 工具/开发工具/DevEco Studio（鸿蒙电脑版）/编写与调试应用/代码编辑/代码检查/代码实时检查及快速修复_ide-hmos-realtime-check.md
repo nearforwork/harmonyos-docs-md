@@ -8,11 +8,11 @@
 
 鸿蒙电脑DevEco Studio支持快速修复能力，辅助开发者快速修复ArkTS、C++代码或资源文件问题。
 
-**查看告警信息：** 点击编辑器底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/LrTVJi4pSKykMRVNe2H-MQ/zh-cn_image_0000002838366993.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF7A14E01DC95C0AE2571461BC6238D2CC8B3EAFDE4E95CA3103804ABFA87BCA)图标，打开问题工具面板。双击对应告警信息，可以查看警告的具体位置及原因。
+**查看告警信息：** 点击编辑器底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Zalre-7lSpSUBWIKSH0KNg/zh-cn_image_0000002838366993.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBEE92E0F8CFA3ED9EC8EB26C6D816D87A2D8E348C8C0D6E8976A9505C0A954)图标，打开问题工具面板。双击对应告警信息，可以查看警告的具体位置及原因。
 
 **快速修复：** 将光标放在错误警告的位置，可在弹出的悬浮窗中查看问题描述和对应修复方式。单击**更多操作**可查看更多修复方法，或是当页面出现灯泡图标时，点击图标并根据相应建议，实现代码快速修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nj2MVMqPR4eNg7ksGZ1Ksg/zh-cn_image_0000002810167068.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25DC40CA1197D4415E137C0333060460B5F887CE8D823D5D1690B8A86F0FBFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/kyhCCrnVTVKPY8y_SmMtBw/zh-cn_image_0000002810167068.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1F48D03533B87AE6EF2353259CF63B4293C540B8479C4BCBA4BB24712D0F73)
 
 ### ArkTS代码快速修复使用演示
 
@@ -20,17 +20,17 @@
 
 * 光标悬浮在未引入的变量处，点击灯泡图标，在下拉菜单中选择**Add import from XXX** ，完成导入语句补充。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/J9hexBACT4egpJ6ADdJKPQ/zh-cn_image_0000002810327058.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DA200AB083077BC871D9774045524962B2E3CAF263F9BE9DF9F5DB52180937)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/THB3SOWaRaOl5hjXBf3wNQ/zh-cn_image_0000002810327058.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F76402177C31791E99358FD11DFF2303E5F615EB24A8DBB4C2890B3B63B179)
 * 光标悬浮在拼写错误的变量名处，点击灯泡图标，在下拉菜单中选择**Change spelling to XXX**，自动修复拼写错误。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SeoC1z3FQs6bpGuISbmB9A/zh-cn_image_0000002838447001.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=389280DAA38F778172FA4E00157D71C4C89E3BA1F45254F990F02F3D36AF2145)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/UdUqigCyTmGV1nsFOgeS6g/zh-cn_image_0000002838447001.gif?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E11A38E14A49CBF3706C89E46967F6E930BDCA13DB63F5D4E065DBFBECA68BA)
 
 ### .json5文件快速修复使用演示
 
 * 在模块级build-profile.json5文件中，当输入错误的**apiType** 时出现快速修复提示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ssOyp3vwSb2IaDCzCSwsrw/zh-cn_image_0000002838446997.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6FE4B9B2DA2CB09212F79CDAA5A7181785E14961E66F8CD0B1163302FD9238)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/i7Em4Q3yQb-wSJdw3z7PDg/zh-cn_image_0000002838446997.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A7DD352E7B55EF50C51CE75286C1FF9D0153B4DA35C2A8D37A9F3DD73D1791)
 * 在工程级build-profile.json5文件中，当输入错误的**compatibleSdkVersion**版本时出现快速修复提示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/D486q9iFQt6Hl8PlZPZQVA/zh-cn_image_0000002838366987.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7885584B7EE31A9BAD815AE3A8666067E83C90965AC47E6A90438BCEFB674C07)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/V7OLjQi7SeSKH4JqciAFug/zh-cn_image_0000002838366987.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE664C2E743433B841A4391AA0BDCFD0C083B5C51C3143CDA3328BE63982D6E)
 

@@ -27,7 +27,7 @@
 
 可以根据所需功能选择性的进行初始化操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/d8seeLawT-acTWEiWQlNCw/zh-cn_image_0000002405835705.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C5C1B20134A0B35FBB6E010CD89D5429B9A18A94AC44923FE7C8DD5AF050D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/d8seeLawT-acTWEiWQlNCw/zh-cn_image_0000002405835705.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=30AF69C4BC3ACB84E2213C2F328A72156AA03D58188BB896CACF159F52FC342D)
 > 说明
 >
 > 当您使用团结引擎完成功能开发并准备打HarmonyOS包时，您还需要进行相关配置才能打包成功，具体请参见[打包](https://developer.huawei.com/consumer/cn/doc/games-guides/games-export-csharp-native-0000002359547198)。

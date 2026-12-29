@@ -14,12 +14,12 @@
 2. 左侧导航栏选择"分发 > 应用上架 > 应用信息"。
 3. 进入右侧页面的"可本地化基础信息"区域，配置语言。 默认展示创建游戏时设置的默认语言，点击"管理语言列表"，在"语言选择"弹窗中勾选需要添加的语言。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/QLHmfshwSquABnNuz-ySNg/zh-cn_image_0000002735472502.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4194263BFE8E01973598B7710636F8E330ECA37C5F51D9B538F4DB8D28A6C0B5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/QLHmfshwSquABnNuz-ySNg/zh-cn_image_0000002735472502.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89DAF3237A2B55C1FF765E953ED0673CC85F71E69102E31CA33D4EC4C8B26C7)
 
    当您配置多种语言后，您需要在"语言"下拉列表中依次选择配置的语言，为每种语言配置对应的游戏名称和游戏图标。如果您没有配置，则系统将使用默认语言配置的信息。
-   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Tt0RdurrSVemSiqqsBSHow/zh-cn_image_0000002718929360.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A02A4C415D47B481043D394E712B5F0AF246A7687D4F4A40DE7EDBEB2DEC43)
+   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Tt0RdurrSVemSiqqsBSHow/zh-cn_image_0000002718929360.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B675B94578F16608FF433FCF54453FBCCB6AAB18CE7F0EF279107086F80629)
 
-   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/DsTQqvY7SEqF9SwQwwnBXw/zh-cn_image_0000002718929362.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A332FBEA19213FD906381ECD19C0FC6B12051845424941C570A070086C16FF95)
+   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/DsTQqvY7SEqF9SwQwwnBXw/zh-cn_image_0000002718929362.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F3B9418D332091578D3E50F51975C2D720CAFFA1B3EB916322570756CD8D25)
 
 4. 填写游戏名称。 游戏名称默认为创建游戏时设置的游戏名称。若修改游戏名称，游戏名称必须满足如下条件：
 
@@ -34,5 +34,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JlvK28cjSLG4Q3P_hzQq-A/zh-cn_image_0000002748529185.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=285464E63E66FD7BD9938BC509479C8DC8F2D2C5C299F32760014BCAB2E27FB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JlvK28cjSLG4Q3P_hzQq-A/zh-cn_image_0000002748529185.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6DC7623948290F43BC5C9E5E70A893C086F1CF78AC86532017E41F10438BCB7)
 

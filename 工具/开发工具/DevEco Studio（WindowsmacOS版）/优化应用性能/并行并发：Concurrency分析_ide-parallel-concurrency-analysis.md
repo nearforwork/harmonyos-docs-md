@@ -19,35 +19,35 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 
 1. 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7dwltL4zRiydROTHo8otjg/zh-cn_image_0000002810592124.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D16CF1A43544A11920BC71C77045500611486194C51AC464EFA59CE717F1ED "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Y-iCi4_FTKqb8bdAh_EE8A/zh-cn_image_0000002821823699.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD9CA7FDACA6D87FF85394B2CDA24B45D35E81EEB99215508404E571DE717FF "单击放大")
 
 2. 框选子泳道中某段时间范围，详情区会出现该时段内，泳道对应执行状态下，并行并发任务的统计信息。
 3. 点击Task Name的跳转按钮可跳转到对应的Task泳道。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/BqrpWDDrRUufJygTXRLN_g/zh-cn_image_0000002810592126.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FABCD88FBD9B4630EA59170870C25A28F557F209A0522CBFDAE6DE81F997582A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/jgUzTFL4T8iAitK9X-Ufzw/zh-cn_image_0000002793023746.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9763FFDE1A4264696B1F24529FB36FBBFF993C3F6FC3DF8EECC2429B3DEDCA02 "单击放大")
 
 ## 查看某一个Task的所有状态
 
 1. 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/IiGWNMmJT6-73La4uo2QHQ/zh-cn_image_0000002838712055.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=797033CDFD8E30182292CBC749CF4736EA366429A6598F8C2F408428425D2541)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/iSsdkxGYR_27ql7CzMZVcg/zh-cn_image_0000002793023742.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4118901F54AB38C796F4A2263868368B54A25E515C6F9D6B944002CB69E06CBE)
 
 2. 框选子泳道中某段时间范围，可以看到该Task在框选时间范围内的任务状态。
 3. 点击Task Name的跳转按钮可跳转到对应线程的泳道，可查看在该Task执行时间范围内，trace文件的打点信息，反映的是线程该时段内的函数执行情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/CsiaMBV3R0m2c8r3NHez8Q/zh-cn_image_0000002838712057.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1883FB1D152C4CB3012739022EEE93FCF4FACD94D98D77BAD6372B35180AE3CA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/0OKAzA0ET6OQbb7h0Wr9Rg/zh-cn_image_0000002821743687.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F3DF4B45B6F23BA4997014D0709A57548229988F4B66D6A7B55A7AD24F33B0 "单击放大")
 
 4. 展开**Async ArkTS**泳道，可单独查看ArkTS异步调用任务详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5r0xClNcTLKcsdxaui5w1Q/zh-cn_image_0000002838712061.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=25F118D1279516FCCBF6104EAED0358E8C2CDE6D212147374B32249C5CA7178A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nOTMSipwQQS3GPEId1C7QA/zh-cn_image_0000002793023748.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A6787BCABCD4275A4372C3234B3319A0D4416F66C9CFBAC5621AAE90A33F47 "单击放大")
 
 5. 展开**Async NAPI**泳道，单独查看NAPI异步调用任务详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/QklTvz-NTGCVwbWGd9SkMA/zh-cn_image_0000002838712059.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93CB22F380B5989658FE97FBFF8841581FDA0CEEC89DB53492302592303B0E4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GsIFhLLHTK-p3jtBbGJY2g/zh-cn_image_0000002821823697.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B4FA879FACAC89859908388805FEEB7C465206791C9871BF5E6D209D1BEAA2B "单击放大")
 
 ## 查看Task的某个状态
 
 点击Task子泳道的某个执行节点，**Details**详情区里会出现task在该状态下的详细信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/u6jmDJFmQRWbAkQEPRnsVg/zh-cn_image_0000002838592039.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C077EDBA551E10AD111EDF302D3796997970FAF6C9BBBC6437F92507C1ADC294 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/zpXcdnnnTYCiOhHGVLRKXQ/zh-cn_image_0000002821823695.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=84FFF205094D3ED3FDB67DA678B36DEE8ABE9CFE5D0CA112598B8B70AE793737 "单击放大")
 

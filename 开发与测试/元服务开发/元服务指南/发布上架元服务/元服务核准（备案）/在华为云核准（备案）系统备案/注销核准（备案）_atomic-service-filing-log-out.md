@@ -6,12 +6,12 @@
 
 1. 登录[华为云备案系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，左侧菜单栏点击"我的核准（备案）"，右侧页面点击"注销主体"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/5m6O68WyTfimqGQO2KYl-A/zh-cn_image_0000002276580854.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1303F3B34C3ED3E0FFEBBDF35003D0C8E9806138854B11F4DDFF55ACDC039E4B "单击放大")
-2. 在"注销主体"页面验证负责人的手机/邮箱，且选择注销原因后点击"下一步，提交审核"，在弹出的"确认要注销主体"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/O8g5_olzTImF-bzIh6Bw5w/zh-cn_image_0000002276524010.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=13FEC41C17007D8ACAFA02917524F06AF7406F44D668B014540EBED4DCA581D7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w04I9POGQYm1sfWc0VpWrg/zh-cn_image_0000002276580854.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EBD9A155E5C41F87276CDF657813926ED413955FB42B80A35A46188A88D116E "单击放大")
+2. 在"注销主体"页面验证负责人的手机/邮箱，且选择注销原因后点击"下一步，提交审核"，在弹出的"确认要注销主体"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Hpwi-tnwQ7ixCLN2m7ronw/zh-cn_image_0000002276524010.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF304B762E3ABF3D93B3F7FBD4291C8F8B9EA01A607CBFF3357533D485F1CCDD "单击放大")
 
 3. 提交申请后，请前往工信部网站核验短信验证码，详情请参见[工信部核验核准（备案）短信](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-service-filing-sms)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/h4AwN0MNRVikrXi4T-hOfA/zh-cn_image_0000002311253649.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE998DC5F5DC7ED3DDBF9CB54D169EA7528FF943BCA3A3DE8F3655997821D71 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FYu3ox-FQAKnx8ewIkvjxA/zh-cn_image_0000002311253649.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C503A328D63084B8F0445563C22D2605245FA5655F796E53AFE3D09F6629A46 "单击放大")
 
 ## 注销互联网信息
 
@@ -19,10 +19,10 @@
 
 1. 登录[华为云核准（备案）系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，左侧菜单栏选择"我的核准（备案）"，右侧页面选择"更多 > 注销互联网信息"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/wBT6CvHFS8aWTJmZKIxsNw/zh-cn_image_0000002311140605.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A981FF5E7FE35456E9B0EF5593E404E9E48AF847657F4641E260808EBEB2806 "单击放大")
-2. 在"注销互联网信息"页面验证负责人的手机/邮箱，选择注销原因后点击"下一步，提交审核"，在弹出的"确认要注销互联网信息"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/6DukuhxoShmcpZC6brxD4Q/zh-cn_image_0000002276580918.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E981E819FC0D6CFAA445B4E88569567DD5AE036F238B1BBF191A4A8EA7738BDF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rOjjp0d-Slqa2p-foc0FFg/zh-cn_image_0000002311140605.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=7439C715D21A0AB0A21EFE4003EBDBBC29BB660938B3D6A87FE963C777CE755F "单击放大")
+2. 在"注销互联网信息"页面验证负责人的手机/邮箱，选择注销原因后点击"下一步，提交审核"，在弹出的"确认要注销互联网信息"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/5odBIzH-QyCFANT5j5yWoQ/zh-cn_image_0000002276580918.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F77A449D7071642609B677F3B6BC380FC2A7B0075B262E0F7563ED6D34E3E15 "单击放大")
 
 3. 提交申请后，请前往工信部网站核验短信验证码，详情请参见[工信部核验核准（备案）短信](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-service-filing-sms)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZQYNmUH_Q3iQTNgrFIGxbQ/zh-cn_image_0000002276524074.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57563A05828E4A699BDB1381107CCFC1EF817B721A240B9C5C07D9F76E640B4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wgkOGEt9Spmy-niaFJ2FCg/zh-cn_image_0000002276524074.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=098B400978F8A852257C1CFA94AE9EEB1E65A22C34D7036848D5FB611350AF76 "单击放大")
 

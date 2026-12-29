@@ -2,5 +2,5 @@
 
 项目是HarmonyOS 开发者中心资源的组织实体，您可以将快游戏的不同版本添加到同一个项目中。若您的快游戏需要使用账号、支付、广告等华为服务时，您可以前往HarmonyOS 开发者中心[创建项目](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createproject-0000001100334664)，并按如下步骤添加快游戏，详情请参见[创建快应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createrpk-0000001912713192)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wjnCiBG2R1WloMLWt9EPeQ/zh-cn_image_0000002455322802.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C17F3169A32B1DB7F15AAC5AFA442922197FCF38F08E18A76A126FF66048C84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wjnCiBG2R1WloMLWt9EPeQ/zh-cn_image_0000002455322802.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=824EBCA20C3FE3A213A3B661630E174C0CFD78A3339639E11D4DECCE342FEAD9)
 

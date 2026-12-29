@@ -44,7 +44,7 @@
 
 快游戏调用qg.loadSubpackage接口下载rpk中的分包后，调用onprogress监听下载进度，发现无法打印onprogress回调进度。引擎日志信息如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7w-taG8NSv-OhqHFvlnQPw/zh-cn_image_0000002757795986.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13D7AD3D8DA2A2E797036175C9B16058D8564EB85A94136CA09A4CA08EBB2A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7w-taG8NSv-OhqHFvlnQPw/zh-cn_image_0000002757795986.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=97533F5CF888E8D51E27258E538F26DC996C751589867637E671CBD47793B8F8)
 
 **问题定位**
 
@@ -62,7 +62,7 @@
 
 按照[要求](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-subpackage-0000002317894828)分包，上架后由华为服务器进行拆包，且单个分包足够大（建议在1mb以上），则会正常触发进度条回调。引擎日志信息如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wojj2BcJQPWd8f5gRaVa2g/zh-cn_image_0000002787354763.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C139682A2E3B3C0F95250BEE09057603959D00351BCDCF11BB516939E048112)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wojj2BcJQPWd8f5gRaVa2g/zh-cn_image_0000002787354763.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB52DB29CA4921DCDCA3BAD6BED15091F876731649D712A26AFD49041CA4A24)
 
 ## 快游戏中使用分包无法加载资源
 
@@ -157,14 +157,14 @@ else if (this.currDate.type == LoadingType.TYPE_6) {//加载皮肤
 1. 游戏未使用分包前，能正常运行，说明分包资源本身没有问题，和加载资源代码本身也没有关系。
 2. 分析如上日志，分包都正常下载，但是加载资源没有成功，由此我们需要抓取logcat详细日志作进一步分析。 如下日志显示：分包下载的js代码均不在app的包里，后面又出现"filePath is invalid"，据此猜测系统进程没有读取到这些js代码，初步判断加载失败和引用代码路径有关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DpII2gceTPupOAd0_DnOtQ/zh-cn_image_0000002787234965.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD14C9030A888E0BB1ADC444A47B37B0B3F40D252DA6029CA11BD798A04CAE78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DpII2gceTPupOAd0_DnOtQ/zh-cn_image_0000002787234965.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DB675DCAD08C34C6032BC15AC8AE1AB962AEDF1A6430EC73502BBF6CC1F1CC)
 3. 排查rpk中对分包代码的引用。 分包体如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/D-x0gsPYSVaLdVsI6WRuzA/zh-cn_image_0000002757636102.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0098E0A297CB65E335E05FBDDF0EBFFB8C9110A39B067B8CE0619FDAFB250A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/D-x0gsPYSVaLdVsI6WRuzA/zh-cn_image_0000002757636102.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=564EB0100207705BBFAF50C9421EF6269ED140A336AEE4C281006F8480F0E788)
 
    分包入口game.js代码如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qiuTMg1-SZas22Ln7Kz1yg/zh-cn_image_0000002757795988.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D258D6CCC54A0DF53F411886269BF23BB902EC0A00863F8C40C8931910E79B12)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qiuTMg1-SZas22Ln7Kz1yg/zh-cn_image_0000002757795988.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AE7A3C90350829F12774C1DC0A015F6B2DE5FD09763645BE03C9BDDA498692)
 
    最终问题定位为game.js中代码引用路径出错。
 

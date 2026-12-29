@@ -17,20 +17,20 @@
    >
    > 登录工具的华为账号需和连接设备上的华为账号保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/2XA0ggIQRum0YiYwrGaEvQ/zh-cn_image_0000002827197333.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C5963B3CFA08591A0137C0D6CE2BD033C6EDA35770BE6C102B925060642990)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/2XA0ggIQRum0YiYwrGaEvQ/zh-cn_image_0000002827197333.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C78D53E5DE1BDA07605594628D6FF4A3717A14959926FFCE34E4599D04F0A82)
 2. 在工具向导界面点击"打开项目"，打开本地快游戏项目文件夹，并填写快游戏**APP ID** ，点击"确定"。 说明
    >
    > 项目路径中不允许包含中文字符。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Sz4HASSrSyqa-iVBFAucBA/zh-cn_image_0000002827037395.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B7BCB57D0AD35E4ED33F166888133CAC1EBA4DBD4EC7A1A2DFA063E0BFF2BD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Sz4HASSrSyqa-iVBFAucBA/zh-cn_image_0000002827037395.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B31F56F39B31945F5B75DF2BA19645A038A9AF4EDA5D29985220EEDB380706BD)
 3. 若项目没有签名文件，在工具菜单栏选择"工具 > 生成证书"，生成证书文件的具体步骤请参见[生成签名证书](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-tool-sign-0000002351893601)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/x6u9NZsuR_2clGFWCJHWAQ/zh-cn_image_0000002798757416.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD97BE4D280387FBAA7A6ACB79DCDF122E504DAE4BE4AABE13E23A64287EE428)
-4. 确保手机已成功连接后，打开运行选项菜单。 您可以选择游戏运行场景为"快游戏"、"直玩大卡"或"直玩流"，点击"开始运行"按照默认的场景宽高运行。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4LSv36GaTQ6ioDmrNK8hog/zh-cn_image_0000002798597486.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE5DE50C32665AE26DC4544BE46AAE209A6A31D5D52A27BEFCAB7A3D4CCD36D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/x6u9NZsuR_2clGFWCJHWAQ/zh-cn_image_0000002798757416.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E863EBA2754138C416143C91BFCA827051E6D2B708DF8DE389C7D79513B0BDFD)
+4. 确保手机已成功连接后，打开运行选项菜单。 您可以选择游戏运行场景为"快游戏"、"直玩大卡"或"直玩流"，点击"开始运行"按照默认的场景宽高运行。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4LSv36GaTQ6ioDmrNK8hog/zh-cn_image_0000002798597486.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=68571B78ACCBD47B056C2E46B02D521E7151CE78DDB7BFCA3856A00FCD3B1DF4)
 
    您也可以点击"编辑配置"编辑快游戏运行参数，按照自己需要的场景运行游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tyuRCs18QJC_oZswmrh7Og/zh-cn_image_0000002827197335.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76A80C04C544B036BD458945331F3FF474868B483226350508A99E1C2A317D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tyuRCs18QJC_oZswmrh7Og/zh-cn_image_0000002827197335.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=062C4D38AF7DD288F1D9A02281639685EF2D4BA02A3BD7025C00FE6F64C265F3)
 
    |参数|说明|
    |:--------------|:--------------------------------------------------------------------------------------------------|

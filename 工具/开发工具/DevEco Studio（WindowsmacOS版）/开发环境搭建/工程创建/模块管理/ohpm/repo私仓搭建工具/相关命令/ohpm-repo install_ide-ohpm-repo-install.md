@@ -57,7 +57,7 @@ ohpm-repo install  --config D:\config.yaml
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/p3UtYLUaSWiSTXnwDv2T9w/zh-cn_image_0000002810589862.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=58DE36816D4581DDC12342896AF3750D4FEBF35AB98741FA6015CA7D4A2D186D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aYpb4rUhTYC5Pk_YEZYFXw/zh-cn_image_0000002793023628.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC78B8EE3199EAB1F5158CD2D73DA9EA91C18CBFA04C140E4D47017242CEB6F "单击放大")
 
 ## 注意
 

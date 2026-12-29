@@ -30,5 +30,5 @@ ohpm -h
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/LIv_C6XLT66UtHbY-A1jTw/zh-cn_image_0000002838592051.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=58DB5323F4131A8F374734FDB11A3236DD6461894CA5173BCA2A547EC98F6518 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/34EeDwZzRj-6xinVesXLcA/zh-cn_image_0000002792863418.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D374FD9B9A7B3A636983925C41A0B15EC6F51B42D58BC0B7DDD634DFDEC51CA4 "单击放大")
 

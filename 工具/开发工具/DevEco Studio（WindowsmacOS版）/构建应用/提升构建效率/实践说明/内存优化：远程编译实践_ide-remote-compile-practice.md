@@ -10,7 +10,7 @@
 
 整个过程中，实际编译工作由服务端承担，本地仅负责发起构建和接收结果，无需保留完整的编译中间产物，从而有效释放本地内存资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/TptwN5RERqK4-pZZg8Hh0Q/zh-cn_image_0000002838591511.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04BA15A750F1A5AEA616466DCBD399942472D80937802FB0187FCF8B6D7C047 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/YyfVr-F7RHCYDRn92tkKoQ/zh-cn_image_0000002821742799.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E9015D42CA6BD5E4EBBC0C45AFB9E2DA163FAB8A6AAD3190EAD97CCAC1B1F3E "单击放大")
 
 ## 使用示例
 
@@ -217,7 +217,7 @@
 
 启动rsync服务和Python脚本后，在本地启动构建，即可自动转移到远端服务器进行构建。查看日志信息如下说明远程编译启动成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/K-o5E3w4STOBXxmhy5s9ZQ/zh-cn_image_0000002810431600.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6CD802E93A01B88CDA1F44AF9606EE97ACDD038DA62E03B4702969AB74928F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aPNWBRksRKO2b3RIiyd9Bg/zh-cn_image_0000002792862896.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC873C43856511CC294729641BE7114C5F2334FDD71D9CB630DA1222DD709F16)
 
 ### 示例代码
 

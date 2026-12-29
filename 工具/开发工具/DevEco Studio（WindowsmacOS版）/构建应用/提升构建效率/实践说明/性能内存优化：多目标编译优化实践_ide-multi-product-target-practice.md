@@ -34,7 +34,7 @@ hvigorw assembleHap -p product=default
 
 由于default target会被默认应用到default product，并且工程级build-profile.json5中没有显式指定test target的applyToProducts，test也被默认应用到default product，导致两个target都被编译。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jfh8IT5OT9WOkCQzLCun9g/zh-cn_image_0000002810591842.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AEBDAC2DA5958B1E6BEDF96A3D41A1B132676CA01DC25127CFD6ED7E05E3934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/cB7Pg9S7Tiu9wfDmvaVgmQ/zh-cn_image_0000002821823701.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B158C426F74431C10A6B7243CBC64BAACB5331A0266A7555B3C38565BB1868FC)
 
 ### 优化方案
 
@@ -106,7 +106,7 @@ entry(default2) → har2(default2)
 
 可以看到，har2有2个target(default、default2)参与构建，但是由于entry(default2)直接依赖的是har2(default2)，因此最终是har2(default2)参与打包，har2(default)并不会被打包。但是在打包前，har2(default)相关的任务（如:har2:default@PreBuild）也会被执行，这些任务属于冗余任务，会导致不必要的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/c8pxdW11TpemnyXRLcPv3Q/zh-cn_image_0000002810431844.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAFD221CF21B213B3CC825791204300500E0A2952104AB2666ACAF3A576C49B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bh2lGF94Q3-d8Jac2VZQjQ/zh-cn_image_0000002793023752.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F6808886CF6CD26857292CD0465627D05C4657DEE34B3FF8CC41F489A69756)
 
 ### 优化方案
 

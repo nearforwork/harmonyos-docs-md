@@ -17,10 +17,10 @@ API客户端凭证是HarmonyOS 开发者中心用于管理用户访问AppGallery
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，进入"开发者管理"页面，在左侧导航栏选择"ID、证书和Profile > 凭证"，在右侧页面选择"开发者级凭证"，在"API客户端凭证"卡片内点击"创建"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-oQBlalPRb-HDSK_fqlt0A/zh-cn_image_0000002498712181.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FAC1BAF2E6CB9323DA639CD80D398B9B4CDEFB5401C9EFD38D6A912C86B71D8)
-2. 在"创建API客户端凭证"页面中填写信息后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qzpP-DhWSumt4qsrCUgfUg/zh-cn_image_0000002408498677.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57BF20C6946D89AF093AD89E21DF14B3F69C5FA6591DAEE7BFEF1BFEFFCBD92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-oQBlalPRb-HDSK_fqlt0A/zh-cn_image_0000002498712181.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A188F499B1E7F62620C03418E1CA96CA53193C3A2C280D090B2A236DDFFF29E2)
+2. 在"创建API客户端凭证"页面中填写信息后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qzpP-DhWSumt4qsrCUgfUg/zh-cn_image_0000002408498677.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B4DF3251B99E05F829F4B7AD8EA2BF008D0D6D561DB86AF4B1B4B21B2DC1A7)
 
 3. API客户端凭证成功创建后，请记录下客户端ID和密钥，作为[获取Token](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-binary-optimization-obtain-token-0000002408001421)的请求参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/7j793pH9Sle_o28tNFdIFg/zh-cn_image_0000002408418565.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=50432A0C024A5D7359CE3E4C4D2CCC47C67DC002CAA08BCC440AE154D544E448)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/7j793pH9Sle_o28tNFdIFg/zh-cn_image_0000002408418565.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA27711C8A88FF2BFAF820806234C4544BB6623A2DD74E597BA38CA9115EBFC7)
 

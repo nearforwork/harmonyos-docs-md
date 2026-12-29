@@ -15,7 +15,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/BhwwERlST9e9cjnCUUheqg/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C967EAC4036645FEB6018DF6A4FDFDD92E85ABDD925035BBE5ECC9FE3B9FB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/F_ps3IiRQ3OdtEt3xdCWww/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7042AB793B184E874F0F36644DE7F0A3753175FBF7E87707C7AB87018EC2CB4F)
    > 注意
    > * 云对象是无状态性的。云对象部署至云侧后，每一次调用都可能是不同的后台节点，因此在云对象上定义类成员变量是无意义的。从一个Method中对一个类成员属性赋值，然后期望从另一个Method去获取类成员属性，这样的做法是错误的。
    > * 云对象无需编写构造函数。云侧在收到对云对象的某一个函数的请求时，会调用云对象的默认的无参构造函数。
@@ -30,9 +30,9 @@
    >
    > 右击"package.json"文件，选择"Run 'npm install'"菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bYTdz2RaQHWQtYBAckvK_w/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6428266D6EA43DA8B7AB6F4E754B88D74D39E6FFAD0676DF2EA1D007E01E4754)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/wTBUhOIESoW0Qmwqd8-itA/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=15816065E147E503E98D524E3D5F58F8234A50CBC5043FBE37503AD2D314B777)
 
    所有安装的依赖包都会存储在当前云对象的"node_modules"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CqzUWIrUTH2iGx8-VEpzNw/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B240421BFB9A4290EFE3E70B9952DEB1D44D6E33DE4375FB06D02E7970D6F62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jdIR1zxJQsiHOBOlBL0OIA/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261229T071836Z&HW-CC-Expire=31536000000&HW-CC-Sign=786966ACC2C0D509CD7FF1074E8563EB5C35DDE5991682CFF05C205C27C59B7D)
 

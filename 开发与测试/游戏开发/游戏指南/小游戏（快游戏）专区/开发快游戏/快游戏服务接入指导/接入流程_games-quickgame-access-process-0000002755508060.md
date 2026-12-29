@@ -2,7 +2,7 @@
 
 华为快游戏服务接入流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ixAkvnlrQhKilIuqO-h_bA/zh-cn_image_0000002757581556.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=80535164C3B253AD3A7F000901E82A595744C27E7ECC05803E344B913388810F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ixAkvnlrQhKilIuqO-h_bA/zh-cn_image_0000002757581556.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E02432CBCF83D05CAC37DDFB98C4CA2D67360C744F53E1A715E3D41D60B6F4C)
 
 1. 上架至华为渠道的快游戏必须接入华为快游戏提供的[登录](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-runtime-login-0000002317894832)服务。
 2. 如果您的游戏是IAP游戏，则必须接入[支付](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-runtime-iap-kit-0000002351933649)服务；如果您的游戏是IAA游戏，则必须接入[广告](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-runtime-ad-kit-0000002351933661)服务。

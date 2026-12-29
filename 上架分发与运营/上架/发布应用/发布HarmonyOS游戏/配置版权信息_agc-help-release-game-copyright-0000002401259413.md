@@ -17,9 +17,9 @@
    |包含中国大陆|可选。 可上传PDF格式"电子版权证书"，大小不超过5MB。如果您上传了非PDF格式的文件或是将非PDF格式的文件的扩展名改为PDF，均会弹出错误提示。|分发设备包含手机或平板或智慧屏设备时，必选。 支持JPG、PNG、BMP格式，默认展示五个图片上传框，您可点击虚线框内的"+"号继续添加。最多添加10张图片，每张图片不超过15MB。|
    |不包含中国大陆|可选。 可上传PDF格式"电子版权证书"，大小不超过5MB。如果您上传了非PDF格式的文件或是将非PDF格式的文件的扩展名改为PDF，均会弹出错误提示。|可选。 支持JPG、PNG、BMP格式，默认展示五个图片上传框，您可点击虚线框内的"+"号继续添加。最多添加10张图片，每张图片不超过15MB。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DFVYwJ8zSr-qkRFnqv78bw/zh-cn_image_0000002719089868.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4DA37A6A31BFF23884D84557B25903AFC54B7E2772E6EA6876FFFC795C00FF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DFVYwJ8zSr-qkRFnqv78bw/zh-cn_image_0000002719089868.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01E5DA468C9B7F0D555653D29F880C601BF76490830BA8D9414C8F5D746DA80)
 
-4. 如果还提供授权书或其他资质文件，可以在"授权书及其他材料"上传。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wuNxQr5aRdmsSv9o0IQ3jA/zh-cn_image_0000002748609849.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0774278FD235D0C450A28B3D9E74A23DB74915D7BD695F9781DA0AC1EACAD36 "点击放大")
+4. 如果还提供授权书或其他资质文件，可以在"授权书及其他材料"上传。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wuNxQr5aRdmsSv9o0IQ3jA/zh-cn_image_0000002748609849.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=726EA1FAE98DBA1F74BA366BFA44A37EB6E0086A74E0FA9E7E7E4E7B188BBB54 "点击放大")
 
    上传包要求如下：
    * 仅支持上传zip格式的压缩包文件，包大小不能超过200MB。

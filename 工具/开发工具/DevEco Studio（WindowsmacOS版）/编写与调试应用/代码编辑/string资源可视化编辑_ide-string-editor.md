@@ -10,7 +10,7 @@ string资源可视化是以表格形式统一展示所有string资源的名称�
 
 1. 双击资源文件中的string.json文件后，点击编辑界面的**Open editor**，即可进入string资源可视化编辑页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YDYckS9sQQaBC4mZFFwF8Q/zh-cn_image_0000002810591952.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A835561D682BA01B27D6AD4B41D5598A67D94D5AE6BACEB70CF3F4AE2AA340B7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/77AnHPqVSOauXHJa4yRlHQ/zh-cn_image_0000002821823237.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C22DE5F641774B4B91E08D49B3B2A0AF74B3266D9C13077FE08EC6BCDB80F93)
 
 2. string资源可视化表格的示例如下，其中Name列为资源名称，Resource Folder列为资源目录，base列为默认资源目录的资源值，base后的列（如aa_ET-wearable列）为限定词目录的资源值。
 
@@ -18,30 +18,30 @@ string资源可视化是以表格形式统一展示所有string资源的名称�
    >
    > 限定词目录以字母顺序依次排列在base列之后的各列中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/IgrG_wZwQK26MKsz3_QVdA/zh-cn_image_0000002838591859.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4161B4F611E265FD3B022B0BC54C2997C4FF1D0CFBFB7AC6E4DF80944400A9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/M93ztP-FQXmIwoMBz3yeOQ/zh-cn_image_0000002821743233.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21CA9564B97CF2D05097BB7B618EC5B2363FFB6D149D23CB7A22C59190A5988 "单击放大")
 
 3. 在可视化界面可以执行新建string资源、新建限定词目录（Qualifier）、筛选限定词目录、编辑表格内容等。
 
    * **新建base目录资源**
 
-     点击顶部 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/7EcF2I5eS-CsSnjd0AM0Nw/zh-cn_image_0000002810431958.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=804980729636D79A0780F5141E28F9BC837A889D141B89820C28A4FC7D93AB2C) 按钮，打开新建string资源向导，填写**Name** （资源名称）和**Value** （资源值），选择**Resource folder** （资源目录），点击**OK**。新建完成后，资源会写入相应的string.json文件以及在可视化表格中同步展示。
+     点击顶部 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/RTgt55vgSnup_9XrDEi_9w/zh-cn_image_0000002793023296.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD875F4D641DCD6757B843AAC07699D35ECD7042A502AF28FC3E930DEA25210C) 按钮，打开新建string资源向导，填写**Name** （资源名称）和**Value** （资源值），选择**Resource folder** （资源目录），点击**OK**。新建完成后，资源会写入相应的string.json文件以及在可视化表格中同步展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_Q3xc_g0QMehxcxdIsImtQ/zh-cn_image_0000002838591861.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A898E7D930DCB22EA7B689CFEE19AED7CFDFF4803B50E1D96676D11A54C3C1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Q5kSnbM8QNKOkfjs5UuBXg/zh-cn_image_0000002792863330.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E8BD2EAFE42B3DB1557B8EA9A8B90274A4CF5EFC296264C1CB0234CBD2415F)
    * **新建** **限定词目录** **资源**
 
-     点击顶部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Mt8HxMvnTnS0dHTKyECB4Q/zh-cn_image_0000002838711879.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CDC5C2068F98302809F34BB403CFBA6A4E640126DF3004490D6A4FBD6A63CF)按钮，打开新建Qualifier向导，选择**Source set** （资源目录路径），在**Available qualifiers** 下选择[限定词](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#限定词目录)，点击**OK**。新建完成后，限定词资源会在工程目录和表格中同步展示。
+     点击顶部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0qC_o59dTsaw5tWkgUM5pw/zh-cn_image_0000002793023298.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=580233039C70597E6E30A25203920911359DCCB10E40625AB4FF5E1D07932F00)按钮，打开新建Qualifier向导，选择**Source set** （资源目录路径），在**Available qualifiers** 下选择[限定词](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#限定词目录)，点击**OK**。新建完成后，限定词资源会在工程目录和表格中同步展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/mFP4CUUzSHK3m4iDs9tetw/zh-cn_image_0000002810591946.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A363DB83B9E5C3DF5E51BF9E5DA7BC1E1E9AC8684E7CCC06A7D09160C908F4DB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/I5S8HrxLQwOqGpVR3BLksA/zh-cn_image_0000002821743249.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD818750EE98610EEC51E1D3BD7FAB047CFF319D564C7D9C8DD8B344640DAADA)
    * **筛选限定词资源** **目录**
 
      顶部筛选框支持过滤限定词目录，默认为Show All Qualifiers。选择某个Qualifier后，表格会展示Name列、Resource Folder列、base列和筛选的Qualifier列。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nrIIYKPVQXOAOwRuXviodQ/zh-cn_image_0000002810591948.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4295167D2F5FE36D26FF4F5C1751CE14E2E6D4F0A0F7B4D05F7429546A4F63B1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/oYOizKjgQvqhrJreRZVjjA/zh-cn_image_0000002821823243.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04ACD7E288501D9B4D7ED388273BCEC036D27ADD90E0DBC68D2CB33308709D19)
    * **编辑资源值**
 
      选中base列或限定词目录列中的单元格后，顶部输入框会显示当前值并支持编辑，或双击资源值单元格直接进入编辑模式，编辑后鼠标离开失焦或点击回车进行保存，资源值会写入对应的string.json文件以及在可视化表格中同步展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/2h9XkCI-S-WXpkKmPEaV9g/zh-cn_image_0000002810431944.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BF7DF8A45558A3B1C70966682B6628FBD7FBC414BF795B66B398FBF776195F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/8_gHfKRsTYWR3DuVXLCCRw/zh-cn_image_0000002792863334.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A366A2E6B4897ED74B4EA687C9CA4F53FC6EF5FA9CDB27CF26F4C6D0D88CFC)
    * **选择多个资源**
 
      从26.0.1版本开始支持。通过如下键鼠组合可同时选中表格多行，选中多行后可执行批量复制和粘贴、批量删除等操作。
@@ -49,45 +49,45 @@ string资源可视化是以表格形式统一展示所有string资源的名称�
      * Ctrl+Shift+单击（macOS中为Command+Shift+单击）：从当前点击行至目标行连续选中。
      * 单击：取消多行选择，切换为单选单元格模式。 说明
        >
-       > 点击刷新![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7AEA89QTToGxa4cbxSThsg/zh-cn_image_0000002810431946.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F841ADE34C04BC02B761CD617B9D4A38324D349AF8E609ABBD3EFC85DC02AA3)按钮，会取消多行选择。
+       > 点击刷新![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/vNjcR4JTTXiEfdw7Kxx_8g/zh-cn_image_0000002793023302.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0268F89D421A8F8BCE509E0996BE5D2C9AC89CA831EDE9C996BA691D4BBBDD0E)按钮，会取消多行选择。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Ba3nEFX5S4i8I7Hb7k4DNw/zh-cn_image_0000002838591875.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=8588EA2107C64490F7C4171413C1C4BEB6B25B1B2E6D15B13FCFAB27B8256EB1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/qMBMQ9ncTVusVDuc9EvYwA/zh-cn_image_0000002821743251.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=235B0227413593537FFAEC3F4D7AD5255D77BD1773671A1BC94CEB51A7F0A6B7)
    * **复制资源**
 
      从26.0.1版本开始支持。选中表格单元格或行后右键，点击**Copy Line**会将选中的数据序列化为JSON格式并写入系统剪贴板，支持单行复制和多行复制。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/6PMcAa9qRs--qd1cBw9c8Q/zh-cn_image_0000002810591954.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42D69912FDF979E2D98A82870BF82FC56736A5D715BAF1E824F698B84E6B51C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/WoGoaS0vR9eSyg0h5bitSg/zh-cn_image_0000002821823235.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0178777B39A2AB8EC23646690DBC2FC3E7F3364941675B3D16D0E76FC4DEEC7A)
    * **粘贴资源**
 
      从26.0.1版本开始支持。在目标模块或工程的可视化表格中右键，选择**Create & Paste Line**，即可粘贴已复制的资源内容。粘贴时，资源仅会添加到目标模块或工程中已有的限定词目录下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/iA2OojcWTuWrsq75djhs4g/zh-cn_image_0000002838711885.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BD71BAA954749384F0EB68B8F53BB21BE9D815D74DD44FE0DBFB9A4C58AB9A3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/PAe7-KYVRZC_Bb3gXWA3VA/zh-cn_image_0000002821823247.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EADD045718211F46887E1DD9BD5AEDED78EDB4E59326DF90627F95BD0B7A335)
 
      当粘贴数据中存在与当前表格同名资源时，会有弹窗提示：
      * Cancel：取消粘贴。
      * Ignore：只创建无冲突项，跳过同名资源。
      * Overwrite：用新值覆盖同名资源。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/5tsAGXcDTrmN6eZhk3QeCg/zh-cn_image_0000002838591873.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E88F285A049C22564C810A662D0C27EB8D8F3E8020EEE766C3961F976AD0F4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/G8EQLI4GR9iYaSswjEnnbA/zh-cn_image_0000002821823245.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC32036EB67E44BF75B91E055744A0D201EE176EA8A6C57D86C79DB1CFAEA2F1)
    * **跳转至** **string.json源文件** **和资源声明位置**
 
      选择非空单元格后右键，点击**Go to Declaration**，可打开对应的string.json源文件并定位到string声明的位置。
 
      其中，选择Name列、Resource Folder列和base列单元格，会跳转至base目录下的string.json文件中；限定词目录列（如aa）会跳转至限定词目录下的string.json文件中。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/dV5hAle3RoGcuXKluHrGWg/zh-cn_image_0000002838711883.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DA3AADC97EE6E5242866B6AAAE88E8CEC18962C21529C57FE86658A886FEAC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/9c11CJhWSHynEVA1H9Zg5A/zh-cn_image_0000002792863340.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B80703173D461F457319739F68154E087402251E9A88617DD5B25CA6C31BEBE9)
    * **删除** **资源值**
 
      选中base目录或限定词下的资源值后右键，点击**Delete string**，即可删除选中的资源值。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/HXeO_2azTfqnSLR0CTXdIA/zh-cn_image_0000002810431960.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=061EB318B0BD1B0F83D54922036309D9DE539493FB1042351BF65B4D61CBB3C8)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/583F6ZrJT82El5AT4ugh4Q/zh-cn_image_0000002792863338.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7893E0C78237817AB528368DE76249C3B40C28FE0F5FE59BD73D5E5A60C779F)
    * **删除资源**
 
      选中Name列或Resource Folder列某个单元格后右键，点击**Delete key** ，在弹出的确认对话框中点击**OK**，即可删除base目录和限定词目录下的对应资源。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Ioxdg0GtSfCJwXPgkrux_A/zh-cn_image_0000002838711881.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=343BC3E1D54BE802814D59F569E00A51F891365233FFFB12A68F0DCE87BDB522)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/---1b44TS-STlgv3UcU4WA/zh-cn_image_0000002792863342.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AEDC51EC74BAA3382AFCDA57E318A4B147C50DC3987E3BA4F31F779696ED4C9)
 
      从26.0.1版本开始支持。选中可视化表格多行后右键，点击**Delete key** ，在弹出的确认对话框中点击**OK**，即可批量删除base目录和限定词目录下的对应资源。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cpyFRqAsSFaW2t0bBjkgSg/zh-cn_image_0000002810591950.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CA0B7B58E46D57655DD1465D53634A56D1B80E0E98C5CFF3FCC0B1959CA4D78)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/pKsum1y9S6m8OIwGgzV7oQ/zh-cn_image_0000002821743247.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=40530F23EF03EA302067BF9F936454A38756D9818ED79B80BEBFAD9238440C6C)
 

@@ -12,10 +12,10 @@
 
 2. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要新增核准的快游戏，点击"推广运营 > 内容运营 > 国产游戏小程序核准 > 新建核准"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD384C1B0D178BE006C585B5A7FE1956B494392B2EAA2ADAFEBA05F344C9B0C)
-3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E18E5A8BD089956034BA6CE9487BFEF0241CEF905642DCF730DE97BFFA98829)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A984068CB77B3A3072FF1BB376C07A0088E1885FF5C7E8602E0FA141D96BBDC2)
+3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2EB1F9BB1C113E56CDBF6C9322AC5E40EE3612FA3F14DEDF331151343D38467)
 
-4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B604AA1F9E3344EC73DB542483D349BE32E6E959ABD3C3D2FCC921E4EFAE86)
+4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4008C63876CD9994F08A0CE790AE29D0838C16F6D1F4D06211F2FE2697C2F2)
 
    > 说明
    >

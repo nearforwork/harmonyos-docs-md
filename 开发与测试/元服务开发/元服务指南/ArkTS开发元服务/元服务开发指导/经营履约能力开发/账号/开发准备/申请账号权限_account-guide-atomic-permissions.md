@@ -51,7 +51,7 @@
 
 1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2KUOx2b3RrS9p_KsBIKauw/zh-cn_image_0000002805988650.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF7973BED019228473DD4097695C2A6A301507DA1AD4663060FA91EE4C3AFA0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/STtU3vhATA6BhrUS0a5Jag/zh-cn_image_0000002838527005.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F197829007A54ED801A98EBED71E3E921ECFA1DD99E5CFAF27B28D641244C2)
 2. 在"开放能力管理"中，选择想要申请的账号权限，并点击"申请"。
 
    > 说明
@@ -60,10 +60,10 @@
 
    图示仅为示例，请以实际页面显示为准。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l8VzDomrTmS2OJsnNOZKlg/zh-cn_image_0000002834468341.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E9274C5C21FF78F1EE98439A4407AABD152047CAB2343BCFC3EE5AF7341551)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/G7yw6Y4vSt-PqY_kxHUDCA/zh-cn_image_0000002810527102.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=569721DE37B92BC90DE134F09D578BE2138A7837925869DF0D3A11471121509E)
 3. 点击申请后，请根据元服务实际情况填写"申请原因"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jmQNiXSbRRS6IJ-_20zcJA/zh-cn_image_0000002806148586.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A2CD188C3CA634D1FCD1471BA6F83EBE1F0AF2445D3BC4CC9DA1E581370054)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/VXSv-1Q_RqKoK3Y9bAwZ0A/zh-cn_image_0000002838487035.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FF0ABE50BF8953A52089BA8CCDD12617C0C1FA6A82D4742090FC749A484A41)
    > 说明
    >
    > 申请原因填写模板：
@@ -113,12 +113,12 @@
 
    **图1** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/awnoz4kjQVGDJ5O05KE8pg/zh-cn_image_0000002834388345.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=81CA5C941D2D42AAA2C1DC9EBD01420ED9FF7409DD85FF9F1EA2F9B31834B170)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qut3KpIIQH-5DM6eQXKJFA/zh-cn_image_0000002810367108.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C0B2D9FC6B36B6E000E79A56E9C7090758CD9F111DD5EA6240AE66E188FC9B6)
 
    **图2** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/a8EBVsNBQlSbXrEHIXfQQg/zh-cn_image_0000002805988652.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=03726FA8927281411A994692DECE91CBC78FE1CC7BC153ACC740527F2F0EC70C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jkStPjS-TfC3BvIedDqZpQ/zh-cn_image_0000002838527007.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DDC72DE35B48C609C25289D858CF705EA3FEED4AF18D85A955A49FB49CBDA8)
 6. 权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tFZhttkiR9-5zCsX7LgOZA/zh-cn_image_0000002834468343.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E056F9AEA753A645EEF82BE09F6E40DE8D486D48BAA935FE3969CB0D76E7284C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hSeha31FQfi53oN3woI0Eg/zh-cn_image_0000002810527104.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BE403F2812E40D2697B42CAECC054A834779712476764E78F5B68C2BDE7729)
 

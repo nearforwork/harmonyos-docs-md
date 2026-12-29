@@ -83,7 +83,7 @@ alias: i
 
 ### no-save
 
-* 默认值：true
+* 默认值：false
 * 类型：boolean
 
 可以在install命令后面配置--no-save参数，安装的三方库信息将不会写入 oh-package.json5 文件中。不配置参数时，安装的三方库信息将写入oh-package.json5文件中。
@@ -254,7 +254,7 @@ ohpm install @ohos/lottie
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zqzH6vlCR1u_gohV4dToWQ/zh-cn_image_0000002810432260.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=410594F12F48CCE35E851838B5F3F98A1F6AC3C9D6B3314765C5B97BC88BFC3B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fIsM_WNaTn-a6fEzkLtjcA/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8984B7BA04F476948187051889F149D49F60D4F280F7022200BA09ECAFCABD69 "单击放大")
 
 ## oh_modules
 

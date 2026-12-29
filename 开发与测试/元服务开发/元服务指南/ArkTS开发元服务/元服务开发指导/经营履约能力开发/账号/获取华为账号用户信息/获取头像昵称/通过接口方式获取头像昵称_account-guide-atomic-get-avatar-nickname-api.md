@@ -4,11 +4,11 @@
 
 如元服务需要获取用户头像昵称信息，可使用Account Kit提供的头像昵称授权能力，用户允许元服务获取头像昵称后，可快速完成个人信息填写。以下对Account Kit提供的头像昵称授权能力进行介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/bKk1Ugr_T4GPRP2wbeHlrg/zh-cn_image_0000002834388349.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6444CD0B7161EF3662C9FB1E4844F5B1921030F01BE30E703FD40160233DC471 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/I50RZkzOSzOSa3Mb8eihgw/zh-cn_image_0000002810367112.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=E91C6878B931DEA257E28047D00DC84327948180973443A62350E804DF88171C "单击放大")
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RQ22F9h2RsaKMPJG68kjFQ/zh-cn_image_0000002805988656.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CE2806D982332BBECB24B2258131C3B67CFDE080795CADBEEEE4F1DAE73ADC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/smQUE_AaQC-SvM-05VaZ8A/zh-cn_image_0000002838527011.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBD838EBF261A2089F88A21485A5762BBF9A42BC97EA0AB8738BE04BDDB1DC9)
 
 流程说明：
 

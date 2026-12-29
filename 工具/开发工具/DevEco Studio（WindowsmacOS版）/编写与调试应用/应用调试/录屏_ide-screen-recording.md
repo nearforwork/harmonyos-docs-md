@@ -11,35 +11,35 @@
 
 1. 连接真机设备，并在其中运行应用。
 2. 在DevEco Studio底部切换到**Log**页签。
-3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qx0heB9XSRue1tACGyJWCA/zh-cn_image_0000002810592072.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59DF3F4C33ED798BB3E2484D857480FB9A3DB6ECD260A76AB6E908AB34879FB "单击放大")，即可开始录屏。
+3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/bl3nYD8HRPuPXiSr6qxtCg/zh-cn_image_0000002821743803.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36F92ED052E9088E49A1B44E3D8299F91BABBED184677348EC15A5FF841DCFA "单击放大")，即可开始录屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/s299XyYrQ_S_hGGVZ2l7GQ/zh-cn_image_0000002838591985.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EBA48C03C43E6738DB0F40CAFC3A4164B7E14B9BB220086AD018827736CA76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WOAMCmgZRSS5N3BCQQ7QgQ/zh-cn_image_0000002793023860.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EC3E031BDB9C9B2A92AD7D3CA83A0A7EEEA984BACA6AD7FA1D1EF4374E1B13B)
 
 4. 录屏时，需要先选择录屏文件的保存路径，开发者可使用默认路径或[设置自定义路径](#section89111791511)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/O0wSetV7Q7KCtfpQg-u2Iw/zh-cn_image_0000002810432082.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0B31DD66D7A5C431E5988B45578B00E37EE90A0D69F10B05438F9BD12FBCFC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/j3gFdxGoTU-xNvfW9ceQCA/zh-cn_image_0000002821823811.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B9C9C41225920B89334449F66D0529455E0677C79E337FB5B68D2CBD12D2EB6)
 
 5. 路径选择完毕后，点击**Start Recording**开始录屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/l5sthYOkStiwlFUmqfGLpw/zh-cn_image_0000002810432078.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DA7975C5AE7627A18CD45D1BCE3E671C876EC021BC63DAD117DE7672209C99 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BNxoDLhQSha6d0JfXz9-vQ/zh-cn_image_0000002821823813.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57E5A78D71F8C878206C3DA7744BA8839CAB2F164344B8C7696E94C87E9AFED "单击放大")
 
 6. 录制完操作流程之后，点击**Stop Recording**结束录屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/NruIcM1cQwmiyLi6ujlW3A/zh-cn_image_0000002838712009.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7F9F59E03373CB68C96AA851A365F594DFAD8D269CA24BB73DB2E640351C74 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0mBIXqV9Ruaz_BSyoU3n_g/zh-cn_image_0000002821743807.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=94477794A2612DB8570071FD115EAECB41F2D58B1F930A74ACBFE938955BB643 "单击放大")
 
 7. 结束录屏后，录屏文件将会保存到之前选择的路径下，可以选择调用系统播放器播放视频文件或打开文件所在的文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/n9wINeW4Sauo1BwhkUdx6Q/zh-cn_image_0000002838591993.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C61994517FC9CD3F437786A63A18D2881C9F709ADA602B41B4DD729BA9290D5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/t82pbPW-SgufrVKEzeVDDQ/zh-cn_image_0000002792863900.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2594A56EB7395484DF170E6FE165D46F2CCC639A2B9D8F746CDD8C1D4F8A031 "单击放大")
 
 ## 设置录屏自定义路径
 
 1. 点击DevEco Studio底部**Log** 页签，选择**HiLog >** **Settings** **>** **Record Screen**选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vi2vfCATRVm-ko4-XydcQw/zh-cn_image_0000002810592068.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE528B1222BE81B4D0651F3487841B7F64A96D297C4714182198797943EB332D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6spH64lTQqKYEcANJ5Ctbw/zh-cn_image_0000002793023866.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9BB8AB6FA73E9C85793F04B02EA41D90DE993290CE44545CC58C41323F7A08F)
 
 2. 在弹出的界面选择自定义路径，当设置好路径并勾选"Use the selected path and auto-generated file name as defaults and don't ask again"选项后，录屏时将自动使用此时设置的路径以及以录屏时的时间戳构造的文件名作为录屏文件的保存地址及文件名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/q6a8cIvWQT6ppLwieVfi2Q/zh-cn_image_0000002810432070.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=24694D3882CB7B9A0EBE6367A81A9ADE9192D334756FE69B93B44643C9D18F35)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/xdnfehijTbqn9FzzkBIRwQ/zh-cn_image_0000002821823817.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1797C5470CAB67E039B36F00CAD22DF3E12DCD856005CE55F0DB0F29BCE482B)
 
 ## 通过命令行方式录屏
 
@@ -63,7 +63,7 @@ hdc是可以用于调试的命令行工具，通过该工具可以实现录屏�
    hdc shell mediatool query test.mp4 -u
    ```
 
-   * 如果查询的结果中包含uri字段，则返回值第三行对应的录屏文件路径不允许直接下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/wlJLLo8NTlGmb13M7EWkuQ/zh-cn_image_0000002810432074.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB85405301099D8A5D77F8F4D44DAD981BB78683A3B2B4696A1FFE8A57ECD88)
+   * 如果查询的结果中包含uri字段，则返回值第三行对应的录屏文件路径不允许直接下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/nMcTBb7dQgiUYq1xN9xfPg/zh-cn_image_0000002821823819.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=066791299BEC256706EB0EFA099C8D4F5344A2F26891A4009B64682E751A8CF2)
 
      需要再执行如下命令，指定该uri，将录屏文件复制到有下载权限的路径中（如/data/local/tmp）。
 
@@ -73,10 +73,10 @@ hdc是可以用于调试的命令行工具，通过该工具可以实现录屏�
 
      命令返回值第二行即为录屏文件路径{RecordFile}。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/dk9TfiDdSAiUwXR7c-JYeQ/zh-cn_image_0000002838591987.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=81EC3585F751D592CA2828EA36BFE1543AC4D84DBD1A53817257A75777E83C1E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/JqPjJa6pQrmvPl2EL5pnqQ/zh-cn_image_0000002792863906.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FDBA4167AD5C0881E0B90ED3AE76A4F6227411326B01493B95273A613830DB)
 
 
-   * 如果查询结果不包含uri字段，则返回值第二行即为录屏文件路径{RecordFile}。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/WQhsRjefSFO0SWXvuIE_gg/zh-cn_image_0000002838591983.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C2399A7455C4B541571285F8A1E9F6C4EC7C032662E33DC75E04C7466B56F5)
+   * 如果查询结果不包含uri字段，则返回值第二行即为录屏文件路径{RecordFile}。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NVCNHcqQRcSzai605k3CLQ/zh-cn_image_0000002793023864.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF7817FAF69C772D5A388039D5E233A099870D0BFDD023EC1DD95EC2E7B3A89)
 
 4. 指定上一个步骤中获取到的录屏文件路径{RecordFile}，下载录屏文件到本地。
 

@@ -79,7 +79,7 @@
 
   整理web-view需要用到的相关域名，进入[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/) - 应用管理左侧 - 基础服务 - 元服务域名管理。按照提示进行填写。填写完成后打开"手机设置 - 应用与元服务"，删掉正在开发的元服务，重新启动应用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lCQTrCPKS16qKnRgmkY3Dw/zh-cn_image_0000002835582935.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=517CA835840EF2D22A926740079F7661C4B795BD8D75ED1CC7950D294CCB9189 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/y4Sf52keT_CFuZZ4NeNd9Q/zh-cn_image_0000002811005720.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=C78A5D53D88F4557EABC6B3CC773F2D4013AE8378B7F5C0C8F778BF9AC9DFF97 "单击放大")
 
 ### web-view组件渲染空白，不能展示网页
 

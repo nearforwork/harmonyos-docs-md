@@ -1,18 +1,22 @@
 # 工具概述
 
+> 说明
+>
+> DevEco Studio内置的AI Coding插件已升级为[DevEco Code插件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-code-overview)，CodeGenie插件已下架。详情参见[AI辅助编程工具CodeGenie下架公告](https://developer.huawei.com/consumer/cn/notice/detail/?id=9002212769773009004)。
+
 DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代码生成、页面生成、万能卡片生成、单元测试用例生成、代码智能解读、编译报错智能分析、智慧调优、应用UI生成、意图装饰器生成、小艺智能体创建、自定义Agent等能力，帮助开发者更高效地开发应用。
 
 ## 使用方式
 
 在DevEco Studio右侧边栏点击**CodeGenie** ，26.0.0 Beta1之前版本，可直接进入CodeGenie问答界面；从26.0.0 Beta1版本开始，进入CodeGenie后界面如下图显示，点击**View Installation Guide** 可查看DevEco Code的具体操作指导，点击**Continue with CodeGenie**可进入CodeGenie问答界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CmLeYAT-Sf2PwhpbbhgiPg/zh-cn_image_0000002810431870.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E63FC67B7AA58B9A68F09233B1EA7FBB554AC8954CDF5285FCF27EB464F156B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/zLk90-WxRgeN-qgkw3-tdw/zh-cn_image_0000002821743837.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=900CDBD3B46F0B077CC3B8326DEFC39B20B75AE12E60B48F4C5453CE45F7E700 "单击放大")
 
 进入CodeGenie问答界面后，若未登录点击**Sign in** ，跳转至华为账号登录页面。授权登录完成后返回DevEco Studio，提示登录成功后点击**Agree**，同意隐私安全政策及使用条款后开始体验。
 
 若需使用最新版本的CodeGenie，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](#section18337533718)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bhJx86XiSQCL-HC0WRvVjA/zh-cn_image_0000002810591864.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=794377447396695EB434C4B19C7419017E5BD01FC80C6E3481A11CD785EB29D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qkeYLjmvSU2NaN0KEAxI7A/zh-cn_image_0000002792863936.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC2921A34DFFAD9EDE6C0D8CE755D66C9129A36C89E87E62EC141E51C5D2FEB8)
 > 说明
 >
 > * 若已经安装DevEco Code，打开CodeGenie后直接进入CodeGenie问答界面。
@@ -24,15 +28,15 @@ DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代
 
 下载完成后，插件安装包**无需解压**，依照下方步骤进行安装：
 
-1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/l15EHNV2S_ufPmW2eeMG8Q/zh-cn_image_0000002838711795.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8BB8272470ED5BB1C70AD84DF7F6346BA71E52A19C801FA7993589373716711) **> Install Plugin from Disk...** 安装本地插件。
+1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Iz_f165PS5S04Wv7NLAucA/zh-cn_image_0000002793023888.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF74C4B296EBCF8A226E307176571FCD2345DB24A768B3679E19AC688DF1CBD) **> Install Plugin from Disk...** 安装本地插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ud08wJSETw2ioub8fhYjIA/zh-cn_image_0000002838591781.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D363CC36DB1C4AF3DC9EE317A0AF5B48EAF3354101BC04CF9BA5AB40FF4694D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kGEOu_r-T0CpJxUJzeMGpg/zh-cn_image_0000002821743835.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DECB2A3E4CFE173CE72A41EEF918A84B76408121AFFD2A72EFB09EC7EF34655D)
 2. 在弹出的文件选择窗口中，选择**未解压的插件** **包** 的存放位置，点击**OK** 确认安装插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/0sKMETevTzSbi_4M82Jl5w/zh-cn_image_0000002838591783.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=83B49BFDC419876779F1E01AC4B909C4E03783064A878204D2ABBB311BE03A3F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/S-RWiYfxQ2ijICn7tqBdtA/zh-cn_image_0000002792863934.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99FF9C0D7F2107876C35811A8185555273CD3C9766CBB86D5B86CF02F7204E8)
 3. 点击**Restart IDE** ，重新启动DevEco Studio。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/94Hm1zGHReaNfsyo9QRWsQ/zh-cn_image_0000002810431868.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2069DE87E2726A2E08E5DF37B41A237690CFED903AA550A2BD94D9479B1BC91E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sVFRoN2IQ7a9ZO9pBztdMw/zh-cn_image_0000002821823841.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9E78845CB38145D97954E93199A38384B2F038F2A632E3E4E17E75B09BA72E)
 4. 在DevEco Studio右侧边栏点击**CodeGenie**，完成登录并开始体验。
 
 > 说明

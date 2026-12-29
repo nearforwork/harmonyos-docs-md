@@ -101,7 +101,7 @@ showRewardedAd() {
 
 * "2"表示纯缓存广告素材请求，只有在激励视频和插屏视频中会遇到。 即adtype(请求广告类型，8--banner, 7--激励视频，3--原生，1--开屏，12--插屏)为7或者12时，才会查看reqPurpose为2的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tQKIVAx_Ssa4DtXPkuZHOg/zh-cn_image_0000002787354765.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE4062A13FF09741DAC11EB6FD68B696CBE4BB48783F2B33CDC070BE890CBF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tQKIVAx_Ssa4DtXPkuZHOg/zh-cn_image_0000002787354765.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D7040FCD1225A7644AA76A871C88CFA0128578D8C54B596AA1F8DEB62E1FDD)
 
 当广告存在多余请求时，我们一般比较日志中reqPurpose的数量和应用或游戏界面中原生、banner等广告展示的数量。可以在每个场景中去对比数量，快速找出问题点，从而迅速修复。可能出现以下三种情况：
 
@@ -220,7 +220,7 @@ rewardedVideoAd.onClose((res) => {
 
 使用3.2.1.300及以上版本的华为快应用加载器运行，最终效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/RGpN4GICQF-eE61cQQkB0w/zh-cn_image_0000002787234967.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C81039C598B0517E838C8003004EE3E971EA9987E3F0521D9C4243C2F4AD246F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/RGpN4GICQF-eE61cQQkB0w/zh-cn_image_0000002787234967.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3FBE83DDECD277BD8F58A9CD9F7990783178B8ACEB5A60490383D576FDE69D)
 
 ## 海外快游戏
 
@@ -261,11 +261,11 @@ rewardedVideoAd.onClose((res) => {
 
 2. 在日志文件中搜索**request data: {"rtenv** ，查找快游戏的广告请求数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/JLBJ3D3ZTCGUgZb1C8OUTg/zh-cn_image_0000002458773869.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3DECF05D8F7EE8ACE063C75AC09468C2A8CF150F641490823A045977E15032)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/JLBJ3D3ZTCGUgZb1C8OUTg/zh-cn_image_0000002458773869.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE51F2FC3669DD0E9304268B5EE78A71494308B373E1EC05946BF6CF5806A80)
 3. 在所有的广告请求数据中逐行搜索字段**clientAdRequestId**，并复制对应的字段值。
 4. 全文逐个搜索字段**clientAdRequestId** 对应的字段值。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/OZv42Rh_QFWorWyhU9fa2A/zh-cn_image_0000002425135154.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DCF4C7EFDEFD435FD4F9DB5F0E2FC4E8A59CEB5B4CB8A9DDC62F727D02D8063)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/OZv42Rh_QFWorWyhU9fa2A/zh-cn_image_0000002425135154.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=35421CEA5431265383EEF46FF48EAE765749B48FDA6F9012C87BD9562A3D14C6)
 5. 逐行查找**clientAdRequestId** 字段值是否有addEventToCache, event:**response** 和addEventToCache, event:**imp** ：
    * addEventToCache, event:response表示一次请求广告的**成功响应**。
    * addEventToCache, event:imp表示一次请求广告的**成功展示**。
@@ -283,7 +283,7 @@ rewardedVideoAd.onClose((res) => {
 
   2. 在日志文件中根据广告位ID的**reqId** 字段值查看是否有曝光事件**addEventToCache, event:imp** 。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/_ltZnXLsRNqAvgyiYe474w/zh-cn_image_0000002425295030.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5812F259803F820727BA2EFB2459A4D18C4A93629A278EB64B8F66D12611948)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/_ltZnXLsRNqAvgyiYe474w/zh-cn_image_0000002425295030.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2826FD7050F5B4A876DE990BB7440FC123908603EE0D21B783F89FF96ABDAD1C)
 * 解决曝光问题
   1. 是否能使用缓存进行曝光？ 对于广告曝光，媒体不要将展示过的素材缓存起来以备下次请求展示，建议实时请求实时曝光，广告缓存也存在有效期。
 
@@ -379,7 +379,7 @@ rewardedVideoAd.onClose((res) => {
    设置 > 应用 > 应用管理 > HMS Core > 权限 > 存储，设置为开启
 2. 日志解读 分析广告请求的消息体和响应信息，将关键字为"HiAd"的日志过滤出来，尤其关注request data和response data的日志内容，如下所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vQ1EqWNNStqXMZc5sZDZxw/zh-cn_image_0000002458813729.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BDA7D21DDF74CE13A0BC3237B2AFA7A8D0E62FF0F5E869C3419EB192CA3979)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vQ1EqWNNStqXMZc5sZDZxw/zh-cn_image_0000002458813729.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF124BF26A833C3453524BD7B8BA4931E75DD851E546F0744E3334FFC9A4B5E5)
 
    request data和response data的内容都是JSON 格式，为了方便观看，可自行用工具格式化一下。
    1. 广告请求信息request data解读
@@ -599,7 +599,7 @@ rewardedVideoAd.onClose((res) => {
 
 需要注意的是，原生广告只要展示一次，就需要上报曝光一次。但是banner如果设置了自动刷新（比如30s，如下图红框所示），导致的周期性上报曝光不算重复曝光事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/DBBg8DwwSjyGgTUkVJlnOQ/zh-cn_image_0000002757636104.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE94DAC213A6456DA17FC452B5392D61AD9C9AA02B14F8AEFF1D451E945AB91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/DBBg8DwwSjyGgTUkVJlnOQ/zh-cn_image_0000002757636104.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4276688B8EDE059763FCFB9D104B94369BD86B925BFDCAFBF74FA8832F7DC0)
 
 面对广告存在多余上报曝光时，我们一般比较日志中addEventToCache, event:imp的数量和应用或游戏界面中原生、banner等广告展示的数量。可以在每个场景中去对比数量，快速找出问题点，从而迅速修复。
 

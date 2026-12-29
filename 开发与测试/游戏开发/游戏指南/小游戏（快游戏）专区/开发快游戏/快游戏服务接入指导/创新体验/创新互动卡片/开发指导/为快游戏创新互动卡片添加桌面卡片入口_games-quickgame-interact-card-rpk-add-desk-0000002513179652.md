@@ -16,7 +16,7 @@
 
 玩家可以在游戏过程中选择添加卡片至桌面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mSVMaJrAQaml5mGdn4ufOg/zh-cn_image_0000002544859557.png?HW-CC-KV=V1&HW-CC-Date=20261228T014033Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7179A8B681FE1A58BD2A403478EE42A76146DEF3A80F39CD564EE253AB3DC1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mSVMaJrAQaml5mGdn4ufOg/zh-cn_image_0000002544859557.png?HW-CC-KV=V1&HW-CC-Date=20261229T054033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7927F9AA665AD108DE23E67ECB6584F5C7118703F716496FCC3CD609C7C0C8)
 
 ## 开发步骤
 

@@ -13,7 +13,7 @@
    >
    > 如果后续需要在指定时间前上架，可以[手动发布待上架元服务](#section0726113812279)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ctoElbbvQuusiNV8m37_mA/zh-cn_image_0000002748609941.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3158741D513B268DC92187F7FFF96DED32D9BF1D6A7CB3A97D471C0362F91CC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ctoElbbvQuusiNV8m37_mA/zh-cn_image_0000002748609941.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E28B5A85140726FF718FB198EE81116B93015339C780E6A479F60B3826EF478F)
 
 ## 手动发布待上架元服务
 
@@ -22,7 +22,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选要发布的元服务。
 3. 左侧导航选择"元服务上架 > 版本信息"下待发布的版本。
-4. 点击右上角的"手动发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/lHuIRNaLS9er8E0j_vMyVg/zh-cn_image_0000002735943706.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBC33F2A7EB9DB7A560F0D3E57DE35E65A97886C071CDCACEB6B1CDB54EF95F)
+4. 点击右上角的"手动发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/lHuIRNaLS9er8E0j_vMyVg/zh-cn_image_0000002735943706.png?HW-CC-KV=V1&HW-CC-Date=20261229T110231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7045DA9F4EEBE6B27A760CE3F8185E7CF99BF42B4B56C4A78AE8ED4A5D205D40)
 
 5. 点击"确认"。 手动发布一般在几分钟内生效。
 

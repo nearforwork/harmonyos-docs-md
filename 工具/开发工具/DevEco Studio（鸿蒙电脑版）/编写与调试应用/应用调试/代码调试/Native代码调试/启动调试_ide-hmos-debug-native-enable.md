@@ -2,12 +2,12 @@
 
 支持debug模式启动调试，启动调试前选择对应的设备进行调试，可参考[debug启动调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-debug-arkts-debug)。
 
-在启动调试前，点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/OgUryYquT26oIpU6kd-zQQ/zh-cn_image_0000002810327202.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19CDDD5E8015E5DC0ADFE51582841BBA54AAD16C7D5AC9CE86ACA70AF69ADA9 "单击放大")按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/oImJSv5hSomMbeleWIeP-Q/zh-cn_image_0000002810167220.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3793C12BFD46DACBED9248397ADF13B08707016838AEEA71421947F11C4F9EF)按钮打开配置界面。在**调试器** 中选择**调试类型**为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
+在启动调试前，点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/CklgqYaWRkqfDNgCg2MUOw/zh-cn_image_0000002810327202.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=47873FD170635AB28275BF02EE48B642D85CFA75137A4FF94516EB27F3F01ABE "单击放大")按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EXWvQtxoTv-cCN0__1YSgQ/zh-cn_image_0000002810167220.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F2592ACD07D7EEC438851F4A3C003DE786EFD4B53FDF48BB31F26EB6AA34B6)按钮打开配置界面。在**调试器** 中选择**调试类型**为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
 > 说明
 >
 > Detect Automatically类型会根据当前工程是否为Native工程判断是否启动Native调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/clm4snNGSB6895ipvEzKmQ/zh-cn_image_0000002810327204.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2ABD332C5FAA735819CAFF44AFF0E1F8C95372F1A0809C7EA7FE01392D304C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2J_OV_oIRYe5so8NpxbfJQ/zh-cn_image_0000002810327204.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B7C516A9DC9F97A15CAD2CC34F85615A7120DAB61A9588A26A3285F68098CF)
 
 **调试器**中还支持自定义以下配置：
 

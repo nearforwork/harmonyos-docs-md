@@ -25,7 +25,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"应用管理"。
 2. 创建HarmonyOS应用，具体请参考[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-create-app-0000002247955506)。
-3. 进入应用详情页，选择"分发 > 价格与销售范围"，进入定向应用发布配置页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/vdsyvVbXREGo2f3fKV7N6w/zh-cn_image_0000002764136322.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7375FB9DE8FFB0277F5844399185D60B79F3522F8B96EA9BBE80B157C1EA84C "点击放大")
+3. 进入应用详情页，选择"分发 > 价格与销售范围"，进入定向应用发布配置页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/vdsyvVbXREGo2f3fKV7N6w/zh-cn_image_0000002764136322.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=377AB7761B3DECE7BDA944A1D32053A470DA0954BA983F35F7885EA7271657D1 "点击放大")
 
 4. 分发方式选择"定向应用发布"，填写"定向应用发布对象"信息，完成后点击"保存"。
 
@@ -34,9 +34,9 @@
    |企业主ID|长度不超过64位，上限100个。|
    |企业主名称|长度不超过256位。企业主名称必须与企业主ID一致。|
 
-5. 分发方式填写完成后，进入版本信息页面，完善其他相关信息，点击"提交审核"。提交成功后，应用版本状态更新为"正在审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Ku4H6bb0RvqhL6d-d_LK3w/zh-cn_image_0000002764136334.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBCD85EC5C780AA66F5E3DF6851408D028E45C91F7F0D8E876F4531A24935686 "点击放大")
+5. 分发方式填写完成后，进入版本信息页面，完善其他相关信息，点击"提交审核"。提交成功后，应用版本状态更新为"正在审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Ku4H6bb0RvqhL6d-d_LK3w/zh-cn_image_0000002764136334.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98DC55F11C29510DA512FA8D5B2B51F4439810F17F93B5DC2E0F9BE71D02F85 "点击放大")
 
-6. 应用审核通过后，版本状态更新为"已上架"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wI7i6dUqSv-Cq1ne37Brrg/zh-cn_image_0000002763976424.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0852DFB43B69A0386591AF0351C3DFFFF744B9E600C85A19624B7AED41CA17E7 "点击放大")
+6. 应用审核通过后，版本状态更新为"已上架"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wI7i6dUqSv-Cq1ne37Brrg/zh-cn_image_0000002763976424.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=690FDC4E0A08482AE5729A302D34661C87DA462F0D699D3588DE62AB19D2CC65 "点击放大")
 
 > 注意
 >
@@ -48,25 +48,25 @@
 
 定向发布应用上架成功后，企业用户可以到[HEM管理台](https://developer.huawei.com/business/cn/support)查看您上架的应用，并获取兑换码。
 
-1. 进入HEM管理台，选择"应用管理 > 企业应用管理"，选择您的定向发布应用，输入数量，点击"获取"按钮，即可生成兑换码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gxhsYDF-RT2pR4ZOr-y-NQ/zh-cn_image_0000002803244681.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=32D8EA79A870ACB48F42DE8871424D89792F425550CA860648939C3410F4B7AD "点击放大")
+1. 进入HEM管理台，选择"应用管理 > 企业应用管理"，选择您的定向发布应用，输入数量，点击"获取"按钮，即可生成兑换码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gxhsYDF-RT2pR4ZOr-y-NQ/zh-cn_image_0000002803244681.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF47070D895CB07E5F47A8A31C414127F627CDF1CD0E5DDF515B741CDEC97D5 "点击放大")
 
-2. 点击"生成兑换码"按钮，提示"兑换码导出任务已创建成功"后，点击右侧"查看任务"按钮，下载包含兑换码以及兑换码链接的表格文件。生成兑换链接总数无上限，兑换链接有效期为1年内。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/OgtfhNqdTUKAO_JXEODdOg/zh-cn_image_0000002763976420.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06476BCC6AFC0618C47271737A0BC4293FB4BAC1F9D3E9EC8BE9D0AC49245F5 "点击放大")
+2. 点击"生成兑换码"按钮，提示"兑换码导出任务已创建成功"后，点击右侧"查看任务"按钮，下载包含兑换码以及兑换码链接的表格文件。生成兑换链接总数无上限，兑换链接有效期为1年内。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/OgtfhNqdTUKAO_JXEODdOg/zh-cn_image_0000002763976420.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=18764FB54F3CD776C9F07A1E86C9C111D23BFA17AFA68E50AE66DA09618D12E8 "点击放大")
 
 3. 企业用户获取到兑换码以后，可以通过线下渠道向实际用户分发兑换码及链接。
-4. 支持查看应用兑换使用情况，点击"采购数量"，支持查看应用兑换时间、使用情况、兑换账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5d_CMwWMSmCcdCqeLFYOkw/zh-cn_image_0000002793374957.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E6664AB87779141E69F0D8E2C329964C49B694D83303E2DC2A6C2A01EC06A4)
+4. 支持查看应用兑换使用情况，点击"采购数量"，支持查看应用兑换时间、使用情况、兑换账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5d_CMwWMSmCcdCqeLFYOkw/zh-cn_image_0000002793374957.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=027D59B3AB9092BDBE82F4C5324AB67340DC7DB94A55F0A477FF0650D23D478B)
 
 ## 下载安装定向发布应用
 
 获得兑换码和链接后，用户在终端设备上打开链接，终端会自动进入华为应用市场的权益兑换页面，链接可自动填充兑换码，点击"确认兑换"即可获取应用。
 
 1. 点击下载链接，自动进入华为应用市场。
-2. 点击"同意"后，进入权益兑换页面。如果未登录华为账号，需先登录华为账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/plPXALfyTBm2XA4V6d1sGQ/zh-cn_image_0000002763976428.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B5C3E15ECF3BA52A45D406C4ADD15F602F1B2E23EA95594F16F2C5CDFB6AB5 "点击放大")
+2. 点击"同意"后，进入权益兑换页面。如果未登录华为账号，需先登录华为账号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/plPXALfyTBm2XA4V6d1sGQ/zh-cn_image_0000002763976428.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E2570DDE0FC9088DFAB15564D7B8AE092A26F340A4D1CC97C96079508471C1 "点击放大")
 
-3. 点击"确认兑换"，弹窗"兑换确认"提示，确认信息无误后，点击"确认兑换"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pWOksqRzQFap5_pyRd85lQ/zh-cn_image_0000002793455173.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=235885612E02246CC5356B70C26DF053B5723B1D746C484126F20B6693F13CB7 "点击放大")
+3. 点击"确认兑换"，弹窗"兑换确认"提示，确认信息无误后，点击"确认兑换"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pWOksqRzQFap5_pyRd85lQ/zh-cn_image_0000002793455173.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB9F0E5EA7214C0469E6415CE6855D42B4B65791B7DBB4B00DF0495157CCCFE "点击放大")
 
-4. 点击"确认兑换"，页面提示"兑换成功"，应用已下载安装，可以点击"查看详情"查看进度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/r1DTzAMYSNCkiB70frM7jA/zh-cn_image_0000002793455165.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC554E6AA91013DC7C73B7F0E4C6FE59E8699057DB029DBCB97D46504E41284A "点击放大")
+4. 点击"确认兑换"，页面提示"兑换成功"，应用已下载安装，可以点击"查看详情"查看进度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/r1DTzAMYSNCkiB70frM7jA/zh-cn_image_0000002793455165.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC550410EDAFB55C3AB648218BFB1F0ADFCA220D85BDB1891CF0FB6F6C63998C "点击放大")
 
-5. 应用安装成功，可以打开您的定向发布应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/AZ14iiUaSWmnylHq2qo4xA/zh-cn_image_0000002793374953.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DAD042B79E756891591C60EBE49258FEF566A733670CB361F96D36080E4097 "点击放大")
+5. 应用安装成功，可以打开您的定向发布应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/AZ14iiUaSWmnylHq2qo4xA/zh-cn_image_0000002793374953.png?HW-CC-KV=V1&HW-CC-Date=20261229T110230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF50C85C52D366A8779E04F5192C2A16E43740323CF12C85A7882EC501BF2950 "点击放大")
 
 6. 定向发布应用下载完成后，在华为应用市场"我的-App"页可查看，仅支持查看应用，点击此应用不支持查看详情。
 7. 定向发布应用版本更新：应用发布更新后，可进入华为应用市场-我的-应用更新列表中更新下载。

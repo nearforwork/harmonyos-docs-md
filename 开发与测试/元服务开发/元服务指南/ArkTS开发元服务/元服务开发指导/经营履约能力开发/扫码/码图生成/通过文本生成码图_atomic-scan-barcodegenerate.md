@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/2kefkwPqRSWUrywvQWFdsw/zh-cn_image_0000002834468359.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4A562FA2D7D0412D9F96F73EBC8B8BBD9AAD7E7A6DF35FC57E767228787BD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MFeFIFTbSn6fl3ejXZP1Fw/zh-cn_image_0000002810527120.png?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F582104C461EDC476D4D2C339EB08BA90C09D9136BFDD635A1E78B4987CF577)
 
 1. 用户向元服务发起生成码图请求后，输入需要生成的码图信息，包括码图的类型、宽高等。
 

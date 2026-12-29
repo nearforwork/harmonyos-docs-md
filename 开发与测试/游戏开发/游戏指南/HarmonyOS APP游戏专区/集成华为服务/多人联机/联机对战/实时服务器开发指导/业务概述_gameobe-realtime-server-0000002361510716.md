@@ -6,7 +6,7 @@
 
 在实时服务器部署并运行基于实时服务器SDK的游戏逻辑代码，监听联机对战服务和SDK客户端相关事件。根据客户端的玩家操作，实时计算游戏状态，并将最新的游戏状态下发到游戏客户端。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3mfgVz4MSSuKggYZ6f8s5w/zh-cn_image_0000002395350825.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1D326F52A10746F11D1AF7C71EE13C3D245D1722662113DCD446F7BF018407)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3mfgVz4MSSuKggYZ6f8s5w/zh-cn_image_0000002395350825.png?HW-CC-KV=V1&HW-CC-Date=20261229T054030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31EB24133DA4E5CF3449FCB72671DA4F4EF8D34EF2FCF4F0DF286B84D203B1A)
 
 ## 实现流程
 

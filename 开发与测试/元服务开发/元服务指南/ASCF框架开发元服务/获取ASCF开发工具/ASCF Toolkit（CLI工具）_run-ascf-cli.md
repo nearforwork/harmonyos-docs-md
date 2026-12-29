@@ -68,6 +68,28 @@ ascf generate -h
 ascf generate .\path\to\atomicservice-project
 ```
 
+## 获取内置 Skills 路径
+
+ASCF Toolkit 内置了多个 skills，可帮助开发者借助 AI 解决常见问题。
+
+在 AI 工具中使用这些 skills 时，需要先获得它们的本地路径。执行以下命令即可获取：
+
+```shell
+ascf get-skill-path
+```
+
+获取到路径后，即可在 AI 工具中引用对应的 skill，例如：
+
+```text
+请参考 <skill 路径>/hmos-migrate-ohmurl，帮我修复当前工程的构建报错。
+```
+
+当前内置的 skills 如下，点击可查看详细的使用场景：
+
+* hmos-migrate-ohmurl：修复元服务工程引入 ASCF AI 后，因 useNormalizedOHMUrl 配置和依赖别名问题导致的构建报错。[使用场景参考](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-hmos-migrate-ohmurl)
+* hmos-ascf-adapter-hm4：适配 HarmonyOS 4 及以下版本，扫描组件与接口差异并直接完成代码适配。[使用场景参考](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-hmos-ascf-adapter-hm4)
+* ascf-skills-generate：解析 ASCF 元服务源码，生成原子接口与原子组件 skills 分包。[使用场景参考](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-ascf-skills-generate)
+
 ## 命令行指令选项
 
 ### 全局参数

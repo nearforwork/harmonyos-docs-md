@@ -3,12 +3,12 @@
 1. 在元服务中新建一张卡片。
    * 在"**Project** "窗口，在"**entry** "模块目录右键选择"**New > Service Widget > Dynamic Widget** "，进入卡片模板选择界面，如下图所示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/4sgmnTTQQc6g9KxSH49szw/zh-cn_image_0000002714364606.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1433B30DCC04535B3A91BDB541C4F6BD3F80FF345484EA0F8A47AE8700DE6222 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/OHm8F-XMSxSW7dGNG1nM3w/zh-cn_image_0000002714364606.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14E311E3644813FC3B7EFE3D5E054BB3456EB1E1934F50114046E3CD471A51B "单击放大")
 
 
    * 选择"**Hello World** "卡片模板，点击"**Next** "，进入卡片配置页面：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7EbOFO41TU2ZBIJ68ix5MA/zh-cn_image_0000002743963505.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7860E37C3C4AAB436B02FA72ADFAC9D6B279947B461954FC5F0DE0D1A09ECB62 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/yxyPhUlFTgmE7NngnR5EOw/zh-cn_image_0000002743963505.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAFED53608A9CA39803BC8E0CD0EF6E768C584A97D504BBFC1DA43682B6459BB "单击放大")
      * **Service widget name**：卡片的名称，在同一个应用/服务中，卡片名称不能重复，且只能包含大小写字母、数字和下划线。
      * **Display name**：卡片预览面板上显示的卡片名称。仅API 11 及以上Stage工程支持配置该字段。
      * **Description**：卡片的描述信息。
@@ -61,10 +61,10 @@
 
 3. 卡片动画效果预览。
 
-   打开WidgetCard.ets文件，单击预览器中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jZwZ94jDTm6lFI9czB2OVA/zh-cn_image_0000002714524568.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=32648DC7C1B7782FAAEBA7A3904268AECEC00A4B11C247527BAC1E2B97CCA8F8)按钮进行刷新。效果如下图所示：
+   打开WidgetCard.ets文件，单击预览器中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/K5ShrSz8Qiesz-Akr3V9gQ/zh-cn_image_0000002714524568.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=15BF9550899E597DD4447537DA232D607A8BA47A38FE8F4F497E24A636092143)按钮进行刷新。效果如下图所示：
 
    **图1**卡片按钮点击动画效果   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/OOAEogn9RcOqkSDW85tUEQ/zh-cn_image_0000002744123477.gif?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=550C4E756FBE3AD52B67BFC593178160880EFF0FCA0EB984A798C8B81EB6D468 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cBYjpFiLS6u8XVX3gJ-mkQ/zh-cn_image_0000002744123477.gif?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5CD7E19BE550C254353DF1F2ADD274CF4373172D6984381DB4C74B4B9B1B2CB "单击放大")
 4. 实现点击卡片跳转到首页，从而进入元服务。在卡片中添加如下示例代码，实现点击卡片空白处即可进入元服务。
 
    ```screen
@@ -111,5 +111,5 @@
 
 5. 当需要替换元服务卡片的快照图片时，将"**EntryCard > entry > base > snapshot > widget-2x2.png** "替换成自定义的卡片快照效果图片：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/U44btV3WRbWxc5Kae4PkGA/zh-cn_image_0000002714364604.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5626B9C2090E5AC660D91CB1CD67ECA652F09979F4549F02229A1C1912855B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/RzKhkY0ZR16YRmdSWFeO6Q/zh-cn_image_0000002714364604.png?HW-CC-KV=V1&HW-CC-Date=20261221T030332Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4893723E7A4239DCB0A584B988C7C4571692B3FB45E22702BE5B7CE579E188)
 

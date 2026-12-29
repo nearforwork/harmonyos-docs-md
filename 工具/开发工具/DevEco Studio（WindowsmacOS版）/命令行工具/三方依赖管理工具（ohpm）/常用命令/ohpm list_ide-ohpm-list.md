@@ -71,7 +71,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 * 默认值：无
 * 类型：string
 
-可以在 list 命令后面配置 --target_path <string> 参数，用来指定在特定目标产物target语境下各模块的依赖配置文件（oh-package.json5）的路径。在执行ohpm list时，ohpm会优先安装<target_path>/<moduleName>/oh-package.json5文件中依赖。详情参见[target_path](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-install#section79331822125611)。
+可以在 list 命令后面配置 --target_path <string> 参数，用来指定在特定目标产物target语境下各模块的依赖配置文件（oh-package.json5）的路径。在执行ohpm list时，ohpm会优先读取<target_path>/<moduleName>/oh-package.json5文件中依赖。详情参见[target_path](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-install#section79331822125611)。
 
 ### log_level
 
@@ -99,7 +99,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gRhH0vHSTqa00WnTBbhSOw/zh-cn_image_0000002810432046.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=151A708C8F2B74D586A6B4918E1BA1222C5D0FD5900C61F6ECACFFE5B305D1C3 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mQvRCm9BQ0KwPCLFnMAz7Q/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA5794FE735E39EEFC55780E133D1B8BA014DEA76840610A5A323E7573C316F "单击放大")
 * 查看当前项目安装的**某个**三方库的依赖关系
 
   执行以下命令：
@@ -110,7 +110,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x2tNG_nJSmugyihV-t4m6Q/zh-cn_image_0000002838591959.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=57B22B4AFED56663ED9BEC5F249521473B4BCE8D010E92A5BD6A4FE7F6A77CDF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-UMFpCilREShE_pkJ_GkfA/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F17FBFAAC94A045B257C63BE990CDBAF817B8EF64CC74B55674F4AEC72D8CD0C)
 * 查看当前项目所有module安装的**所有** 三方库及依赖关系。
 
   执行以下命令：

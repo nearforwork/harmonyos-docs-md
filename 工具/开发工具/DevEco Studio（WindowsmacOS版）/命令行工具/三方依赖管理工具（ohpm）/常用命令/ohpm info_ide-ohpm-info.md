@@ -83,7 +83,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 * keywords：查看三方库的关键词。
 * dependencies：查看三方库的子依赖配置。
 * tags：查看三方库的tag列表。
-* versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](#section12987141924519)和[pageSize](#section7425335114510)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
+* versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](#section131520145911)和[pageSize](#section330944371018)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
 * license：查看三方库的许可证。
 * author：查看三方库的作者， 包括name 字段、 email 、url字段。
 * repository：查看三方库的源码地址。

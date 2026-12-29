@@ -7,7 +7,7 @@
 >
 > 对用户选择的华为账号绑定的手机号或者新增的手机号进行验证，**不保证是实时的验证** ，**仅首次需要用户授权**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hWbWrg0QRcCAdydXj80Szw/zh-cn_image_0000002834388351.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6894A444D6D8EC9AC2D1B22DAB6C7259657E81DF64743FB231A61D22DE66EE0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/PUySlam0RwO7_58lHtfXNA/zh-cn_image_0000002810367114.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=A928296A45A378D6B9B5D3A8584EB37130D8642E47C4F99837A7140DDE5CC7FD "单击放大")
 
 ## 约束与限制
 
@@ -17,7 +17,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Wm2TqbfCTOCOgjRoahObpg/zh-cn_image_0000002805988658.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9069EA9B4776E8338AC798F2C377579FB25A36633F56EDF000E756631488A348)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/qUDiI-PnTy-1P_5Ej-OtZg/zh-cn_image_0000002838527013.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=6813E94A848C163F41603519A08209D9E014353FE8BC00982D4BBB67D901EA0C)
 
 流程说明：
 

@@ -2,5 +2,5 @@
 
 本章节为联机对战SDK主要接口的概览内容，您可通过流程图了解到不同接口调用的时机和对应的功能，接口详情请参见[API参考](https://developer.huawei.com/consumer/cn/doc/games-references/gameobe-overview-csharp-0000002361676000)文档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-2zv75kdTFaZqZAg92Cikw/zh-cn_image_0000002361670852.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=32BA77ABC7C9BDBEE7F674722E303E405940CD29DF6B1B353A6291A6CBCE5526)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-2zv75kdTFaZqZAg92Cikw/zh-cn_image_0000002361670852.png?HW-CC-KV=V1&HW-CC-Date=20261229T054030Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F1FB424115340BF3B4A3C18609D819243C5DEFF7058F38165BD5A584384904)
 

@@ -16,7 +16,7 @@
      |出参|检查结果|securityResult|string|否|决策结果和处理建议。 * ACCEPT：接受。低风险，机审未发现风险，建议业务按照一定比例抽查。 * VALIDATE：疑似。中风险，建议业务设置人工审核进一步验证。 * REJECT：不合规。高风险，建议业务拒绝用户请求或编辑复审。|
      |出参|风险标签|riskLabels|string|否|命中标签。 * 001：时政 * 002：色情低俗 * 003：违禁品（包括违禁品、赌博等） * 099：其他 > 说明 > 一段文本可能会有多个标签列，例如：["001","002"]|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/gydwcczwTeSk1BjLssEfTg/zh-cn_image_0000002571904510.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FF0D7C964E3D411BE287805FD281831FAB58DDEDFCF9935A29D3C20F0E4852)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/enKAf0t6QxGB9k7IgoOl1g/zh-cn_image_0000002571904510.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E6880949BA56401F032D34E861FF35D17FD06129136C81590DB5BBC17154F5)
    * imageCheck
 
      |参数类型|字段标题|字段名称|数据类型|是否必填|说明|
@@ -32,6 +32,6 @@
      |出参|检查结果|securityResult|string|否|决策结果和处理建议。 * ACCEPT：接受。低风险，机审未发现风险，建议业务按照一定比例抽查。 * VALIDATE：疑似。中风险，建议业务设置人工审核进一步验证。 * REJECT：不合规。高风险，建议业务拒绝用户请求或编辑复审。|
      |出参|风险标签|riskLabels|string|否|命中标签。 * 001：时政 * 002：色情低俗 * 003：违禁品（包括违禁品、赌博等） * 099：其他 > 说明 > 一张图片可能会有多个标签列，例如：["001","002"]|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/S_lCjrrnQH6cJXF-c3YeWg/zh-cn_image_0000002571744888.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=417F59A0D74E7C36DA6BAE5E163450CCEAB71D279806FFFA1CECED76BD48917F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XomHAfIXSA6SyxgcGsCm4g/zh-cn_image_0000002571744888.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0F48631F3BC079C8FA6923039854EDB9AABB123ABE05E06D7E9EAC58508F29)
 2. 调用内容风控服务连接器 请参照指导[调用官方连接器](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/call-official-connector-0000002240913702)，按照自己的编程语言选择合适的方式，调用内容风控服务连接器。
 

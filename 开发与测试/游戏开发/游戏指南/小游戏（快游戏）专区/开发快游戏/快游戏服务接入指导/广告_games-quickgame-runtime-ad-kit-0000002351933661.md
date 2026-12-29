@@ -2,7 +2,7 @@
 
 鲸鸿动能流量变现服务（以下简称"流量变现服务）是华为推出的一项广告服务，依托华为强大的终端平台和数据能力，帮助您实现广告流量变现。接入广告服务后，您可以在游戏内向用户展示精准的、精美的以及高价值的广告内容，并从中获得对应的广告收益。接入广告服务服务的流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/W6rAwAWURleZwMOMoSsDYA/zh-cn_image_0000002366004260.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A99C5DA450F7F3FDA3310BE27ED120E3D912187AA79FCA016D79C45AE2C175B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/W6rAwAWURleZwMOMoSsDYA/zh-cn_image_0000002366004260.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFEF407E1F2280839E6D2918D20CD8135971B59C825BEACB05176A7ED25B540C)
 
 您可以接入如下广告类型：
 
@@ -12,7 +12,7 @@
     > * 建议控件按钮与广告图片保持较近的距离。
     > * 可根据[nativeAd.onLoad](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-ad-0000002399676813#section1528411518185)返回的**creativeType**值判断广告类型是否带有下载按钮，如果是，则为下载类广告。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Wu5VopKcSH-4PdiBqjBTcA/zh-cn_image_0000002399684065.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA51EF6A5CD17A4AACC96B8A5860588881AC803ABA9DFC33B76C2F6D0DA316BD)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Wu5VopKcSH-4PdiBqjBTcA/zh-cn_image_0000002399684065.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E742CDFB8F7DE7DE6881A48E3E0969CA2CE470806EBF371E97178BF45EDC840F)
 * 激励广告：观看完整的视频广告，用户可以获取游戏内对应的奖励。
 * Banner广告：在快游戏界面的顶部、中部或底部占据一个矩形位置的广告，广告内容每隔一段时间自动刷新，用户点击内容后会自动跳转到对应的页面。
 * 插屏广告：启动、暂停、退出快游戏时以全屏的形式弹出的广告。
@@ -44,7 +44,7 @@
 3. 征求用户意见。 开发者需要自定义弹框等方式向用户征求意见，并展示广告技术提供商的完整列表。示例demo效果图如下（仅供参考）：
 
    |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FvgoJj6hRAKeI7UYgWghxQ/zh-cn_image_0000002399803981.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B4A7455900F23898C57A28534B97F4DDDA23C6FD6EF4A6A619D161693A576F7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/33MeBXVKRRKthI0SQUodLg/zh-cn_image_0000002366004272.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0834BF83C6CCE6B697814AF97A9EAB7ECCE3685E8DB9600B5D6EE7EC4CEBA460)|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FvgoJj6hRAKeI7UYgWghxQ/zh-cn_image_0000002399803981.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D61C14D57A367E4469C457AE5F46727CA1B4917B1A7115539421EDA2546CD6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/33MeBXVKRRKthI0SQUodLg/zh-cn_image_0000002366004272.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0ED62F7113F7A798E874C241CAEBFCFD9542055527DBD7376DEC3FB18B2BAF2)|
    |**图一** 弹框效果|**图二** 点图一中here后展示广告提供商|
 
 4. 调用[qg.setConsentStatus](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-ad-0000002399676813#section10342513193112)设置[步骤3](#ZH-CN_TOPIC_0000002348453516__zh-cn_topic_0000001159778259_li55822449132)通过弹框获取的用户意见。 注意
@@ -228,7 +228,7 @@
 
 ## 示例代码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uc52e7S1TBKwc6pmfj7htg/zh-cn_image_0000002366164152.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=60511634ABB6C5527A915D1C636AC5CFBB39DB7E6ACC5E2FFEF44900251BAAB3) [查看视频教程](https://developer.huawei.com/consumer/cn/training/detail/101622713477391672)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uc52e7S1TBKwc6pmfj7htg/zh-cn_image_0000002366164152.png?HW-CC-KV=V1&HW-CC-Date=20261229T054032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C79C60D98756CEE7D588E52691C32F84A4A92CD6DAF2D01CC815698086E4D11) [查看视频教程](https://developer.huawei.com/consumer/cn/training/detail/101622713477391672)
 
 ### 征求用户意见
 

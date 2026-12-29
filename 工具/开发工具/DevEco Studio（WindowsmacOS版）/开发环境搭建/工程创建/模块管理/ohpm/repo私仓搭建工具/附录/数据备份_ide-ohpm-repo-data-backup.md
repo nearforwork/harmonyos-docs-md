@@ -15,7 +15,7 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
 
 如果配置文件中db，storage，logs和uplink的存储路径可配置，且存储位置不在ohpm-repo部署根目录<deploy_root>中，请找到对应目录进行数据备份。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Ff8Gn-52QiW1WXoQC2ORfw/zh-cn_image_0000002838589957.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62350BA9CC8315DEC22046F8568955A1F9648D5AF5A1FD9320A01CA829834CE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8q8cCFGrS4uFTOnLBae2GQ/zh-cn_image_0000002821823517.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAA730FFAA2FE04951B228A4563E6F6D5DA8ADBB5CF5EBFD82C414190176CA29 "单击放大")
 
 ## 备份<包存储目录>和<mysql>
 
@@ -25,10 +25,10 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
 
 * 如果您的配置项db使用了mysql存储，请根据配置的数据库名，备份结构和数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/NyCcmqxiTYeSNyYiXnCXZA/zh-cn_image_0000002838589959.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=845E61C15646A564D1B144966B83655CA9D1DB9CAEBF43A8EEC24C11F010EC73 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3weCGR79R-yCcXbhjjWMww/zh-cn_image_0000002821823513.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A3258CFE26002CEA836ACCFE533D7633266924E92C6CD856237EB8332795EA "单击放大")
 
 
 * 如果您的配置项store使用了Sftp存储或自定义存储插件存储，请根据配置的存储目录，进行备份（图片以sftp存储举例）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MPrDQ3l6QZKN4ozOfY3Q2w/zh-cn_image_0000002810430040.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E66EC1548851F5A80A7676B2D218A11BD745A044D722BE55D468E1E63B39909B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/2WheTcGHTh2rxzdROPQ9yw/zh-cn_image_0000002792863596.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13C7B60D36D74324D7EEE374011175547DBF78F4B11766B4DE46FEE416974A8 "单击放大")
 

@@ -12,7 +12,7 @@
 
 1. 如需开启编译报错智能分析和自动修复，进入**File > Settings** （macOS为****DevEco Studio > Preferences/Settings**** ）**> CodeGenie** **> General** 页面，勾选**Enable AI** **auto-fix for build errors** 和**Allow AI to modify local files for auto-fix**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S_rnmncASv2j14_7HqwMZg/zh-cn_image_0000002810432286.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=422CCB98C22AF93D7B905986C71D5EF27B6A87626E26BC3DB9DB6A014A9C84D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/d2yU-ANDTK-23CGT0FmmLA/zh-cn_image_0000002821743451.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=386EBCBDF1EB177B1E9140D58BECCFD30522F42FE1139F5B6449601D3EB9051F)
 
 2. 当ArkTS工程出现构建报错时，点击报错信息后方**Add To Chat**图标，CodeGenie将自动引用构建报错信息。
 
@@ -20,17 +20,17 @@
 
    若弹窗提醒"Please sign in to access DevEco CodeGenie"，请先登录CodeGenie后，再次点击**Add To Chat**图标查看解决方案。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jzw03-G1RcOBz8GiDBanHQ/zh-cn_image_0000002838712217.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE4CE1C2FF4A42A9C8E53115E182A8B1F5512CA62835D9D67DB3B720C2FAABE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1ZooyvAyS9-X7agoYg-MBA/zh-cn_image_0000002821823455.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B64DB952A7CFD165B9537E3370CDCC5A16DF6DA4D762D4AD679AD73A6CC3524 "单击放大")
 
 3. CodeGenie提供的修复方案被自动应用到代码中。
 
    * DevEco Studio 6.1.0 Beta2之前版本：
      * 点击编辑区**Accept** （或使用快捷键**Ctrl+Shift+Y** ），确认和接受AI提供的修复方案；点击**Reject** （或使用快捷键**Ctrl+Shift+N**）拒绝。
-     * 点击右侧对话框中的**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/L-F2MT3ET5CcR89_lHWSYQ/zh-cn_image_0000002810592282.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E74EB942AC099DA4C180CEC8648429DB8D5B7ED50BCCFA82FD99D49F4255CAA)可接受或拒绝该文件的修改。
+     * 点击右侧对话框中的**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/KcSlntHhSQm2hgjBzf4_Jw/zh-cn_image_0000002821823461.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5995A9D72B6EB67DE7C64CB4477D34FB5BF8A106D9939B1F494B8B8294C94068)可接受或拒绝该文件的修改。
    * DevEco Studio 6.1.0 Beta2及之后版本：
-     * 点击右侧对话框中的**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oKLCFIZXTO-mJq8cq6NJMg/zh-cn_image_0000002838712215.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=899EDC0698518ACDF7861291D4288F6D5B885C351A781E7D03D4A7496EEB8BEF)可接受或拒绝该文件的修改。
+     * 点击右侧对话框中的**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/m9WaHAYwRey-rJTbEUXNXA/zh-cn_image_0000002793023512.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=808F8396CA7C6950ED702DDFF908AE7FD04510828F7CF874D8A25BD3DAD8C5DF)可接受或拒绝该文件的修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5YoGToj1Rk6TapffqulrUw/zh-cn_image_0000002838592199.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8458D94F5DFFBCF509513F5F27F2E5F0FB9D5E537FCAA3D04E6C652C2D42E45A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eG9QxPCzQkmNOL7p6K82Zg/zh-cn_image_0000002793023508.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59473FC564AACF2EB1B71C7D59B4BA33B80A8D796D87BC13B5114AF741BE904B "单击放大")
 
 4. 点击**Run**编译验证，所需时间见提示，时间单位是秒。
 
@@ -38,5 +38,5 @@
 
    DevEco Studio 6.1.0 Beta2之前版本，勾选对话问答结果中的**Automatically compile and verify without prompting** ，或者**File** **>** **Settings** **> CodeGenie >** **General** 中的**Allow AI to automatically run compilation verification during auto-fix** ，开启自动编译验证开关。取消勾选**File** **>** **Settings** **> CodeGenie >** **Genera** **l** 中**Allow AI to automatically run compilation verification during auto-fix**选项，关闭自动编译验证开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IZvQsQbDTm-rykgakVusaw/zh-cn_image_0000002810432288.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1AF5873F9AF82FAE8A680538057BC23220074C98A6DD2AFA195174E361CE3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/QF_2xhCOQZm1J392DY6lUg/zh-cn_image_0000002792863546.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2692C7A66A4431A47E24FB46862DC871C42D45F354ADC773ABF856A001210AF3)
 

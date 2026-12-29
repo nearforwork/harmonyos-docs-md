@@ -30,7 +30,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OUPdLamXRG-GMB3cH3QrAw/zh-cn_image_0000002834468333.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F6D879A4347DB65CBC314534743DAB63C13B79E7996AAE1C04E91407861AA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-qEa_P78Q-qh0SAz55CU9A/zh-cn_image_0000002810527094.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T030330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2851549D1C0325DE351F5580DD3C6CD3EA661374E60F2E1B0F5C21F7EA382D56)
 
 ## 约束与限制
 
@@ -50,11 +50,11 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 ### 支持的设备
 
 |场景|支持设备|
-|:-------|:--------------------------------|
-|应用设备状态检测|Phone、Tablet、PC/2in1、Wearable、TV。|
-|安全检测|Phone、Tablet、PC/2in1、Wearable。|
-|可信应用服务|Phone、Tablet、PC/2in1。|
-|数字盾服务|Phone、Tablet、PC/2in1。|
+|:-------|:-----------------------------------|
+|应用设备状态检测|Phone、Tablet、PC/2in1、Wearable、TV、Car|
+|安全检测|Phone、Tablet、PC/2in1、Wearable|
+|可信应用服务|Phone、Tablet、PC/2in1|
+|数字盾服务|Phone、Tablet、PC/2in1|
 
 ## 模拟器支持情况
 

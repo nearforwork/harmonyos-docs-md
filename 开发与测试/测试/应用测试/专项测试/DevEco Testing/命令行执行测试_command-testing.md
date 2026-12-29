@@ -31,7 +31,7 @@ Windows操作系统、MacOS操作系统要求：
 
 安装DevEco Testing客户端后，登录进入首页->点击设置，在基本设置页面开启登录状态保活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jvLGtnLGSy665m5tJWB2vQ/zh-cn_image_0000002645378872.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8C32356B5C49D2EEB2478308A5A1616687C720B8E3C76B3C10E72DB52A8ED6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jvLGtnLGSy665m5tJWB2vQ/zh-cn_image_0000002645378872.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=600D1A3DA5EDC6222121B351F187E9ACCEAB4CD0DC51885EDA8C2B482F4F419B "点击放大")
 
 ### 命令行启动测试任务
 
@@ -41,11 +41,11 @@ Windows操作系统、MacOS操作系统要求：
 
 2、在当前文件路径中输入cmd后点击回车进入cmd命令窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/AEi9o_eEQdqwhsnz2DECFw/zh-cn_image_0000002645114060.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1FE1A1D0F38464E7BD2E2A8EB0E4A0717E655290E64BA7470FB33F190485011 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/AEi9o_eEQdqwhsnz2DECFw/zh-cn_image_0000002645114060.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0F31B3EBD99A056D27B76716E18CA6E991FF2A59A93EE92E05C4C7500034F21 "点击放大")
 
 3、进入cmd窗口后，输入：DevEcoTestingConsole.bat -params 参数json文件路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eTUPFfOQQjWRfbmvgQfw6A/zh-cn_image_0000002672388211.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=80617F9F91A1D3147919378F618F90DE0901DE606CF76B9333351230E74199FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eTUPFfOQQjWRfbmvgQfw6A/zh-cn_image_0000002672388211.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DEB74200826F34A9DA6FCADA1275C23B3F3EAB19B7C96EB401FDEFF1FEB53FD "点击放大")
 > 注意
 >
 > json文件路径中不要含有特殊字符、中文、空格，可以直接拖动json文件到cmd命令窗口内自动填充文件路径。
@@ -56,7 +56,7 @@ Windows操作系统、MacOS操作系统要求：
 
 1、安装完客户端后，在应用程序中找到DevEco_Testing_for_App.app，选中后control+右键，选择显示包内容进入 DevEco_Testing_for_App.app/Contents/PlugIns/java.jdk/Contents/Home 目录，在该目录下选中bin目录后control + 右键，选择新建位于文件夹位置的终端窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/tRIkgG5zSP-VP0t4_FauGw/zh-cn_image_0000002663950171.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1C7958E5E655FF4BD9D8A1A77BDBF94F83353EEA623C4398745A3E9CF30B04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/tRIkgG5zSP-VP0t4_FauGw/zh-cn_image_0000002663950171.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ADBC58EAECC143C4FA2F40FD0F8C6700EE32EB74512DEC52D3936259DF8C943 "点击放大")
 
 2、执行 ./DevEcoTestingConsole.sh 脚本
 
@@ -64,11 +64,11 @@ Windows操作系统、MacOS操作系统要求：
 
 初次执行可能会有permission denied权限问题，需给./DevEcoTestingConsole.sh脚本添加可执行权限，在终端窗口执行 chmod +x ./DevEcoTestingConsole.sh 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/vdZFiYwVS32-Fmemt7y5Hw/zh-cn_image_0000002664332745.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=23FFB158D15BDE16FB420D3D88EC2CE70452739533EFE7CE7B641F881BFDFEDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/vdZFiYwVS32-Fmemt7y5Hw/zh-cn_image_0000002664332745.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5803DC3D28D9F6B90F784F2C7005000798072C698005E441D128E75AD124DF20 "点击放大")
 
 权限添加完成即可通过命令行方式执行 "./DevEcoTestingConsole.sh -params json文件路径 "命令启动测试服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ziIoInBlQZiWB3_rbrdniQ/zh-cn_image_0000002634013774.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3C51CEBC54DBF65197672232924D43D15B47AA7E856C8CE7466B3FA01A8889 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ziIoInBlQZiWB3_rbrdniQ/zh-cn_image_0000002634013774.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC0834A0F2BB3A215EE9875EDBC19F76FE0CE459BD99267B0C0041458DCB156F "点击放大")
 
 ### 配置 json 文件
 
@@ -78,7 +78,7 @@ Windows操作系统、MacOS操作系统要求：
 
 查看任务状态前需要获取任务的taskId，在任务创建成功后可以在对应的打印日志中获取：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/q4DE3K20TAq_hVaJhHmVIg/zh-cn_image_0000002672530917.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89C8AE1828E0400CFAD4E4597E74C00E95A5C45FE6DE52C54A642FDA1EBF929 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/q4DE3K20TAq_hVaJhHmVIg/zh-cn_image_0000002672530917.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=70450EFF97E28608B7ECB7740ABCBA521FFB1F910A58FEA1DED61BB9EADA4744 "点击放大")
 
 **Mac查看任务状态** 终端窗口执行命令：./DevEcoTestingConsole.sh -taskIds "f3***469eca"
 
@@ -86,7 +86,7 @@ Windows操作系统、MacOS操作系统要求：
 
 查询结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gOM5KjpBRV-4XkKzTFP-9w/zh-cn_image_0000002663950173.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D3A54550DC4E3EFEBBD0E4ECF7BB04DB3546D6251650F90F01E5D5AEF30299 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gOM5KjpBRV-4XkKzTFP-9w/zh-cn_image_0000002663950173.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B351E98C2B0E74D9D9BE5A83D07794ED2BFB731C17F167FF9C77FDCAFFFDB739 "点击放大")
 
 ### 命令行停止任务
 
@@ -96,7 +96,7 @@ Windows操作系统、MacOS操作系统要求：
 
 结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wtfT4wo5Se-eelzMjQit4A/zh-cn_image_0000002664030217.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F02A4DC12250747503FCF9F1DF23AA8B0881341A745642BD7E506F7754F31896 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wtfT4wo5Se-eelzMjQit4A/zh-cn_image_0000002664030217.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED83FC677D99D475C1166D805D790FEC9049E14A95D907616D03669E0122296 "点击放大")
 > 说明
 >
 > 上文查看任务状态、停止任务 "xxx" 中的字符是任务ID，工具可支持批量查询/停止多个任务，多个任务ID通过" , "分割。
@@ -111,7 +111,7 @@ Windows 和 Mac 命令行启动任务参数，拼接-update 参数；本地测�
 
 ### 场景化性能测试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ytVTp9khTnOaEDxwU0_sQQ/zh-cn_image_0000002663950223.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EA2601428A6B002072981B2F6895EFC2D6DD752DEEF9050320A7CE76A884D83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ytVTp9khTnOaEDxwU0_sQQ/zh-cn_image_0000002663950223.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F26CB37875205AB31FF6F6655B855561B11F7098301DEDF4AC8552BEF9AC6E4 "点击放大")
 
 参数说明：
 
@@ -176,7 +176,7 @@ Windows 和 Mac 命令行启动任务参数，拼接-update 参数；本地测�
 
 ### 性能基础质量测试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F6rfjgSESVOjQ49mWRvurg/zh-cn_image_0000002670965461.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37A6A7E502D5BFC3E5A3265A11C7AADFA3A1DAE203FEBC79659F534987ED1A3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F6rfjgSESVOjQ49mWRvurg/zh-cn_image_0000002670965461.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3283CD7FF89C44E0080966277B46A9C6B35AF33C71D3236EC0540AE35A79416A "点击放大")
 
 参数说明：
 
@@ -246,7 +246,7 @@ Windows 和 Mac 命令行启动任务参数，拼接-update 参数；本地测�
 
 ### 稳定性基础质量测试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/R96dPsNWTD6KiE-qxE29dQ/zh-cn_image_0000002633711132.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E369D131F998015288FAA8D49E06DF8372D9E766B954466F49B6617EA526896A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/R96dPsNWTD6KiE-qxE29dQ/zh-cn_image_0000002633711132.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B38F5D550CAEC9CC8851A1FC446EEB93983B122B5487EA9AB4A987B8B2A14E "点击放大")
 
 参数说明：
 
@@ -321,7 +321,7 @@ Windows 和 Mac 命令行启动任务参数，拼接-update 参数；本地测�
 
 ### 内存泄漏测试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CQy3Hr0lQO-HwAq4amTl_g/zh-cn_image_0000002709499739.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE999C65CE9B513F710B6A6D349CBC478957A5EABF7B66D553F9BAB9C4B7706 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CQy3Hr0lQO-HwAq4amTl_g/zh-cn_image_0000002709499739.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=376E0A093BF9091B8654DAEE9C055E7E55BE4BBFA2D4A6475670D8C51DF0AEF4 "点击放大")
 
 参数说明：
 
@@ -391,7 +391,7 @@ Windows 和 Mac 命令行启动任务参数，拼接-update 参数；本地测�
 
 ### 应用上架预检（本地）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/qHg9CfKZRFG0y-_Y10zkSA/zh-cn_image_0000002633871058.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=56857AAC2813E34E27E10F9FE1F9FC57797A03B85BAC1D42F0BDAA82B6C0CEA2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/qHg9CfKZRFG0y-_Y10zkSA/zh-cn_image_0000002633871058.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A53985504AF8CB39C89F16666A748D72961757B2568C6686FD2D3B4BF6E5A1C "点击放大")
 
 参数说明：
 
@@ -528,7 +528,7 @@ softwareCatagory参数取值说明：
 
 打开任务数据存储目录，任务报告html和任务产物（2d_report_data.json）可在 taskPath目录下export文件夹下找到，例如：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CrTI0PRvRUKuJvOwU4NIeg/zh-cn_image_0000002633871884.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=78AF9E748BC14CD6E6CA207790CC07977A506C6B8216EC02D6946651D6DED875 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CrTI0PRvRUKuJvOwU4NIeg/zh-cn_image_0000002633871884.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C089E380E4278F9FFB2D31B6989758BC3F5874E23686358ABA6D8ACC744C311B "点击放大")
 
 任务产物（2d_report_data.json）说明如下。
 
@@ -843,9 +843,9 @@ Error: Could not create the Java Virtual Machine ：命令启动窗口目录错�
 
 任务报告html可在 taskPath目录下export文件下找到，例如：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XaEcaszGREOizv0r-vSM8w/zh-cn_image_0000002663951775.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D112DE99A77EB49C50597828E311F4E573CA843EE39A051C88DDD11EA37EA7C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XaEcaszGREOizv0r-vSM8w/zh-cn_image_0000002663951775.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C534A380C7F0543D88E18C62FB2F26C8F84B8BB8667F5243BAE1F4AB8743D15 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BoF0jUndRGyFQS_vLoXSqw/zh-cn_image_0000002664031823.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B7FC8ECDA410B997213A446EBD702494A6FDF7EBE3FBD7D3BA415E4BC5F35E9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BoF0jUndRGyFQS_vLoXSqw/zh-cn_image_0000002664031823.png?HW-CC-KV=V1&HW-CC-Date=20261229T084430Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C52E2033E1C3159B1C0509D76304585CD54300736F158EDA4F115509A2F1FC "点击放大")
 
 ## 常见问题
 

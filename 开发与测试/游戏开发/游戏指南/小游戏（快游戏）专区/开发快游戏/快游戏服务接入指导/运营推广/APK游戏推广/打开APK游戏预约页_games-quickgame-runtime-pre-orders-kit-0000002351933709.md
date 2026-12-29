@@ -15,7 +15,7 @@ APK游戏已处于[预约阶段](https://developer.huawei.com/consumer/cn/doc/di
 3. 若**华为应用市场** 客户端较低，需**更新**至最新版本。客户端更新完成后，不会自动打开APK游戏的预约详情页，玩家需重新进入快游戏界面点击预约按钮。若客户端版本满足要求，将不会弹出更新窗口。
 4. 在打开的预约详情页完成预约后，点击顶部的返回按钮返回到快游戏界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LeOHjzi_T1izn04LIRxa2w/zh-cn_image_0000002366004296.png?HW-CC-KV=V1&HW-CC-Date=20261228T014032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE44A87CC6175EC3588E89065C83CB7876BFD0140729625C0095A13924A197FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LeOHjzi_T1izn04LIRxa2w/zh-cn_image_0000002366004296.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D1B2ED87462AFED227BD2035A5EE823DBB233EC7CD93D6F27DFB4E47D47BA3)
 
 ## 开发指导
 

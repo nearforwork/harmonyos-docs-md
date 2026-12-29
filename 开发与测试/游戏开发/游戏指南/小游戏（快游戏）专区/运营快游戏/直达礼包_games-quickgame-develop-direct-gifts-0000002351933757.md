@@ -19,11 +19,11 @@
 ## 提交礼包申请
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要新增礼包的快游戏。
-2. 选择"推广运营 > 活动运营 > 礼包管理"，在"礼包管理"页面右侧点击"新增礼包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZC0bX8h5QSyvCBUoXEUeTw/zh-cn_image_0000002366334806.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D722ED0842007FB9C84021C5206A0E6BABF16CF4F516FAA3C2F3FE58BF003E39)
+2. 选择"推广运营 > 活动运营 > 礼包管理"，在"礼包管理"页面右侧点击"新增礼包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZC0bX8h5QSyvCBUoXEUeTw/zh-cn_image_0000002366334806.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7324790C7CEBE3BC7E1BECCB3E2207A46D45D49DAA4BB8AF893EA1F2D7AD8964)
 
-3. 在弹出的"新增礼包"窗口选择礼包类型为"礼包-直达"后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/gnWTlDsmQ4mtla0SWz36RA/zh-cn_image_0000002399814617.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA056DB2996AAA141DD85D61910FDB5D24397AB7C40786435D156C6808DCB962)
+3. 在弹出的"新增礼包"窗口选择礼包类型为"礼包-直达"后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/gnWTlDsmQ4mtla0SWz36RA/zh-cn_image_0000002399814617.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0DBC9AA49D2E4A7291A734B50C1B3ADAEAB7222F66D945E239A8688914A6247)
 
-4. 在"新增礼包"页面根据提示填写礼包信息，完成后点击"提交审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/0GV-YN1_SBiR8uZq2hrvag/zh-cn_image_0000002366174926.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD3EB87B2FD368B1C797E61FED20BA2A857B1A4066AC40D4938FC944265EA60)
+4. 在"新增礼包"页面根据提示填写礼包信息，完成后点击"提交审核"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/0GV-YN1_SBiR8uZq2hrvag/zh-cn_image_0000002366174926.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87217DED0F54268906EE324F333A1E64C575CA7BB30473B055F732E792EC6A4)
 
    |配置项|说明|
    |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,7 +42,7 @@
    |礼包内容|填写提前准备的[礼包内容](#ZH-CN_TOPIC_0000002382173901__zh-cn_topic_0000002190381013_p136797725515)。|
    |礼包领取/使用方法|填写提前准备的[礼包领取/使用方法](#ZH-CN_TOPIC_0000002382173901__zh-cn_topic_0000002190381013_p55381627114017)。|
 
-5. 成功提交直达礼包申请后，华为工作人员预计需要1~3个工作日完成审核，审核结果可在"审核意见"栏查看。审核通过且到达礼包有效日期后，礼包的状态变更为"上线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/paA-pLS_QfeU7KEkS1lOGg/zh-cn_image_0000002399694737.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=26E17F86D38F097E570601E459258F3349CB89033989C8F4657CF582E9462F71)
+5. 成功提交直达礼包申请后，华为工作人员预计需要1~3个工作日完成审核，审核结果可在"审核意见"栏查看。审核通过且到达礼包有效日期后，礼包的状态变更为"上线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/paA-pLS_QfeU7KEkS1lOGg/zh-cn_image_0000002399694737.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB58B8E6196964B2B68CA11C43BC5384BC24FE1BE48135E4D987DA7715AE375)
 
 ## 管理礼包
 
@@ -50,11 +50,11 @@
 
 您可以重新编辑礼包的相关信息，并填写"修改备注"，完成后点击"提交审核"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-0f6w-O7TKaRpkxdzySx9Q/zh-cn_image_0000002366334810.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DF4468F7C2E6825C0055BFB5ECBC86295321EFF6C1ADBDC7B82743CEAC9E67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-0f6w-O7TKaRpkxdzySx9Q/zh-cn_image_0000002366334810.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80321893C8C4BF15996EAE68527C2AC960063BE1A5CB0FB43E8B4947188981F)
 
 ### 下线礼包
 
 处于"上线"状态的礼包支持下线操作，在华为工作人员审核通过后，礼包状态变更为"已下线"状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/D5ikkrhcTHudVu_T-Ja4IA/zh-cn_image_0000002399814621.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=493C55FDA610F2C5253B23958FEF3CE78AAF64B4328CA3310DB24BF730920102)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/D5ikkrhcTHudVu_T-Ja4IA/zh-cn_image_0000002399814621.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=08EF96790362D6A71428B98FF06EAD0A4A21B98000BFA5894C580126AB727B77)
 

@@ -30,7 +30,7 @@
 |素材|要求|
 |:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |快游戏图标|分辨率216px*216px、圆角大小为0px、大小不超过2MB的PNG图片。|
-|健康游戏忠告页面|要求游戏在正式开始前，必须向玩家展示**健康游戏忠告** 页面，页面上包括健康游戏忠告八句话、游戏名称、核准（备案）号、出版服务单位、著作权人、批准文号、出版物号，且该页面的停留时间不宜过短。示例如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/U2LWDDJaQS6OROOFhlDawA/zh-cn_image_0000002366164084.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=565EEDD4BAEAC63D6C8763464186876E52154E9E7FB937CE255A9B1EECD5FF18 "点击放大")|
+|健康游戏忠告页面|要求游戏在正式开始前，必须向玩家展示**健康游戏忠告** 页面，页面上包括健康游戏忠告八句话、游戏名称、核准（备案）号、出版服务单位、著作权人、批准文号、出版物号，且该页面的停留时间不宜过短。示例如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/U2LWDDJaQS6OROOFhlDawA/zh-cn_image_0000002366164084.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8512A464955508F34928DE55B8E1459A24F2D7FB0F389DC5E3B32CBC0B3DA8F "点击放大")|
 
 ## 生成并配置证书指纹
 
@@ -38,23 +38,23 @@
 
 ### Cocos Creator
 
-1. 在Cocos Creator菜单栏选择"项目 > 构建发布"，在"构建发布"页面，"发布平台"选择"华为快游戏"。在"certificate.pem路径"后面点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h8_ViVmOSxedfFuHPI-g5Q/zh-cn_image_0000002399803921.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD3D7B2B488BA396DC902BB93E6B4B2995E191C0CA7A6DF3D1B2B04FA69A22D)
+1. 在Cocos Creator菜单栏选择"项目 > 构建发布"，在"构建发布"页面，"发布平台"选择"华为快游戏"。在"certificate.pem路径"后面点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h8_ViVmOSxedfFuHPI-g5Q/zh-cn_image_0000002399803921.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=129F2D99AA825FB0281686E8933ED8A87FE0ECA5381CE8515675E767E7FECF93)
 
-2. 在弹出的窗口中填写信息，所有信息需填写为英文，"国家"需填写所处国家的国家码，例如中国填写CN，美国填写US，信息填好后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KpIqQtAXQsylCu8Uj7QubA/zh-cn_image_0000002366004208.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=26171CF3798980F59BD0620F105B11243ECA27111E67FBA239CB37F9D7A4834C)
+2. 在弹出的窗口中填写信息，所有信息需填写为英文，"国家"需填写所处国家的国家码，例如中国填写CN，美国填写US，信息填好后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KpIqQtAXQsylCu8Uj7QubA/zh-cn_image_0000002366004208.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92028F9646104A1C1D751FE27AF8BF7B398CE8197A0559648EDD8C5F9132112)
 
-3. certificate.pem和private.pem文件已在指定路径下生成。点击"控制台打印证书指纹"，即可在Cocos控制台查看生成的证书指纹信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ae9PchEdSRyqZJSvHQn9uw/zh-cn_image_0000002399684009.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=304D4AE729426F9F2D0DF4EFBDD418AF15F1A7F83B8E86462029C3044A392480)
+3. certificate.pem和private.pem文件已在指定路径下生成。点击"控制台打印证书指纹"，即可在Cocos控制台查看生成的证书指纹信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ae9PchEdSRyqZJSvHQn9uw/zh-cn_image_0000002399684009.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6586191E19841AC490C4815DD5C202F0F6523A19294D9A975E5128D1423DD2D2)
 
 4. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入开发者管理页面。在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"Android"。在APP ID列表中找到并点击选择待配置证书指纹的快游戏。
-5. 在应用详情页面的"SHA256证书指纹"后面填写生成的SHA256指纹，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Pns0hE1eQSOkEd-eoj_sGA/zh-cn_image_0000002366164088.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=91374AD2B70222483C236CBB50A81142D4762DF4F6067F299C6683EBB67452F7)
+5. 在应用详情页面的"SHA256证书指纹"后面填写生成的SHA256指纹，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Pns0hE1eQSOkEd-eoj_sGA/zh-cn_image_0000002366164088.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D490F17CA099405F0A9483655203A77C022F5162E822328C5DAABAC9939412C)
 
 ### LayaAir
 
 1. LayaAir主界面的菜单选择"项目 > 发布"，在"发布"弹窗的"发布平台"选择"华为快游戏"。
-2. 勾选"生成release签名"后填写相关信息。所有信息需填写为英文，"国家"需填写所处国家的国家码，例如中国填写CN，美国填写US，完成后点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/9h2rcD88RQS3SLHTX3eyEg/zh-cn_image_0000002399803925.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB471DE7328510B28B70DD95A5F9DD8351122C431D74B4500A492031095790E)
+2. 勾选"生成release签名"后填写相关信息。所有信息需填写为英文，"国家"需填写所处国家的国家码，例如中国填写CN，美国填写US，完成后点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/9h2rcD88RQS3SLHTX3eyEg/zh-cn_image_0000002399803925.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=378A3273722DC33CAB8EF85C25799827E3FAC17715942DA1A6E06F3D6066C469)
 
 3. 发布后，生成的签名文件存放至项目工程的sign/release路径下。
 4. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入开发者管理页面。在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"Android"。在APP ID列表中找到并点击选择待配置证书指纹的快游戏。
-5. 在应用详情页面的"SHA256证书指纹"后面填写生成的SHA256指纹，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Uj-2UzM_Rh64jmch252yzg/zh-cn_image_0000002366004212.png?HW-CC-KV=V1&HW-CC-Date=20261228T014031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3D692BE0C361A0F29A28138A9C3E71451EA1978ED624CB6C0AD54101B6B501)
+5. 在应用详情页面的"SHA256证书指纹"后面填写生成的SHA256指纹，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Uj-2UzM_Rh64jmch252yzg/zh-cn_image_0000002366004212.png?HW-CC-KV=V1&HW-CC-Date=20261229T054031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41A8D6F1F9F67B97745055C4CEBFB0E36930F49AEE3111FAE91A66FD270D1AC)
 
 ### Egret
 

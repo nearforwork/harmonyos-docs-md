@@ -92,6 +92,67 @@ Dependency 'XXX' with addonSdk configuration is declared in module-level , which
 
 将该依赖从模块级oh-package.json5移除，放到工程级oh-package.json5中。
 
+## 00303007 installerMode仅支持bundleType为app
+
+**错误信息**
+
+When installerMode is set to true, bundleType must be set to app, but the current bundleType is 'XXX'. At file: YYY.
+
+**错误描述**
+
+installerMode配置为true时，用于构建本地安装应用包，仅支持bundleType为app。
+
+**可能原因**
+
+app.json5中的bundleType字段配置为app以外的值，同时在工程级build-profile.json5中开启了packOptions.installerMode。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，将app.json5中的bundleType改为app。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
+## 00303008 installerMode所需的签名产物不存在
+
+**错误信息**
+
+When installerMode is set to true, the signed HAPs or HSPs are required, but the following signed artifacts do not exist: XXX.
+
+**错误描述**
+
+installerMode配置为true时，构建APP时找不到已签名的HAP/HSP。
+
+**可能原因**
+
+1. 自定义插件在签名HAP/HSP后直接修改了产物名，导致hvigor按签名任务的命名规则推导出的路径与实际产物路径不一致。
+2. hvigor-config.json5中properties.enableSignTask配置为false。
+
+**处理步骤**
+
+1. 如需修改产物名，通过[artifactName](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section517483765814)配置修改。
+2. 修改hvigor-config.json5中properties.enableSignTask为true。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
+## 00303009 installerMode不支持ohos.align.deviceTypes
+
+**错误信息**
+
+When installerMode is set to true, ohos.align.deviceTypes cannot be configured. At file: XXX.
+
+**错误描述**
+
+installerMode不支持ohos.align.deviceTypes配置。
+
+**可能原因**
+
+1. 开启了installerMode，在hvigor-config.json5的properties中配置了ohos.align.deviceTypes。
+2. 开启了installerMode，在命令行参数加上-p properties.ohos.align.deviceTypes。
+
+**处理步骤**
+
+1. 删除hvigor-config.json5的properties中的ohos.align.deviceTypes配置。
+2. 删除构建命令中的-c properties.ohos.align.deviceTypes参数。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303010 工程级build-profile.json5的modules字段应该是数组类型
 
 **错误信息**
@@ -165,6 +226,25 @@ Hvigor仅支持API 8及以上的版本。
 **处理步骤**
 
 请选择API 8及以上的SDK版本进行新建工程。
+
+## 00303014 installerMode需要配置签名
+
+**错误信息**
+
+Signing must be configured when installerMode is enabled. At file: XXX.
+
+**错误描述**
+
+开启installerMode时必须配置签名。
+
+**可能原因**
+
+工程中未配置签名。
+
+**处理步骤**
+
+1. 参考[配置调试签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303015 SDK版本关系不符合规则
 
@@ -760,6 +840,24 @@ parameterFile中的版本不符合semver规范。
 
 确保parameterFile中的版本符合semver规范。
 
+## 00303049 FA工程不支持installerMode
+
+**错误信息**
+
+FA mode does not support installerMode. At file: XXX.
+
+**错误描述**
+
+FA模型工程不支持installerMode。
+
+**可能原因**
+
+工程为FA模型，同时在工程级build-profile.json5中开启了packOptions.installerMode。
+
+**处理步骤**
+
+删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303050 main字段的值必须是.ets、.ts、.js文件
 
 **错误信息**
@@ -1194,6 +1292,25 @@ build-profile.json5的ZZZ字段的XXX和API 版本YYY不匹配。
 
 支持的SDK版本请查看[所有HarmonyOS开发套件版本](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-allversion)。
 
+## 00303086 installerMode不支持同时开启fastBuildApp、buildAppSkipSignHap、appWithSignedPkg
+
+**错误信息**
+
+installerMode cannot be enabled with fastBuildApp, buildAppSkipSignHap or appWithSignedPkg at the same time. At file: XXX.
+
+**错误描述**
+
+installerMode配置为true时，用于构建本地安装应用包；该模式下不支持同时开启fastBuildApp、buildAppSkipSignHap或appWithSignedPkg。
+
+**可能原因**
+
+XXX文件中，product下的buildOption.packOptions里同时开启了installerMode，以及fastBuildApp、buildAppSkipSignHap、appWithSignedPkg中的任意一个。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，删除build-profile.json5中buildOption.packOptions下的fastBuildApp、buildAppSkipSignHap、appWithSignedPkg字段，或将它们设置为false。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303087 不允许动态导入工程外模块
 
 **错误信息**
@@ -1339,6 +1456,25 @@ module.json5文件中找不到mainElement字段。
 
 确保元服务工程的module.json5中包含mainElement字段。
 
+## 00303095 installerMode不支持OpenHarmony工程
+
+**错误信息**
+
+installerMode is not supported when the runtimeOS of the product is OpenHarmony. At file: XXX.
+
+**错误描述**
+
+installerMode不支持OpenHarmony工程。
+
+**可能原因**
+
+product的runtimeOS配置为OpenHarmony，同时开启了buildOption.packOptions.installerMode。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，将runtimeOS改为HarmonyOS。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303096 mock-config.json5文件中的路径无效
 
 **错误信息**
@@ -1356,6 +1492,27 @@ XXX is a invalid path. At file: YYY.
 **处理步骤**
 
 确保在mock-config.json5文件中配置的路径正确且存在。
+
+## 00303097 HAP/HSP模块的deviceTypes必须仅包含2in1
+
+**错误信息**
+
+When installerMode is set to true, the deviceTypes of each HAP/HSP module must be set to ["2in1"] only. Invalid modules: XXX.
+
+**错误描述**
+
+当installerMode为true时，该配置用于构建本地安装应用包，此时所有HAP/HSP模块的deviceTypes必须仅包含2in1，不允许包含其他设备类型。
+
+**可能原因**
+
+1. 模块的module.json5中，deviceTypes未包含2in1，或包含其他设备类型。
+2. 模块级build-profile.json5中，targets的config.deviceType未包含2in1，或包含其他设备类型。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，参照XXX，将各模块module.json5的deviceTypes改为["2in1"]。
+2. 若需要构建本地安装应用包，将targets中的config.deviceType改为["2in1"]。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303098 app.json5中configuration字段无效
 

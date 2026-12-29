@@ -23,7 +23,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 
 点击****Run > Edit Configurations >** Diagnostics** ，勾选**Undefined Behavior Sanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TnAzA9lMTn6ZkMrIdbWTiA/zh-cn_image_0000002838711281.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA41A93572C73C5B478B08DAA3B24AEFA92EE3920553118C990246A6A544AC22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/y9yB38qNTjK5GsVAJ75q_A/zh-cn_image_0000002793023242.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E176CC193489DA72776F9A9FD9533580D771C1BF44DC666E251B5D8B426FE8F)
 
 ### 方式二
 
@@ -33,7 +33,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/z_krC6jJS4Kf6vXXSIkBHw/zh-cn_image_0000002838591269.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=186A3810EFBF341D0C32B450516CE8ED3485E2BAC7929E59B614FAB0ADB0CC94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Iiv9K9evSbOwtuiEz4E3rA/zh-cn_image_0000002793023240.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBA7E95114757CE8556716D4DAC9482AF0B862A854B4EDD211A66B6934AF8E6)
 
 ## 使用UBSan
 
@@ -42,5 +42,5 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
    >
    > 无论[编译模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)是debug或release，均有链接可直接跳转至源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jdOSc08PQROp36FrjiFuKA/zh-cn_image_0000002810431354.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=324E0EE8E141E0A988CF467050A371BF29231AB02E9B56B3A4A6EED98F8FCF32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4DhF47CTTtCGolchBi_Z2A/zh-cn_image_0000002821823189.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6FBAC05E93B8EE6785EE006074349076DFF6A514E10B032665BF237929712E5)
 

@@ -47,7 +47,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
 
 通过空格或回车切换启用状态（已启用/已禁用），切换启用状态后需重启生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NeCkxZu5RKWFtjEjY7swJw/zh-cn_image_0000002810590900.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=203D9CD1201ACFA0BA66BA2A5733398CAB8E50DC278B6AC43927621652FF1F56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/K7mw6wEbTUmdckSgZS1d0g/zh-cn_image_0000002793022770.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D4FAAB75DAF03B9EE3201894D91A47C2B72FA7B1AE69D3AE5A5C1200C16107)
 
 ## 查看记忆列表
 
@@ -59,7 +59,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
 
 通过**Ctrl+D** （macOS：**Command+D**）快捷键删除记忆，用户确认后即可删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_HcRRukxS1e63KoA1Yohcw/zh-cn_image_0000002838710829.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C7BA9B5B39E3FAAAA2C1563A98F01750D6EBD4DE5FD4292F2926E2BD02014F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/PDG8UdeqSC2TEe2DwROnZA/zh-cn_image_0000002821742711.png?HW-CC-KV=V1&HW-CC-Date=20261229T071837Z&HW-CC-Expire=31536000000&HW-CC-Sign=846EB8E6FB15CB14A77BD9E45836A7941A1E371B0769642996D600DB5E1EB75A)
 
 ## 触发记忆
 

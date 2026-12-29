@@ -8,7 +8,7 @@
 
 2. 在DevEco Studio中，手动安装插件。
 
-   在DevEco Studio顶部菜单栏中选择"**File** > **Setting** "。在打开的设置框中，选择"**Plugins** "。在"**Plugins** "页签中，点击"顶部的齿轮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SXME5Q1dRAuByaojbtKtcA/zh-cn_image_0000002835582827.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=534BCBB2B1F9EFFFEA2632E76E2271ABED0BB0426266C42C5B85EC29B1BAABD4) > **Install Plugin from Disk...** "，将插件手动安装到DevEco Studio中。
+   在DevEco Studio顶部菜单栏中选择"**File** > **Setting** "。在打开的设置框中，选择"**Plugins** "。在"**Plugins** "页签中，点击"顶部的齿轮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/AXErubapTgmMl131_9N1hA/zh-cn_image_0000002839125497.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=1966D5CE16A9536F107DD2591A673014DB3CAA6232A16D8A97834B1847B70156) > **Install Plugin from Disk...** "，将插件手动安装到DevEco Studio中。
    > 注意
    >
    > 请直接安装下载的zip文件，不要解压后安装。MacOS用户如果使用Safari浏览器下载，请关闭自动解压缩功能。
@@ -39,11 +39,11 @@ ASCF Plugin新版本发布后，支持自动检查版本并提示升级，请确
 
 在VSCode中，点击"扩展"，在应用商店搜索"ASCF Assistant"并选择安装。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/OBPh5WrZQf2NOZ7VSqnqCA/zh-cn_image_0000002807143182.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=22176F53B30B46FA8B0978AD9D6E303D750FC14E6BD47BDCA4D12070AE91DD1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rMPlp6sBSzitDH32aKWk6Q/zh-cn_image_0000002839205515.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA4C260FBC6F14FF11B6D776AD923354B3405960E23F8A0DA88F7DB34A4F419)
 
-在侧边栏出现元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3wpJMKlSTL2sQ_EomGyFQw/zh-cn_image_0000002807303116.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=530E4A9E3B28DA9B31919D9898C4FCD3DF1160E1095E48CA0E07AD47ECCDECC3)即安装成功。
+在侧边栏出现元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/poT7DF5ERMSSX_szhqGwZA/zh-cn_image_0000002811005612.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D8810A18149450F56650200CE1360A5B7A5C33AF7C764F8331AE25DE504CD5C)即安装成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gJEU4ZJXQ2-VSHX6shgwrw/zh-cn_image_0000002835422847.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CEFCE42793351A38428686EB9CF9E20048800229D2BCDC4135E7790EEFA1C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fVfxxJp5RTqOZ06YJQEMlw/zh-cn_image_0000002811165582.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68D5A7DF167A52CF20ED022534784627CB4C64A6CBE7D715E0439751B78FD42)
 
 ### 支持的设备
 
@@ -58,11 +58,11 @@ ASCF Plugin新版本发布后，支持自动检查版本并提示升级，请确
 
 快应用加载器安装后，支持手动加载元服务app包运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/EY63Zy2RSZWHHkeRLdRDmQ/zh-cn_image_0000002835582829.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD3E7F1ECA9C91616AF2C7609B7AE01A5CDFB0E468DCC929A8305A739D1DDE6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/34gkXc2CT-u3p7qIo7-iwQ/zh-cn_image_0000002839125499.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B148518CE27FA3E77EBE5938B0348EE11EABB99F927EF1F86BBCF44EDDC95D8 "单击放大")
 
-支持关闭管控规则，临时放通域名管控和敏感权限管控，方便本地调试，通过"进入快应用加载器 >右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JuI4nvWiTICLrtSUD_S2lw/zh-cn_image_0000002807143184.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE8A61CEB6BC691C1F793EA29AE3229E8B6559B60FD0C278175811EBFA18194 "单击放大") > 设置 > 豁免管控"选择开启后关闭管控规则 。
+支持关闭管控规则，临时放通域名管控和敏感权限管控，方便本地调试，通过"进入快应用加载器 >右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/RsP2IINXTw69CUEwIN97Pw/zh-cn_image_0000002839205517.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0E5B206715449FE1377A627A44FE86F3B135C86E718A900E25D880329B8F7E "单击放大") > 设置 > 豁免管控"选择开启后关闭管控规则 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EWzusuNISxG1gIitLqJXYg/zh-cn_image_0000002807303118.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=990AD20780AD53345BBE69EEFA77E524CE301DED6DD9613CB7217D1C3CB2F340 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7UtSyQ57TQ661i22nJm3Fg/zh-cn_image_0000002811005614.png?HW-CC-KV=V1&HW-CC-Date=20261221T030331Z&HW-CC-Expire=31536000000&HW-CC-Sign=3147713DF131BD25B4C0E69F87E3BA478D536DD8EFF6D9DC6FBC32028EC2DE62 "单击放大")
 
 * **[ASCF Toolkit（CLI工具）](https://developer.huawei.com/consumer/cn/doc/atomic-guides/run-ascf-cli)**   
 * **[ASCF插件](https://developer.huawei.com/consumer/cn/doc/atomic-guides/ascf-plugins)**   

@@ -18,23 +18,23 @@ Skills实际是一个包含SKILL.md文件（区分大小写）的文件夹，在
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/kVJ3V9dpQ4Gar7JU_tu4ZQ/zh-cn_image_0000002838591067.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94B0935DCCCA651B8E3204B23E9FCB086CCC8FC792F02202A21A100253B9312 "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JeHI97Z-SXanVRatvG_iXg/zh-cn_image_0000002810431158.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF208FFFF004F2A744E8B4E1ABFCB358A16355588AFC8F01E9B39604F1B6D82)按钮，选择**Skills**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7uCaYpWcQ6GKgr0F8jnp7A/zh-cn_image_0000002792863570.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D481A771DC6436D6FF7035B54651AD4E3BC799C18D18AAE13DFFD03D3B95DAC9 "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/P4NUQZMGQ4qPwQAHI_aS9A/zh-cn_image_0000002821743467.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=32648FD893AE23114F603268DD077D9C04B06F77647FD9ECC9410DA38D7F30AC)按钮，选择**Skills**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/OWkBl0RuTkCgdwHfr74lpg/zh-cn_image_0000002838591069.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=601D3F6EDF791C11FAB7AC53E34860F33B188871F69033B9B651AFF30E76BD84 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0vuMPDzfRJSVhKZGIEdYBA/zh-cn_image_0000002821823483.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E91895577FDAF2396EBE979A11ABE5FDEA360906E8262CE64A6544A7061DE7 "单击放大")
 
-2. 在**Global Skills** 或**Project Skills** 下，首次导入时，点击**Import** 导入技能文件；若已存在技能文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/C1lI2CAbQcmeMV22na-ybg/zh-cn_image_0000002838591065.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42BC265974E462AE91CA40BF349F980DB1D5EC8E5D8C0591838CA87D7B1A9B2 "单击放大")按钮进行导入。
+2. 在**Global Skills** 或**Project Skills** 下，首次导入时，点击**Import** 导入技能文件；若已存在技能文件，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9p2Jd9FKQLuRSWZWuFRkyw/zh-cn_image_0000002792863562.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3541217BD7CB5B9DDB762B113B3C37D106EAAC9BABAA3529CBA2F71C5B6B3744 "单击放大")按钮进行导入。
 
    > 说明
    > * 若选择的文件夹中存在SKILL.md，则作为单个skill导入。
    > * 若选择的文件夹中不存在SKILL.md，则遍历下一级文件夹，检查下一级文件夹中是否包含SKILL.md，遍历到的SKILL.md将作为skill导入。若下一级文件夹遍历出多个SKILL.md，将批量导入。仅支持遍历所选择文件夹的下一级，不支持更深层级的遍历。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SDye671ZRT-5ynBZhGTDlg/zh-cn_image_0000002810431156.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0596EBCC93AC504AB5DED4193F8E13A03A64691B0DF16547BCA633C5FCA5EABB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/VCgZ-pc_R3ObfYqLfwx-Zg/zh-cn_image_0000002821743479.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C3A6A56C39F8676969D32DA964294C7C43C298C014871DADBFEE7E04E0328C4 "单击放大")
 
-3. 在**Global Skills** 和**Project Skills** 列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/3AnewyRdQQW6TA6Ka78OKg/zh-cn_image_0000002810431162.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=167C69BBFDF2D69EEB4D9F73442D5158D4ECF5E89C2D3278C10ED4CA74E2D4EB)可在代码编辑区打开SKILL.md文件。
+3. 在**Global Skills** 和**Project Skills** 列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/UsB9KzEJSzKAZDBMYoYCyg/zh-cn_image_0000002821823477.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9D5F4D75481D2CC0536BD75B4F39DC869CAD790E9C4E38B186CCE7AAF9C5AE)可在代码编辑区打开SKILL.md文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Csv6ASsHQ1K9bmrKxQydZQ/zh-cn_image_0000002810591162.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF0C9C48E81BDF5AA1866C56BF1B0D012C97BBE3EFF0A58EF39BB99511586CB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/XbxmL2ZIR6mSxU1eiLryXQ/zh-cn_image_0000002793023528.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=168CC86FA246B75B622B8A67B4BC3F446E011B1EEE5DE17AE488A0948B5CEEAE "单击放大")
 
 4. 返回CodeGenie对话框调用Skills，在对话框输入时需要带有技能的name（如openharmony-build）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Cb2H3tmrRT2_xeNbYvywGg/zh-cn_image_0000002838591073.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=541EE45043F00491A0B622DDE3A9EF221E9E6B6F00CB889B89F6580717CA3FAA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/38wHFcFPRxCO1yYbSM1kfQ/zh-cn_image_0000002821743471.png?HW-CC-KV=V1&HW-CC-Date=20261229T071833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0226AC88B9E5088532CCBF8387CC69E43981CF4A4688764222AC950FDA35BEF0)
 

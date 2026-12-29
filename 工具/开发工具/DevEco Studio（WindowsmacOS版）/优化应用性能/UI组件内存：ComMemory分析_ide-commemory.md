@@ -15,17 +15,17 @@ ComMemory模板支持的泳道包括：Memory、ArkUI Snapshot、ArkTS Snapshot�
 
 ## 查看组件树和组件信息
 
-1. 开始录制后观察**Memory** 泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_vE2kLOzScqXR1MFGue4YQ/zh-cn_image_0000002838591655.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C2019AFF31C200BC9BCE8D2E667C0B2BAFA1A3097BDC53564B598293712F2D "单击放大")启动一次快照，一次快照完成后会在**ArkUI Snapshot**泳道出现紫色区块。
+1. 开始录制后观察**Memory** 泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/-TQTnPGKSTSNdkO_LkV0OQ/zh-cn_image_0000002821822607.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=08114B65553DA65E21B5D3DFE50E50674FE352B68D7BA59E3E31EA7C48DD5F88 "单击放大")启动一次快照，一次快照完成后会在**ArkUI Snapshot**泳道出现紫色区块。
 
    **Details** 区域显示当前快照的详细信息，点击**Open** ，将在[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector)中打开相应的.arkli文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RQLJ7DnzQUCQvJuXxPk80g/zh-cn_image_0000002838711671.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=182F2CEA0B5DCE458E21CD62374E5E0C2C3D4010B0F5F6E5F8BCBBB7B85EC713 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/sU7m9GpfSBymdp2gCcMtGw/zh-cn_image_0000002821742611.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=514CB39413F1940147AEA5896FDB1BC261E00266999F4A19B11B93A1B8779D96 "单击放大")
 
 2. 在ArkUI Inspector中查看组件树。26.0.0版本新增Show Free-Node Components。
 
-   默认勾选**Show Component Size** 和**Show Free-Node Components** ，Show Component Size显示各组件的内存占用情况，Show Free-Node Components显示游离组件（未在组件树上的组件）。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lY2faBZdTIaLi5DjPAhPFg/zh-cn_image_0000002810591748.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA63AA27569C2669794EA3A636904A46FC5A2A52ABDD1926C2923A151FE35D58 "单击放大")，勾选**Show Recursive Size**，显示各组件为根的子树的内存占用情况。
+   默认勾选**Show Component Size** 和**Show Free-Node Components** ，Show Component Size显示各组件的内存占用情况，Show Free-Node Components显示游离组件（未在组件树上的组件）。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2CZYRKLDRKabUwEqPL8eBQ/zh-cn_image_0000002821822611.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=054DEF4F87BEC5141A3FCAF024DD49A6D9E3EEC750D36F193877AC9271619E0B "单击放大")，勾选**Show Recursive Size**，显示各组件为根的子树的内存占用情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/imqBXphQRPq2s_1o2GErmA/zh-cn_image_0000002810591744.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7698CF83D48A0E32A6AF5D62E2BBB0B4FC922944A8661FB1A215F378B8BF9427)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/XgsBf8GoTJqi8--jVXTeBg/zh-cn_image_0000002821742623.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B463B13A134BE199A0C48CD36476C65109589E273498866C22C8797FFA420F10)
 
 3. 在ArkUI Inspector中查看组件的信息。
 
@@ -38,31 +38,31 @@ ComMemory模板支持的泳道包括：Memory、ArkUI Snapshot、ArkTS Snapshot�
      * arktsCount：当前组件的ArkTS堆快照对象个数。
      * recursive：递归统计信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/OOAmETI8SVSeoClZo79sSw/zh-cn_image_0000002838591663.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=CABBD89054ED9F04BDEE6F168668718CFDFD13A4B49781400F91AF2FA521ADA8 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/zK9982TpSYaIDmDUk6kgsA/zh-cn_image_0000002793022680.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F225051D887CF4D3AFA5F741314656E1D5C40164A8C64A17C08A6C3EFC36F6C "单击放大")
    * 在ArkUI Inspector的**Memory** > **Details** 中，点击Details中任一项后，打开DevEco Profiler查看显示组件的详情。
      * ShowAllocationDetail：显示当前组件的Allocation详情。
      * ShowSnapshotDetail：显示当前组件的Snapshot详情，系统组件不显示该项。
      * ShowRecursiveAllocationDetail：显示当前组件及其子组件的Allocation详情。
      * ShowRecursiveSnapshotDetail：显示当前组件及其子组件的Snapshot详情。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/AhH9SCENSxG24CGJ5etmhA/zh-cn_image_0000002838591659.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FBA088CB6771B07D0319F84968FA3B8AAFE8D27DFBB77C602DF17BD37594D74 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/cL72xfq2Q8mdixcYrd4ldA/zh-cn_image_0000002821742615.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F5D2B4AF09C3650B5E699841CEFCBCC1A0B1325C1ED8521B167102917D587B "单击放大")
    * 在ArkUI Inspector的**Memory** >**State** **s** 中，查看UI组件的状态变量内存。
 
      memory字段表示该状态变量在对应组件的ArkTS堆快照中的Retained Size，更多请参考[查看UI组件的状态变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector#section19923158103412)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/iCvw6ahvTyq18Tu7o75ePg/zh-cn_image_0000002810431742.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=092A4F30617D1684F1EEA2C18675623FDFEF3550970BE3A826A9E910E9D3696C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/44xBtMhzRQCOKMuKqB8OTw/zh-cn_image_0000002793022672.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=205AE8CB756EB99E7222B783765E63DD25B28BEA0F5DFA92EF11BC25ECFF37A6)
 
-4. 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/vVKHV0MJS7-lYLCM8obx0Q/zh-cn_image_0000002838711675.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F828AB002A72DE131C5A0E7BE4060C41D0CA290BF604B4803EFACD46FBD434B)可以将包含内存信息的组件树快照导出到本地。
+4. 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Cz_HmT2fRrWU-e7h31WdPw/zh-cn_image_0000002792862702.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6F15AA9C8E135FED8996953E4F1C998B558C4E4BA842839D41C8E696785930)可以将包含内存信息的组件树快照导出到本地。
 
 ## .arkli文件对比
 
 从26.0.0版本开始，支持对比.arkli文件，通过对比快速定位异常增多的组件。
 
-1. 开始录制后观察**Memory** 泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5VXwUhweRNaojUuE3Woq8w/zh-cn_image_0000002810591740.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A900D11DD9B58D4695747237BF7CDE28695ADE1DE0F1F74B4D1C12CF20500891 "单击放大")启动一次快照，一次快照完成后会在**ArkUI Snapshot**泳道出现紫色区块。
+1. 开始录制后观察**Memory** 泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/WHJIoXdWT9iuXuDdth9Ung/zh-cn_image_0000002821822619.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AD397DF477FDF205D5792E8911BA7E8F5820F8637C8E18A56806700B891482B "单击放大")启动一次快照，一次快照完成后会在**ArkUI Snapshot**泳道出现紫色区块。
 
    **Details** 区域显示当前快照的详细信息，点击**Open** ，将在[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector)中打开相应的.arkli文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7ZPisD3ARiS1qdWVLcooyQ/zh-cn_image_0000002810431752.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CBC66F5C70A04CE9C86C0632086664E3A64BDDCD5A196C80BCF5F467D75406 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/7kSZJXb5SOi6ULOhbSlqmg/zh-cn_image_0000002821822623.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A74AEF4CEAB0CC78B22A5C4184CA27490F2855D7B9D279915403A5590AFD69F "单击放大")
 
 2. 当前打开的.arkli文件作为base文件，在Component Tree下拉框选择的.arkli文件作为Target文件，查看两个.arkli文件的比较结果，从比较结果可查看：新增组件（绿色，如Column）、删除组件（红色，如NavBar）、游离组件（灰色，如JsView），及其子组件新增（绿色，如+1576）和删除个数（红色，如-8）。点击异常增多的组件，在右侧属性面板展示组件所在代码文件，点击可跳转至具体代码。
 
@@ -70,5 +70,5 @@ ComMemory模板支持的泳道包括：Memory、ArkUI Snapshot、ArkTS Snapshot�
    >
    > Target文件需要先点击**Open**按钮在ArkUI Inspector中打开，否则在下拉框中选不到。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/rfpQmCXQRg-ZHOHDc-yUjA/zh-cn_image_0000002838711677.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B20DE869BB61BDD880129E90A9DF265F79DC809B1BFEBCD9EE5DCA2D8FE7B67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GBVPVfiuTyCk-jxiNpDEtg/zh-cn_image_0000002792862710.png?HW-CC-KV=V1&HW-CC-Date=20261229T071835Z&HW-CC-Expire=31536000000&HW-CC-Sign=005DF34E2989D4EBCB231624380935DFD50EE6F2889F59870857872067449B14)
 

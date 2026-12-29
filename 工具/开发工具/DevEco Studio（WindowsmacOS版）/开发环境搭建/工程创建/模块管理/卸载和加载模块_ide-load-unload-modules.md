@@ -34,7 +34,7 @@
 
    点击**Unload All** 可将加载的模块全部添加到卸载模块中，点击**Load All**可将卸载的模块全部添加到加载模块中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fON2XhP_Q2eSei4-ncYzbg/zh-cn_image_0000002838591479.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A7414C842621BAE75E1848B400C0EE0BAB80E7046F627FC08EBE975DFCFA7E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/FaeMlJucR5eYz8KHEb1NQQ/zh-cn_image_0000002792862880.png?HW-CC-KV=V1&HW-CC-Date=20261229T071834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D5A4CA6CEDA542A149FA4D76E4AF5AA85F1036B716C3A569151EFA8F2426B7)
 
 3. 点击**OK**，工程会根据配置的加载/卸载模块初始化。
 
