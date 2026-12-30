@@ -4,7 +4,7 @@
 
 预览启动失败，PreviewerLog窗口显示错误信息："Node service error detected.Reinstall DevEco Studio to fix the error."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/GhjjLZx5SS6QP97LNb4pQw/zh-cn_image_0000002654797823.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6A1782F28DBDD9AB29471CF6FA153118A9AA73261F448F83C782469676A166 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/GhjjLZx5SS6QP97LNb4pQw/zh-cn_image_0000002654797823.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A31F59422ECEA7069A0BEF774078F163B4DB2CCCB4CE628DC72899C9FA07A1B "点击放大")
 
 **解决措施**
 
@@ -13,7 +13,7 @@
   * Windows平台配置文件：C:\Windows\System32\drivers\etc\hosts。
   * Mac平台配置文件：/private/etc/hosts。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/kcvdBSbISCSjTA7ojyC9YQ/zh-cn_image_0000002624638364.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=45334D335B252010C3992E06453D663284CA6962D7FF73F72665A90B41A1CE62 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/kcvdBSbISCSjTA7ojyC9YQ/zh-cn_image_0000002624638364.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6FD5043B9C0FC5088A8A3531561815F1815720F30DA4F70B93B0EC05A7F7D1 "点击放大")
 * 方案三：尝试重启winnat服务（Windows平台）。 以管理员身份打开命令提示符或PowerShell，执行以下命令：
 
   1. 停止winnat。

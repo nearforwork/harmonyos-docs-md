@@ -284,7 +284,7 @@ struct gridDemo {
 
 **Q：在开发过程中，Grid布局是构建页面结构的强大工具。特别是在复杂界面设计中，常需利用Grid布局实现单元格的灵活合并，以确保界面元素的精确对齐和响应式调整，从而提升体验。如何使用Grid单元格实现合并布局？预期效果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kKDj2yQJTWWsiPo8PGyrPQ/zh-cn_image_0000002766095732.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB2953F0313F24B7D26E00583B14772CB9546CEE5E76BB9F0E909DD4CE5663E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kKDj2yQJTWWsiPo8PGyrPQ/zh-cn_image_0000002766095732.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A603E48F56F7503B615DD48CEB5D24B8E3C854B73183C022FFFFCB56333940 "单击放大")
 
 **A**：方案一：通过GridItem的行列跨度属性合并单元格。
 
@@ -297,7 +297,7 @@ struct gridDemo {
    * columnStart：设置当前元素起始列号；
    * columnEnd：设置当前元素终点列号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kq4Bi-JVQ1-gmDE9lKs_ng/zh-cn_image_0000002766095736.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=D162F8FF420F4EA6E119CE0DCC3F76088816217F09497A3B3EC30B4A4E06DAEA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kq4Bi-JVQ1-gmDE9lKs_ng/zh-cn_image_0000002766095736.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC93BC5AAC30F1A3601A5B71640D4A6EE9CCF3C72E0743FF1352AF58FD59A03 "单击放大")
 
    分析上图，这是一个五行四列的网格布局，其中编号1、2、3的网格占了整行（合并列），它们的元素起始列号为0，元素终点列号为3，如果设置了rowStart/rowEnd/columnStart/columnEnd，GridItem会占据指定的行数(rowEnd-rowStart+1)或列数(columnEnd-columnStart+1)。
 
@@ -366,7 +366,7 @@ struct gridDemo {
    * rowSpan：指定当前元素的占用行数；
    * columnSpan：指定当前元素的占用列数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kseeGBnuTxGbtmtyV0yaGA/zh-cn_image_0000002795494297.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410349DC99676663F2F2469450F196CFFE0646D373DB5A8361CE178A6098956 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kseeGBnuTxGbtmtyV0yaGA/zh-cn_image_0000002795494297.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=826868959205E4BC9F8F6B4904BA3E15F406A29FB9C235044EB81C9A4EA79D30 "单击放大")
 
    分析上图，为了实现预期效果，可以对网格进行起始位置以及占用列数的设置，如编号1号的网格起始行号为0，起始列号也为0，占用行数为1，占用列数为4；编号9号的网格起始行号为4，起始列号为1，占用行数为1，占用列数为3。其余网格依次推理，更多示例代码详见：[固定行列Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#示例1固定行列grid)。
 

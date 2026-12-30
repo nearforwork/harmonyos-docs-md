@@ -8,7 +8,7 @@
 
 可通过以下方式取消邀请测试的推送通知：
 
-1. 用户主动退出：点击邀请测试链接，进入应用详情页，或通过"应用市场-我的-应用尝鲜"路径访问应用测试详情页。在应用测试详情页中，找到关于-测试通知，点击"停止接收"即可退出该应用的测试群组，后续将不再收到测试推送，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0EzmFgs7QrGm-gjxOi7GvA/zh-cn_image_0000002658793917.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8B5DE5EBFDBD6072A94DFA39FBC1BDB9B7568EA754061AA212D81CCCA98A7E "点击放大")
+1. 用户主动退出：点击邀请测试链接，进入应用详情页，或通过"应用市场-我的-应用尝鲜"路径访问应用测试详情页。在应用测试详情页中，找到关于-测试通知，点击"停止接收"即可退出该应用的测试群组，后续将不再收到测试推送，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0EzmFgs7QrGm-gjxOi7GvA/zh-cn_image_0000002658793917.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E279A7A1A14C83A6F1E1D224D73616DD694A0B91D6B3E5F7468741704D6158 "点击放大")
 
-2. 联系开发者删除：直接联系该应用开发者，登录HarmonyOS 开发者中心，在测试用户群组中删除用户的测试账号，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hfhSzTnBRpCOLXz2GfF8jg/zh-cn_image_0000002628394648.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED61B6831F0C058FEC9BFF646EBFD0B27ABF4D87E6D2790DA3B34A031BDAF093 "点击放大")
+2. 联系开发者删除：直接联系该应用开发者，登录HarmonyOS 开发者中心，在测试用户群组中删除用户的测试账号，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hfhSzTnBRpCOLXz2GfF8jg/zh-cn_image_0000002628394648.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CCAB08FEA1A3AEB5AEACAC9CFF367F194BD04E9F5FA47340160AD20501AECE2 "点击放大")
 

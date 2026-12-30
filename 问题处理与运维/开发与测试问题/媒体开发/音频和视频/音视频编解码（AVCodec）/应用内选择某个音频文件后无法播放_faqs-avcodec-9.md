@@ -4,7 +4,7 @@
 
 音频播放格式中，表明支持APE格式，但是打开该格式的音频无法播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C1ZMjGmrT9mKDQnBqsCycQ/zh-cn_image_0000002628552686.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FFF97E3576E2D3A7DB7D4916505CE6950C0F4FFF487146B3FD11A2B68201FE4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C1ZMjGmrT9mKDQnBqsCycQ/zh-cn_image_0000002628552686.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE447B88B5D2460C7C28B87F442B4F3FC1928F17682D2C7B7789DA0A2E851A2F "点击放大")
 
 ## 背景知识
 

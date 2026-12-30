@@ -4,7 +4,7 @@
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/f7Bp3AJ5Swi0JBWYrtizAg/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B68E4C4D379FDE74B8099C1CEFEBB7BC744F53DA817408092D0E503CBEE1821 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/f7Bp3AJ5Swi0JBWYrtizAg/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=478D3909D17AAFAD12F74B7C30650AFD72E76C6AD95837C0839BDE85DD26C630 "单击放大")
 
 ohpm registry access不通过可能有以下几种情况：
 
@@ -41,7 +41,7 @@ ohpm registry access不通过可能有以下几种情况：
 
 A：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9qsG_s3_TWWTWnfbReX-1A/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=607E934ADA127AC5D2768BF9E395F3097943F90440784353F49F883F6D9C3BD5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9qsG_s3_TWWTWnfbReX-1A/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE238B896E87143D041997367568158752FD9AD2534BB2B8ED6144B8CAC4660 "单击放大")
 
 该问题可能是校验registry证书时出现问题。
 

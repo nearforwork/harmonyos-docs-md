@@ -3,7 +3,7 @@
 在近场测试服务界面，选择您需要测试的近场服务，对测试手机下发测试任务，使测试手机接收近场服务推送的内容。
 
 1. 若应用类型是HarmonyOS应用，则在左侧菜单栏选择"推广运营 > 增长运营 > 近场服务 > 近场测试"；若应用类型是元服务，则选择"基础服务 > 近场服务 > 近场测试"。
-2. 在近场测试服务主界面，点击右上角的"创建测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_BdNLS2ORSaqVgpWR-kYEA/zh-cn_image_0000002754240991.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC748E803B7155918CA81C674E609288179D46FE14C49E10F7553E1F9EFD9A3)
+2. 在近场测试服务主界面，点击右上角的"创建测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_BdNLS2ORSaqVgpWR-kYEA/zh-cn_image_0000002754240991.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7421599C5353AFE3904F9D1A6C1E6BE4D78B4F284D8F80BCBE105E61E8A7D1FA)
 
 3. 进入"创建测试"页面，填写测试任务名称，选择您需要测试的近场服务，点击"开始测试"，下发测试任务。
 
@@ -12,5 +12,5 @@
    |测试任务名称|最长不超过64个字符，仅允许输入中文、数字和英文字母。|
    |选择测试内容|测试内容为在近场管理的"服务管理"页面创建的测试态近场服务。测试态服务数量比较多时，可在下拉框中输入关键词搜索测试态服务名称。 此场景下请选择测试方式为**"自有真机测试"** ，选择的位置类型为**"POI"**的测试态服务。 已创建测试态服务时，您可以点击下拉框中测试内容右侧的"查看"，在打开的新窗口中查看您创建的近场服务详情，包括服务的基本信息、选择的POI位置、内容设置等，帮助您选择合适的测试内容。 > 说明 > 同一条测试态近场服务支持多次测试，以最新下发的测试任务为准。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/eblcVhk5QeGBzMatCLQ0xQ/zh-cn_image_0000002754556009.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05D6308B7E21793447DCCF3BCAF24832C9774CA9B400ABA834193A807126C3F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/eblcVhk5QeGBzMatCLQ0xQ/zh-cn_image_0000002754556009.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C90EE7F11DEF7607C9AC53A9DC851CB760944FCDABEA88E44EF81D834919C6)
 

@@ -4,7 +4,7 @@
 
 如何实现通过滑动操作让组件消失和重现的功能，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/cBWEC9ddSMOCF4R1buZ35g/zh-cn_image_0000002628392484.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D48054712103A31D6A552543956342D6CA104DD858F92F45481902A6E9C632C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/cBWEC9ddSMOCF4R1buZ35g/zh-cn_image_0000002628392484.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4943F6210E5D8E9D9BD798088BFF020E47BC5D3C355F64473C681C13E4BE884A "点击放大")
 
 ## 背景知识
 
@@ -91,5 +91,5 @@ struct TransitionEffectPage {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ensxkgSURuOznEwMVvySiA/zh-cn_image_0000002658911703.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0D8E68096257800296B072675F703DDA158126AFBC408B42219FD0AD20DE00 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ensxkgSURuOznEwMVvySiA/zh-cn_image_0000002658911703.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=72B095E5BFB4CC5382EB9DE3E2221B4B4764C92E50E9C3E6089A37912F2CABB7 "点击放大")
 

@@ -4,7 +4,7 @@
 
 手机连接上电脑，执行hdc list targets可以识别到设备，但使用Hypium的UiViewer功能时提示"选中设备中包含不兼容的设备！"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YBafNj5cRz-puDHeYniSTw/zh-cn_image_0000002658928763.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=894E1880C25B8C7BEFC83398357B9F40DCB4B727C667348D072D1C189BF185EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YBafNj5cRz-puDHeYniSTw/zh-cn_image_0000002658928763.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F74869FC4267642C12E5A0281969B511CC9199F55E3F8B24BF178BE37F267EDE)
 
 ## 背景知识
 
@@ -12,13 +12,13 @@
 
 ## 问题定位
 
-* 检查hdc、Hypium插件、设备驱动程序已正确安装。执行hdc list targets查看设备是否能够被正确识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/KBIRs2x4Q5uHZdtJ06cS7g/zh-cn_image_0000002658808817.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA95E2709CEC1F5FF56277AE57BFCFC846088FB6C2EBE74C514971DC5F04B08)
+* 检查hdc、Hypium插件、设备驱动程序已正确安装。执行hdc list targets查看设备是否能够被正确识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/KBIRs2x4Q5uHZdtJ06cS7g/zh-cn_image_0000002658808817.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C53A096AB3712007BCB165EC0A3BAB66CB271B17FDC8C00D7DD151018A78C8C9)
 
-* 执行hdc shell uitest --version命令，查看版本号是否大于4.1.4.0。如下图显示的4.0.4.0版本不支持UiViewer查看设备。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_3Y_D9R2TTC_EHLO3VAJUA/zh-cn_image_0000002628409550.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=445D271CA08FEA6719264C409EBD4B4C673FEB068615FDC3FB4679E7405E7FF6)
+* 执行hdc shell uitest --version命令，查看版本号是否大于4.1.4.0。如下图显示的4.0.4.0版本不支持UiViewer查看设备。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_3Y_D9R2TTC_EHLO3VAJUA/zh-cn_image_0000002628409550.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA4113D7AE1264BBC2ACA66D4F3A9B05E13B4EBCFD687DF01EE81F2C5DF8B6B)
 
-* 执行hdc -v命令，查看版本号是否在3.0.0及以上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/bmGy_gzTQLm6Eqw8bYavIg/zh-cn_image_0000002628569448.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFC2D2D6EBD6546596A1A9AD1D4953129BDC96540782B7283277B3A1E3B3FE5B)
+* 执行hdc -v命令，查看版本号是否在3.0.0及以上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/bmGy_gzTQLm6Eqw8bYavIg/zh-cn_image_0000002628569448.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=9504BE7FD5220F55FF2A5A317F30B02F6B577C6AEF79AB0A905EFDC67318F4C4)
 
-* 检查Hypium插件是否为6.0.0 Release及以上版本：打开Pycharm，点击File -> Settings -> Plugins进行查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/9u90FW_mRwmuqfGq-itYJQ/zh-cn_image_0000002658928765.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6CA36FECDEA93DB7082B709C255111D9E929E70F7C6F603A7923FD1691418F5)
+* 检查Hypium插件是否为6.0.0 Release及以上版本：打开Pycharm，点击File -> Settings -> Plugins进行查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/9u90FW_mRwmuqfGq-itYJQ/zh-cn_image_0000002658928765.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E91FE125B9F444579BF604BDCC15BA4C5949CDD21C9ED31548EECBFD312DB52)
 
 ## 分析结论
 

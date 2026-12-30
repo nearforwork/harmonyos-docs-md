@@ -8,29 +8,29 @@
 
 ## 小艺App反馈
 
-1. 在手机桌面搜索并打开小艺App。如未查找到，可通过桌面下拉搜索小艺。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2mf0tCsESKuPWC8T_ADqUQ/zh-cn_image_0000002718929364.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=09108987765C2361B68B5EBCCF3D0F2051CEF1DEA3678BCFB1E01DF0B401C42C)
+1. 在手机桌面搜索并打开小艺App。如未查找到，可通过桌面下拉搜索小艺。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2mf0tCsESKuPWC8T_ADqUQ/zh-cn_image_0000002718929364.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C550887F65CDC5E8ED0FE5006BE104F9A30948E98BC29623CAA8F70ACF0881A6)
 
-2. 点击左上角箭头，返回上一级页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hxm9IrMqSXWUrE-IL0xZ-g/zh-cn_image_0000002719089292.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=505A78639CE2E81FD71DE8C57DCD6EA43D7F41D37BECB890322AFD70C9025DEB)
+2. 点击左上角箭头，返回上一级页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hxm9IrMqSXWUrE-IL0xZ-g/zh-cn_image_0000002719089292.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=03AC5D8F98A29CA434031707189FDE065495D4C9233BD745D72945A5247F4699)
 
-3. 点击右上角的头像，进入"我的"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YmyH3AXRRwSkrPkLJpjzyQ/zh-cn_image_0000002718929376.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE1CB221EB19F6102E42FBBFB3FC3FAB053B33B44D1D890AF2D290EA219695A)
+3. 点击右上角的头像，进入"我的"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YmyH3AXRRwSkrPkLJpjzyQ/zh-cn_image_0000002718929376.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0EA41685EDC95489EE806ECB9F9C90E38E3690A8791A5A821BB5BFCE482EC9)
 
-4. 点击"帮助与客服"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YlhWR5nSSvOOKQNE-t6qvg/zh-cn_image_0000002748529195.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=57728BB25FE09D5B02A66E00ECEF5AA5A75468DCC8D0F004A1EF98D143712782)
+4. 点击"帮助与客服"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YlhWR5nSSvOOKQNE-t6qvg/zh-cn_image_0000002748529195.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6939C1EFD25D602817D36B7BBD32182DBB6BD20420720A33EDC61140B283F02C)
 
-5. 在"帮助与客服"页面，点击左下角的"问题与建议"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/2CF-XqK9SKmb_YjT99MPTw/zh-cn_image_0000002718929374.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BE5EE6E03E70C30936E6FA9F1EB9233CF48E5A99E403D14DC1463739E5A2F1)
+5. 在"帮助与客服"页面，点击左下角的"问题与建议"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/2CF-XqK9SKmb_YjT99MPTw/zh-cn_image_0000002718929374.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=267717FB47FD471F25B20D81C6CD07047AC17306BFE54F7107384F1480FE3CF7)
 
-6. "问题类型"选择"小艺建议"，填写"问题描述或建议"，并勾选"共享应用日志，以便更准确诊断问题"，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CGlqWa-rQSqOgnbL4ykL0A/zh-cn_image_0000002719089296.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F685C859D80E0C0F1530CBABCF7C68EAF6F1A713C3531E8DAFE707F682B1CC61 "点击放大")
+6. "问题类型"选择"小艺建议"，填写"问题描述或建议"，并勾选"共享应用日志，以便更准确诊断问题"，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CGlqWa-rQSqOgnbL4ykL0A/zh-cn_image_0000002719089296.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B130410AD2B100BE7DE9680290291ACA6E9D15DDC1527F8DAB661D723BEB04 "点击放大")
 
-7. 提交之后，界面会显示问题编号。请记录该问题编号，并在邮件反馈时附上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9a1JEatCS_CnWCbYUqBsZw/zh-cn_image_0000002719089298.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6991AADD729A75D24DDD5B0C94A4BDDF4FF414609F6E58B2BE855713D7476F)
+7. 提交之后，界面会显示问题编号。请记录该问题编号，并在邮件反馈时附上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9a1JEatCS_CnWCbYUqBsZw/zh-cn_image_0000002719089298.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04CE8160664D96A11FE71341B504E8A62ACF017918BFAEEB1CD72D0BB23A83E)
 
 ## 反馈助手App反馈
 
-1. 在手机桌面搜索并打开反馈助手App。如果未找到，可通过桌面下拉搜索反馈助手。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kg_bPT55SeWbBSmrMm0pKA/zh-cn_image_0000002718929366.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F20C0201EDDAAE1ED318893F913311B93E64E15F0FC908B3BBCC6A8CC8810F)
+1. 在手机桌面搜索并打开反馈助手App。如果未找到，可通过桌面下拉搜索反馈助手。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kg_bPT55SeWbBSmrMm0pKA/zh-cn_image_0000002718929366.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70A615BF0AFD614B24F656D6C6FBE3A3C6281A52D375334F84DD02A9E684516)
 
-2. 打开反馈助手后，点击页面底部的"反馈"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/QpKzvqTRSIuZDNnoPIBIUg/zh-cn_image_0000002718929368.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3838FD08C73F7AAB120BE09BB9A3BD4A8280C5AC0E6059048A6BEC2F98FC3CE)
+2. 打开反馈助手后，点击页面底部的"反馈"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/QpKzvqTRSIuZDNnoPIBIUg/zh-cn_image_0000002718929368.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF0F90B4D95F5D6A9663D39BFF5C1A996D7235661CC440C7034BC1FD9F92ADC)
 
-3. 按照实际情况选择问题概率和问题类型，并填写问题描述，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/JwPOgaYPTcug9-8CLT5l5Q/zh-cn_image_0000002718929372.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E582CEDA78F45F3A6A8634C7BE6028F06B1DD93A4D7560F1617A646A52E57C09)
+3. 按照实际情况选择问题概率和问题类型，并填写问题描述，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/JwPOgaYPTcug9-8CLT5l5Q/zh-cn_image_0000002718929372.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E42690ED09495F89DF2B152EAB777C7534F7A3A55CA1F736985B94BF1A025E8)
 
-4. 提交之后，界面会显示问题单号。请记录该问题单号，并在邮件反馈时附上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/obuA8zcBSCuQzaj3kW5PWQ/zh-cn_image_0000002748529187.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8136F9F56940F518427460998F1033579580C708186452463BB41FED964A5893)
+4. 提交之后，界面会显示问题单号。请记录该问题单号，并在邮件反馈时附上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/obuA8zcBSCuQzaj3kW5PWQ/zh-cn_image_0000002748529187.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B91FE0E5AC43CB32CBDA57E39C3F4671FCA2594990D53A2B592F8166650A6118)
 
 ## 邮件反馈
 
@@ -59,20 +59,20 @@
 
 * 小艺App 查询路径：小艺App - 我的 - 帮助与客服 - 问题与建议 - 历史反馈
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/JJApFU4DSUWiOV_xbbsULA/zh-cn_image_0000002719089284.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA86184B5BB012D840233BE56CA74B2148BEF405AD9A45C84C664E51C6532486)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/JJApFU4DSUWiOV_xbbsULA/zh-cn_image_0000002719089284.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=828EB15572E31C887A81D1BE6CE7D81EEE5FC442DDC9D565DB6B14BD29E5AECA)
 * 反馈助手App 查询路径：反馈助手 - 我的 - 历史记录
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/UAyJ0T2SQP-mHLBJJ3egEA/zh-cn_image_0000002748609265.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F354975CC216C3CC435C02C5646E772579E831E40CDED7E300D0F4B9B0FF2745)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/UAyJ0T2SQP-mHLBJJ3egEA/zh-cn_image_0000002748609265.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A389D81FB6ABB52AD404EB9C61AD323F3619E544046E13B917F732B1D77D32)
 
 ### 查询位置ID
 
 在近场管理主界面选择"POI管理"页签，POI列表中的"位置ID"列即为近场服务关联POI的位置ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ntAmSStiSKiFjvKAbuKUEw/zh-cn_image_0000002754811879.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=248885C2A96DEF33823D293F6CA549F27D41B3ED5F4CCABB35771F254EF4FB28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ntAmSStiSKiFjvKAbuKUEw/zh-cn_image_0000002754811879.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E3881B5308CD173BDE2F196E74034605AFFC53F3276B65336EC32C16F1E1C8 "点击放大")
 
 ### 补充自检截图
 
 为方便问题定位，请参照如下示例对6个页面进行截图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/c2Ez3tmnSg6cryRfA1HMMQ/zh-cn_image_0000002718929370.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1614658D32CB069E079583456F5E78DF008C9FC5111FC779D5C4DDAC754C91 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/c2Ez3tmnSg6cryRfA1HMMQ/zh-cn_image_0000002718929370.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=62682F46AB7C5788AAB43B312CAC5F2E627E21EBA7600A1EE636A34894B37611 "点击放大")
 

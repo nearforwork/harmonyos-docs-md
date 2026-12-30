@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zqlT_8hOSGuCdmbxX0A-uQ/zh-cn_image_0000002658920479.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=3948954F263F0269568C18BB2ECD528390EC70615C578DA0684DC9DE8D8124ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zqlT_8hOSGuCdmbxX0A-uQ/zh-cn_image_0000002658920479.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7D07C66CC0C61FD6DF5CEF95E97D1533E7F6B6E96F2F197B13CADB8A0FFF00 "点击放大")
 
 ## 背景知识
 
@@ -50,7 +50,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IYA360DKQ0y5-vPxDJGUug/zh-cn_image_0000002628401266.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB01C0F757B13C5E7981406BC5EF3137E1CA5C192FD9CAFC35E4042547B8A3C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IYA360DKQ0y5-vPxDJGUug/zh-cn_image_0000002628401266.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3787548D8A92274454BDA8EA0AAEDD9A4A94DF143E9E07B444FECBB59B07EC0 "点击放大")
 * **方案二** ：为图片组件绑定onHover悬浮事件监听与Popup控制气泡。当检测到有鼠标进入时，通过修改控制显示的状态变量来弹出气泡。
 
   ```ts
@@ -93,7 +93,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Smqr51oDQ_inttN539WCvw/zh-cn_image_0000002658800525.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=671DF0CDA442C19AD97A21B7048C43142165922F7C56F0D73FF9A45FBD92A298 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Smqr51oDQ_inttN539WCvw/zh-cn_image_0000002658800525.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=745853C65C87FC8879561DA06973A61128B66185A89C5750B5627D1A4F2C6DD0 "点击放大")
 
 ## 常见FAQ
 

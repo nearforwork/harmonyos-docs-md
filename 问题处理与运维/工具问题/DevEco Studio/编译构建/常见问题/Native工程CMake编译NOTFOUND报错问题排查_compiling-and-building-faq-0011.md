@@ -2,7 +2,7 @@
 
 **Q：Native工程使用find_path时出现报错，因find_path未在CMAKE_SYSROOT限定路径中找到目标文件而触发该报错，如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LI5OYqENT-G3hyvVdB0RhA/zh-cn_image_0000002799410683.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C39BAD07FCF6D1FA6AC13454EBFA570A3A98A1AE30336DE1907EC392017ABCB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LI5OYqENT-G3hyvVdB0RhA/zh-cn_image_0000002799410683.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=325DAF191556612CD9E6AEA8E4BFE6B06B81E37A78549F2CA3280042A9417576 "点击放大")
 
 **A**：OpenHarmony SDK的ohos.toolchain.cmake文件限制搜索路径为CMAKE_SYSROOT。
 

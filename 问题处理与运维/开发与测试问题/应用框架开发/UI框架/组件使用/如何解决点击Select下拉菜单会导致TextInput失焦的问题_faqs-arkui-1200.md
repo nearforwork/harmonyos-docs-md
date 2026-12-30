@@ -6,7 +6,7 @@ TextInput获焦时点击Select弹出菜单选项，此时TextInput会失焦，�
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/szeAfkoWRAWN2Vq3-Tjcgg/zh-cn_image_0000002658832829.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=46756EA4FDB464FEC86E84B300A21581C8AE4CF168A3A09330994FAB85F82C2B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/szeAfkoWRAWN2Vq3-Tjcgg/zh-cn_image_0000002658832829.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1EF030E71EB5CBC0816D80E55B86593917C3CD0677F3427818D23A5CF2FAFF5 "点击放大")
 
 问题代码示例如下：
 
@@ -69,7 +69,7 @@ struct SelectExample {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wS33RaDeSnS6ue-Wc--LBQ/zh-cn_image_0000002628593588.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=A796216C00F5126CE1EE37CAE032868A4DA60D29BDCE92746D13212D58C6230C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wS33RaDeSnS6ue-Wc--LBQ/zh-cn_image_0000002628593588.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=A328ECF686F4D3505CECC365CAEEF2DB62FCDA81F01184A411DF2CAA933E203E "点击放大")
 
 ## 背景知识
 

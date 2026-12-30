@@ -16,7 +16,7 @@
    |待确认交付|已购买且服务商已交付，等待您确认交付的任务，详情请参见[确认交付](#section156844181478)。|
    |完成|服务商已交付且用户已确认交付的任务。|
 
-4. 点击服务订单条目右侧"详情"，可查看服务基本信息及相关订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qj6xoiUcRmCIvCJk8TWpNg/zh-cn_image_0000002757315151.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F91B29361D8F79AC541B4E28F82E656955C14097B5E1E42347FE9769F0C820)
+4. 点击服务订单条目右侧"详情"，可查看服务基本信息及相关订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qj6xoiUcRmCIvCJk8TWpNg/zh-cn_image_0000002757315151.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=71380DBCCBD29F314EC8D99368E252B9FF51BE0CA584827076E1AEC5F223306E)
 
 ## 确认交付
 

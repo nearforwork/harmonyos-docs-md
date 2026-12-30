@@ -45,7 +45,7 @@ build() {
 
 根据对日志进行分析，侧滑时onBackPressed函数未被调用，若注册了onWillDismiss函数，则onWillDismiss函数会被触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Q9Nq7PefSQ2Qnyg6U4JbbA/zh-cn_image_0000002628765706.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3D65AF0891F2D9EF50B0687A334CB25581497457979A1C0261A9D4FE1521AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Q9Nq7PefSQ2Qnyg6U4JbbA/zh-cn_image_0000002628765706.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A342020673B6BDDC35710E7E8E2F9F56AFD061C1AF389D8FFAACC2EA01AB5C "点击放大")
 
 ## 分析结论
 

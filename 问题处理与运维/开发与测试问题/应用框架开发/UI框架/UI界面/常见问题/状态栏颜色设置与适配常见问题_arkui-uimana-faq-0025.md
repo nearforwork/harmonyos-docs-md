@@ -135,7 +135,7 @@ struct Solution1 {
 
 两种方案的实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CTKsS8OoSUuJRqNT5Peagw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=C045D8CA679A7216227919CB79F1EA746A3FE8B5F19B7AF97142103C0FD95FCA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CTKsS8OoSUuJRqNT5Peagw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=76094A3591C0A18CAE43B7311653390575ED70744B55F268CF0BA2145787478B "单击放大")
 
 若是想要设置导航栏，则需要在SystemBarProperties中给navigationBarColor、navigationBarContentColor赋值。
 

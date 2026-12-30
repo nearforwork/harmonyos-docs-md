@@ -42,7 +42,7 @@ struct ScrollerTest {
 
 滚动到边缘无法判定为0，现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ytq2f135RXqDG4Q6BqZwFw/zh-cn_image_0000002628763648.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23843E40E39F1900E7EF7455369D2B9342B56F24C1A43F244C9282E24359073 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ytq2f135RXqDG4Q6BqZwFw/zh-cn_image_0000002628763648.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E3ECD9B7FB8EF525995DC1B829978BC1E87CA3BFF5A85FFB4C30D45B475C08 "点击放大")
 
 ## 背景知识
 
@@ -56,7 +56,7 @@ onWillScroll是滚动前触发的事件，滑动到边缘，触发弹性回弹�
 
 设置edgeEffect为None，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/HWFizH_RQIyUJdQDYswQ2w/zh-cn_image_0000002658962963.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=C689B9DF70A68EA5EA3B5D40028AD4F40CFFD78523BD3B63522383D91BDA0628 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/HWFizH_RQIyUJdQDYswQ2w/zh-cn_image_0000002658962963.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D7C741B827798ADE55C3609F96332E836DEB61BDAD9DA629CC0F2F2D97275BF "点击放大")
 
 ## 分析结论
 
@@ -102,7 +102,7 @@ onWillScroll是滚动前触发的事件，不是滚动时或滚动后触发的�
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/mqP9SvG_RuykmoWIA-YhuA/zh-cn_image_0000002628603748.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DD49C51096A4E3AECE0D0DDE8217D6BB95DD48DC03FD96E67572D0C2818975 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/mqP9SvG_RuykmoWIA-YhuA/zh-cn_image_0000002628603748.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7AA28C5D16FA7283E360831D228A5EB9F20BE3260D92434092695FBC95A4F0 "点击放大")
 * 方案二：通过[onScrollEdge事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#onscrolledge)与[onScrollStop事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#onscrollstop9)判定是否滚动到边缘并停止：
 
   ```ts
@@ -144,5 +144,5 @@ onWillScroll是滚动前触发的事件，不是滚动时或滚动后触发的�
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qnH7RkPTRAagEwz_KJC4JA/zh-cn_image_0000002658843015.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE813ABA5D28E9F40252AA7BC1A26BA322687FE70254AA4B2666A5F89BA2A1A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qnH7RkPTRAagEwz_KJC4JA/zh-cn_image_0000002658843015.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E32085E36883F56D017E66EA9FB99A9AEE79B188F3BFC4E21CE78041A5F98022 "点击放大")
 

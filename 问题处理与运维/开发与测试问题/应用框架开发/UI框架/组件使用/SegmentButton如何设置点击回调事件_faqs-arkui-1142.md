@@ -6,7 +6,7 @@ SegmentButton如何设置点击回调事件来监听当前点击的Tab？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/UChX95UPTwiRVd9OD8A1Dw/zh-cn_image_0000002628409706.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=5336E85CC78C08269933E013C90DC9390D595299020D53D4A675C77D6A862351 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/UChX95UPTwiRVd9OD8A1Dw/zh-cn_image_0000002628409706.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA847298B7B4D2534FDB6920FFE67BC8961E3DF2A2D00021CF3E1F5A71EFA712 "点击放大")
 
 ## 背景知识
 

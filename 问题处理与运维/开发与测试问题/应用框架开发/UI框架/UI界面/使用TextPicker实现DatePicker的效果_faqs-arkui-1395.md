@@ -42,7 +42,7 @@ DatePicker可以用于在指定日期范围内选择日期，但是开发过程�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gMEnfxVOSLqHRYTEqoz9Ig/zh-cn_image_0000002628762570.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5597ED770F0C07E39AAF75992C86C6B57331BD83EACFDF5F0EA0D423E79482EA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gMEnfxVOSLqHRYTEqoz9Ig/zh-cn_image_0000002628762570.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=605AAF574C2EF4993D3C5B009DEC0A6140F2866DE29A9B429320B040B39C1C0E "点击放大")
 
 
 * 场景二解决方案：使用单列联动选择器实现年的选择，多列联动选择器实现年月或月日的选择。
@@ -128,7 +128,7 @@ DatePicker可以用于在指定日期范围内选择日期，但是开发过程�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZsyqMrgOSGa3Q-SrFqGIsQ/zh-cn_image_0000002658961883.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9430EF211F179DF92050079ED1F229C4EDBE419CD4239092DA8C8A3089396BB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZsyqMrgOSGa3Q-SrFqGIsQ/zh-cn_image_0000002658961883.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=449DE37FFBCC63C909F886C1528479C04F36EA3AF31DA393579D5CFE8FAA035E "点击放大")
 
 * 场景三解决方案：当多列联动选择器触发[onChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textpicker#onchange18)时，判断如果年份发生改变，就把月份设置为之前的月。
 
@@ -203,5 +203,5 @@ DatePicker可以用于在指定日期范围内选择日期，但是开发过程�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bIr0P1rRRBuR8KpB1H4uDw/zh-cn_image_0000002628602672.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5FB73F4F148883399A56AF0FE88DFFC9979E8A65D7FB19D10D66078DE30324 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bIr0P1rRRBuR8KpB1H4uDw/zh-cn_image_0000002628602672.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C00CF1D8AC729334DD5C2A784C332463217F59DCB90A9E01A44EA3E68F27DD "点击放大")
 

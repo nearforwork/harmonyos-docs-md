@@ -23,8 +23,8 @@
 
 1. 排查app包内的[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)文件，看是否误填了未使用的权限。如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zy5mQiDNQcyEuOxxNWDeWg/zh-cn_image_0000002628394608.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC1BEF981A51C6E25AB2842E71BC7EBDE5F61291827265E7CC5FE87BD8F9F3B "点击放大")
-2. 排查引用的三方库是否使用了此权限。比如在项目工程目录oh_modules下，依次在引用三方库的module.json5文件中查看"requestPermissions"字段，以此排查应用申请权限属于哪个三方库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/DpLrxBX-R5ewCWJNHe42Vw/zh-cn_image_0000002628554496.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA5DC32D811461FEAD8A1825C02B97D151102278B33B1B25FAC9573B150AEC23 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zy5mQiDNQcyEuOxxNWDeWg/zh-cn_image_0000002628394608.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=8475ED1F862132EE41A0C3CE505BB870533139EB1E54C3F48355AC16B95AE984 "点击放大")
+2. 排查引用的三方库是否使用了此权限。比如在项目工程目录oh_modules下，依次在引用三方库的module.json5文件中查看"requestPermissions"字段，以此排查应用申请权限属于哪个三方库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/DpLrxBX-R5ewCWJNHe42Vw/zh-cn_image_0000002628554496.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CBA9E5CEB061A87986278285046B6995AD4471B5E9B2C371DEA153C1ED4D422 "点击放大")
 
 3. 验证权限是否与功能场景匹配，避免声明未使用的敏感权限（如通讯录、位置等）。
 4. 排查是否使用了已废弃权限，例如[ohos.permission.WRITE_MEDIA](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all-user#ohospermissionwrite_media)权限。需要根据文档说明使用替换方案。

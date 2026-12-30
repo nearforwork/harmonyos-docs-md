@@ -18,7 +18,7 @@ hdc shell ls /data/local/tmp
 
 执行结果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5-A5IJ8vSM-AXBUy5SlXPA/zh-cn_image_0000002658923403.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=100C7BEE9FFDB61FDABE121A64B7E69885866AC3167FAE029B0080F40CC204BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5-A5IJ8vSM-AXBUy5SlXPA/zh-cn_image_0000002658923403.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9C51CCEA309B61A824229BD44D4BF8A35416658A19DC2732F400585C3B744F "点击放大")
 
 ## 分析结论
 
@@ -38,7 +38,7 @@ hdc shell ls /data/local/tmp
 3. 重试设备投屏，如果获取页面仍失败可重启设备后再试。
 4. 如果问题仍未解决，将右上角的流畅模式切换成标准模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/3315KLN-SBC7d1v5xGV-pA/zh-cn_image_0000002658803455.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D6CC79F4FA8931BDE26DCFBFEAC98B78C15A846BD96CDCB02EB845DEA83AA9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/3315KLN-SBC7d1v5xGV-pA/zh-cn_image_0000002658803455.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=57EAE2182B7A1F7A163CA11267B4BF1438412DE1C3EADC538C01A84CEA8672D6 "点击放大")
 
 ## 常见FAQ
 
@@ -46,11 +46,11 @@ Q：DevEco Testing更换版本后无法连接设备，如何解决？
 
 A：
 
-1. 本地hdc list targets可识别，但DevEco Testing中无法识别，可以先尝试关闭DevEco Testing，然后本地执行hdc kill，再重新启动查看是否已识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/vt9qC2MBSFi_Fzs1XGxCIg/zh-cn_image_0000002628404192.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4307A4966DBEFCF840CB50285577BB797FE53C2BEBA666ACFC0442414D6BAC)
+1. 本地hdc list targets可识别，但DevEco Testing中无法识别，可以先尝试关闭DevEco Testing，然后本地执行hdc kill，再重新启动查看是否已识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/vt9qC2MBSFi_Fzs1XGxCIg/zh-cn_image_0000002628404192.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=396F037C580D1B6A1B2E82FB9314FCF3E14E02302E33C72BFB63727159A78902)
 
 2. 若仍未解决请参考[环境准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc#环境准备)获取最新版本的hdc至安装路径D:\DevEco Testing\app\resources\bin下（安装路径D盘时），替换hdc.exe、libusb_shared.dll文件，并将DevEco Testing安装路径下hdc地址配置到系统环境变量中，重启即可恢复。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rX65QHNCQyy9HugClI4U1Q/zh-cn_image_0000002628564096.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FFD773243DA1B188627BC0FAA5BCFB1E36AFD9A2710E3B20EEEE85DDDF8806F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rX65QHNCQyy9HugClI4U1Q/zh-cn_image_0000002628564096.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BD20BA6257502DD701FF397CDD5F371E29888DB0FCFDE8A38A58C6EC693526 "点击放大")
 
 Q：DevEco Testing更换版本后流畅模式提示"设备无法使用视频流进行投屏，请切换至普通模式进行投屏"，切换后显示一直加载中，无法投屏。
 

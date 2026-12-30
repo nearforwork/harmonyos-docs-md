@@ -6,15 +6,15 @@
 
 ArkTS侧创建对象：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/q-xm9LTUTky7TvH7JBaQ1w/zh-cn_image_0000002658907827.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=771A5D31382BD606E42503A1299B8A0DD7EBAFE62675C59F7B0E710AA22669FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/q-xm9LTUTky7TvH7JBaQ1w/zh-cn_image_0000002658907827.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C02BE684F78EF2E52C9AFE1DB49030721EDF41AEE44C215FF7D50CB3555789C "点击放大")
 
 C++侧构造函数和析构函数：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/oF8BJEvYRBWXGszzPoNXqw/zh-cn_image_0000002658787891.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD968E2440C737BAEDE9BC6CB858809C44D4671F8D847572CA0F7046DD109CFD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/oF8BJEvYRBWXGszzPoNXqw/zh-cn_image_0000002658787891.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BA6C4DA31F72FD61358112C1134142C017CFF6366F5D9B1E7BF6997F0A3208 "点击放大")
 
 napi_wrap绑定ArkTS对象与C++对象：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/qCONgY9sTQiJJ9k5jkAWrw/zh-cn_image_0000002628388616.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B939B2F845D2FC51531B4B0247490290AF1FDC37A6D84220266571DC93BB2398 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/qCONgY9sTQiJJ9k5jkAWrw/zh-cn_image_0000002628388616.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=01934DDC66E5CA0A5793D0997EC19DCE5A1AA4D2A5DD168E04555A333BE5A8FA "点击放大")
 
 ## 背景知识
 
@@ -26,7 +26,7 @@ napi_wrap绑定ArkTS对象与C++对象：
 
 多次创建对象，析构执行后，再次创建对象不会再执行析构。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZpEClTNARCaCBgboaXTD5w/zh-cn_image_0000002628548516.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B8E8CDC946EE711D1EE2CCB71C57D1A84BB3A7E686DDB33320D47BEB6CB098 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZpEClTNARCaCBgboaXTD5w/zh-cn_image_0000002628548516.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32657FB37FE1E5638D4F8DF0F1AAB7AF00EBC50A6C9CBF18EF970AF473646F2 "点击放大")
 
 ## 分析结论
 

@@ -101,7 +101,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3QZkdU7TKO42Z3ZMw5kTw/zh-cn_image_0000002628401248.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B5615F1BD31D3662A015D1ABA9A0844DF18708D8127ED9825DA690325DA709 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3QZkdU7TKO42Z3ZMw5kTw/zh-cn_image_0000002628401248.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F3F8B541E9F1F81AAC23CEDCB7E6B08F95BB6446C63E49463142D849152901 "点击放大")
 
 
 * 场景二：在状态管理V1场景中实现，具体实现方法与场景一相似，示例代码如下：
@@ -300,7 +300,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QrdJinBgSgm0RxORfIzJGQ/zh-cn_image_0000002658800515.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D101614C81E15F4AE02B7AD571A456AF7B30573447D1C296F72C18902F1647AE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QrdJinBgSgm0RxORfIzJGQ/zh-cn_image_0000002658800515.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=281E815794F01CA99EBC371F6DEDD4125E5F4BE643BEF51C860191C982F45C82 "点击放大")
 * 场景三：当ListItem类型不同时，在[onScrollStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#onscrollstart9)触发时通过滚动偏移量和ListItem的高度进行比较，提前加载更多数据。
 
   ```ts
@@ -390,5 +390,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bS5ddgqZSjCtT_kT6xStEw/zh-cn_image_0000002628561156.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0605DD5E34B222F78FD7039FE60BA44607C2FF053343DAC5DFE20770806226C9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bS5ddgqZSjCtT_kT6xStEw/zh-cn_image_0000002628561156.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7D8B1CA54BBD1DEB924E019432648371D56092ED21D47AC62473F43E9B75F7 "点击放大")
 

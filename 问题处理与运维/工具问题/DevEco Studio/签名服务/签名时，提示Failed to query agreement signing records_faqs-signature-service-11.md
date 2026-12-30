@@ -4,7 +4,7 @@
 
 使用未实名认证的华为账号登录会导致签名错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/h3k9QKAmSXKVxpf2uJXJPQ/zh-cn_image_0000002654838047.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=4998D2A8256A9BD4E1CA426D0BC6337A6DF776583269A5F9BA2EC10DFB4D26C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/h3k9QKAmSXKVxpf2uJXJPQ/zh-cn_image_0000002654838047.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDDF8A07A20241C86C8A309477E3ED9F1B1F3BF694FB27C4A8504DDB8031990)
 
 **解决措施**
 

@@ -90,7 +90,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/H3QtgH5_RFGP45WtaPSJIg/zh-cn_image_0000002658843529.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=10A42E950C4440854D99772BFC50A9A5E5AA95A8725336896D968B617FBD316D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/H3QtgH5_RFGP45WtaPSJIg/zh-cn_image_0000002658843529.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B78E16973DC02016FF792B38B833A4C0D8F5B8C501EA4A6DD892A3E6E2550A8 "点击放大")
 * 方案二：在entry页面的根组件下设置透明度属性opacity，实现当前页面整体透明度变化，示例代码如下：
 
   ```ts
@@ -118,7 +118,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/vJewbZ7kQ0COtnSdqJO3UQ/zh-cn_image_0000002628764162.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=938B8BF96C6E59A13CF2ABF9139BDA60D25B34DF4FCD17D50CBEEAD4AAB48B71 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/vJewbZ7kQ0COtnSdqJO3UQ/zh-cn_image_0000002628764162.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=95982B12EC6BD861DAAB950D2BA763278C21BD9EEDB39ED2D7D50934908725CC "点击放大")
 * 方案三：由于官方已不推荐使用@ohos.router页面路由，建议使用Navigation完成页面跳转，可以通过NavDestination组件中的NavDestinationMode.DIALOG来设置透明，实现拉起弹窗的全透明效果，使用说明具体如下：
 
   |名称|值|说明|
@@ -189,7 +189,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/sgZafLOjT2umz6fQz8Fj_Q/zh-cn_image_0000002658963481.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8E50F329FC37CF3E4ECDEE2A1F0CF1E61D06E4AE1EA4278AC9712571B092F2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/sgZafLOjT2umz6fQz8Fj_Q/zh-cn_image_0000002658963481.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=A92DE067B87CE55EEBB8E918E633745EFCF0195638FF9E5DA2ADE3A473D7E70B "点击放大")
 * 方案四：A页面弹出B页面，将B页面作为一个子窗口加载并设置其组件背景为半透明，可以看到A页面内容。 示例代码如下：
 
   页面A代码实现：
@@ -282,7 +282,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/h-U86T9cQ0eN6jCvCJheuw/zh-cn_image_0000002628604262.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA7E46171E540542CE03D6A87309E798CC54B8C90D21DA7A1986691EE5ABD41D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/h-U86T9cQ0eN6jCvCJheuw/zh-cn_image_0000002628604262.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70B2934B0DC05CED973C3DD5AC5CE630F4598F8B153608D0C17D853C850614B "点击放大")
 
 ### 场景二
 
@@ -339,7 +339,7 @@ struct ScrollExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/VVrhsnseROOTj17sPtWMyA/zh-cn_image_0000002658843531.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D9B3BF4B03D2D0FA3FDFBF23E60D3C169A4E61F42E0CE8D3197CC30FBDA736B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/VVrhsnseROOTj17sPtWMyA/zh-cn_image_0000002658843531.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCBDD271459689DFAB32726272A4C8639DCA4AD8518837452643CC55FD0E77C "点击放大")
 
 ## 常见FAQ
 

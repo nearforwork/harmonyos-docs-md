@@ -18,7 +18,7 @@
    ohpm install @ohos/zxing
    ```
 
-2. 检查工程级oh-package.json5文件，确定三方库已安装成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/O58f0t3MRhKXSnE3EJB8Wg/zh-cn_image_0000002628408062.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E4832A706515924F4D06B7C583477D4617ECEF545E283923905D80E82765AA "点击放大")
+2. 检查工程级oh-package.json5文件，确定三方库已安装成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/O58f0t3MRhKXSnE3EJB8Wg/zh-cn_image_0000002628408062.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C66BEA57D568C06CACAD1E31C8222C781BDBF6DFBC0EBCCEEF68A1739A8CF9 "点击放大")
 
 3. 在工程中使用@ohos/zxing的scan_back图片资源，发现资源报未知资源错误。
 
@@ -36,7 +36,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MZ017ZZZR2ONRrFsRC5sfA/zh-cn_image_0000002628567958.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE46BBF48BACC6A3B826FF9B33D44AA17B3538E328AA5D6160280643F8842E0E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MZ017ZZZR2ONRrFsRC5sfA/zh-cn_image_0000002628567958.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6EA41BF7320A3004D2B50467DB7A79F6C2B9D990B92852EDBF70C2690627ACA "点击放大")
 
 ## 背景知识
 

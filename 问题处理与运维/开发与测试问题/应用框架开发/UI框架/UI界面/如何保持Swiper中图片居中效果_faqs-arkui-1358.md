@@ -42,13 +42,13 @@ struct Page1 {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uznz-vsBQUOya379127dGA/zh-cn_image_0000002658961207.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6481704A1ECC223DFC9D9A093C45AD6D494365AAA9B2842DD19D797CE7D9C2D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uznz-vsBQUOya379127dGA/zh-cn_image_0000002658961207.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=389FBB487F18604D27A2D7E4A4A5A9273C461046CA4DA88EEF2606B9C76386B4 "点击放大")
 
 ## 效果预览
 
 可以看到图片一直处于居中，不会出现图片下移的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/XOQRhYLxQMuhE986ah8bSw/zh-cn_image_0000002658841259.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2B1EAA1A9213C4AC048B7FFEBBBAD6A1D6B120E5F02D3BCC8B99E253F37E5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/XOQRhYLxQMuhE986ah8bSw/zh-cn_image_0000002658841259.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3826A505AAD1B544D8EADC9C05AD7FAE42F5C234EDB2716C797362170B4EC0 "点击放大")
 
 ## 背景知识
 

@@ -65,14 +65,14 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/hh2NvlafQM6Ij-qCs-rM9Q/zh-cn_image_0000002628567116.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C0667AC3ADF7E84BB4FEAC244535E87BBF9C2ED0602AFAB74A8302908A0A03 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/hh2NvlafQM6Ij-qCs-rM9Q/zh-cn_image_0000002628567116.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=1859DEA860DEA732F39EB8919D5691B421295A6CA161922C0A8EF2884D45127C "点击放大")
 * 场景二：单个页面置灰。 在多个页面场景，如果只有某个页面需要置灰，其他页面不变，只需将相应页面根元素设置grayscale属性为1。
 
   首先定义一个变量grayscaleValueSingle，本页面根组件Column设置grayscale属性，分别给用于实现本页面置灰和还原效果的Button绑定onClick事件，该事件用于修改grayscaleValueSingle的值，当该值变化时，即可实现本页面的置灰效果，子页面没有置灰。
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/oOcaDzPSRIubvUn8umf2GA/zh-cn_image_0000002658926417.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=201926FBBB1C91D3AA7F26F5E228B0D4248505CD74C32ABDCC3402680D4EE43D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/oOcaDzPSRIubvUn8umf2GA/zh-cn_image_0000002658926417.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=34006203308442B29D9DA7CD308D47A4B8F14E3E0DDA125D9A93EBC04427A430 "点击放大")
 * 场景三：所有页面置灰。Navigation设置的一些属性会影响所有的页面，将主页的Navigation组件设置grayscale属性为1，可实现所有页面置灰的效果。完整示例代码如下：主页Index.ets示例代码如下：
 
   ```ts
@@ -172,7 +172,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/m-qlxDePSkmXS7xq62JFxQ/zh-cn_image_0000002628407216.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A2B3E31E3F7748B779762F8A31B9720865905CADC92EAA43F39D0670DFCCF56 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/m-qlxDePSkmXS7xq62JFxQ/zh-cn_image_0000002628407216.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2954CA9A0CFD74CCDB7067C19A1B8F3600797B3009211D62EFD6AB1B691ED5D "点击放大")
 
 ## 常见FAQ
 

@@ -57,7 +57,7 @@
 
      无需准备完整数据才能上传，可以将部分待上传数据写入缓存区，缓存区数据立即实时上传更新，使用抓包工具抓包效果如下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bJu4lMTFRPGD8lCqtYw1BQ/zh-cn_image_0000002658971705.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1FE881E81DF41C3F3EA5E04E8AC1D5397C720EDCE5DE439A94C4262E20411ED "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bJu4lMTFRPGD8lCqtYw1BQ/zh-cn_image_0000002658971705.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BFDB6C69A3D7608D073F3D3F4A574C0FF02ACE8A37090021BB4C743E5789ED6 "点击放大")
 * **场景2：实时数据流获取**
 
   实时数据流获取能力经常应用于大模型对话场景，将本地用户数据向服务端对应大模型API接口发起post请求后，实时获取数据流数据，实现流式输出效果。
@@ -124,7 +124,7 @@
 
      日志打印如下，OnDataReceive类型函数不停接收来自服务器的数据，并打印如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LiV_bPTaSz2cLxicaBcF5g/zh-cn_image_0000002628612494.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B00EE029325CE513DD6A5B925974E083004FA3F3DB371DA8C433B3FD8696273 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LiV_bPTaSz2cLxicaBcF5g/zh-cn_image_0000002628612494.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D6526F963725C32EF3777CAA53949181E61CC28A303CCC061D4FB648D7C1BE "点击放大")
 
 完整示例代码如下：
 

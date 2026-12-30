@@ -4,7 +4,7 @@
 
 本地HSP模块对外提供的接口中使用了未在HAP中定义的自定义参数BuildProfileFields。HAP引用了HSP中的该接口，导致编译失败，提示"Property 'XX' does not exist on type 'typeof BuildProfile'"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xBg2OoMoRou3uptlfat8dQ/zh-cn_image_0000002654797869.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C49B219440BB8B735CB24B142D2F2E0518FF7BD8DAB206C7A4C2411CA197067)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xBg2OoMoRou3uptlfat8dQ/zh-cn_image_0000002654797869.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D18EBEA9A47E456CDCCC64915C8349892E2CFE705A7FE676E5D2DA3080818A)
 
 **解决措施**
 

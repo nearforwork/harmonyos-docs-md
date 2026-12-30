@@ -154,7 +154,7 @@
 
   场景二效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cWi-f5N4T8uVH_86qkhm-g/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97A496C3F65CFCAAAE2804337F36F3AB8DCC732B5BAFE1EB662AE9058C6F5E7 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cWi-f5N4T8uVH_86qkhm-g/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E441091D1F5399B1919A21573A6ABD88B0C08FAACA415878D7EC75BEF2BA72 "单击放大")
 * 场景三：页面使用了Navigation布局想实现添加全局水印，可使用透明背景的Canvas画布绘制文字水印，再使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件叠加在Navigation组件上即可。详情请参考如下代码：
 
   ```ts
@@ -333,7 +333,7 @@
 
   场景三效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PFzi5XPaQruFHSNWtBc6dQ/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41957128D437B47D2BAA11446829E32461E72E40F0C9F1888025FBE3479EDB1 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PFzi5XPaQruFHSNWtBc6dQ/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=72AD1511465BE3961D53281B83144229404CE0C57F0B7CBB67870A5AB6AABEE3 "单击放大")
 
 ## 常见FAQ
 

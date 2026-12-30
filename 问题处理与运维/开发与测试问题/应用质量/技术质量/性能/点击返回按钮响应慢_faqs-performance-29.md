@@ -28,11 +28,11 @@
 
 ## 问题定位
 
-1. 使用DevEco Studio Frame分析工具抓取点击返回按钮过程的Trace信息，然后在抓取结果上方的输入框分别输入H:originEventHandle code:501、type=1找到mmi_service检测到手指离开屏幕、应用收到点击离手事件的Trace点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/4rewaDcfQUKNrRWJ73TvOw/zh-cn_image_0000002628555074.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDAC11F5D5A004F0D7E53249CE99BFA60F86710E890C395CD01738E7C73BB27D "点击放大")
+1. 使用DevEco Studio Frame分析工具抓取点击返回按钮过程的Trace信息，然后在抓取结果上方的输入框分别输入H:originEventHandle code:501、type=1找到mmi_service检测到手指离开屏幕、应用收到点击离手事件的Trace点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/4rewaDcfQUKNrRWJ73TvOw/zh-cn_image_0000002628555074.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DC5EAFDBB2F4A730EF5FFAC3C99E81C76DEF6C08C9E8E5C35105E072DE2D5E "点击放大")
 
    然后以应用收到点击离手事件的Trace点为起点，在上方输入框分别输入H:MarshRSTransactionData、H:RSMainThread::ProcessCommandUni、H:RSHardwareThread::CommitAndReleaseLayers找到应用第一次发送渲染请求、render_service处理渲染请求、render_service提交渲染结果的Trace点。计算Trace关键字的时间间隔，得到mmi_service、应用、render_service各阶段耗时如下图表所示，耗时主要集中在应用部分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/NlyWWB1qSFG_i_ajhVg6Ng/zh-cn_image_0000002628395168.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=924F970012ED7E9AE35E8D72E6663650A0C44A13C688959E8984E0889D2B8512 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/NlyWWB1qSFG_i_ajhVg6Ng/zh-cn_image_0000002628395168.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA8062663B4270557B64663029376A6FB4C13EEAD7FF7E4B4E69986D47A99A2 "点击放大")
 
    |mmi_service|应用|应用->render_service（应用结束点到render_service起始点）|render_service|总和|
    |:----------|:------|:------------------------------------------|:-------------|:------|
@@ -40,11 +40,11 @@
 
 2. 分析应用阶段Trace信息，发现耗时主要包含执行自定义组件的aboutToAppear、组件测量部分，可通过ArkTS Callstack泳道查看耗时部分的堆栈信息，确认耗时原因。 aboutToAppear部分的堆栈信息中可看到执行了XXXPage组件的aboutToAppear函数，该函数中调用了一个load方法较耗时。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8LZtZeGkRWepinWKosXAwg/zh-cn_image_0000002658914397.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F944BB2B6CF6F46FA16419CE743575FF48DA5E12898A0AA805B00615D99E916 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8LZtZeGkRWepinWKosXAwg/zh-cn_image_0000002658914397.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=334745140479153B614BC3032760B8E31DE5F8FBED5D8AC50BDC8F44E2FE0261 "点击放大")
 
    组件测量部分的堆栈中可看到有初始化渲染大量组件，组件创建较耗时。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wy9B1svQT_a26kF3ZLMjfQ/zh-cn_image_0000002658794439.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A138657104B643E17179C790C217796D4A82E20FA65BA98299B8A0F82FB991 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wy9B1svQT_a26kF3ZLMjfQ/zh-cn_image_0000002658794439.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50138D25EC56122D8802E9112366570B85ECFF0AA9448F4E87E2AD4FEC3B23F "点击放大")
 
    结合前后两者信息可知，在点击返回按钮时，应用创建了XXXPage组件，该组件包含大量子组件，执行aboutToAppear和测量时耗时较多，导致响应慢的问题。
 

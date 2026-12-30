@@ -4,7 +4,7 @@
 
 在综合办公类应用中，"选择文件打开方式"是一个高频使用场景，当用户需要查看某个文件时，可以选择支持该文件类型的其他应用打开。然而，这个过程中可能存在可供选择的应用重复的现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eW4xvo_qTrSF4kDCRoig1A/zh-cn_image_0000002658868497.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=97612AF01C8C2730EEE7C31D1CD344507EF9C39057751D9747DA2A2866B1EB59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eW4xvo_qTrSF4kDCRoig1A/zh-cn_image_0000002658868497.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E46543DAA0A6C5B8EE01B752546D2872D3586C0CC917D5FB35D9D14238DEC263 "点击放大")
 
 ## 背景知识
 

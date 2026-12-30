@@ -12,11 +12,11 @@ Hypium UI自动化有录制回放工具，在HarmonyOS的UI自动化中使用Hyp
 
 UIViewer面板功能脚本录制按钮，点击后页面左上角将出现红色提示文字，提示进入录制状态，处于此状态时，点击画面中控件后，将在编辑器光标处生成Hypium用例测试语句。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/x1BZFczDQq-b-fK0d19h7w/zh-cn_image_0000002658808809.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=B704B2FD5A8CF59C46C508BCE8F4060FE511C60DCB3F1224BA394C21089704EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/x1BZFczDQq-b-fK0d19h7w/zh-cn_image_0000002658808809.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05F7EED955FAFFF91EA91BE5E77238E955FF4FD677215A3B9C3374C3F765F1C "点击放大")
 
 * 点击控件录制； 处于录制状态后，点击需要录制点击的控件，同时会在代码区域生成点击该控件的代码步骤。如点击桌面设置图标进入设置页面，生成代码如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7yN5x9AyQqCBzXgpgAWONA/zh-cn_image_0000002628409544.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD347A1F503F374A0CC0927F4255C5EF48CDEBA66171CA9E537E0BDF9D7C9174 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7yN5x9AyQqCBzXgpgAWONA/zh-cn_image_0000002628409544.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C5B43FDDC8A2366A81DD0CE8D8092DA8BDC8D83238B34642D71EF63C7DC34E2 "点击放大")
 
   ```python
   # 根据条件点击控件
@@ -25,9 +25,9 @@ UIViewer面板功能脚本录制按钮，点击后页面左上角将出现红色
   self.driver.wait(0.5)
   ```
 
-* 录制文本输入操作； 处于录制状态后，输入文本功能按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Boz-GIPHR2aY_dCaAxkUOw/zh-cn_image_0000002628569442.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDC0AD22FABCBFDE4BE984659A67A0A7FBC01003A861BAB04A58F96B879B075)点击后，在[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)控件或[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)类型控件上方点击，会弹出文本输入框，用户输入完文本后，就会在当前代码编辑区的光标处插入一条由Hypium实现的输入代码。如搜索框输入搜索内容生成代码如下：
+* 录制文本输入操作； 处于录制状态后，输入文本功能按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Boz-GIPHR2aY_dCaAxkUOw/zh-cn_image_0000002628569442.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1226B063924472859BACCE6E72B1FD88DA086B8272AA55A3E6C4BADB061215D)点击后，在[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)控件或[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)类型控件上方点击，会弹出文本输入框，用户输入完文本后，就会在当前代码编辑区的光标处插入一条由Hypium实现的输入代码。如搜索框输入搜索内容生成代码如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ox2e8SmOQVuPZ7wIem4eMA/zh-cn_image_0000002658928759.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCCB9CE3BE43BD2C97F8C36F48636471DF072BE9AB9F380DDF4202C8C1B72F36 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ox2e8SmOQVuPZ7wIem4eMA/zh-cn_image_0000002658928759.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7FB5E9D28A9DAABB551D75992EF7FA46FEACA64116AD3385DC0884CECD0AD0A "点击放大")
 
   ```python
   # 输入文本'Hello'

@@ -10,9 +10,9 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选需要开通远程配置服务的应用。
-3. 左侧导航栏选择"推广运营 > 增长运营 > 远程配置"，点击右侧"立即开通"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/BMACuFugSQubRxXVSLHyxA/zh-cn_image_0000002732176146.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94FC20CCF27A141CEFBC0CC471A856E70A83512DB1C034DF9960A3BB08BC4C5)
+3. 左侧导航栏选择"推广运营 > 增长运营 > 远程配置"，点击右侧"立即开通"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/BMACuFugSQubRxXVSLHyxA/zh-cn_image_0000002732176146.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=10CEEB8C48C452A31D104BB46C7F4C11D2CF686B7B97FCF5EB54857193469036)
 
 4. 如您尚未设置默认数据处理位置，在弹出的"数据处理位置"窗口进行设置，具体请参见[设置数据处理位置](https://developer.huawei.com/consumer/cn/doc/app/agc-help-data-location-0000002277923065#section154810363471)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/d8f5pE_ZQ3CBxZ5PH5--eg/zh-cn_image_0000002732013146.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=16DA27B89A351A54BA81ABFDC12F301B519E003F11948B568B55BC2C0D6C5994)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/d8f5pE_ZQ3CBxZ5PH5--eg/zh-cn_image_0000002732013146.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1770928F829D6F9D4E7D9C3CBDE9EF733F8F51BA58B537BAC998463482A6C174)
 

@@ -501,7 +501,7 @@
 
   控制offsetRemain，滑动速度很缓慢，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/kqiXrWGxSAOoE405mcuMuQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC7B2E894DA782B1D7EB77843A7391AAA00D562FB678B40D5B3778D45F90F3C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/kqiXrWGxSAOoE405mcuMuQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F16B80F4FC5ECC777FDC61D5DD5E8FAF6415270AAA3BACBB4F68769D0CE270 "单击放大")
 * onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
 
   ```ts
@@ -514,7 +514,7 @@
 
   下滑超过10之后继续滑动，会强制跳回10，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/z4Fqlms8Q7KB-jtH2HrGaw/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=82E3AC3306E6800C8AE38AE67A3BB9BF05B3B67D320BA83807EA4BD829FA15D7 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/z4Fqlms8Q7KB-jtH2HrGaw/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D181E02BF3AA283BE55ABD241BF3C5F748B38CFC5D8EE33EFB7557E28BB0DE "单击放大")
 
   全量代码如下：
 
@@ -942,7 +942,7 @@ struct BindSheetTwoPage {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/lifRfzDPTR2KbiFzq5-k6A/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=5591603346FA56A3E887EAB3EF2BB8758C9629FA2F8FB4592EAA7CF999FB5FDF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/lifRfzDPTR2KbiFzq5-k6A/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B1651BD7FB75AFADC81DF82E6BB483B7D173773F8986195B53A12EE9186F7E "单击放大")
 
 **Q：如何通过List组件实现多标签页切换功能的界面？**
 

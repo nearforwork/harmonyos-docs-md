@@ -61,7 +61,7 @@
     01-17 18:46:07.623   16507-16507   A03D00/om.test...bsocket/JSAPP  com.test....bsocket  I     Websocket Client on close, code is 0, reason is The link is down
     ```
 
-* WebSocket在连接成功后，随机断开。抓包分析TCP交互，在wireshark中使用ip.src == [服务器ip地址] || ip.dst == [服务器ip地址]过滤数据包，率先发送[FIN, ACK]数据包的为主动断开方。比如下图为101.201.**.**服务端主动断开连接，再结合业务日志分析具体的断开原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/O8Jy7jrjSiSmqbLCddM4zw/zh-cn_image_0000002658970475.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5F55BDE90096249F1D40E58C0D2904BF64F9794F0D355EA461DF06433514F1 "点击放大")
+* WebSocket在连接成功后，随机断开。抓包分析TCP交互，在wireshark中使用ip.src == [服务器ip地址] || ip.dst == [服务器ip地址]过滤数据包，率先发送[FIN, ACK]数据包的为主动断开方。比如下图为101.201.**.**服务端主动断开连接，再结合业务日志分析具体的断开原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/O8Jy7jrjSiSmqbLCddM4zw/zh-cn_image_0000002658970475.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E87761FCE76E9E008C5214E0FFEA75AEE0212F291570A40990A516B20A61242 "点击放大")
 
 ## 分析结论
 

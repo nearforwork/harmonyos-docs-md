@@ -8,11 +8,11 @@
 
 不设置阻尼效果动画正常：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/NuvLdmxcTKqadEXvuW4imQ/zh-cn_image_0000002659061907.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B110E147FF26169788FDA073C816ECA08810CDF59A21375B06BBEBF16294DDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/NuvLdmxcTKqadEXvuW4imQ/zh-cn_image_0000002659061907.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2459B148D29C2C89355E5B7410794551BE0BCDD0E92AEFC17BA867AD7C5D0ED "点击放大")
 
 设置阻尼效果动画异常：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/leknoHeARXyp1msje4ff4Q/zh-cn_image_0000002628822560.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4F27707706B086B441F5BA5CE5A0A1D1BC7DDCC0CEB2967968F936E95E873B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/leknoHeARXyp1msje4ff4Q/zh-cn_image_0000002628822560.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7864F63E7A8213FC0917F10392053837397274E4D9EA3674C90A735AA052F8E "点击放大")
 
 问题代码示例参考如下：
 
@@ -190,7 +190,7 @@ struct RefreshExample {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/c7ONm_6FSueQ-8P6DboD_A/zh-cn_image_0000002659021865.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=118A5F789EAC728BDB514B5681477AFD97FCE5DEF9B3096BDE71B484B5A35530 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/c7ONm_6FSueQ-8P6DboD_A/zh-cn_image_0000002659021865.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53725A0F70D80C8B4B807DF5816862BE009E3BEBFACDF2FDC4B8A5C43A1ECE4 "点击放大")
 
 ## 背景知识
 

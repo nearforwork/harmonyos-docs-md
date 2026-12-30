@@ -10,7 +10,7 @@
 ROR:  node: *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[__NSCFString _stringByResolvingSymlinksInPathUsingCache:]: unrecognized selector sent to instance 0x60000385c000'
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pPvwFUGPQtW-eDwqSiqI6Q/zh-cn_image_0000002628405084.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=875CD4122AD515A78E9C101FFC9EA5D6D713CEC996DFAB6910A1981582841F1A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pPvwFUGPQtW-eDwqSiqI6Q/zh-cn_image_0000002628405084.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71AB2B72FB65974243D9D5217F8AF80D74F867D63C1E71742216A7D37F3D95F "点击放大")
 
 ## 背景知识
 

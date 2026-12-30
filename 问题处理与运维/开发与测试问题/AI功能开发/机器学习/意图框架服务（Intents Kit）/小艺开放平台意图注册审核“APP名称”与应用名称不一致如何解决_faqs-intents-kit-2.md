@@ -4,7 +4,7 @@
 
 开发者在小艺开放平台进行意图注册配置并提交审核，被告知意图注册审核后台识别的"APP名称"与该应用的实际名称不一致，如何修改？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9aXsq-XZTLmtbiwGcUCvRg/zh-cn_image_0000002658914055.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=979FFC7EA634FC197464A4E3D69D631CD258B711986692168DFFA037D90A6901 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9aXsq-XZTLmtbiwGcUCvRg/zh-cn_image_0000002658914055.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3017E29EBCBE135B4BB90F2F8D237690E4F510ED311D06537FCC83DEC155EDA "点击放大")
 
 ## 背景知识
 
@@ -15,9 +15,9 @@
 
 1. 检查代码工程： 检查代码工程"AppScope/app.json5"文件中"app"内"label"字段对应的值（默认引用的为"AppScope/Resources/base/element/string.json"中name为"app_name"的value值），是否与应用名称一致，见下图字段。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gZFggMsBSeStQDPvzXJ_DA/zh-cn_image_0000002658794103.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=06162FD49B074D67B372AEF5A7BF7F1DADE0D4770F34F802D990D825D53E8C38 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gZFggMsBSeStQDPvzXJ_DA/zh-cn_image_0000002658794103.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03C30F29D601BD29B55AD9EDFBE7DD9546D11B059A16740860389CEE5417AD5 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cXz2LrF-Rbu5apNYtlN69g/zh-cn_image_0000002628394840.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8CB2F97CD41B6E19462118891AC50A090DE7B19154DB94C69B0D4F6F97EDEF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cXz2LrF-Rbu5apNYtlN69g/zh-cn_image_0000002628394840.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC7522DED4390737FB3769074A07A0B1B3CF0E12C59DD5801C319355F661F71 "点击放大")
 
    若不一致，则参考修改建议的步骤一和步骤二进行修改；若一致，执行下一步检查。
 2. 检查意图注册提交时间： 在小艺开放平台查看意图注册的提交时间，在应用市场查看包含正确"app_name"应用的上架完成时间。

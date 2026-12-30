@@ -4,7 +4,7 @@
 
 播放视频时，进入横向全屏前弹幕字体会突然变大，退出横向全屏前弹幕字体会突然变小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/4ceMNN0WSU-YdeJSKLn7OQ/zh-cn_image_0000002658913731.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B24579E5B85EED8714B9A286D399BD08DBABB3473EDE12B5194A6385D157FCE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/4ceMNN0WSU-YdeJSKLn7OQ/zh-cn_image_0000002658913731.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E724913AECD0B7FD473256CA45C2B44BDF4818977CE261C7E404BED4A5024CB9 "点击放大")
 
 ## 背景知识
 
@@ -467,5 +467,5 @@ struct BulletCommentFont {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Y2z78qySTLypzadV3uJPmw/zh-cn_image_0000002628394518.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABBC1B0EF58663057B772D13E928D1F83A8F0AD937A53AA815CD58E3F4047E8A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Y2z78qySTLypzadV3uJPmw/zh-cn_image_0000002628394518.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE22A930EAB7D13C3F4C4CEAC1527A0258390AA84435FBE4D890749EF690AD8 "点击放大")
 

@@ -11,7 +11,7 @@
 * [Devtools](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-debugging-with-devtools)：可以用来在电脑上调试手机、平板等移动设备前端页面，查看页面加载的信息、页面样式等。
 * 不同类型的智能设备，用户可能有不同的交互方式，如通过触摸屏、鼠标、触控板等。如果针对不同的交互方式单独做适配，会增加开发工作量同时产生大量重复代码。为解决这一问题，系统统一了各种交互方式的API，即实现了交互归一。常见的基础输入方式及其在各输入设备上的表现如[下图](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction)所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Bp0cW8FAR6WGY8F127oq8g/zh-cn_image_0000002628899124.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=25ABB4BCC288DED80790C615593B1A5C83BF789BD191BD0C05628CD6C2A01331 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Bp0cW8FAR6WGY8F127oq8g/zh-cn_image_0000002628899124.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=043075D8B0CFA234A1BCBC4F925618B8A9A7B2F5B0F5EA3B10A293075F9D4CF7 "单击放大")
 
 ## 问题定位
 

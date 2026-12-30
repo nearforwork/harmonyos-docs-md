@@ -49,7 +49,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/1CXkVnnPTTOE6tpgDxSb9Q/zh-cn_image_0000002628763136.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4884813784B57C228B6D76A2BEA1E7DD78C40EC830F05578444EA5A54C672218 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/1CXkVnnPTTOE6tpgDxSb9Q/zh-cn_image_0000002628763136.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC712D6F0A2F0A98A7174DF5A520434C69A8414116FBEB17771F3BD582DDF06 "点击放大")
 * **场景四** ：在TextInput组件的onChange方法中使用if/else判断是否有输入内容，如果有输入内容则将其背景修改为对应颜色。
 
   ```ts
@@ -87,7 +87,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/kzTE9pN3R96zII_wof8Jvg/zh-cn_image_0000002658962451.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E9209B3EA25396679133FED3BEB11B8A7CE0BD54F81217D48301E4B2A1A146 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/kzTE9pN3R96zII_wof8Jvg/zh-cn_image_0000002658962451.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F406626E2DFDEE17D540E75FFD416D5E16C43319F153C3345B00863F2C7A49F "点击放大")
 
 ## 常见FAQ
 

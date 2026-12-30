@@ -101,7 +101,7 @@ borderRadius属性可以为组件设置边框的圆角半径，但某些场景�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ufY55xnlT7umJAN-yUV7KQ/zh-cn_image_0000002658926553.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=F730D11869B4571226E01A7A6A8E22109EA181E791E5CA81AF6BEAEEB16EC708 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ufY55xnlT7umJAN-yUV7KQ/zh-cn_image_0000002658926553.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EC2337442C929681C8B7AD33F240A85681E525E7EAA8F7FA29702DCC65B770 "点击放大")
 * 场景二：同时设置border属性和borderRadius属性圆角不生效。 border设置在borderRadius之后会导致border覆盖borderRadius，并且，border已经存在参数radius用于控制圆角。如果border属性的radius参数缺省，需要borderRadius设置在border后。
 
   示例代码如下：
@@ -134,12 +134,12 @@ borderRadius属性可以为组件设置边框的圆角半径，但某些场景�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/YP-bI8ugRYugd-KE5p8L0w/zh-cn_image_0000002658806607.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F482B7C51C21DF992FAB300A8B2E9AE086EC0957CBE9359B281123DA21069AB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/YP-bI8ugRYugd-KE5p8L0w/zh-cn_image_0000002658806607.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B897F831D7E8A7D36A378CBCFDF91BF1AC2E885B119BB258800E77DF15841A "点击放大")
 * 场景三：不同背景色重叠导致圆角出现黑边。 示例一：Video组件与父容器Column背景色不同时，四角出现黑边。
 
   问题现象图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_7yaElMQTfWiFNCvaC0bUg/zh-cn_image_0000002628407344.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B3DBCB60CFD8F90440F20BBC467A2E38EDA5F5D9163FB50A0869EE2935AC9A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_7yaElMQTfWiFNCvaC0bUg/zh-cn_image_0000002628407344.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0B52B01EE5C3F237EBA81674A7543FC8A0FFA17760F0B7C559EB744105A0EF "点击放大")
 
   由于抗锯齿是半透明像素（GPU绘制正常原理），导致无法完全遮挡下方内容。需要将两者背景色统一或者将Video组件的背景色设为透明。
 
@@ -181,7 +181,7 @@ borderRadius属性可以为组件设置边框的圆角半径，但某些场景�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/hNuelDhyRDeT07xKqtvQDQ/zh-cn_image_0000002628567242.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF7D69C938519D25728A5E10C1DAFD293DF594D4B7C0517BFF8BE5A51D8A462 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/hNuelDhyRDeT07xKqtvQDQ/zh-cn_image_0000002628567242.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=490B218E37A6701B383AB2D6510E558F655CCC12DB2F067D49F09B63AD878DDE "点击放大")
 
   示例二：存在重叠关系的兄弟组件背景色不同时，四角出现黑边。
 
@@ -216,7 +216,7 @@ borderRadius属性可以为组件设置边框的圆角半径，但某些场景�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6tJaOG9OS5CvuSyC8uhUpg/zh-cn_image_0000002658926555.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=966C2D7CE6925EAB825A303E4EA5BFCB523918871B283658B507F6C5CA08A1E8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6tJaOG9OS5CvuSyC8uhUpg/zh-cn_image_0000002658926555.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=85ED268D4A27DEE651C6965C20737DF23EFE94F9ECAA331E97AE70441AE0E767 "点击放大")
 
   方法一：同示例一解决方法，需要将两者背景色统一。
 
@@ -285,5 +285,5 @@ borderRadius属性可以为组件设置边框的圆角半径，但某些场景�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/VrjZPCjaQrad1xCoyyHvaw/zh-cn_image_0000002658806609.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA69C1AA1AF8F02C95D91F9363452EB2EBCA4EC3CDD3D213AD8BB3071CD4E97 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/VrjZPCjaQrad1xCoyyHvaw/zh-cn_image_0000002658806609.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF007EDED6BD68BC8B46D8BECF997CF070564E44256D7A954A2A92FBCF32D74 "点击放大")
 

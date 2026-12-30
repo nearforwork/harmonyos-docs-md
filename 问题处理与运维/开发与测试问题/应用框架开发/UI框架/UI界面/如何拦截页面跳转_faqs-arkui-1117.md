@@ -216,7 +216,7 @@ export class RouterManager {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZAkqZiHLS4i3vGe7-EQRIg/zh-cn_image_0000002689327236.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF9F537D886B15F050C95B75F40DFD7AEA335F993E01AD1D1CFC12C07B78FF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZAkqZiHLS4i3vGe7-EQRIg/zh-cn_image_0000002689327236.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F935B8C200C1800167E6E0B46739C8BFA863E211ADF3FD49AF9392CD9CCFD7 "点击放大")
 
 ## 常见FAQ
 

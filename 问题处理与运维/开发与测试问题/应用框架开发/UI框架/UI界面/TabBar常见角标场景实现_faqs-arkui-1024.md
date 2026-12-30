@@ -141,7 +141,7 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
        效果预览：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/_37zX066TKit5M-yNz-t9A/zh-cn_image_0000002628564716.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A5E6F5209DCCE39414722802AF16DB531A4C9A57461D55FCBE7AD3636D5A23B "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/_37zX066TKit5M-yNz-t9A/zh-cn_image_0000002628564716.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=96432AB0A45048400189DAB289F9EE9F51AEAB572C12B99A397B51F2EBF7E207 "点击放大")
     2. Badge组件实现字符类型角标。
 
        ```ts
@@ -241,7 +241,7 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
        效果预览：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1b_x2SXhQeKtVUPyBMHyXg/zh-cn_image_0000002658924021.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A93AD11B710A91458698394ABF0606FEB21B46B01FD907F6CF5DD2D6300329D "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1b_x2SXhQeKtVUPyBMHyXg/zh-cn_image_0000002658924021.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF51F77E96F903DD1DBEBF6802C639D13E0EF3C709F1F60C6CB56747B7C6A35 "点击放大")
     3. Badge组件实现数字类型角标。
 
        ```ts
@@ -341,7 +341,7 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
        效果预览：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Oa3seU2uQweGOuy93ntb2A/zh-cn_image_0000002628404812.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=171D9240D2C1189BE6E86F53C5794FC24341ED4D8EEADDAEE352AC728D87BE9C "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Oa3seU2uQweGOuy93ntb2A/zh-cn_image_0000002628404812.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C52629AD7CF0DC46A1BA2619DBC3A6E22FF4D778B581E79FD746EF8CEFAA25 "点击放大")
   * **场景二** ：实现点击清除角标的功能。
 
     上述三种类型的角标均可通过点击清除，接下来将以红点型角标为例，详细介绍其实现方式。
@@ -693,7 +693,7 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
       上述三种方案效果预览：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JEbfdfwbQwWN7F8AodfwBA/zh-cn_image_0000002658804081.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62755BC89667F49DB91A894732F6F85CAE934F1F69A3EB52D494176D026A912 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JEbfdfwbQwWN7F8AodfwBA/zh-cn_image_0000002658804081.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=084CA6D8385ED5A422A95891C83EEDB8A8B918F8BF9B4243D2A4BE64EFC665B1 "点击放大")
   * **场景三** ：实现角标数据更新功能。
     * **方案一** ：使用update方法进行更新。
 
@@ -876,7 +876,7 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
       效果预览：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/9-ac2aqRR6y8IUh7ObtNPg/zh-cn_image_0000002628564718.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D10E3FA8AE323B166834FC72BF3480AED50FD2BEDC82AFA82B3A4661AC29499 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/9-ac2aqRR6y8IUh7ObtNPg/zh-cn_image_0000002628564718.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8209720D77A02CC5B3609011E9E07956D29471B9170BFCF677783D7699C1F9 "点击放大")
     * **方案二** ：使用@ObservedV2和@Trace对数据模型直接观测。
 
       该方案与场景二方案三的实现方式类似，不再赘述。
@@ -985,6 +985,6 @@ TabBar角标的各种样式、消失功能、更新数据功能实现方案如�
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fxMDMXf_SeWpaNZS50jjNg/zh-cn_image_0000002658924025.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B61206FEDD36C45C0EAF2B62A5C691AE8D4BD6351E62B7E10F6EEC9DFCAEB765 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fxMDMXf_SeWpaNZS50jjNg/zh-cn_image_0000002658924025.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E6216634095610A044D9FC959E3621190388C43CDC1A7430EF0518184060B5 "点击放大")
   * 场景二、三：实现角标清除与更新。 自定义角标的清除与数据更新功能，实现方式与Badge组件类似，此处不再赘述。
 

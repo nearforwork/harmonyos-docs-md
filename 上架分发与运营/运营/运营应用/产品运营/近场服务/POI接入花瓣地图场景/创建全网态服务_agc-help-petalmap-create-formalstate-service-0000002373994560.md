@@ -9,13 +9,13 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 在左上角的应用列表中选择您的元服务。
 3. 左侧菜单栏选择"基础服务 > 近场服务 > 近场管理"，进入近场管理主界面。
-4. 选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ZivPpHs1R8Wq4lVPPtl88A/zh-cn_image_0000002748530325.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=533843925ACAC85C552653D31B366B408ECF5B194B35E7AAD428A50C2D9F3461)
+4. 选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ZivPpHs1R8Wq4lVPPtl88A/zh-cn_image_0000002748530325.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3E419974497C976F9B5C10E653021D5B7C9536FB2DAB1C58F2A03BFD6084F6)
 
 ## 配置服务基本信息
 
 进入"新建服务"页面，在"基本信息"区域配置服务基本信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xa1eqYwORMCw--Pp-y6twA/zh-cn_image_0000002748530323.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA7A860AFB93A823A496C24BF04687D3B3F9BCA471188F108A7A353B3E1979F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xa1eqYwORMCw--Pp-y6twA/zh-cn_image_0000002748530323.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CBC9D5E0F2669C19EE7DEED6F52DBE15BE90403E1EDD42582E9380F03B6288B)
 
 |配置项|说明||
 |:---|:-|-|
@@ -38,7 +38,7 @@
 > * POI列表中仅展示状态为"已激活"且使用场景为"全网"的POI。
 > * 被其他已上线全网态近场服务使用的POI，不展示在POI待选列表中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/U-xFLRXgTT61jmh74ww4tg/zh-cn_image_0000002718930504.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B646FD0634A2FBCB07FCD99F6AAF1F2BD0330F57685516A8CFF066AD8312C29C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/U-xFLRXgTT61jmh74ww4tg/zh-cn_image_0000002718930504.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2C5FC4CDA460F40C395105A18A0ECEE4077B8F6A3885A175A50EFEA6A3FBDB)
 
 ## 配置服务提醒内容
 
@@ -49,7 +49,7 @@
 
 为提高灵活性，在创建近场服务时，目前支持通过配置"服务名称"、"跳转参数"和"跳转指定页面"来自定义元服务卡片上跳转按钮的名称和目标页面，从而实现元服务详情页的精准跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UxIX7ilITViVzHe1Q6dSqQ/zh-cn_image_0000002748610405.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E5AA7CF29A92FA756F23EE8BC9E182EE02E90881D7CA7D4BE010E2815A390D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UxIX7ilITViVzHe1Q6dSqQ/zh-cn_image_0000002748610405.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADA06BAF57C44C789C69E564EFFC36947FD712D0BB59E71699DD5BFA0422060 "点击放大")
 
 |配置项|说明|
 |:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -121,11 +121,11 @@
 
 ## 提交服务申请
 
-1. 服务配置完成后，点击页面顶端的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Wi2UAlN3QpWKmC1avYgIPg/zh-cn_image_0000002718930506.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC75E03829F69F0E96000F890CA9B95501B439F8457ECAF14032596348BCDB8)
+1. 服务配置完成后，点击页面顶端的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Wi2UAlN3QpWKmC1avYgIPg/zh-cn_image_0000002718930506.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9EC39C0687A459E24F1A0E2105203CBE5253EF955F5A759F6B28B5DE86D827)
 
 2. 返回服务列表，全网态服务状态变更为"审核中"，华为运营人员会及时处理审核，并邮件通知您审核结果。 说明
    >
    > 全网态服务审核通过后，将于次日生效。生效后，您才能在花瓣地图的POI详情页体验一键拉起元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/sqYTSYhdQAO0xtTRh2HVHQ/zh-cn_image_0000002748530329.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=42BD66BEDD13F5A394B20C048BDABBCB97E479808CAF594CF7B24702C3A3DA5E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/sqYTSYhdQAO0xtTRh2HVHQ/zh-cn_image_0000002748530329.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D28201A21CCA4D96A5BA9D731FC833E8371824426EC7F2B56C696697E0A4C61)
 

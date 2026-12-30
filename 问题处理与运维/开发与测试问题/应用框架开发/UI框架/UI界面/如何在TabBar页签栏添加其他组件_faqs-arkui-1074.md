@@ -31,7 +31,7 @@
 
   在当前Tabs组件上，可以叠加按钮或图标作为TabBar的浮层，达到页签栏添加其他组件的效果，原理如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bFh1aqetRfSwcYITXo9N3w/zh-cn_image_0000002658806493.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2103E0182CAEEA2343708D7414258D0CABBE28B31DE693AF47561248CA7978 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bFh1aqetRfSwcYITXo9N3w/zh-cn_image_0000002658806493.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE7DF3CF06B221BAF9F3E97AB9E524C9EB3C817C2C2D22A897A9A4EC6B90315 "点击放大")
 
   实现步骤如下：
   1. 将左侧的按钮与右侧的图标放置于Flex布局容器中，并设置组件内布局为两端对齐；
@@ -154,12 +154,12 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/WdrYIJqkSpOgrvRdUWwsUg/zh-cn_image_0000002628567142.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1098424F48BB1C72317C986157DDCF84A94223EBCCAB0F08B62FDD2AF35D845 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/WdrYIJqkSpOgrvRdUWwsUg/zh-cn_image_0000002628567142.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=90551C17FFFFDA3F80A8A26C9080E4D50B9782AB1AAC323F6D4DE1823179D7D5 "点击放大")
 * **方案二：利用Stack组件，在自定义TabBar上堆叠其他组件** 。
 
   利用堆叠容器，在原本的TabBar基础上放置其他组件，原理如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oXviGATPSAiJPjG-UoNn5w/zh-cn_image_0000002658926447.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5552EFB1DA3700998706851E38258FD08B5381A34A170E4C9B7318D11B3150FB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oXviGATPSAiJPjG-UoNn5w/zh-cn_image_0000002658926447.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=19167E61870AA64A31F1CA385D85CB8F17CAD4A55EC5402F6028B6C6E7B80DAD "点击放大")
 
   实现步骤如下：
   1. 设置Stack组件，依次放入Image组件和Tabs组件；
@@ -272,14 +272,14 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/L4d6ZhniQg2kTtQCohU6zA/zh-cn_image_0000002628407236.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E149B93B6343376628E125CCDAAE554AC4D9F407BD0431428DAE7B8E3E815C39 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/L4d6ZhniQg2kTtQCohU6zA/zh-cn_image_0000002628407236.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF466B05B94481F03F72E47EFB9AE2D4DBB297C800B0D033F8DD0DDDC7DE5046 "点击放大")
 
   更丰富的实现效果请参考：[可滚动Tabs页签栏+更多按钮](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-tabs#可滚动tabs页签栏更多按钮)。
 * **方案三：使用Row组件自定义行内布局** 。
 
   通过Row组件，自行设置TabBar行内组件的组成效果，原理如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jOs_uqpkR6eOsBtN3zEJuA/zh-cn_image_0000002658806495.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=743D2B7C9E549934ED80863FC43B564FA3383AFFB39DA766CDC5141D98DBC922 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jOs_uqpkR6eOsBtN3zEJuA/zh-cn_image_0000002658806495.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB5CC0A042A1F12601C1B6F1E31DB5CFECF3D48DBDEAE2A0EB4AD94473B9A71 "点击放大")
 
   实现步骤如下：
   1. 使用Row组件作为容器，包裹Scroll和Button两个子组件；
@@ -399,5 +399,5 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/BZn1trlQS52SQB0v0b40uQ/zh-cn_image_0000002628567146.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=34F3D87A8B98649398EE8BBFADEB0E052F616264A064E29808DE4C632BB1024D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/BZn1trlQS52SQB0v0b40uQ/zh-cn_image_0000002628567146.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B8192285D81F7554C8A4EE0C4DFB480F9EB1E10D0F0CB175DA5C2694EFBD4F "点击放大")
 

@@ -4,7 +4,7 @@
 
 预览窗口顶部和底部出现白边。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7j8qQIJlSGK2iM9dj4wQXA/zh-cn_image_0000002654837771.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=196EF9C5C5CFDC5B130FC75D540C71806963A38CA3EF47CBB81C78F77CFBE382)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7j8qQIJlSGK2iM9dj4wQXA/zh-cn_image_0000002654837771.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=775300DA7B1E044EF56B2D3066DC9948DA11DAA5ED45C9734934A57C2455E96E)
 
 **解决措施**
 

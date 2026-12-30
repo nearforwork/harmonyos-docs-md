@@ -98,7 +98,7 @@
 
        实现效果如下：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/7fjzJ7wvR2eQNmIeLXAwdA/zh-cn_image_0000002663720495.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D802E7881879D828B4D32E726361663D0D66DF98EA51108CE95EBF449269BF1 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/7fjzJ7wvR2eQNmIeLXAwdA/zh-cn_image_0000002663720495.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1FEDCE5E7FD1084D85E3887C01151E516F8C177DBFE084F6ED8D8F96775C3E "点击放大")
   * **场景二：跳转不同页面采用不同的模式设置。**
 
     在推送子页时修改 Navigation 模式，需要单栏显示的页面设置为 false，需要分栏显示的页面设置为 true。参考场景一，修改代码如下：

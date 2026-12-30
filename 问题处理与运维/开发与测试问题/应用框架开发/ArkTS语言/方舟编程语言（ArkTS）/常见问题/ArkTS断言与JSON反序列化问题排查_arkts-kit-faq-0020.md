@@ -82,7 +82,7 @@
   this.options.position.target.longitude = lon;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/o3bJwK9YTz6X0xicXQrKlw/zh-cn_image_0000002833002905.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF4B996A386A7B2CDCF5FAD37F761D7A396D6196BAD9E0ED3BBF661170AECB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/o3bJwK9YTz6X0xicXQrKlw/zh-cn_image_0000002833002905.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC7A376DB4D8CFC891808DA26CFFA381549B4A0B8945951627D1B901AD27BAE)
 
 **A：**将params类型改为Record<string, number>或者将value值去掉引号（''），在ArkTS中，as关键字是类型断言的一种语法，它不会在运行时改变值的类型，只是在编译阶段告知编译器以特定类型来处理这个值。
 

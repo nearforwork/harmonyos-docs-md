@@ -164,7 +164,7 @@ native泄漏问题速查表：
           128      1060568960         8563116          277421   <- 128size的内存块已申请内存allocated最多
           ```
 
-       2. 使用HiSmartPref分析内存栈文件memleak-native-[process_name]-[pid]-[timestamp].txt，拖拽导入，框选All Heap，选择Created & Existing，找到最大size的调用栈，分析业务代码确认泄漏点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/pxtPQfIuShGi8zBpNxewhg/zh-cn_image_0000002628554906.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=F79CF146A7038F92B993184D30C7587D76A239A82703F84634EAB2ADAF5405F2 "点击放大")
+       2. 使用HiSmartPref分析内存栈文件memleak-native-[process_name]-[pid]-[timestamp].txt，拖拽导入，框选All Heap，选择Created & Existing，找到最大size的调用栈，分析业务代码确认泄漏点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/pxtPQfIuShGi8zBpNxewhg/zh-cn_image_0000002628554906.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=59CDC45957F05914FE0F0F1FC89C8B6CAA8AF48B3FB4811F65E3C8F9AFE5D966 "点击放大")
 
    * 场景二：ashmem泄漏。
      * 判定方法：dev/ashmem的PSS > Summary的PSS*0.5。
@@ -178,7 +178,7 @@ native泄漏问题速查表：
           com.hx.example	12448	  616	328359	 12448	      dev/ashmem/Create PixelMap   12582912	12582912	3820895   <- Virtual_size为12582912bytes出现次数最多
           ```
 
-       2. 使用HiSmartPref分析内存栈文件memleak-native-[process_name]-[pid]-[timestamp].txt，拖拽导入，框选All Anonymous VM，选择Created & Existing，找到最大Virtual_size的调用栈，分析业务代码确认泄漏点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/oY2L20UWTK-DJuenzcFdWg/zh-cn_image_0000002628395006.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F4D537A9F57ECA59F58C4C8922C2A2935D54A0EA5D0B79B48ABDFAE9EBF906 "点击放大")
+       2. 使用HiSmartPref分析内存栈文件memleak-native-[process_name]-[pid]-[timestamp].txt，拖拽导入，框选All Anonymous VM，选择Created & Existing，找到最大Virtual_size的调用栈，分析业务代码确认泄漏点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/oY2L20UWTK-DJuenzcFdWg/zh-cn_image_0000002628395006.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=462B9F59AE845C8BA893A4073F65D9056660CFC5770B69ECAACC1E761E77997F "点击放大")
 
 3. **结合业务代码分析泄漏点。**
 

@@ -4,9 +4,9 @@
 
 右键单击函数， 在弹出的菜单中依次选择 Generate... > NAPI， 生成胶水代码报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QZaQGYPsSIac-jm7MZI--Q/zh-cn_image_0000002624478446.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC70874C6476EF9BE70804319D3FFEF2A5078DD98C88975469E7E67727C47C9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QZaQGYPsSIac-jm7MZI--Q/zh-cn_image_0000002624478446.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=597A8000E32A80EFEB35F14D4A85D520CBABDB87E7CD8B2A25110EF624BAB030)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/n5pdNHijROWc7yDZagAFQQ/zh-cn_image_0000002654797813.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4D496F91E707D1B2CE9D4BA7BF5D4F10484EEE6AA7BB8A602288DB94BF71E06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/n5pdNHijROWc7yDZagAFQQ/zh-cn_image_0000002654797813.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=376B5981A61ACE6006C0704B684C29D1ACEED6E370A11CA2758594F537D20936)
 
 **解决措施**
 

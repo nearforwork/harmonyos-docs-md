@@ -6,7 +6,7 @@
 
 平板从自由多窗模式退出后，应用页面内容与状态栏有重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SX_VW5aiSvqcMD58kMbVbg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D121872B2B941CE3C1F158EB40B97FC4FF72FB1E5D4E85EFC2EDC444778FFED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SX_VW5aiSvqcMD58kMbVbg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD111BB2FB9AC3F0DCE97652FE79976748D1047CA94690670F858A668F642CC "单击放大")
 
 ### 定位过程
 
@@ -174,7 +174,7 @@ struct TabsExample {
 
 如下图所示（左边是正常模式，右边是深色模式）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sDSLJ4HoS9e4NU-8BPqvPQ/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED25E6C4F62AE0B6F04A579B9F3EC9F7829FA9DA8C791CE3EC7F1EDEA089093 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GvEN7xEyRuCTFKufXpInIA/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25DBD6F1B91501DE9EF0534BEF9CD745AD4456914793DE169F0B263A6143CEE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sDSLJ4HoS9e4NU-8BPqvPQ/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=11D4A41458BCF6C6D2A073CBA1876AFE1AD3ADDCE01943C59256D593CD67F0EE "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GvEN7xEyRuCTFKufXpInIA/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5D1E5B124743AA64044A0C7D94F1B56D92A08A829F069B605BB5B9D040501A "单击放大")
 
 沉浸式布局下，若通过setWindowSystemBarProperties接口将状态栏图标颜色（statusBarContentColor）统一设为白色，切换到深色模式时顶部背景变为浅色，白色图标将看不清。
 

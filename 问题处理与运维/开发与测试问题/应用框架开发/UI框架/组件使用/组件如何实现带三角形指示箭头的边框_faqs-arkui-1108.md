@@ -4,7 +4,7 @@
 
 如何实现带三角形指示箭头的容器边框。效果见下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/azR7vLcpTySNBB9CI-ffMA/zh-cn_image_0000002658806745.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=7135F4A812C8F01A9AA249EAEFC11362ECC1C2B77346D0F24C02939413B98EC3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/azR7vLcpTySNBB9CI-ffMA/zh-cn_image_0000002658806745.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD8B61798838C752E290213832B06CFDDDB313F21758A5C0BBB22F465FAD979 "点击放大")
 
 ## 背景知识
 

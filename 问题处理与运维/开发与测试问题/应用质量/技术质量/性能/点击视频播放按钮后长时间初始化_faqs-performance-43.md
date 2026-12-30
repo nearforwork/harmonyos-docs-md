@@ -21,14 +21,14 @@
 
 ## 问题定位
 
-1. 使用ArkUI Inspector可以看到视频初始化过程中的加载组件名为LoadingProgress。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/CH-MmhyzSYOPqXV2h6SksA/zh-cn_image_0000002658914511.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B8F498615D8E76E6C95EF886459B60FE85AB80D5E8870A272FF16787993DF9)
+1. 使用ArkUI Inspector可以看到视频初始化过程中的加载组件名为LoadingProgress。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/CH-MmhyzSYOPqXV2h6SksA/zh-cn_image_0000002658914511.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D28C86F454D074A7B09DF3AAECDBF196E058604CCDC5FFEF0E3363B59E484AA)
 
-2. 使用DevEco Profiler Frame模板抓取从点击播放按钮到视频开始播放的Trace，搜索关键字H:DispatchTouchEvent XXX type=1作为起始时间。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/MhP4nd_WRX-jfZuczL4Gtw/zh-cn_image_0000002628395280.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=10E9A9EAC5CC6AF9A89E58ABD1BD29A0CA1604798A4A3D50838E932AECF9A56A "点击放大")
+2. 使用DevEco Profiler Frame模板抓取从点击播放按钮到视频开始播放的Trace，搜索关键字H:DispatchTouchEvent XXX type=1作为起始时间。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/MhP4nd_WRX-jfZuczL4Gtw/zh-cn_image_0000002628395280.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB417C02EE32E899DCAFD002AD59EC30BB2B7F2FBCA4F0E1E5B858B797BDC217 "点击放大")
 
-   搜索最后一次关于LoadingProgress渲染的Trace点H:FrameNode[LoadingProgress]作为结束时间。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/gOg8_le5QpiJ09Fi8v6OOg/zh-cn_image_0000002658794555.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCFDE9242E15957F2738CBDE72EEA9BE04BDE75DADF7E21705F462932BCF268F "点击放大")
+   搜索最后一次关于LoadingProgress渲染的Trace点H:FrameNode[LoadingProgress]作为结束时间。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/gOg8_le5QpiJ09Fi8v6OOg/zh-cn_image_0000002658794555.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC8071654EBD1F6B6442A771913C225C858B931DD3FB810E6F15234F1B73B8D "点击放大")
 
-   可以看到在此时间范围内应用包名主线程并无耗时过长的Trace点，可以排除应用主线程阻塞导致的耗时。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/dz6ovfV3TeaYr9niPIBORQ/zh-cn_image_0000002628555192.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4634105C0B540339120CF9E31E36FEC3AB040C0750B37509A90C18F611D29C "点击放大")
-3. 查看media_service泳道中PlayerEngine子泳道，可以明显看到16s多的耗时点，耗时主要集中在H:ffmpeg_init，ffmpeg_init是应用对资源进行解封装初始化。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/qRfFfoWMSM2IeTCcrjINfg/zh-cn_image_0000002658914513.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5AAD7428116D1B404A7EBC7384BCAF4C69D3641F3971CC5F6BDAEB3C447922 "点击放大")
+   可以看到在此时间范围内应用包名主线程并无耗时过长的Trace点，可以排除应用主线程阻塞导致的耗时。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/dz6ovfV3TeaYr9niPIBORQ/zh-cn_image_0000002628555192.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=05AE57CB61FFEA07AFCBDFBEC17605C62A92A27859C578D559BE41335B1B7F59 "点击放大")
+3. 查看media_service泳道中PlayerEngine子泳道，可以明显看到16s多的耗时点，耗时主要集中在H:ffmpeg_init，ffmpeg_init是应用对资源进行解封装初始化。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/qRfFfoWMSM2IeTCcrjINfg/zh-cn_image_0000002658914513.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=44294569EFEF84F3C36F0678A904B6EFC91B77E03E2EB049569155326BBB47BB "点击放大")
 4. 根据背景知识中对解封装初始耗时原因的介绍，重点分析数据申请耗时。因为在不同网络环境下可复现问题，故排除网络环境差导致的耗时问题。 在HiLog中搜索content-type|content-range：
 
    ```txt

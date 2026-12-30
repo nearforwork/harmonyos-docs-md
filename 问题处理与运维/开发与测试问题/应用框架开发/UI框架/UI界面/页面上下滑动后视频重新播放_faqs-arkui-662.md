@@ -13,7 +13,7 @@
 
 1. 通过[DevEco Testing](https://developer.huawei.com/consumer/cn/download/deveco-testing)软件的UIViewer可以查看到视频组件为Video，整体页面通过List组件进行组合。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/RIHBd2owR8Wf62Bl8CF2IQ/zh-cn_image_0000002628394660.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B3ABC119072EB7C9BD74FD750D44AA7935C7A00DF776ACD397A5FE4B640E1C5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/RIHBd2owR8Wf62Bl8CF2IQ/zh-cn_image_0000002628394660.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FC8D682F0E1D8BD3C9D3A119CD1C6BB8C7A530CEB5BFFE0038C0E7793CCD5C "点击放大")
 2. 在上下滑动过程中搜索日志关键词Player current status可以观察到视频进入了STOPPED状态，重新上滑后又恢复到STARTED播放状态。
 
    ```txt

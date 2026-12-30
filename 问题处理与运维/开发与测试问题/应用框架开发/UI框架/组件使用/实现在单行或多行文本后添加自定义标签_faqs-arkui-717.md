@@ -91,7 +91,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XiBReb3TRi2hGNIuejuTNA/zh-cn_image_0000002628554920.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5C74DDEE1D47F84798AAA3CAF5CB2E392FD3BEF028931633A357F2F500EA68 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XiBReb3TRi2hGNIuejuTNA/zh-cn_image_0000002628554920.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=810CC2008B89F96D703F6DE8A085D0E82997E07507724AE319941915322E363A "点击放大")
 * **方案二** ：
   1. 使用@Builder创建一个自定义的浮层组件OverlayNode。
   2. 使用overlay属性将浮层组件OverlayNode绑定到Text组件，并通过offset来控制浮层位置。
@@ -171,7 +171,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i91HpLcrQ7eWEHvi3sRRJg/zh-cn_image_0000002658914237.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B099FE0395B127E13CFAB9FDEB5E7190CA9D7C85E205C1B356B0DE67D271B16E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i91HpLcrQ7eWEHvi3sRRJg/zh-cn_image_0000002658914237.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7F1CE6A6F66B6B3882794974CE8404EA86AA08470D5A10F1305646355C1BD6 "点击放大")
 * **方案三** ：
   1. 使用Text嵌套Span组件和ContainerSpan组件。
   2. 使用ContainerSpan组件嵌套Span组件，展示标签。
@@ -209,7 +209,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Js7ogFOdQbWY9l_jUyFHIg/zh-cn_image_0000002628395020.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07DAA686DB2017DB0BA6665B3CF285717B64F8CD36CE4112543B0A1011587CB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Js7ogFOdQbWY9l_jUyFHIg/zh-cn_image_0000002628395020.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=49468CD4A4DA7833AAE7EBCF992C84E3A753173DB15FEC71B04789CE63A9D701 "点击放大")
 * **方案四：**
 
   使用Stack层叠布局，创建一个Text标签，通过rotate属性固定位置，实现自定义标签。

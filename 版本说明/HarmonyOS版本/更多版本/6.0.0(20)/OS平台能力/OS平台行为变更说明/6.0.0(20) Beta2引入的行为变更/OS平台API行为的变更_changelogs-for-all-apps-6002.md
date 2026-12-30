@@ -345,7 +345,7 @@ struct FontDemo {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0uWleEOoTKqnrVe17iaLPQ/zh-cn_image_0000002394437625.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082432Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F095617BA46D6FC2565223F561739995AC9670987A20DB526B5D4FD883997A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/K-nTZDqBQU25Eg8J2VLsDg/zh-cn_image_0000002360957584.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082432Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D90D597BAAAC2D85A14C544DCDD35EBD1036D7D42E1D26C636514D9796A017C)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0uWleEOoTKqnrVe17iaLPQ/zh-cn_image_0000002394437625.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC0B7CE88AB85FCADC6BE5144A33BBB4ABAF49BCD6101A1943573A7E9FEC67A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/K-nTZDqBQU25Eg8J2VLsDg/zh-cn_image_0000002360957584.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE4914E25D11BE1D16941ACC73B1D82C4FE825200FC19D812E7AD959112CC42)|
 
 **起始API Level**
 
@@ -367,7 +367,7 @@ CanvasRenderingContext2D和OffscreenCanvasRenderingContext2D的font接口。
 
 保存控件系统提示弹框：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8F9lWjm_Q42yyr50KZE6kg/zh-cn_image_0000002394557509.png?HW-CC-KV=V1&HW-CC-Date=20261225T082432Z&HW-CC-Expire=31536000000&HW-CC-Sign=B10BEBD23EFF9D9E8796F1A0C69F1B1D5E48E3E5118C0F095E4EF4A0FFC8D1A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8F9lWjm_Q42yyr50KZE6kg/zh-cn_image_0000002394557509.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90BB192BF2F150FE069DDF7187529258F093FE59C4ECB0CD598B12DF7DE03E7)
 
 经评估，强制弹出系统弹框会与应用内已有弹框冲突，体验不够友好，系统将取消该系统强制弹框的行为。
 

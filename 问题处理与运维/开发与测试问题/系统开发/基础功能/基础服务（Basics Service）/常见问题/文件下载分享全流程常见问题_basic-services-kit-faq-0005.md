@@ -4,7 +4,7 @@
 
 **A：**实现文件下载并打开分享功能可参考如下流程进行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7BzAQG9QC6H_Ny1MXwK8w/zh-cn_image_0000002837992861.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F83D0F791C2B6F6B08E373D44C16C326EA266B83B26874BAB18852BCA02262A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7BzAQG9QC6H_Ny1MXwK8w/zh-cn_image_0000002837992861.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4FDB79D7022DC7847F99A47BD344D5E4D5C93EA6724CD081CF484D886457D9 "单击放大")
 
 各步骤实现样例参考如下：
 

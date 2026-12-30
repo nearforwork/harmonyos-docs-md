@@ -38,7 +38,7 @@ bindContentCover组件
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ShbKoWxBQIORJqclqChCTQ/zh-cn_image_0000002013930409.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86E3319E532DE4A38ADFF0F39C2DB01F4DCD21EA54AE602B0066B70419A10FF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nZYK9t_IRL-htVVKxpA5fA/zh-cn_image_0000002014049893.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D6A69ED2701D128ED46FF8731E56341F024CF54A23BF4EB02118D322BD983D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ShbKoWxBQIORJqclqChCTQ/zh-cn_image_0000002013930409.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55453A6090C5A3C42C0326FE0CF699D136E40AF9DB119321A6C3EB61B1D0977)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nZYK9t_IRL-htVVKxpA5fA/zh-cn_image_0000002014049893.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A43C044003EF53A2AFEB7FD27EC2402AE29001603605BD9A17771AD4665A9D5)|
 
 **起始API Level**
 
@@ -91,7 +91,7 @@ popup的按钮文本过长时，布局显示异常。
 |变更前|变更后|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |按钮文本的最大行数没有限制，按钮内容会相互交叉|最多可显示两行文本，文本逐渐缩小到9vp，仍然超长"..."省略|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/4yeyqsyHTViZov9_3MzfBg/zh-cn_image_0000001977570030.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=09E747E0951B2B335748CF686F1C8C2C9B9F8A3F5A4E126625397841B13FA2B4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/bBjn0U6ZR_m82ekVoQSsRA/zh-cn_image_0000001977410302.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5CBAA2C69BF19972836CCD9E0C733CE78AB85C498C84D4E6F1944C9E1E27A9)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/4yeyqsyHTViZov9_3MzfBg/zh-cn_image_0000001977570030.jpeg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FA5890547FB7DE83CF3954DB909E9F8DC5BBBD9B2D06712044971C38EB4C98)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/bBjn0U6ZR_m82ekVoQSsRA/zh-cn_image_0000001977410302.jpeg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC20F773333EAFBC41D116B5B8C08928F186DB7DAE72DEA792E8A25F2DF69EDD)|
 
 **起始API Level**
 
@@ -121,7 +121,7 @@ bindPopup
 
 |变更前(点击Button)|变更后(点击Button)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/O8Bi0RkNTSOXaAUiLP1Efg/zh-cn_image_0000002013930413.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC97B616CA9F619DAB448731297B213FD71061BB327624F43C5912B56222352D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/jbzy-PjDSJ6Nvx4Cet9RQw/zh-cn_image_0000002014049897.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2145E0BD55E2C08E071035C7530FB5B61BE7469A8F71DE2A34FFB12112BF18AE)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/O8Bi0RkNTSOXaAUiLP1Efg/zh-cn_image_0000002013930413.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=000B3AB60DB419984699F69F8F58364E030E574AA7A9597803038964E3B563A6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/jbzy-PjDSJ6Nvx4Cet9RQw/zh-cn_image_0000002014049897.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=59FC1671CB0E3F8DEC0C0B82B824AA23ED1BEF683000235217341A4427C15764)|
 
 **起始API Level**
 
@@ -148,7 +148,7 @@ Toast文本有两行时，有概率出现文本居中显示，不符合规范，
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |文本居中显示|文本左对齐显示|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/A2VHqdMIQJa2M0DpAXz-vw/zh-cn_image_0000001977570034.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=22356160EBC9B4FB680ED2805A347C93ADA11CA2FAC05AD6AB0F630F219E80E1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NZfnB5wjTj2hOV_JmDir7A/zh-cn_image_0000001977410306.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E87AC9B5A9B6726010DA957E33D2D396EBBD482C1658BA1AC374E635DC5852)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/A2VHqdMIQJa2M0DpAXz-vw/zh-cn_image_0000001977570034.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1F76638CF25ED1D6C148E315BCFFD91F9BF319C004753092641BD218CCEB7D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NZfnB5wjTj2hOV_JmDir7A/zh-cn_image_0000001977410306.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=031C26CA90B2AD10104AE82F52D8A8767FC4D5484A0D53C3609EC2E0BF9346EF)|
 
 **起始API Level**
 
@@ -175,7 +175,7 @@ promptAction.showToast
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |右侧操作区OperateItem类型为arrow或者arrow+text时，没有提供action，右侧操作区单独响应了阴影效果。|右侧操作区OperateItem类型为arrow或者arrow+text时，没有提供action，整个组件响应了阴影效果。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qkh5RfWxS3iGHif5-XwUUA/zh-cn_image_0000002013930417.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B35CD0C81AD05274A6D95F95856641F6B278C971BCB9196103C2B8231AC7DC25)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tungu5i9TQmdt2te_66nbw/zh-cn_image_0000002014049901.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2967B558993274FD8717F0329ACEB5E121EAA3C2C4C7CEB2F875F57F3A36E6B3)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qkh5RfWxS3iGHif5-XwUUA/zh-cn_image_0000002013930417.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B398AF5BF103D47A23498473784E8D8EC38AC35B29F148E9BD0275F7392C38A6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tungu5i9TQmdt2te_66nbw/zh-cn_image_0000002014049901.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B40F64BBAF1EBCF361DB5B45B32FB75A19D9DF9F83D63A2B6F3979561AF8DA)|
 
 **起始API Level**
 
@@ -225,7 +225,7 @@ BindContextMenu上下文菜单选项过多会出现滚动条，此时手指快�
 
 变更后：上下文菜单选项没有滚动条时，手指快速滑动菜单选项会自动关闭菜单；上下文菜单选项过多出现滚动条时，手指快速滑动菜单选项只会上下滚动菜单选项，不再主动关闭菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8hKJJeUtTlizeyDU7y5jRg/zh-cn_image_0000001977570038.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A9558D3A73136C0E160979A73C9D4314CE822074D6154D08FCD6E2FCE716C20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8hKJJeUtTlizeyDU7y5jRg/zh-cn_image_0000001977570038.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B965289805E8F89D46F7F659A065BFF17048D7B1F5B8DF37AAA7D5A48EC15E4)
 
 **起始API Level**
 
@@ -249,7 +249,7 @@ Menu组件的BindContextMenu接口
 
 |变更前箭头离宿主节点16vp|变更后箭头离宿主节点8vp|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Am0Xp5eLQYKJj4-LxZDDOQ/zh-cn_image_0000001977410310.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4D9526457BB7D59D91E3A41232059275445269E20E7E9949898EB851AB62F0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/2By-DnpnTOyZtYAYsBxBJA/zh-cn_image_0000002013930421.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACBE7599211B5DD3EE425F499E80E7089AE792A04F2384423D91BE79ABB1D16)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Am0Xp5eLQYKJj4-LxZDDOQ/zh-cn_image_0000001977410310.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDA8BA953F14288FC8B1D78F3D38AB3A3AE92910434C84D5C2A1F52CB9F3814)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/2By-DnpnTOyZtYAYsBxBJA/zh-cn_image_0000002013930421.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A772B832338561B68640FD6A6C8D18571D34786BD7EB22023E5DF3DEF89DB3)|
 
 **起始API Level**
 
@@ -299,7 +299,7 @@ struct Index {
 
 |变更前布局错乱|变更后布局正常|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/BlPJzQciTBSYlm5T-rZJSQ/zh-cn_image_0000002014049905.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A135B7BDC11283F06889CAD9D1AB6480082CD71D56B6AE8AA337F2C152B7B622)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/wBtNphhjQvClanwapfPewg/zh-cn_image_0000001977570042.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1215C516379D2D045B3241E373720254F93DBFBAECB48153B23672569BF1F1A)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/BlPJzQciTBSYlm5T-rZJSQ/zh-cn_image_0000002014049905.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC29542691CEF4E7056336F499C9D99FE3F95088BFD173203B806D3674AD162)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/wBtNphhjQvClanwapfPewg/zh-cn_image_0000001977570042.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E4EC95B675F51DDA12D67C89AA004E911E33E30F606854A7A2259AA68C3747A)|
 
 **起始API Level**
 
@@ -352,7 +352,7 @@ struct Index {
 
 |变更前边距不对称|变更后左右对称|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/rEgXXm-LTQ2sXFGMxCOQlg/zh-cn_image_0000001977410314.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B897AB6E712028E7837BF02010E10A2D712CBF8ABEC9B038AC04BCC828F1DD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/X8Zl8uk8Q6Ct9R_GYmb4tQ/zh-cn_image_0000002013930425.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1E3E092E17B40E61476BA89DDCC655D388CE2A6A790001BF616A76D6812D14)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/rEgXXm-LTQ2sXFGMxCOQlg/zh-cn_image_0000001977410314.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF427F0408D859B5DE8C65100C06C2E58233FD3BB81F3DA05D1DBDB8B290091E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/X8Zl8uk8Q6Ct9R_GYmb4tQ/zh-cn_image_0000002013930425.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3409746B207B090987AB127CCDB01CDBAE8A72F69A6B59B134907FF26A34B1D5)|
 
 **起始API Level**
 
@@ -393,7 +393,7 @@ Menu组件。
 
 变更后：竖屏时菜单默认避让挖孔；横屏时，应用配置开启避让手机挖孔，菜单会避让挖孔。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/hl6luiuNQI-vPdBMgIWLNg/zh-cn_image_0000002014049909.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A521A774A125EC2D93D84E3F28E8EAEE94D51B6A57021C086E9AEA1D0A365BEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/hl6luiuNQI-vPdBMgIWLNg/zh-cn_image_0000002014049909.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F376BEB6F8802E6D12F428D95C95441B0600923E88C0A108E551AE6B8DB7C8)
 
 **起始API Level**
 
@@ -426,7 +426,7 @@ Menu组件的BindContextMenu
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5ZxmxSrgS_6V2mbXQuMpSg/zh-cn_image_0000001977570046.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5820754F95BC1F3D90C3A4B4125198C5C1551D5D09DA54E0EF88CE00541D3472)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rmR9O93xRv2HnT7UO9d6RQ/zh-cn_image_0000001977410318.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC57C00E20C9844768923AC04F731E0BEB479B08F8FAB5DCC938EB4BC929350)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5ZxmxSrgS_6V2mbXQuMpSg/zh-cn_image_0000001977570046.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F09AF22650153A6770828C57085A6F6CFBAAEBC4B578E4FA942E4925D25905A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rmR9O93xRv2HnT7UO9d6RQ/zh-cn_image_0000001977410318.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89566DF17F99DCB60D89DD7BB839E6D7ED6EF6C0FE88CBDA898FE12980B1B91)|
 
 **起始API Level**
 
@@ -456,7 +456,7 @@ Menu避让能贴近底部导航条，而SubMenu避让位置无法贴近底部导
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0RKkC29_Q1KnmfFHiXegig/zh-cn_image_0000002013930429.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E6AF0B9073BD0C89EDCE6C442976D707424B61588B971F8B5C207C07E5F01F8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/YspvRXsNRvaxZvXNYv1p_w/zh-cn_image_0000002014049913.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD992812EC82310E05D67132C4750862EC0239B8A461D835F7925A6641E5EF6)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0RKkC29_Q1KnmfFHiXegig/zh-cn_image_0000002013930429.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F788325E61C82EC30AE924472C934894B4F889C56B6741B6FF1DECC74552C0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/YspvRXsNRvaxZvXNYv1p_w/zh-cn_image_0000002014049913.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8152F552E191C2C9519F346197E911A978CEE8593D2F3346980FDC5958B1861E)|
 
 **起始API Level**
 
@@ -484,7 +484,7 @@ MenuItem设置enable为false时, 组件将处于禁用状态，此时字体颜�
 
 变更后：MenuItem设置enable为false时，若开发者未设置字体颜色，则组件禁用状态下的字体颜色为默认字体颜色 * 不透明度40%；若开发者设置了字体颜色，则组件禁用状态下的字体颜色为自定义字体颜色 * 不透明度40%；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/j-pBietVQ8Oha2Ce6UyR_Q/zh-cn_image_0000001977570050.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4717AC310E18814B97A391995B2AD271BC31F175BC94328EA61F8402C1CBB32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/j-pBietVQ8Oha2Ce6UyR_Q/zh-cn_image_0000001977570050.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5593B12E3640BCD9CFC1ED09C253C6AF6956B1BE712C64F3CE12D35708A66E03)
 
 **起始API Level**
 
@@ -510,8 +510,8 @@ MenuItem组件。
 
 |变更前阴影|变更后阴影|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/x1mpoRCPTtashSwUo_-QIQ/zh-cn_image_0000001977410322.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3AB87300D36DD6F045EF26205DA6FB7A6603544F7380F01E1D0B2D93A7ED9E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/u1tesZdwSNabTRDpHCVvyg/zh-cn_image_0000002013930433.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C040B8D8FFE2D0F10CC25FEE11C2BCA2EAC1407A0B5A18CBEEF2D9A62FCD02)|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WBYFDyV5SlW28PcJPyUWUA/zh-cn_image_0000002014049917.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=684DE6D4B26EA0EC69C41074C8E644B0400E04B7F570C8A4B9B78A223C627EE6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GlcidWxYQ0md9wcU_JCw4w/zh-cn_image_0000001977570054.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60B6D449DE793FF68528CC954612AF54E42D75CE94FE714D47402F77398E6EC)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/x1mpoRCPTtashSwUo_-QIQ/zh-cn_image_0000001977410322.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=59179E92C310E1B6A10A808376F23136C52B20ABB033594F16DFB33990F9C080)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/u1tesZdwSNabTRDpHCVvyg/zh-cn_image_0000002013930433.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E42BD9A078A95673A4F824D6DC2C729DC9F56C6C354B8B8F250EAFBF1A7746A)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WBYFDyV5SlW28PcJPyUWUA/zh-cn_image_0000002014049917.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F524260979D00831CCF8EED716A87081CAE732925436D32B45AD95C47E4EE3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GlcidWxYQ0md9wcU_JCw4w/zh-cn_image_0000001977570054.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=761728181D78E49314294C8BF57B1B43B5AFCE0F4C000AA2EF6E6BAC78D217F2)|
 
 **起始API Level**
 
@@ -577,7 +577,7 @@ Scroll、List、Grid、WaterFlow组件scrollBarColor接口
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kolKZRWKQFekyTjtxg9YmQ/zh-cn_image_0000001977410326.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D2981F93689C1FA8EA470F41F87C670ACAB031F8CC61DA0E5E6C6ECCF5DEA10)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Pz3qFAwVQemmevQoTzJJjg/zh-cn_image_0000002013930437.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD8F09D206234E6E85058E4860BBC80DBB3FE2DE32C32351F166B653F1DC200)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kolKZRWKQFekyTjtxg9YmQ/zh-cn_image_0000001977410326.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD6F9F281D8623E8A4918F670A2CBBA5C6A0087B9371A073E455A4B657663C9F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Pz3qFAwVQemmevQoTzJJjg/zh-cn_image_0000002013930437.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=669536FEFDAF2D5E4D74450272ACAA4611562FA944FED477C7D2720A2889D996)|
 
 **起始API Level**
 
@@ -605,7 +605,7 @@ UX规范变更
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/PT07fBYAQQOUaaCuq7VTxA/zh-cn_image_0000002014049921.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5870D1F185581538615E448C3E95E0877F452AA7A2FE3328178415646644470B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6D0KvIQrT-KzdO8XUqgqWw/zh-cn_image_0000001977570058.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4CB04564E2D567F3FD7F97783C2C4B632E5ADD047627183EF1C4CE0CC66AF9)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/PT07fBYAQQOUaaCuq7VTxA/zh-cn_image_0000002014049921.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5299CF047DEEB033B2C5ECDC9D8EE32FD8E479128521D0D83B58D6A8A4AF2F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6D0KvIQrT-KzdO8XUqgqWw/zh-cn_image_0000001977570058.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=93FFB2D645788FDDA7CE8A82D776512986C67362DD076F697F0FAECC9DDFE664)|
 
 **起始API Level**
 
@@ -629,7 +629,7 @@ UX规范变更
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ILsKK2EqScq4zdjZ9qZl1g/zh-cn_image_0000001977570062.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=640683F342B4B352E0F8CA68A9CECAF660CF54B4C4E9A94DCB376BECF2EE2D69)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/K6LrxqRxTXCFcj-z2TF99A/zh-cn_image_0000001977410334.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D885AEC64F7C0E5E001981CA2651E1FE4DA55DC393DFA489DD32DBECDEF28A)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ILsKK2EqScq4zdjZ9qZl1g/zh-cn_image_0000001977570062.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B3A74CEABDA7F11613F5A7CB3045DADAA1CA4D9EB383D1F69D59F5A1152B6B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/K6LrxqRxTXCFcj-z2TF99A/zh-cn_image_0000001977410334.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6A64D04E574AFF01740ABADE2D63DEE65C5C88365E6EBD0221CFAEDA234FDD)|
 
 **起始API Level**
 
@@ -709,7 +709,7 @@ Popup（气泡组件）UX样式不符合规范
 
 2、按钮上方与文本下方间距不足8vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GbTFVRKqSjSk5KtFd0186w/zh-cn_image_0000002013930445.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4D8EDC3A999557A66751170F3802FF534D1DD7C9FF3721687D46E3E19455CEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GbTFVRKqSjSk5KtFd0186w/zh-cn_image_0000002013930445.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7E4BBC3E9920D4DFBDE3FE9A694729573FA26910DE4BB8D2EBC0E2F8204DBE)
 
 变更后：
 
@@ -717,7 +717,7 @@ Popup（气泡组件）UX样式不符合规范
 
 2、按钮上方与文本下方间距8vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1-TxGvVWT5ysR3IcwT0_cw/zh-cn_image_0000002014049929.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7E8A9DE30E3059F1C1FF888375058783E45AA953BEBEB3AB369F92DE4030E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1-TxGvVWT5ysR3IcwT0_cw/zh-cn_image_0000002014049929.png?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BAE092A80032E449B0D8FC50275EFF65A23E79B7FF4B3C963CEA0D31415F7E)
 
 **起始API Level**
 
@@ -757,7 +757,7 @@ UX规格变更。
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6lzJRkPISheEAXu2DEYEwg/zh-cn_image_0000002013930449.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C516614418CBB3F47FA4F520F0F9A9066089733775AEC0C12E35C2244E91AA63)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HinF3AglTnuq2Si8vbeF1w/zh-cn_image_0000002014049933.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=064EFCDD4CD3D87B3E7340AB1302951A74800D7CE0F7DE1DF37A2F3A0643D85F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6lzJRkPISheEAXu2DEYEwg/zh-cn_image_0000002013930449.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57D95F269641E7DC8C691B9CCA8022D0B6C310D0054D36BE2873A6CE649E136)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HinF3AglTnuq2Si8vbeF1w/zh-cn_image_0000002014049933.gif?HW-CC-KV=V1&HW-CC-Date=20261230T065435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2825BE47CE6729757D6CC6A8C804DA60896EAB4987138405A2ED2F99C156A8EF)|
 
 **起始API Level**
 

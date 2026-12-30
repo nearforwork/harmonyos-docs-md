@@ -4,7 +4,7 @@
 
 从其他应用切换到当前应用时，弹窗重新弹出，页面闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6zaQAeHwTtWCBOwocbXf7w/zh-cn_image_0000002628613380.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C86FA96891582DEB050B6DFE7F20D2118B38BA31BC426146EDFE541B1792DC7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6zaQAeHwTtWCBOwocbXf7w/zh-cn_image_0000002628613380.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF07CA3B9B1D6AEC762620CE6ACA3F3FABC6776A601E56EFB94D60615FF54328 "点击放大")
 
 ## 背景知识
 
@@ -142,5 +142,5 @@ struct SplashScreen {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Ua0um471RZ65cyDYPMfRcw/zh-cn_image_0000002658972593.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=50D1D52CC827AAD562F7AF7E17BCA9C4FA004B416DC4018287266B4A023D1850 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Ua0um471RZ65cyDYPMfRcw/zh-cn_image_0000002658972593.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E447ED310CBA654B95082049899493A3C5A56CE73C28FBF53837758FE0ECDBC "点击放大")
 

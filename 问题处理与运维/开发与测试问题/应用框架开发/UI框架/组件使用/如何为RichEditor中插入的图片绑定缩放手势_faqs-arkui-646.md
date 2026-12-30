@@ -6,7 +6,7 @@ RichEditor是支持图文混排和文本交互式编辑的组件。在RichEditor
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZvIOLk1ESs6j2p7Ik74IHg/zh-cn_image_0000002658913727.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=74497D0711F8882DB348EDD889F0F917156E97C1128A178DE08CEF056765DE2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZvIOLk1ESs6j2p7Ik74IHg/zh-cn_image_0000002658913727.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=055533F299D1A0B0B50432F352F8BF9A01D425D9FF9642D6729BB514569F4A05 "点击放大")
 
 ## 背景知识
 

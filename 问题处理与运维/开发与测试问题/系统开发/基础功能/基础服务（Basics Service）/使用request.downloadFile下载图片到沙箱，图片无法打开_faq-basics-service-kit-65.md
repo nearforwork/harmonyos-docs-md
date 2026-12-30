@@ -4,7 +4,7 @@
 
 使用request.downloadFile方法下载网络图片到沙箱，图片不能直接打开查看：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/P3k0tO5nTqukWSi289nIFw/zh-cn_image_0000002628613956.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E7F297E5063DF79F09AE680157856D97FBEE720B711ACCFD43B3F7F0269363 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/P3k0tO5nTqukWSi289nIFw/zh-cn_image_0000002628613956.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=E354F1ED3A839C8AED5B2E7823478D8279A45E8B1ED5F2B77874667D49FE851C "点击放大")
 
 关键代码如下：
 
@@ -26,12 +26,12 @@ request.downloadFile(context, {
 
 ## 问题定位
 
-1. 直接打开问题图片的链接是可以看到图片的； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/joBKX-bqQfi5hqXuquTy1w/zh-cn_image_0000002658973159.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E6BE5630A5A2828DEB7F4E13E408B10B62EDB3D954BB87CB4575C5B63006B9 "点击放大")
+1. 直接打开问题图片的链接是可以看到图片的； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/joBKX-bqQfi5hqXuquTy1w/zh-cn_image_0000002658973159.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=12EC1F72A98F747FDD8B54515363B6C4E1C7627B3C48F47FF954ED36A89905F4 "点击放大")
 
    使用request.downloadFile方法下载该图片到沙箱，然后导出到PC，再拖拽到浏览器，图片也不能查看了；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/X0eit41MTl6JLbA7cdhZ-g/zh-cn_image_0000002658853205.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=18568D37080B5568B7185B74DCFEF20E469666975E192ABCC7142F572A3864B5)
-2. 查看图片的二进制码，发现第二张图片和第一张图片的文件头有差异，多了以下高亮区域里的数据： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DBAcJs_gTO6KY949_bZhOw/zh-cn_image_0000002628773846.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=6231494D3D9AE2CD22DD067FCDB46483A5018E8C30806C484E3D0EDFB92C1392 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/X0eit41MTl6JLbA7cdhZ-g/zh-cn_image_0000002658853205.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=411983DB6FABDEE37E6D1D621F76EBC6E0CCFE2824E7D22D0205A1929747CC53)
+2. 查看图片的二进制码，发现第二张图片和第一张图片的文件头有差异，多了以下高亮区域里的数据： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DBAcJs_gTO6KY949_bZhOw/zh-cn_image_0000002628773846.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F10ED7EE11420A2E3578C5AD0ACDA94377DFE0788F8084F77048503B6AB6FC "点击放大")
 
 3. 读取前几个字节为1F 8B 08，其中1F 8B表明为gzip压缩，而08表示为deflate压缩。下载的是未解码的文件，所以图片无法显示。
 

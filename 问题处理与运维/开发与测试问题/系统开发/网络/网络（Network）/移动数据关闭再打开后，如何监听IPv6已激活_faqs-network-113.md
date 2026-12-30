@@ -61,7 +61,7 @@ conn.on('netAvailable', ((netHandle: connection.NetHandle) => {
 
    日志打印：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a8M9hEkrQaa7v1DWsHYpDA/zh-cn_image_0000002628610904.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBFD020A9425E78E515A2A67F75FA64110912600BBEB5F0F2BB79C56FE5E22A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a8M9hEkrQaa7v1DWsHYpDA/zh-cn_image_0000002628610904.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B714AF4F4F1B636C6162C07C72D3D9BD1FADC7EC54B6A08AC9FAF03E063B1D8 "点击放大")
 
 完整样例参考：
 

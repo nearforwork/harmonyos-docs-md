@@ -4,7 +4,7 @@
 
 页面使用弹窗进行提示时，弹窗阴影过重，遮挡页面内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E04E2EBE288CD6A3C43E08979E5C90937B40F205A0F8F220A6E6B0AEF09A83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADEB337B91526FBD5AE95BFB356E8F34770CDA93C9A63F13DEA80C2E728B5C72 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=782B943B5B130798C7A431A191606E8359F8C6E067B94E375070ADA75C6213BA "点击放大")
+1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D4BB86462D153D06FABAE225183EEC80E1461C55F5FF9F10E6B1AD36ACF8AE "点击放大")
 
 2. 查看该Popup组件的设置，shadow参数设置不合理，阴影半径radius过大，且阴影颜色color为纯黑色。
 
@@ -120,5 +120,5 @@ struct PopupDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9735B9A7E0DA7758CCF6FFB08E7782047C654FE563232388AED266E27496C4EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=58E72CC4B4AFD00D5207552CF4A81AE3728F372F1BCC66E169181A23248C217E "点击放大")
 

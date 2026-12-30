@@ -59,5 +59,5 @@ struct TextInputExample {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6QbjhK7nRD6X5lXb2UcUyg/zh-cn_image_0000002658804821.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE46C175545768E057F85A5A48F3A89D9EB232F53F9A3725114139F52717A7F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6QbjhK7nRD6X5lXb2UcUyg/zh-cn_image_0000002658804821.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE93E0C4A9CDF1261F4F356736D42F22D74AC7A5260F39361BF29C1F0825AA42 "点击放大")
 

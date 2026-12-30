@@ -6,13 +6,13 @@ HAP包集成HAR包，HAR包中的UIAbility进入后台任务列表界面时显�
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RxVrxMJqTyiyotDLeCEjYg/zh-cn_image_0000002658987445.png?HW-CC-KV=V1&HW-CC-Date=20261225T062433Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DEC0AFA9E6897F6C7144474A34F461E3BDA75AE55DFFD13127A4E0D1C49973 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RxVrxMJqTyiyotDLeCEjYg/zh-cn_image_0000002658987445.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=1065861EB9703108770C1C922CD53BFEB523C98E228191B4E990136363BC4023 "点击放大")
 
 ## 效果预览
 
 配置后可以看到HAR包的label名称跟随了HAP包：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1RNBkK87RsSwzE6hM0hTtA/zh-cn_image_0000002628628224.png?HW-CC-KV=V1&HW-CC-Date=20261225T062433Z&HW-CC-Expire=31536000000&HW-CC-Sign=425D356E264D20722BDCF061870573513B78A9EF0ED2A73E5064D4952BC3AB96 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1RNBkK87RsSwzE6hM0hTtA/zh-cn_image_0000002628628224.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3952E41ECCF84AED728255B2E8CBC8440F596D7783963E17C036B9FC85BBAED5 "点击放大")
 
 ## 背景知识
 

@@ -4,7 +4,7 @@
 
 应用跳转到新的页面时，页面开始移动（页面没受到触碰）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kJYA9-X_TzmYTUB5oS2bsA/zh-cn_image_0000002628551062.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E977B9D392B5FE47B309C6D510A7A88F2776AB8A4CB9C6FEFCDC182719B31365 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kJYA9-X_TzmYTUB5oS2bsA/zh-cn_image_0000002628551062.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB98E0C00E2113463EABC9BF5F7E63AA74018D26B8BFBFE320CCE996D9699500 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Scroll组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hGr8r4ttQSCbryTmqxJ3ig/zh-cn_image_0000002658910379.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AEA451958AAD601C038254E9A2F10AA01D6E46AF68067DDECB10C35E5F7771 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Scroll组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hGr8r4ttQSCbryTmqxJ3ig/zh-cn_image_0000002658910379.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=538F9536601CD2780506D910419322F704937AE3698E32868F15C30FDB540E35 "点击放大")
 
 2. 查看该组件的设置，该组件设置了fling属性，且值不为0，进入页面时会有向下滚动的初速度。
 
@@ -142,5 +142,5 @@ src/main/module.json5文件中需添加"routerMap": "$profile:router_map"。
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/CBny6El4SDetGPiaRAlxOw/zh-cn_image_0000002628391174.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A9AB8FF297E0B4F8C255FFB222FF9A531BCCC346D7464593C9A01BAFDEAD39 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/CBny6El4SDetGPiaRAlxOw/zh-cn_image_0000002628391174.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=43669283A11111974A7DB223354E65CA9EDC14A6F1DE11E802985D235A72BCFA "点击放大")
 

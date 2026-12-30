@@ -22,11 +22,11 @@
 
 ## 问题定位
 
-1. 应用中全局搜索setWhiteBalanceMode，查看有无白平衡模式的相关设置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/6U-Gr-QGRjyZvKm4N4g1fg/zh-cn_image_0000002628552462.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FC1B9D72216CA55059E20B6286D48B94FA015182B878883BA1A11A65BD2A84 "点击放大")
+1. 应用中全局搜索setWhiteBalanceMode，查看有无白平衡模式的相关设置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/6U-Gr-QGRjyZvKm4N4g1fg/zh-cn_image_0000002628552462.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18BB2062B0D6FFAE075E9934CBD91272E8E3E81C0012C83078D68D69F22C4E5 "点击放大")
 
 2. 相机在背光情况下拍摄时，需要增加曝光补偿以照亮主体；而在强光环境下，需要减少曝光补偿以避免画面过度曝光。应用中全局搜索[setExposureBias](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autoexposure#setexposurebias11)，查看有无曝光补偿的相关设置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/CWrsnCyISCOP_0ZdEnA3sA/zh-cn_image_0000002658911785.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F9917E03ED0B5C38EEC24BD193FD8046609025B6C97D28173AB5C846853828 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/CWrsnCyISCOP_0ZdEnA3sA/zh-cn_image_0000002658911785.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD7FF014E6C5BD20D2F2B11FCDF6EA126E5B5D3F3C518A48C38FBF86931936C "点击放大")
 
 ## 分析结论
 

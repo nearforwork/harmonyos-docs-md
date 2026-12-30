@@ -160,7 +160,7 @@
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/I2nO2-SlSBG1MLNwrW0Zaw/zh-cn_image_0000002628567342.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4440C613DE76F5BD5A9F577B1DB4ABB8E3747EFC47509B97C372148D4E85B7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/I2nO2-SlSBG1MLNwrW0Zaw/zh-cn_image_0000002628567342.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FFBC16B6CF9329BB20F63EE1B859DD753855FA7FC70DE0F4DBE2C2D3672FE6 "点击放大")
 * **场景三** ：该场景主要在于根据当前选中的年动态渲染展示的月。当前年为第一年或者最后一年时通过slice截取需要展示的月份，如第一年设置为4月-12月，最后一年设置为1月-4月，中间的其他年设置为1-12月，通过ForEach渲染月选择器的数据列。可参考如下代码：
 
   ```ts
@@ -230,13 +230,13 @@
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ybEtPf_NSeq7zTHoOB3Ofg/zh-cn_image_0000002658926663.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=77118E2467E901354BF5D95EC06515E3C7981F79D364BCF1F5D6AB8469D5E3F7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ybEtPf_NSeq7zTHoOB3Ofg/zh-cn_image_0000002658926663.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9D32C6BD02FBD2AA6A2433DC4D9523EC8936D9CAAF468A062EFC3093D32FAB "点击放大")
 
 ## 常见FAQ
 
 Q：TextPicker组件实现三级联动选择的省市区动画联动出现延迟，省看起来已经选中了，但是市和区会延迟变化，导致返回的值出现延迟。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/On5ITVfeQHSnZ4xuzwp9nw/zh-cn_image_0000002658806703.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=991FEFB5A49ACCAB86A2F376DDA5E493C7B03E5E5D686F7FF3D1B121298B169B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/On5ITVfeQHSnZ4xuzwp9nw/zh-cn_image_0000002658806703.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=3790D0A0F1B4FEAAE4092C531ACF44CA2EE25008EB2DBF2F5B93D00ABD4EF25D "点击放大")
 
 A：TextPicker组件在滚动过程中，选项归位至选中项位置时才会触发[onChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textpicker#onchange18)，此时如果动画还未结束就会出现延迟的情况。可以使用API22新增的UIPickerComponent实现，该组件onChange只需要有选项一半以上进入区域就可以选中，且动画结束较快。具体实现可参考[自定义地区选择器](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-ui-picker-component#示例6自定义地区选择器)。
 

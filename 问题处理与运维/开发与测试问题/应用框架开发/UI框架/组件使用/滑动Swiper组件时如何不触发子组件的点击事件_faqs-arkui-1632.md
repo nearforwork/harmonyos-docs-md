@@ -36,7 +36,7 @@ struct Index {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KNTwKq0EQ1SaE-gztk5Mjg/zh-cn_image_0000002628777522.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=0963481AAA98A00E3132A6C8F758758EDEC14E365A60A77EBD25F12AAE9D3029 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KNTwKq0EQ1SaE-gztk5Mjg/zh-cn_image_0000002628777522.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7CBF71E500B89B2AC91F9DA29D656C2A7600E7ECA55C61BD0B95C615A8FB14A "点击放大")
 
 ## 背景知识
 
@@ -80,7 +80,7 @@ struct Index {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/AebrYACoQJG5otbf9C0dLA/zh-cn_image_0000002658976861.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD229DCC11CE53FBA9ADE4B3FA1C82BB987B95802CB9F4CAC58F54161DC4368 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/AebrYACoQJG5otbf9C0dLA/zh-cn_image_0000002658976861.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FE94D9A6B11432610851C332A3945B31AAB170FC938FF526ADB20F35DE43F5 "点击放大")
 * **方案二** ：当需要识别单击、双击和多次点击事件，并阻止滑动过程中误触发子组件点击事件时，可将子组件的onClick事件替换为TapGesture。[TapGestureParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-tapgesture#tapgestureparameters12对象说明)中可设置连续点击次数count，同时设置distanceThreshold限制手势移动范围，当手势移动距离超过该阈值时，不识别为有效点击，从而有效避免滑动时的误触。
 
   ```screen
@@ -117,5 +117,5 @@ struct Index {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/gjkdHuKzTky-hiPGBVj-rA/zh-cn_image_0000002658856921.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C5BF05C15FF7BD92F5070F062EBE14A75E922C85A32774805E9A60FD850149D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/gjkdHuKzTky-hiPGBVj-rA/zh-cn_image_0000002658856921.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=86420FC318E1D831139EC8154442AA28A3E9CC007A5254896CF596854D1E0F9A "点击放大")
 

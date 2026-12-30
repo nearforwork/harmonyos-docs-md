@@ -6,7 +6,7 @@
 
 [1011500006 IPC通信失败](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas#section1011500006-ipc通信失败)可能原因和处理措施，无法指导开发者解决：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/5tN51I-RSgyaV6sZFa-xCQ/zh-cn_image_0000002661522207.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9254C14C29790E1B0E9B45070E1823F78605D974DB29D951EC7578583FABB9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/5tN51I-RSgyaV6sZFa-xCQ/zh-cn_image_0000002661522207.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=1816935FB1687EDB7C37A70F499ADB66FEA13A9CB8287C5F9D09522BD6141339)
 
 ## 背景知识
 
@@ -29,7 +29,7 @@
 1. 申请"可信应用服务"白名单：将Developer ID、公司名称、应用名称、申请使用的服务和使用该服务的场景，发送到AGC官方邮箱。AGC运营将审核相关材料，通过后将配置受限开放服务使用的名单，审核周期为1-3个工作日。
 2. "可信应用服务"白名单申请通过后，在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)上开通可信应用服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/oWSC-Bn8TbCgFhtbMEj3ew/zh-cn_image_0000002661522755.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCDCAAD0C8B531C101B179C53EF06EA2117D1D172491A7989FEAA58652575EEB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/oWSC-Bn8TbCgFhtbMEj3ew/zh-cn_image_0000002661522755.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9B228DA617E32F4B639720A129170326D4D094BE0290F39A0B8A3D34644836 "点击放大")
 3. 在开通服务后，[重新申请profile（.p7b）文件](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-profile-0000002248181278)。
 4. 本地替换profile签名文件，重新编译执行。
 

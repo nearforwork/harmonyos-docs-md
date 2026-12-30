@@ -6,7 +6,7 @@
    * 如果返回版本号，则表示已安装。
    * 如果报错提示ohpm不存在，则参考[三方依赖管理工具（ohpm）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-cli)完成安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2P-EHYznR8muYKUWUi0cBQ/zh-cn_image_0000002718930502.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D03F3ADA29B162981185D8246A7BE1430575C8979B9A7355E2A59C91F1BC87)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2P-EHYznR8muYKUWUi0cBQ/zh-cn_image_0000002718930502.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=623A98F379887515E50C414094A7D0B63907407AB3F20D185D0B41F4DD261EC5)
 2. 下载安装远程配置SDK。
 
    ```screen

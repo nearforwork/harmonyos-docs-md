@@ -11,18 +11,18 @@
 
 ## 问题定位
 
-1. 使用Profiler的Frame模板抓取该过程的Trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/UK68prjcRxGoBVuK5n_suw/zh-cn_image_0000002628555076.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=76A59EC1B65486F0E15A6153E84DCC71AB7130369A286B88532CD99EC51296A9 "点击放大")
+1. 使用Profiler的Frame模板抓取该过程的Trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/UK68prjcRxGoBVuK5n_suw/zh-cn_image_0000002628555076.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9768E57CABED20DA76176AD07D4469B42931425CC65F566C22FE6C509F25214 "点击放大")
 
    * 以应用收到手指离开屏幕事件的Trace关键字**DispatchTouchEvent xxx type=1** 作为问题分析的起点，时间点为4.864s。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ZnGD7SCiRv6A9D-AhMok3Q/zh-cn_image_0000002628395170.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=997617C72E3C13CA050AA78B3F5F53AF1ADB2F7235389C7657404CE575A87038 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ZnGD7SCiRv6A9D-AhMok3Q/zh-cn_image_0000002628395170.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0D9AE8A53D3B4E1D821253FA61C64F89978A9F6906BCBBF5C14D950042E6D9 "点击放大")
    * 找到创建Stack组件的Trace关键字**H:Create[Stack]** ，时间点为7.959s，此时距离应用收到手指离开屏幕事件过去3.095s。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/SmlMjgLqSLuvhh9OLxdCiw/zh-cn_image_0000002658914399.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F92DE579DA2F571AA9B33C3A811D41728C2272599DCBF289E479B849CF42659 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/SmlMjgLqSLuvhh9OLxdCiw/zh-cn_image_0000002658914399.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1C58C7D809EDE9BD5D4A54E86695EA802F22E730A2751D73B17EDF5FC684F3 "点击放大")
    * 观察应用包名泳道Trace，在生成分享图后会生成一个页面切换的Trace点：**H:ABILITY_OR_PAGE_SWITCH** ，标志已生成分享图，可以将此时间点7.973s作为问题分析的终点，此时距离创建Stack组件过去14ms，几乎不会影响分享图生成总时间。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/BZtX3if5SjGngozMpYrFOg/zh-cn_image_0000002658794441.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB4638F4FA34B1E8BF4823074E47C4D2FB060198C17A080189B9396570E38BE "点击放大")
-2. 依据以上分析，问题分析重点范围为应用收到手指离开屏幕事件到创建Stack组件。可以看到过程中应用调用C库的GetImageInfo方法后处理获取的图像信息耗时接近1s，导致生成分享图片慢。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kG6GV0NvSx26bJNyMZFwxQ/zh-cn_image_0000002628555078.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A6F54A53F2E33F8D4F1FE14E0152A525910BE7DC50ABEBF0467DB259035D02 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/BZtX3if5SjGngozMpYrFOg/zh-cn_image_0000002658794441.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=C11B4133DBC9B3F7A18F573A0679E0060E62A3D4F5CE48C94D1E92FDB93B5FBF "点击放大")
+2. 依据以上分析，问题分析重点范围为应用收到手指离开屏幕事件到创建Stack组件。可以看到过程中应用调用C库的GetImageInfo方法后处理获取的图像信息耗时接近1s，导致生成分享图片慢。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kG6GV0NvSx26bJNyMZFwxQ/zh-cn_image_0000002628555078.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C75DF374B2F17CA90967C802981A00D8B0520271A1CF27E05A224FC98A1E55 "点击放大")
 
 ## 分析结论
 

@@ -3,7 +3,7 @@
 在对近场服务进行自有真机测试前，您需要先准备好参与测试的用户账号。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
-2. 左侧菜单栏选择"分发 > 更多服务 > 用户列表"，进入"用户列表"页面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/L7DTuPC2RFaSLY8fknddUQ/zh-cn_image_0000002735553326.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9761EA832B579A4B7130384E9A85F36B19C403B2F501F52D04A1DCC1DB88F29 "点击放大")
+2. 左侧菜单栏选择"分发 > 更多服务 > 用户列表"，进入"用户列表"页面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/L7DTuPC2RFaSLY8fknddUQ/zh-cn_image_0000002735553326.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8290E2CAD868BD21CFEA75B93B6B4E69615FDD9C63E55B33F238B5FFAA0B27 "点击放大")
 
 3. 在"创建测试用户列表"页面，填写相关信息，点击"确认"。
 
@@ -18,13 +18,13 @@
 
      点击"添加"，"帐号"输入测试用户的手机号码或者邮箱，"名称"输入测试用户的名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h1vB3Tf8SV6_mDK0_uGLPg/zh-cn_image_0000002718930116.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C424326241C1960CBB2A28F8E9D5929BEF262D4BABA130212D1FBD6136816622)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h1vB3Tf8SV6_mDK0_uGLPg/zh-cn_image_0000002718930116.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACCBA49B524E14EE57802337652C576DC0E2659B28FEC1A0B8D466089EF7B95F)
 
 
    * 文件导入
 
      点击"模板下载"获取模板文件"User_Import_Template.csv"，参考模板格式要求，填写完成后，点击"导入"，导入测试用户账号。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zDHPWs1eTRWp62Dp8o5lPw/zh-cn_image_0000002748529939.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3B0DA84700A65E747011703F5D8BA634F892A1ABD050F573825EC210D79FA6)
-4. 新建完成后，用户列表中将展示创建的用户列表。如果添加的华为账号不是有效的华为账号，则会被自动识别为无效用户。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AoTm5qn-QMi6AZe5Up-Jqw/zh-cn_image_0000002765424539.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB08B7EEB3C873D760B1CDAB7B51E1B2221B26CE18643D0F29461BB6E6AC55D2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zDHPWs1eTRWp62Dp8o5lPw/zh-cn_image_0000002748529939.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=21809A54B2E09087837FE2E9F62506C749FB63A89BF9F560AB6691DF157970EF)
+4. 新建完成后，用户列表中将展示创建的用户列表。如果添加的华为账号不是有效的华为账号，则会被自动识别为无效用户。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AoTm5qn-QMi6AZe5Up-Jqw/zh-cn_image_0000002765424539.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC28E0A868B119AD1A7269E589306ADC4C4305CC7D7886E8C7D73EEA81AB37CC)
 

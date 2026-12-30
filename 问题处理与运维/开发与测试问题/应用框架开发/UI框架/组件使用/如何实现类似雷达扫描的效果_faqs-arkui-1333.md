@@ -98,7 +98,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Uga8VvZjQwS2INKs8Xf7WA/zh-cn_image_0000002628599992.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E35D2E339C3341EC519CAD45901B59A4839E3E057B4AFF8B67F46A563386878 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Uga8VvZjQwS2INKs8Xf7WA/zh-cn_image_0000002628599992.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EEE028926BDF616A30CD30FDBC7EDEDCB69AE06851CEEABB98DE3B19884472E "点击放大")
 * **场景二** ：雷达扫描。
   * 雷达扫描方案一：通过Stack组件叠加静态底图与动态旋转扇形图，并配合animation设置无限循环的线性动画（iterations: -1），使扇形图持续旋转实现。
 
@@ -145,7 +145,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/-crc30SuS-GcF5aXkjcj9Q/zh-cn_image_0000002628759922.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E826104286587B755B3C60E9D7F8F02A2451F0CE32072D1AD64EAD2C4CD84D "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/-crc30SuS-GcF5aXkjcj9Q/zh-cn_image_0000002628759922.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DC715852B21801F6966EA30839E08A827EE832D7AD7DD6E9EBF5E46E593DC4A "点击放大")
   * 雷达扫描方案二：通过Canvas组件实现雷达扫描动画效果，包含网格绘制、扫描线旋转、扇形渐变区域和随机目标点。并使用定时器驱动角度变化实现动画效果，createRadialGradient创建扫描扇形渐变效果。
 
     ```ts
@@ -257,7 +257,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9O57jKxBQk6dgy5olPCLZw/zh-cn_image_0000002658959237.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E759E64DE5A9663DA3976691AF3D4483AF8FB3A7D9F2CDCCD26B7991DD5DB4 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9O57jKxBQk6dgy5olPCLZw/zh-cn_image_0000002658959237.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC047F0F8D32578830FB1A12867679BE06571A139069D26692D4C3270EC0C626 "点击放大")
 
 
   * 雷达扫描方案三：通过Row的linearGradient属性创建扇形渐变效果，结合rotate动画实现扫描效果。渐变颜色使用半透明绿色模拟雷达波束，Stack容器实现图层叠加。
@@ -319,7 +319,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QrTKlYXOQ5euvZvg05QaTw/zh-cn_image_0000002658839285.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=858074463451C2CCC1068DCE47C803DEA06B77BD929D4B66A0807AAC37B64CC5 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QrTKlYXOQ5euvZvg05QaTw/zh-cn_image_0000002658839285.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A75ECEA9A779AE3E0B2C8BD09D017C660E9ABF66C85F32908A6C678756ABFED "点击放大")
 * 整体方案对比：
 
   |方案|优点|缺点|

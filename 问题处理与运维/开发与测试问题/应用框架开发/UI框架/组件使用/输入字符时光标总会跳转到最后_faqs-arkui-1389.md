@@ -14,9 +14,9 @@
 
 ## 问题定位
 
-1. 使用ArkUI Inspector查看组件实现方式，确认为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Zu0gHMSYTQymnSarF_Ppwg/zh-cn_image_0000002658961877.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=6862568ECA57CDC9495E740F3679B5C8692E9112F1B11DA028483271A0DDBA09 "点击放大")
+1. 使用ArkUI Inspector查看组件实现方式，确认为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Zu0gHMSYTQymnSarF_Ppwg/zh-cn_image_0000002658961877.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=28FBB111ECFD9853684B6E28BE82BB227A702E9F50668ADB750759D05EB2E900 "点击放大")
 
-2. 检查TextInput的onChange事件，没有使用caretPosition设置光标位置，根据onChange函数的定义，该回调会在输入值变化后被触发，所以中间执行插入或删除操作改变value值，导致数据需要重新格式化，也就是重新赋值，此时光标会位于输入值的末尾。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/5OI_Pr9mT72LCX22VFtOrA/zh-cn_image_0000002628602666.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EEC8CEF2AFCBCA8F88764910FEA477F1CD8CC49DE97F76DB4E4354FB01284B)
+2. 检查TextInput的onChange事件，没有使用caretPosition设置光标位置，根据onChange函数的定义，该回调会在输入值变化后被触发，所以中间执行插入或删除操作改变value值，导致数据需要重新格式化，也就是重新赋值，此时光标会位于输入值的末尾。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/5OI_Pr9mT72LCX22VFtOrA/zh-cn_image_0000002628602666.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=9184D2E2432220EBE727203782B3D57484E17EB2C0CB44FFE466DF6C0729EFC1)
 
 ## 分析结论
 
@@ -104,5 +104,5 @@ struct TextInputExample {
 
 效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/XyBf-EyyRNqRF3lkTFVdFg/zh-cn_image_0000002658841937.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=687DC815B4C5536951F62947D17FD87DB62ED8B9FEE6C44A3A50A280F6A80A5D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/XyBf-EyyRNqRF3lkTFVdFg/zh-cn_image_0000002658841937.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D174CA29C8C66486260944EECAC28F0D1056B413EE7B1A209E1D171E31964D96 "点击放大")
 

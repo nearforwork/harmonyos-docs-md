@@ -4,13 +4,13 @@
 
 PC设备视频正常播放时，点击暂停后，再点击播放报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/LTALRwlUTneTyK1-Ie5zhg/zh-cn_image_0000002628552644.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB4AE1E99A99B6C3A4E5E764A24A6003418481DBA1D6F3B896EBA1770A1D2CE9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/LTALRwlUTneTyK1-Ie5zhg/zh-cn_image_0000002628552644.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F4C1826845BCAF5B31CDB371D4D33FD2AD54016AC3B003693B8FDA668A8E2A "点击放大")
 
 ## 背景知识
 
 [AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/media-kit-intro#avplayer)可以播放音视频，播控流程需要符合状态机逻辑，播放状态变化示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/bvWjoq6JSsaR4p9i5uOmMA/zh-cn_image_0000002658911963.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D1345BA25FBA377CE3AC906825A73427C43FA1406A416E4EE6020D857568B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/bvWjoq6JSsaR4p9i5uOmMA/zh-cn_image_0000002658911963.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDBE1C74784F2DA223B80EFAA76DD8F3499D6CEF8547C4D06D206774650DFE2 "点击放大")
 
 ## 问题定位
 

@@ -14,7 +14,7 @@ OH_VideoCaptureInfo videocapinfo = {
 
 问题显示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/o7jksb7TSMSxYWQwUT-k9g/zh-cn_image_0000002628552652.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E8F90E2A050FFFDD88793C89EDC3CFE84F74F81109297A33C6A8529799D3F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/o7jksb7TSMSxYWQwUT-k9g/zh-cn_image_0000002628552652.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=6588C9BC7C6181A7F5C1A0FCA7EE290A5DD5C34A9C98AEB9ECE86F699E4C843E "点击放大")
 
 ## 背景知识
 

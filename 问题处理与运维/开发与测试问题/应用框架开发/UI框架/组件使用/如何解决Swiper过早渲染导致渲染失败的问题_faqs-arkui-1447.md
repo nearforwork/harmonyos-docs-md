@@ -6,7 +6,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_gR8CVycReCeamJMQJ3Cbw/zh-cn_image_0000002658963479.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=67CA3BE6E1FF15E953164461C8202D8EC18CDCA7E86A17881A040ED7D6437186 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_gR8CVycReCeamJMQJ3Cbw/zh-cn_image_0000002658963479.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB8F20EBCECE1C8C123B84F68AEC53D03CC38A9920CBE263219442DA55779BD "点击放大")
 
 ## 背景知识
 

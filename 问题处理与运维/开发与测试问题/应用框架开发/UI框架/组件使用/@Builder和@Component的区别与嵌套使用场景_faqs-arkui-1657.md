@@ -114,7 +114,7 @@
 
   场景二实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/RMJMnE9RTaWg62KdoB_eNg/zh-cn_image_0000002628661002.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA35D330BC1315EC68B2E90D861956FDEA06F24FA5A7114C2D066E5109C84D2D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/RMJMnE9RTaWg62KdoB_eNg/zh-cn_image_0000002628661002.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E05DFB090F17E4E69D399103E6F922ACEE8B815F6D2374A3850CB6CE78FFD4 "点击放大")
 
 ## 常见FAQ
 

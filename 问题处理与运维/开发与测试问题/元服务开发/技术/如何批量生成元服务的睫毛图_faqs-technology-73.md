@@ -173,10 +173,10 @@
    ```
 
 4. **执行与输出：**
-   1. 运行npm run dev启动服务，在浏览器打开localhost:5173（具体端口请参考执行命令后的Local地址）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZCxz_ulnRjO5VKMtV44qeg/zh-cn_image_0000002658917779.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=720AD924FE046C79A0C1690C1D1D808CDB49A9052B5E734CC3F0DCEFD99E6B2A "点击放大")
+   1. 运行npm run dev启动服务，在浏览器打开localhost:5173（具体端口请参考执行命令后的Local地址）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZCxz_ulnRjO5VKMtV44qeg/zh-cn_image_0000002658917779.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4FF25574FF8CB4A260DE5C74B69416FA102F738CFACF7DF9BAECD1AED551B7 "点击放大")
 
    2. 4.2 点击**选择文件** 框选所有待处理的图片文件：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/w3B8bthwQQGlqnCbbU9QZA/zh-cn_image_0000002658797841.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=178DDEC3173E6FEB7EF43B9E6E24C34726CB6524C075C4A0309F563848C7895F "点击放大")
-   3. 脚本自动执行分析与生成，最终自动下载batch_eyelash_icons.zip： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/npR-GBvcSVWfEdgqVEb3-w/zh-cn_image_0000002628558476.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=504C5338FEBC856E79C65BF5E25E58ADC3B2FAA3A0F3AA02F7B6DA49C441978F "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/w3B8bthwQQGlqnCbbU9QZA/zh-cn_image_0000002658797841.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CC7074DC23FE054957799DCD08AA45EADF7247CFAF71EC03C5B2C29B5CCC4B6 "点击放大")
+   3. 脚本自动执行分析与生成，最终自动下载batch_eyelash_icons.zip： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/npR-GBvcSVWfEdgqVEb3-w/zh-cn_image_0000002628558476.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A23A46670E51E428DDD0D7FAA319291574F3340090C73AC1CE6F189E96C8A77 "点击放大")
 

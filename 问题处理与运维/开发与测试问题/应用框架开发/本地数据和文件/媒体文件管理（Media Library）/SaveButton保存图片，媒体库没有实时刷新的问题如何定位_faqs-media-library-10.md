@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ZeSltPQfShaDD0syjhNvZQ/zh-cn_image_0000002659258333.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=674B4A0CEF61993D2766700C26459BDFAF428D8B23C4861D0738C6DDF6EEB736 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ZeSltPQfShaDD0syjhNvZQ/zh-cn_image_0000002659258333.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF438E31FDFB67317C897EDAEF8579526F3D203D1857DC67588748D3D03DA8C "点击放大")
 
 ## 背景知识
 
@@ -21,7 +21,7 @@
 
 媒体库需要在全部file文件的fd都close后才会刷新媒体库。如果使用packToFile方法，需要调用release主动释放ImagePacker，此时ImagePacker内的fd也会close，媒体库才会刷新，打开媒体库才能看到新存入的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/6k2zEzZtSEO3l-BuTFR8cw/zh-cn_image_0000002628899114.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=980F37A16AA6F02A3AE33EFAB50E16637F328B14A18EB293092AEB505F406FED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/6k2zEzZtSEO3l-BuTFR8cw/zh-cn_image_0000002628899114.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67C04A379D4556ACDBCF8AA022F60D6C5E87A5BD5793B373AC8CD4AF10D55E8 "点击放大")
 
 ## 分析结论
 

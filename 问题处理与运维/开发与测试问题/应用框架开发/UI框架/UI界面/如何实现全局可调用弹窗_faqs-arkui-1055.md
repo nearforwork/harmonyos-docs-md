@@ -176,7 +176,7 @@
 
      运行效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mQeu0lgtT7-plBOVDm5FPw/zh-cn_image_0000002628565460.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=718857A39E0CBC56D959189CFD3452E5C719574CA7930622B879403C96F6E0FE "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mQeu0lgtT7-plBOVDm5FPw/zh-cn_image_0000002628565460.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F94244043070C53E583E03193B49AE69510530E9663D226914B2D263C3E92D0C "点击放大")
 * 方案三：通过自定义弹窗(CustomDialog)封装成自定义组件的方式：
   1. 封装弹窗控制方法Dialog.ets，使用[@watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)监听外部传入的变量变化，通过CustomDialogController控制弹窗的显示隐藏，代码如下：
 
@@ -279,7 +279,7 @@
 
      运行效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/E5Ql7AepQDqrsIOQzLyH7Q/zh-cn_image_0000002658924769.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9D89F0C1C49F154D97F5030B9C51E44CA1DFF2C4F81C853A58489B802F0A66 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/E5Ql7AepQDqrsIOQzLyH7Q/zh-cn_image_0000002658924769.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2FBBF9D602C8C1A76F099E63A8F962500DAEB832638FAC29DCF58EBD2C65DF "点击放大")
 
 ## 总结
 

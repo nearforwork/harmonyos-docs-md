@@ -16,7 +16,7 @@
 
 直板机竖屏下侧边栏默认收起，自选股列表从左滑出为浮层，选中股票后K线与详情占满屏幕；折叠屏展开或平板横屏时侧边栏常驻左侧推挤让位，K线、成交量与近120日涨跌分布按剩余宽度重新排版；系统分屏把主窗压到半屏时自动退回浮层，K线不因侧边栏展开被压缩。宽屏下指针移到K线上时，十字游标线跟随并高亮对应交易日。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-aBIfvzlSaaSFQRkn466KA/zh-cn_image_0000002834354367.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=862420B1C3FC34F1A92B2FE02B317C4AF501B00E5B81C257866C1553DAD837B8 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/awCbmgSGTGqu2N7Onwg5WQ/zh-cn_image_0000002834354369.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77D4E3D1226632FB0C10B122D465F7E94EB1856E305EC14F4712EAA872E5BFE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-aBIfvzlSaaSFQRkn466KA/zh-cn_image_0000002834354367.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9065C628E7E8BA3E51546819C137797609C2EE3D01B3A7B33B12DF60F30F208E "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/awCbmgSGTGqu2N7Onwg5WQ/zh-cn_image_0000002834354369.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCA91CE210C5F6B582782BA06716A703F5F6A9602FC024FF6D6DE18CAAD6FE9E "单击放大")
 
 ### 实现原理
 
@@ -91,9 +91,9 @@
 
 三折叠完全展开后，左栏为浏览股、右栏为对比股，两栏各自渲染K线、指标与详情，双击任一栏可收起该栏详情让K线占满整栏。点击侧边栏按"左点右出"切换右栏股票，右栏发起对比后原股票留在左栏，逐层返回至栈空时回到铺满的浏览态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9kjRV4q8TZKaKo1vHR6fYQ/zh-cn_image_0000002806114966.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD85084021188DF18EA18C18621B12902E25BBBEF4D82BC4606AFC001870CDC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9kjRV4q8TZKaKo1vHR6fYQ/zh-cn_image_0000002806114966.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6CC34BDBE45C6063D7F7ED7FA4AC8CC447E7F712597D789261770EDF2E15B18 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/nUNF4CQIRDOabvcyvTK2dw/zh-cn_image_0000002805955048.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F90D281285717647F65AC12088886E8805DC3B1BE2DF73D4D4CF564BA6D4B8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/nUNF4CQIRDOabvcyvTK2dw/zh-cn_image_0000002805955048.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=69E44AEF9DDFB62411CDE06DCA909829418A2855C2274C251C578D4920EB5338 "单击放大")
 
 ### 实现原理
 
@@ -225,7 +225,7 @@
 
 在个股页点击顶栏"唤起AI"，分析窗口以系统分屏右半屏拉起，主窗保持在左侧继续看盘，AI窗口读取当前股票上下文完成问答；重复唤起时先关闭存量实例再创建新实例，不叠加多个分析窗口。设备不支持分屏参数时，窗口退化为贴右的窄条浮动窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/68L9YZvaQRKxTevmoK9vGw/zh-cn_image_0000002805954834.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF68A31CB06BC76EBF228FFAAB6E1C4AD4B73260961FD510D531B7B96840056A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/68L9YZvaQRKxTevmoK9vGw/zh-cn_image_0000002805954834.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E5D752B918F7EB853A06633EF5D9C649862A435BABF5B801B228FD8CAA0A29 "单击放大")
 
 ### 实现原理
 

@@ -29,7 +29,7 @@ struct RowPageOne {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/bEc_6nhwQTKU196IpxPSjg/zh-cn_image_0000002658914223.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B248517A16EFAEF03B14E7A31D00BB90779D9971F5EFE2D1B510F48992A8FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/bEc_6nhwQTKU196IpxPSjg/zh-cn_image_0000002658914223.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=356E6EE1ADFBCEEEDEF5CFC38DDEEF266C7CC34D90652BB438CC77228BC9917A "点击放大")
 
 ## 背景知识
 
@@ -38,9 +38,9 @@ struct RowPageOne {
 
 |对齐方式|区别|效果|
 |:-----------|:----------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|SpaceBetween|所有子元素沿主轴方向均匀分配，第一个子元素和最后一个子元素与父元素两端对齐，相邻元素之间分隔距离相同。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fW1v3db2Sb-e3jLwp-aMMw/zh-cn_image_0000002628395008.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F071D3B8D0930EB1BF70B85A4E3C2355347BEDBC2FEDA80C2A37D02DD4297D31 "点击放大")|
-|SpaceAround|所有子元素沿主轴方向均匀分配，各子元素两端分隔距离相同。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/R17yAeIhTJWZOrHYHza_9A/zh-cn_image_0000002658794269.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6044115098C4C6C8CB9AD3B28A91A5A88FA56AA97C70D7D4FE218E4E157222FB "点击放大")|
-|SpaceEvenly|所有子元素沿主轴方向等间距布局，相邻子元素之间的间距、第一个子元素和最后一个子元素与父元素两端间距均相等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/0l0CW_J4R12SQyXlH9uPmw/zh-cn_image_0000002628554908.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECF7FF1A43FB9981E39A5F9CAFA63CE9B042B9514061E08338E525F0F25ABF2 "点击放大")|
+|SpaceBetween|所有子元素沿主轴方向均匀分配，第一个子元素和最后一个子元素与父元素两端对齐，相邻元素之间分隔距离相同。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fW1v3db2Sb-e3jLwp-aMMw/zh-cn_image_0000002628395008.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E755471927EF3E8EB74F034BA9833857A628662AA6A9134DAA0CE27777D46044 "点击放大")|
+|SpaceAround|所有子元素沿主轴方向均匀分配，各子元素两端分隔距离相同。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/R17yAeIhTJWZOrHYHza_9A/zh-cn_image_0000002658794269.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C838E11FD060418FC672B2B40A16EFAC6EB9197B37BF52D1852525C6651AF2F "点击放大")|
+|SpaceEvenly|所有子元素沿主轴方向等间距布局，相邻子元素之间的间距、第一个子元素和最后一个子元素与父元素两端间距均相等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/0l0CW_J4R12SQyXlH9uPmw/zh-cn_image_0000002628554908.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=865A17860599E0EBBADAC9D57C9BB0C11A6BDABF74059B2E4E9CEC5C537E4615 "点击放大")|
 
 * [layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)：该通用属性可以设置子组件占父组件剩余空间的比例，例如父组件总高度130vp，已经被占据了30vp的情况下，剩下的组件可以通过该属性中参数的值按比例分配剩下的空间。
 

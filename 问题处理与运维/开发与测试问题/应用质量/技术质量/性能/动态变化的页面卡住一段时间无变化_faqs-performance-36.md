@@ -13,12 +13,12 @@
 ## 问题定位
 
 1. 使用ArkUI Inspector抓取该页面布局，发现该动态变化的页面使用XComponent组件来完成渲染绘制。
-2. 使用DevEco Profiler Frame工具抓取该过程的Trace信息，在上方搜索框中输入H:NativeWindowFlushBuffer找到应用将自绘制内容传送到XComponent组件的Surface的相关线程。从下图中可看到该线程为应用的44780子线程，同时有持续1.6s左右未将自绘制内容传送到XComponent组件的Surface。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DPSwFzeFRrOH50oBkpkhtQ/zh-cn_image_0000002658914493.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F590DE9C9E652AF5204AA861DDAA4157238653AFAD4EA4A6C3BAF038D332DF "单击放大")
+2. 使用DevEco Profiler Frame工具抓取该过程的Trace信息，在上方搜索框中输入H:NativeWindowFlushBuffer找到应用将自绘制内容传送到XComponent组件的Surface的相关线程。从下图中可看到该线程为应用的44780子线程，同时有持续1.6s左右未将自绘制内容传送到XComponent组件的Surface。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DPSwFzeFRrOH50oBkpkhtQ/zh-cn_image_0000002658914493.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8FAF9747F51DDC16DA1156C31061457D9E345CA86993AB05A260EF1682BF63 "单击放大")
 
    在过程该线程大部分时间处于Running状态，在执行耗时操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XfeEN_bhTtqMs2cfnyt2qA/zh-cn_image_0000002628395264.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04B84EDC9E21E91255A868F6F7DF14FAFA2759EDD9A06B53F4E60122A0FA701 "单击放大")
-3. 通过查看Callstack泳道中的XXX[44780]子泳道，可看到耗时主要集中在libxxx.so文件的函数中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-5_ugGTESJWpqBsn9smVWg/zh-cn_image_0000002658794539.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE96CFBBFDF6A319EE2A089772155C5987AAA6FC31902B5CA5EBCD9FD173D4F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XfeEN_bhTtqMs2cfnyt2qA/zh-cn_image_0000002628395264.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF996ADB5449C81CBD597C8CC09DB6EB70A2392C38B7BBE0F63548EA283F36F1 "单击放大")
+3. 通过查看Callstack泳道中的XXX[44780]子泳道，可看到耗时主要集中在libxxx.so文件的函数中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-5_ugGTESJWpqBsn9smVWg/zh-cn_image_0000002658794539.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A836EDED2F92B52EE4C4E24505DA9C2C4E9EF81E5181E12DFBFC54D428EDCDA6 "单击放大")
 
 ## 分析结论
 

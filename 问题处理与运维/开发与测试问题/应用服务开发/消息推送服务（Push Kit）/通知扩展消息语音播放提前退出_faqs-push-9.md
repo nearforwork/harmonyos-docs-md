@@ -12,21 +12,21 @@
 
 根据日志可知：
 
-1. 16:58:51.707：push_manager_service启动通知扩展子进程RemoteNotificationExtensionAbility，处理扩展通知消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kBogEfS3RriS1jJaoYsa4w/zh-cn_image_0000002658913761.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=7684AA07C8F2B04685882CBD2BCDFEAE015715C222E99A5CD117BBF0E02A96C7 "点击放大")
+1. 16:58:51.707：push_manager_service启动通知扩展子进程RemoteNotificationExtensionAbility，处理扩展通知消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kBogEfS3RriS1jJaoYsa4w/zh-cn_image_0000002658913761.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A76C3E74826C79F00F3413E66F6A727B92867F1983CDA00FDA3496ED3775ED "点击放大")
 
 2. 16:58:51.790：触发[onReceiveMessage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-remote-notification-extension-ability#onreceivemessage)回调，开始初始化SoundPool处理语音消息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/mGA5ZrYPS8mENPW2NvMbTQ/zh-cn_image_0000002658793815.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=C059A7B7DC665CD6625F48C775FCA4DD97E97C0D3C951E516F9035D8F037D5C9 "点击放大")
-3. 16:58:51.790：RemoteNotificationExtensionAbility子进程生命周期销毁。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/zaQ9l_gfQp2F6QZPhimJYw/zh-cn_image_0000002628394544.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=82156D5D8B807994B8263FFF33F1AFD8BD9163B637CB86D3579EE4A03B8FFA45 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/mGA5ZrYPS8mENPW2NvMbTQ/zh-cn_image_0000002658793815.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=064705D30655E1647372BF97B453E7D06F4B8141F7723DBA8DB5DE2DF35BD38E "点击放大")
+3. 16:58:51.790：RemoteNotificationExtensionAbility子进程生命周期销毁。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/zaQ9l_gfQp2F6QZPhimJYw/zh-cn_image_0000002628394544.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D7E6DEB4D12A31C003DA42D2BB153E203FFED7EF2E2EA272EBDD86B01B3A9B7 "点击放大")
 
    但后续音频一直在播放，直到16:58:54.420。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/gylHifrtRbGvtHdO35DLEg/zh-cn_image_0000002628554438.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=13946FAD29066205A829921398524B7549A798D1D3C6330FAC66C5CCEA0FFA37 "点击放大")
-4. 16:58:54.808：触发系统冻结进程，音频播放终止。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jc0U49PWS5qqL35Ffacedw/zh-cn_image_0000002658913763.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB57CD72F0174E0E35A803C368BF9D1022A962B671D9A7CF913AF71BDCC8AAF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/gylHifrtRbGvtHdO35DLEg/zh-cn_image_0000002628554438.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9EEBA27CD45702C12BD73FD0CF2F8635FC8AE12E4BEA79197AE6A933D3A38A "点击放大")
+4. 16:58:54.808：触发系统冻结进程，音频播放终止。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jc0U49PWS5qqL35Ffacedw/zh-cn_image_0000002658913763.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3EFC15EC081B0037552D28E4E3BE2366BFB2670638F503AFA30F5B9B7747817 "点击放大")
 
 结合代码可知，在onReceiveMessage()中收到消息后，语音播报逻辑未执行完，直接返回了处理后的消息。导致RemoteNotificationExtensionAbility提前结束了生命周期，使得语音播放没有播放完就系统冻结，进程挂起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/5QB7udhxTO-Y1x-GhsjzGA/zh-cn_image_0000002658793817.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF58150D0CAE0B71AD798CB3BF3B4923B1560A3C5D7632B1FF1AE1BC4FF98FAB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/5QB7udhxTO-Y1x-GhsjzGA/zh-cn_image_0000002658793817.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=310989B2135C58BC50E6A82A5A700EB78BF7515818D0EEE5BBC94B76E8AFDC53 "点击放大")
 
 ## 分析结论
 

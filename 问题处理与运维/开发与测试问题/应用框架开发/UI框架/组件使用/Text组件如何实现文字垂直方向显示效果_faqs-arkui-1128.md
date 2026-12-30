@@ -51,5 +51,5 @@
 
 * 方案二：通过设置Text组件宽度width与字号一致的方式实现，可参考[如何实现文本竖向排列](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-91)。效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NYgFQO5sRt2KFERssN7Usg/zh-cn_image_0000002628569422.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12E394C892CED47464E1ACEE6D1E6F7233A52D23C16373138F68B96984A4D2A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NYgFQO5sRt2KFERssN7Usg/zh-cn_image_0000002628569422.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CCF8858761640097361BCC61058F080481279F5D7A7CEED5DA47FB9B2614534 "点击放大")
 

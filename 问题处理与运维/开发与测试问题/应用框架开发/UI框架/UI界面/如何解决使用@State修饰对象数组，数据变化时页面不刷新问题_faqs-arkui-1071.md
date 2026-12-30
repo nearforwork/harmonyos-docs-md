@@ -208,7 +208,7 @@
 
   场景三问题现象如下，当想要将小张的年龄第二次修改为88时（89修改为88）UI不刷新：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/H0X_K9erT4O2cW8CBm8K4A/zh-cn_image_0000002689362454.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9DB35AC70E567394BA793B4A69D7CFAA74E8DD01F02E67C7D9DD81C746B63F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/H0X_K9erT4O2cW8CBm8K4A/zh-cn_image_0000002689362454.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=57574D2556FE63402A8410AF9158761D1D5B4BB9DC2B7B23C1FF4BBE70A1FABF "点击放大")
 
 ## 背景知识
 
@@ -297,7 +297,7 @@
 
   场景一实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/dWtco9RFTEiJO7CpY1jIwA/zh-cn_image_0000002689210526.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=63473F3A7444641B6B90E0EAA00AE66BFC77677D5CEA6272C36CE36CBC451D24 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/dWtco9RFTEiJO7CpY1jIwA/zh-cn_image_0000002689210526.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D30883A451C5F17BD926C2EDA92399EE12C5FA51E6333E07D399671B85B67F "点击放大")
 
 
 * 场景二：使用了@Observed/@ObjectLink装饰器进行深度观测，由于@ObjectLink只能观察一层属性导致的页面不刷新。 当@ObjectLink修饰的变量含有嵌套类对象时，组件修改嵌套对象的属性，无法刷新UI。因为@ObjectLink仅能观察其代理的属性，无法观察到代理属性的嵌套对象属性。参考：[复杂嵌套对象属性更改失效](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink#复杂嵌套对象属性更改失效)。每一层被嵌套的对象都需要封装一个子组件并用@ObjectLink接收，才能实现页面刷新。
@@ -404,7 +404,7 @@
 
   场景二实现效果如下，嵌套对象的每个层级的属性都可以实现UI刷新：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Fkjntd5MTgKPsKPazj1rQA/zh-cn_image_0000002689535616.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE1737D73D33D40360C30EAB450F2F54E96936CB9DB8A19BA5E9EF3D6F96B41 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Fkjntd5MTgKPsKPazj1rQA/zh-cn_image_0000002689535616.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF704E571D5F2CD2B3C3E1860DC7F8F65D1D42AE95B41C4912CE2039C871D17 "点击放大")
 
 
 * 场景三：使用了@Observed/@ObjectLink装饰器进行深度观测，由于ForEach首次渲染与非首次渲染引起的页面不刷新。 当数组对象只修改对象的属性时，不会出现ForEach组件创建规则导致UI不刷新的问题。当数组存在替换或修改数组项时，页面的刷新需要考虑到[ForEach循环渲染](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-foreach)中的键值生成规则与组件创建规则，导致的刷新问题。如果ForEach组件的keyGenerator创建规则函数缺省，框架默认的keyGenerator生成函数为(item: T, index: number) => { return index + '__' + JSON.stringify(item); }。
@@ -600,7 +600,7 @@
 
        场景三修复效果如下，重复上述第5步时，发现可以重建刷新UI将小张的年龄从89重置为88：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wCsLX7X5QZuWTtpA7hnsPg/zh-cn_image_0000002689399358.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FAA602AA69C16BAA47CFE8E25F01DA0D4F06EDC0277947187F93478CB47DB4B "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wCsLX7X5QZuWTtpA7hnsPg/zh-cn_image_0000002689399358.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB4CACCA67ECFD2D7C714B6C923384FAEA330699A5F196D3740FB4AAA927E28 "点击放大")
 
 ## 常见FAQ
 

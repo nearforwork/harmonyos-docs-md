@@ -4,7 +4,7 @@
 
 在工程同步、编译构建过程中，提示**LABEL_VALUE_ERROR**错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/emjPD_yvT0S4IpgQIfJtLw/zh-cn_image_0000002654797843.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=3647268932D2DA0B05CF7E29C7998BEEB33CD7F53599D0D42C274727DDDE9426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/emjPD_yvT0S4IpgQIfJtLw/zh-cn_image_0000002654797843.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA11114A352F5CC08866534FF91E65A0CD26AB88B5CA38740B04F4068DDF448)
 
 **解决措施**
 
@@ -13,5 +13,5 @@
 1. 在**resources > base > element**中的string.json中添加对应的字符串信息。
 2. 在config.json中重新引用该字符串资源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AKKAoKhnRvSrYv5xcIeRVA/zh-cn_image_0000002624638388.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=71299A60CDEC6DC5A068E9D0179E84C1B7C17DB8E43C348FFD47B328DD3271F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AKKAoKhnRvSrYv5xcIeRVA/zh-cn_image_0000002624638388.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=52CD7E578760DD606A79E1154BF9A5F5D4F01BB4372CE3FA5110FB76D2C119FF)
 

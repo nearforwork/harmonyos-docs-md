@@ -20,11 +20,11 @@ hvigorw -p product=default -p buildMode=release assembleApp; hvigorw -p product=
 
 DevEco Studio配置的详细步骤如下：
 
-1. 编辑配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/CuIF396iQwqW8tDiElVtYA/zh-cn_image_0000002658928501.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA6272D4B5ADE18BFCFA5E78F150E864791DBC3BE8D3D223D25E599C4B93BE9 "点击放大")
+1. 编辑配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/CuIF396iQwqW8tDiElVtYA/zh-cn_image_0000002658928501.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA960CEC61BB97B9995C533F4AA122CAA76582E62078FEF4176C76CF9BC1E51D "点击放大")
 
-2. 点击加号创建Shell Script。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KbtnmugPSmajyHiA49B5ew/zh-cn_image_0000002628409282.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA6530E7B6FE8BED0A75892723FCBF00294EE347E96D78E3A1A8D5880500E96 "点击放大")
+2. 点击加号创建Shell Script。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KbtnmugPSmajyHiA49B5ew/zh-cn_image_0000002628409282.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=A569B07B19AE196DD9133979FF696D7DA4EE8DDC58501B0E76C10055B41A824C "点击放大")
 
-3. 选择Script text，将命令写入，多个命令用分号隔开。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5J_5ARE8SBGI1hpmcvXJeA/zh-cn_image_0000002658808553.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A546421FFC2BCD9C2D71073FC8F239B58E2FA6396D7FFF5C84AC19A44FB00B "点击放大")
+3. 选择Script text，将命令写入，多个命令用分号隔开。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5J_5ARE8SBGI1hpmcvXJeA/zh-cn_image_0000002658808553.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B683818D097CA93B8B8D68341BBE85283EEF93DABE98E3AF48F99FE4404E18C7 "点击放大")
 
-4. 切换创建的脚本，执行。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/KGx4HKV-QKC5RYhw2f5fMg/zh-cn_image_0000002628569178.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F980F80C26F187BC609C5905C4E3AA136F273B3AAF59D0D8A8F858A95779300 "点击放大")
+4. 切换创建的脚本，执行。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/KGx4HKV-QKC5RYhw2f5fMg/zh-cn_image_0000002628569178.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=2991E91F594D84888D6C7AB13A93A93D973846F28FA99974F0C10ADC3B9DA1DB "点击放大")
 

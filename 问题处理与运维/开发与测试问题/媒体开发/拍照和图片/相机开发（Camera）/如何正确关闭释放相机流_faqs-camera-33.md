@@ -8,7 +8,7 @@
 
 相机拍照流程一般分为获取相机管理器和相机设备、创建相机输入流、获取相机输出能力、创建相机预览输出流、创建拍照输出流、设置拍照回调、创建并配置相机会话、启动相机会话、触发拍照、保存图片、释放资源等流程，流程之间存在依赖关系，具体开发流程可参考[拍照（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-shooting)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/gAKoyOUWSqaOUtrRnfEnKQ/zh-cn_image_0000002628552468.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=397B8D74D76E53D54EA0E655F6F0C9B12922B2F7EB09DD387FFEDC955B9080BA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/gAKoyOUWSqaOUtrRnfEnKQ/zh-cn_image_0000002628552468.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=91676638176210D2FD17654797C9BBC6D9417756076B447BC2AFC57F5FB1281B "点击放大")
 
 ## 解决方案
 

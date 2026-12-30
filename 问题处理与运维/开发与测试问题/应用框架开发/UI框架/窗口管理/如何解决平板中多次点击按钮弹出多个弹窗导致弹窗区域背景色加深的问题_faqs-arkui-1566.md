@@ -4,7 +4,7 @@
 
 平板应用在横屏状态下，可以多次点击按钮弹出多个弹窗，弹窗区域的背景色跟随点击次数增加而加深。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fXn6BIISR_uDyO3wH2W4CA/zh-cn_image_0000002658969075.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5106429BBD9B587D11F60EC1B76846C3484AA2BD59FF34B30BD61F6DC972B5BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fXn6BIISR_uDyO3wH2W4CA/zh-cn_image_0000002658969075.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A054B11CC739458FA67BA3557EFCAE303BA3753ED64760D582827D5AAEC6AF6 "点击放大")
 
 ## 背景知识
 
@@ -69,7 +69,7 @@ this.windowStage?.createSubWindow(`subWindowDialog${Date.now()}`).then((windowCl
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/gIY58phjQEq7a5u7__wJkA/zh-cn_image_0000002658849125.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF2D51B1AA2563273FCC817E7BC3AD798F8445076467C5A02A9748920BCAB372 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/gIY58phjQEq7a5u7__wJkA/zh-cn_image_0000002658849125.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F969520D19EFBB5D8139C06E7EF5FAF9528E37F9CFE369B97A000183CE39947 "点击放大")
 * 推荐使用openCustomDialog弹出框替代。并使用模态窗覆盖旧页面，遮挡住创建弹窗的组件，防止多次点击，部分代码实现如下。
 
   ```ts
@@ -104,7 +104,7 @@ this.windowStage?.createSubWindow(`subWindowDialog${Date.now()}`).then((windowCl
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/RHtTvERnQ_-ATjH-ML1xuA/zh-cn_image_0000002628609862.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7168F866F06C371CFC7854940C2D0ACC29E4F62D642A193DB51131A7753F5E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/RHtTvERnQ_-ATjH-ML1xuA/zh-cn_image_0000002628609862.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4CD2D54FF627AE6992208497D269FA7ABD7CFAD32BF4ECE51D2B7890BDF4A5 "点击放大")
 
 完整代码如下：
 

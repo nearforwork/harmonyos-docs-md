@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-* 应用启动流程，应用启动大致分为6个阶段： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/M3-ZUYW9Q6-53w3EtvebfA/zh-cn_image_0000002628476146.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9C0D9DFE3853AF9EE85BDB125E50B0623C56AC6AD6EA4EF20DA1AFFBC67834 "点击放大")
+* 应用启动流程，应用启动大致分为6个阶段： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/M3-ZUYW9Q6-53w3EtvebfA/zh-cn_image_0000002628476146.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CB8600E376FCE523B375733590493D614696098DB02DBE120F260A0D8102D6 "点击放大")
 
   1. AbilityManagerService请求AppSpawn创建应用进程。
   2. AppManagerService触发应用启动流程、应用进程加载应用包---handleLaunchApplication。

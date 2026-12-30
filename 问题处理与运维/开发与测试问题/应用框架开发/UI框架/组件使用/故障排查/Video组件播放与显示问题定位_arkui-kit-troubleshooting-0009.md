@@ -431,7 +431,7 @@ struct OptionTwo {
 
 当前视频播放状态未保持连续性，切换到后台后视频停止播放，返回前台后需要手动刷新页面才能恢复播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/P5Dz1oWTTMmeJux21oxs9A/zh-cn_image_0000002768130662.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9F7200ACD7908AA01010800B0F381EA89C9478B47D4CB6F1E90E3DA75358FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/P5Dz1oWTTMmeJux21oxs9A/zh-cn_image_0000002768130662.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=830120B75A02D7BA900E721FF6BC3BB7057FBE58E15A365EE20CACB44BFE450C "点击放大")
 
 ### 定位过程
 
@@ -618,5 +618,5 @@ struct VideoControlPage {
 
 **效果预览图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Wc7OzWsnSUOSpOb2kxD9Cw/zh-cn_image_0000002768292190.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA02254DF1E2EE07886DF6A341D37902B268939334C27059B30066C333F3F59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Wc7OzWsnSUOSpOb2kxD9Cw/zh-cn_image_0000002768292190.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3E6AA1BB29799713EDEAD970EA44F6976632A65D46899DCC840689FD36B1B1 "点击放大")
 

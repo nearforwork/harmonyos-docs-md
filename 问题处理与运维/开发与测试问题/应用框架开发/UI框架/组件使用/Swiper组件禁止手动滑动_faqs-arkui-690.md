@@ -4,7 +4,7 @@
 
 如何能禁止如下图Swiper组件的手动滑动？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/e3Ao84H-QySPa_z9K2mv2w/zh-cn_image_0000002628394854.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D638116748CD07D0F697A17918D9A734FD92D0F63A51DE1BEF19CA045981AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/e3Ao84H-QySPa_z9K2mv2w/zh-cn_image_0000002628394854.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A58CA0D48E6E703D970EC7E1BA09C826E1041871BE328F94DAB3AC33EE29F57 "点击放大")
 
 ## 背景知识
 
@@ -46,7 +46,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9cqqKPEuRP2i8K527DhblA/zh-cn_image_0000002658914073.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F09C372FBC1A2B37070D6F852F9642E06AC0B3E233B8FEF465016733AAFB5BC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9cqqKPEuRP2i8K527DhblA/zh-cn_image_0000002658914073.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C6F37FCF4D3A7B2196DD7F84D62330E321EB54B9A6C9957E92428F0DC5D4BAC "点击放大")
 * 方案二：禁止手动滑动和导航点切换。 通过设置enabled属性为false，使Swiper组件不可交互，不响应事件。此时Swiper组件可以通过[SwiperController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#swipercontroller)的showNext和showPrevious方法进行翻页。
 
   代码示例如下：
@@ -96,5 +96,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/v9sCqEhoRT2V71zz82oHxg/zh-cn_image_0000002658794121.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A5F7232CF4C132D7F7EAAF7A03190AD6B4DE2896BBFE2FBDA687C604782F0B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/v9sCqEhoRT2V71zz82oHxg/zh-cn_image_0000002658794121.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2F14A4C35C8CD667650AC3230C22FC5192F9D603DEF43C38044B0922BCE930 "点击放大")
 

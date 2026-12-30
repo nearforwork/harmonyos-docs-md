@@ -218,7 +218,7 @@
 
     效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/A7MCK49yQzKIykMJyBrS-w/zh-cn_image_0000002628605352.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3CBB13A42576E96325774CDF6B5C21712F60CF7FC03C0C3F900F807EDEDF23 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/A7MCK49yQzKIykMJyBrS-w/zh-cn_image_0000002628605352.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=987779C323255C5A85C8873A1BD77BCD201A08211367CEC714D2ED2A7DD303DF "点击放大")
 * **方案二** ：通过scrollToIndex、scrollTo控制滚动，使得可视区域不变。
   1. LazyDataSource2.ets：定义LazyForEach懒加载数据通用工具类。
 
@@ -400,7 +400,7 @@
 
      效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/VJpS5kZmRqaUOwjauNt00Q/zh-cn_image_0000002658844609.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=1032F8CE597390BDD5E3CFDF49A93FF9EFB57560C57B9221AF854D3E800165D2 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/VJpS5kZmRqaUOwjauNt00Q/zh-cn_image_0000002658844609.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F932015CE04B45584B33DC5A31600BCF4BF3BC04D18622F47226984A254F7DF5 "点击放大")
 
 ## 常见FAQ
 

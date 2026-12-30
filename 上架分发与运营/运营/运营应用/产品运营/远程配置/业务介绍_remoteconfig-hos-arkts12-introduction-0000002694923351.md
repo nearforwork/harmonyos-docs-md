@@ -19,7 +19,7 @@
 
 远程配置通过客户端SDK和云端进行交互，在您的应用客户端集成远程配置客户端SDK后，可以周期性地从云端远程配置服务获取配置项和参数值。云端远程配置服务器根据SDK上报的配置项进行条件匹配，并返回对应的配置项参数值。您可以根据获取的配置项和配置参数值，实现业务处理逻辑的各种功能，例如改变客户端应用的行为或外观等，并将其添加到您的应用中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/4WrNX5-RS2yWuBbm5kn5ww/zh-cn_image_0000002764136356.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=857FB65DF796A09F5419B64B87737FECE0AC9B002D62CDDB1772AD3EEED6C761 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/4WrNX5-RS2yWuBbm5kn5ww/zh-cn_image_0000002764136356.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EEE754780F7D17F432E4A92BA5C61E998DF96CE03EE176C79ED99476D9AF52 "点击放大")
 
 云端参数优先级原则：
 
@@ -31,7 +31,7 @@
 
 1. 如果从云端获取并生效了某个值，则应用将使用该获取的值。参数值一旦生效则永久有效。
 2. 如果未从云端提取任何值，或者从云端提取的值尚未生效，则应用将使用应用内默认值。
-3. 如果未设置应用内默认值，则应用会使用类型默认值（例如，对于boolean类型默认使用false）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/W2OA0s87QRub3uKldd8L6w/zh-cn_image_0000002772995078.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B20B6C4FD6D951105E206145FE5A9C32800438DDBBD837869F95441128A7925 "点击放大")
+3. 如果未设置应用内默认值，则应用会使用类型默认值（例如，对于boolean类型默认使用false）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/W2OA0s87QRub3uKldd8L6w/zh-cn_image_0000002772995078.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A20586355914DD518F276417B64B79D4365BE098B0B498B7276273E286653F "点击放大")
 
 ## 如何收费
 

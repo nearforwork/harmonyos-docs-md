@@ -25,11 +25,11 @@
 
 1. 通过DevEco Studio自动签名完成申请。在自动签名的过程中，将由DevEco Studio完成向HarmonyOS 开发者中心申请受限权限的步骤，开发者可直接使用。
    * 在module.json5配置文件的requestPermissions标签中声明需要申请的ACL权限。具体操作可参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
-   * 使用真机设备连接开发工具DevEco Studio后，进入File > Project Structure... > Project > Signing Configs界面，勾选"Automatically generate signature"即可完成签名。如果未登录，请先单击Sign In进行登录，然后自动完成签名。申请了受限权限页面也会弹窗提示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W8PLDN9wTsqYMb408cuhsw/zh-cn_image_0000002728875983.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B29203F4757B2C4B8A789E392EECDEEDE2BEE3A8ED79D3CDB517EB7D8EA0B1F "点击放大")
+   * 使用真机设备连接开发工具DevEco Studio后，进入File > Project Structure... > Project > Signing Configs界面，勾选"Automatically generate signature"即可完成签名。如果未登录，请先单击Sign In进行登录，然后自动完成签名。申请了受限权限页面也会弹窗提示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W8PLDN9wTsqYMb408cuhsw/zh-cn_image_0000002728875983.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE27C53755E9C0DA32B63F1DEDC61C37CA581CC3BEDE18F8A86FB229467611C "点击放大")
 
-   * 签名完成后，将鼠标悬停在Provisioning Profile: DevEco Managed Profile后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IbBaJDfcT9OrXcpB1HDTBw/zh-cn_image_0000002728995927.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97D14EA1910E5BBE6BDA02C4912D80B6DF8B024E6C7F90FDDD7A11C009E98DB)，也可查看申请的ACL权限信息：
+   * 签名完成后，将鼠标悬停在Provisioning Profile: DevEco Managed Profile后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IbBaJDfcT9OrXcpB1HDTBw/zh-cn_image_0000002728995927.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDABD6A51ACC144A803AA43B926633477E15377E4CE9994BE623CFD333D9C6E)，也可查看申请的ACL权限信息：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Cj0idHiKRXyHk3En5jenFA/zh-cn_image_0000002728995933.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5645C125771935D7CD2CE19403E478D528E2EC4ACEC49A34BFAEF773CA025D6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Cj0idHiKRXyHk3En5jenFA/zh-cn_image_0000002728995933.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6018094AD528120C73B40CDB61C25DB06752245C101B211B3596DDDE1434690 "点击放大")
      > 说明
      >
      > 只有在[自动签名支持的ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section5301916183411)权限列表的权限才可以通过自动签名申请。
@@ -37,12 +37,12 @@
 
 2. 在HarmonyOS 开发者中心[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)，完成[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138)后，在审核等待期间，还可以创建试用调试Profile来提前试用您申请的这些权限。试用调试Profile有效期为5天，到期即失效。具体操作指导如下：
    * 在提交ACL权限申请后弹出的提示框中，点击"Profile页面"链接。
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ctRSIZYTSny23gM0G79YLA/zh-cn_image_0000002699237296.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD691C31B65CD397152DDCA489BB329338B1634B4A0ECFA5EC68A574822876FA)
-   * 进入"添加试用调试Profile"页面，配置Profile信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a0SRNYXvR3iqfvDgnHxigA/zh-cn_image_0000002728876701.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1A630039C24F856417B9576DA9BB30F5C97E7D7A06FEDF12D12AFF9F4DBFD0 "点击放大")
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ctRSIZYTSny23gM0G79YLA/zh-cn_image_0000002699237296.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D6A35EF80FDEB95DA99A818676B3D2863820B1AE8444BCE18EA16B4E718259)
+   * 进入"添加试用调试Profile"页面，配置Profile信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a0SRNYXvR3iqfvDgnHxigA/zh-cn_image_0000002728876701.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D406B9DF04A18DA7C769BB05C7445F1FD363A5B5F7C016B25C29CE33218CE941 "点击放大")
 
-   * 添加ACL权限到Profile。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lnfxBco0QIGFWv_w0WybEA/zh-cn_image_0000002699237306.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=44500F21B57F5BAACC5F5B5A9A466789E5815EC4FF39D22E101EA989CEFE0749 "点击放大")
+   * 添加ACL权限到Profile。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lnfxBco0QIGFWv_w0WybEA/zh-cn_image_0000002699237306.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5867B7B962C34A17B74A88E27372D9B11A1C21E7D55AE1DA950A959327EE2BB "点击放大")
 
-   * 核对Profile信息无误后，点击右上角"添加"，试用调试Profile创建成功。点击"下载"，将生成的Profile保存至本地，供后续签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7cjHYx76RGG0CQFltLFZig/zh-cn_image_0000002699077430.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4E7A31A01B720D1ABA90F570C6224851BA153582E8F9CD06C13D15F390B9B71 "点击放大")
+   * 核对Profile信息无误后，点击右上角"添加"，试用调试Profile创建成功。点击"下载"，将生成的Profile保存至本地，供后续签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7cjHYx76RGG0CQFltLFZig/zh-cn_image_0000002699077430.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=45FAD00A08E779890C46710400275BAF072F8225EB18E1A7B1A4CB22B77F24A2 "点击放大")
 
      > 说明
      >

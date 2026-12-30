@@ -66,7 +66,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E02B57A1F36FC60DA4D3BBA8DB80BF0D92FCE90EAB48BDA218EE9C3DDE7183 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C823B9C3C479C321975766FAF4678EEE7C490E23B4DACED2F3D39FB903C1E4 "点击放大")
 
 
 * **场景三** ：绘制渐变色字体。
@@ -116,7 +116,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57E4C918ECB8E3387443071BCBBAF9BB18650FA80062063EFFDCC752DA3321D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=02690144871238309D2AA4435728A38DF5E7425B6952FCBAE1088C5FDD968592 "点击放大")
 
 
 * **场景四** ：设置字体阴影。
@@ -153,7 +153,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=79ADBAAF8E6221D10C3E5D10DF47BFE2883EC0771CAD3A2D8E5D06CEAB75689C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7885D63B71C66CE4A50006D1281A63A69C6641DFE2D9D4BAC1942B0433C8D5C "点击放大")
 
 ## 总结
 

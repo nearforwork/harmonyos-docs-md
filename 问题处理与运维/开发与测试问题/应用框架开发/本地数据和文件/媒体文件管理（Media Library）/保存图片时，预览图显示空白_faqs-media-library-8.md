@@ -4,7 +4,7 @@
 
 保存图片时，显示的预览图是空白的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/MP8nOa2HT9iz0-j1cMIU1A/zh-cn_image_0000002746875190.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADCF80699066BCC13C1A5F150A370E141DE4C29CE5016378D5CF86D37F1BDD81 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/MP8nOa2HT9iz0-j1cMIU1A/zh-cn_image_0000002746875190.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C72D46222B35CC19987317DB58204548C0E630349BA5F585D57310AF5111EF9 "点击放大")
 
 ## 背景知识
 

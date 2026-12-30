@@ -14,9 +14,9 @@
 
 可以通过以下四种方式将卡片添加至桌面。
 
-* 桌面长按应用图标，点击卡片，拉起卡片管理页面，将卡片添加至桌面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/EGJhGn-0TeOYL0_9EoTz6A/zh-cn_image_0000002658990873.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD8F2CB690C9F508F69A396068ED86CFCEF6B7682B8DFD826CE9B1837B0763B "点击放大")
+* 桌面长按应用图标，点击卡片，拉起卡片管理页面，将卡片添加至桌面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/EGJhGn-0TeOYL0_9EoTz6A/zh-cn_image_0000002658990873.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=417EB1E711BE8EA69AB7FCA70D08B398EC6FEBC3FA0E3FB66CE992A0468E41C4 "点击放大")
 
-* 桌面双指捏合，进入桌面管理，点击下方卡片，拉起卡片页面，将卡片添加至桌面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/p0vuMs68Q8ulDjqJYfsN3g/zh-cn_image_0000002628631664.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EFC06CFA2CDAE2976AED04E8A629D4FCAC2E6D357FC77C7ECB0C7FAE162D4B "点击放大")
+* 桌面双指捏合，进入桌面管理，点击下方卡片，拉起卡片页面，将卡片添加至桌面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/p0vuMs68Q8ulDjqJYfsN3g/zh-cn_image_0000002628631664.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1213E1396CC5302FCF05A7CF4D14C4AB42E0F241A0EB0E9E344464451F5203D3 "点击放大")
 
 * 应用内调用formProvider.openFormManager接口，拉起卡片管理页面，将卡片添加至桌面。[formProvider.openFormManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formprovider#formprovideropenformmanager18)接口根据传入的want参数，拉起卡片管理页面并优先显示参数对应的卡片。若want参数错误，则无法拉起卡片管理页面；若want参数的parameters字段不完整或指定的卡片不存在，则默认展示form_config.json中配置的默认卡片。
   * want参数需包含字段包括：
@@ -77,7 +77,7 @@
 
   实现效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/T8LZbFvcRSGk1BMytEQzMA/zh-cn_image_0000002658870937.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE0B3A19982A40800D099E676A53C32CEE350D4E65B38E2A2F834240BDF5C89 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/T8LZbFvcRSGk1BMytEQzMA/zh-cn_image_0000002658870937.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2A620249D9676B2931AC219CD22B8CC40F97B6E2716FC767BDBBC8D80D9CC1 "点击放大")
 * 使用[FormMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-formmenu)组件，通过长按组件弹出"添加至桌面"菜单，将卡片添加至桌面。以[Menu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-menu)组件为菜单容器，通过[AddFormMenuItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-formmenu#addformmenuitem)添加菜单子项，根据AddFormMenuItem中传入的参数want，将指定的卡片添加至桌面，添加时会根据传入的组件ID获取组件快照和位置，用于添加桌面时的过渡动效。若want参数或组件ID错误、指定的卡片不存在或未在form_config.json中配置，则无法将卡片添加至桌面。
   * want参数需包含字段包括：
     * bundleName：卡片所属应用的包名。
@@ -155,7 +155,7 @@
 
   实现效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hKpRr64NSoSu-mAIVOFVCA/zh-cn_image_0000002628791568.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9889435F84504AF2927757AE89EA37C3333FA7F71A37AF91DC849E8FAC1C255D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hKpRr64NSoSu-mAIVOFVCA/zh-cn_image_0000002628791568.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCF63A23E139E661E9E687AA0481EEFBACA2FED73379746AE341AF07B59A5A13 "点击放大")
 
 ## 总结
 

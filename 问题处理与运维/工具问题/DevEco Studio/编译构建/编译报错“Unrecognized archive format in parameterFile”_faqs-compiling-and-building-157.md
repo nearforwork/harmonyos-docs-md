@@ -8,7 +8,7 @@ parameterFile中包含无法识别的格式。
 
 使用parameterFile参数化配置的本地依赖既不是目录，也不是.har或.tgz文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/otmjiA11QUi1tJ8Z44VEFQ/zh-cn_image_0000002624478638.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=562FE51D9F82A5FCB5D9F58AF49244402F346F2D638CA965896BB1C9FDF40E58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/otmjiA11QUi1tJ8Z44VEFQ/zh-cn_image_0000002624478638.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=57EEF60BD6F156A6EFE010C93F9B1369914C88DFF38FCA9DCE30727D96FD7DF7)
 
 **解决措施**
 

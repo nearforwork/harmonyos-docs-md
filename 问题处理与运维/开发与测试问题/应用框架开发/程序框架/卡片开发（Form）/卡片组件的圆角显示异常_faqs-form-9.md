@@ -4,14 +4,14 @@
 
 在桌面添加应用的卡片组件，卡片四角有细微的白色边缘。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sLWSFcxiTpukLAtLuo01cQ/zh-cn_image_0000002628631576.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13E8559C8A18BB26DD1DAD5618C7300A055B66E21C1B65E82949C8FBC36C0C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sLWSFcxiTpukLAtLuo01cQ/zh-cn_image_0000002628631576.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=40BCD3AF9AF5F142983DAF97C52BDBE7877D3FA2F00C33FBDB0CDD607444849F "点击放大")
 
 ## 背景知识
 
 * 使用图片资源时，应考虑图片的长宽和像素密度，卡片尺寸可参考[尺寸与基础参数](https://developer.huawei.com/consumer/cn/doc/design-guides/system-features-service-widget-0000002087671904#section250mcpsimp)，如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fG7FlM0LTj60Q-sJRBtqGA/zh-cn_image_0000002658870853.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC3D131F000A0233780525BB9B43B14DEE6F5A1D0CE898C60BAB8199BB7968C "点击放大")
-* 为了避免对内容造成影响，可以在设计工具里使用1x2、2x2宫格18vp，2x4、4x4宫格22vp圆角预览效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MX_7-2zmRFiMo2amkz4zqg/zh-cn_image_0000002628791478.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=49884BB4F6563EDE8D3551950F411C326C358453904DB385A65C89FCD2314181 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fG7FlM0LTj60Q-sJRBtqGA/zh-cn_image_0000002658870853.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=52EF08E30949B12CDE480BCCB9CF079E4A2F79C18E31D008BB34C947168D514F "点击放大")
+* 为了避免对内容造成影响，可以在设计工具里使用1x2、2x2宫格18vp，2x4、4x4宫格22vp圆角预览效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MX_7-2zmRFiMo2amkz4zqg/zh-cn_image_0000002628791478.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=576AA4FA8BC5BB1FADC6CA8EB89AC871ACA0931BDEA86AFA07808872154F2755 "点击放大")
 
 ## 问题定位
 
@@ -420,5 +420,5 @@ src/main/module.json5：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9PL1u7yMSoeu2tj9yuckAA/zh-cn_image_0000002658990793.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43CF0686254A8EB57DF8A1BF52FC1FB1A7331C33390139530E7BFDC5000B005 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9PL1u7yMSoeu2tj9yuckAA/zh-cn_image_0000002658990793.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3124DD0DFB83D07F15653DAFDA85DA0447478C64D661FA0E1CC0BB2F6A993959 "点击放大")
 

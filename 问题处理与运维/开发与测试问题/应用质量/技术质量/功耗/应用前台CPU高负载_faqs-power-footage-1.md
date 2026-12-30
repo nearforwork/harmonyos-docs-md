@@ -14,43 +14,43 @@
 
 ## 问题定位
 
-1. 使用DevEco Profiler实时检测工具(Realtime Monitor)查看运行应用一段时间后的在CPU上的运行占比以及设备温度，如果手机温度在持续上升达到发热、应用进程运行在CPU运行占比较高，如下图所示，则存在功耗问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/G4ibmwPeSFuxDhJc6CxV1A/zh-cn_image_0000002628316224.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=300BC2A1D5C75E11F9C4DDA73CABF2E1798D634C23F39BFC5A82DFF7E6291694 "点击放大")
+1. 使用DevEco Profiler实时检测工具(Realtime Monitor)查看运行应用一段时间后的在CPU上的运行占比以及设备温度，如果手机温度在持续上升达到发热、应用进程运行在CPU运行占比较高，如下图所示，则存在功耗问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/G4ibmwPeSFuxDhJc6CxV1A/zh-cn_image_0000002628316224.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=313BF41F838269AE75836A33B5CE1B93D786FE049933CB38C1FD19335D2A6306 "点击放大")
 
 2. 使用Smartperf的Hiperf工具抓取该过程的火焰图数据，通过Hiperf的火焰图功能查看运行占比较高的线程是应用子线程还是渲染相关的线程，展开Hiperf泳道，框选前面两个泳道，下方会以运行频率从高到低来显示各个进程的情况。
-   * 如果运行占比较高的线程为应用的子线程，则会看到如下图所示的情况，在运行占比最高的应用进程7139中，子线程7394运行占比最多。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/L4_A0c9GRESR4j9CrNvGsg/zh-cn_image_0000002658675461.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF8D0D3F63C62F26C52F98FEE54EB72A463F9C323CF2FFF38498F41EB6556A0 "点击放大")
+   * 如果运行占比较高的线程为应用的子线程，则会看到如下图所示的情况，在运行占比最高的应用进程7139中，子线程7394运行占比最多。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/L4_A0c9GRESR4j9CrNvGsg/zh-cn_image_0000002658675461.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=84958F8717B7C904579F8C8657B326BA5A49AF02DDB664FBA707E7065F5D8144 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FCL0Ws6vS4e714vSC596ow/zh-cn_image_0000002658555519.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=E099B15B8E7E416689DF29C4E88BC3E4F55B34AF799F8DB8FF414CD8FA9326CD "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FCL0Ws6vS4e714vSC596ow/zh-cn_image_0000002658555519.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB465C4F5D446748842BBB5868842BF2106298E65A8DF7EB3406EE3BE95FC876 "点击放大")
 
      a.在应用线程中该子线程的泳道，框选运行状态，查看该线程主要运行在什么CPU上，如果在CPU10和CPU11（大核）上，则确定是由于该线程长时间运行导致功耗问题。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/soAUbD4DQe2m3hLCsO7EYA/zh-cn_image_0000002628476140.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F85B51A9E80324FC180646090B6BE1D80F90EFABF46A4285EE206E60BCD0039 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/soAUbD4DQe2m3hLCsO7EYA/zh-cn_image_0000002628476140.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5BB6441CD5181FC9A27950B69E51C3B56AFEAF97B2092A7691EF6BA7DA0C7A "点击放大")
 
      b.通过Perf Profile来查看该线程的调用栈，耗时集中在执行什么函数上。从下图中可以看到uv_run运行时间最长，堆栈中涉及到了libuv.so库，该库基于事件驱动来实现异步I/O，适用于网络编程和文件系统操作。应用通常使用该库访问云侧查询数据，因此需要排查应用侧业务处理逻辑是否合理，是否存在死循环，任务是否过多。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/sn-DUOaVQq2itV2gvjfsCw/zh-cn_image_0000002628316228.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=997B4CADCF32F31DCC00B5B0EB770938A0185614B3AEF45DD13F6859898FE1FA "点击放大")
-   * 如果运行占比较高的线程为绘制、渲染相关的线程，如下图所示，渲染服务进程render_service和应用进程29187运行占比最高。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/x1Ddr1fsTmCATqGRxBbqOQ/zh-cn_image_0000002658675465.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DBB80C0C95CF9BBB2468FC85B23D1ED629156C57BB89CE607D2FE8AF492A5BE "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/sn-DUOaVQq2itV2gvjfsCw/zh-cn_image_0000002628316228.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62849EE0395514A26A7488C6B79CD2C15BDA5AD17F5DE592C20C4D36459CBD9 "点击放大")
+   * 如果运行占比较高的线程为绘制、渲染相关的线程，如下图所示，渲染服务进程render_service和应用进程29187运行占比最高。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/x1Ddr1fsTmCATqGRxBbqOQ/zh-cn_image_0000002658675465.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85EE96D8C21D4CC11BE269EA881DC828203B6CE046307D81A73BC7382D1F55D "点击放大")
 
      a.点击/system/bin/render_service(1466)查看render_service的子线程运行占比，可看到RSUniRenderThread线程和主线程占比最高。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/K_LrvqO8Qb6G_-y7Yusl7A/zh-cn_image_0000002658555523.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD08A0318C58B18C88E5590FEF4AB1A01BC26490C3D00E04BC40A6323DAEAD16 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/K_LrvqO8Qb6G_-y7Yusl7A/zh-cn_image_0000002658555523.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0053AD4D0793FDB0922FB024F08F367C86BC3561F4AA76DD2C06DE2617D113 "点击放大")
 
      b.点击应用进程29187查看应用的子线程运行占比，可看到主线程运行占比最高。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8iv4DynoQJS6vYkLsbWFqw/zh-cn_image_0000002628476142.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=37881E093F9A726828D95DC481F60AAD6A4BEB60A6E9FFED24A2842C835BD54C "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8iv4DynoQJS6vYkLsbWFqw/zh-cn_image_0000002628476142.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=312C1AEB3EA84172561072C329FA647A31EABC624A1C87320D29E5A2DFC86917 "点击放大")
 
      c.在Trace中框选应用主线程泳道，在下方搜索框输入anima、FrameNode来确认是否有动画、组件绘制的情况，如果存在动画、组件多次绘制的情况，使用ArkUI Inspector工具查看执行动画、进行多次绘制的组件是什么，是否显示在屏幕上，如果不存在屏幕上则存在动画空跑、冗余绘制的情况，会导致功耗问题。
 
      如在下图中可以看到应用主线程有执行动画，同时组件Canvas（id为1441）、Image（id为338、284、516）有多次绘制。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wjh1k59-SxugogcMS3zb3g/zh-cn_image_0000002628316230.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D102F970E54DABF9D5F66CBF8C2B622E7156818577E61E6A601B693AFF6EA48 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wjh1k59-SxugogcMS3zb3g/zh-cn_image_0000002628316230.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F9990CBAD274348053AA3D7DDF1FD4DFAC4F318B89174A2B463FC724804C7D7 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/g1JxqwweSLevBiyndAE9cQ/zh-cn_image_0000002658675467.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4D296DCE957A8C366902A90FA3B2D7AAACFF2D5ED26BB30BC40EC18989DAD5 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/g1JxqwweSLevBiyndAE9cQ/zh-cn_image_0000002658675467.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DB19724B7D8A181BAC8D6D3D861312B881C6136CB4AFEE01A0B84FB05115E5 "点击放大")
 
      d.使用ArkUI Inspector工具来查看绘制的组件，可以看到组件Canvas未显示在屏幕上，而Image组件显示在屏幕上。Image显示组件在屏幕上，有执行动画，属于正常的业务流程，而Canvas组件未显示在屏幕上，存在冗余绘制的问题。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/XXn3OkiNTBiyY7yaWqsnRQ/zh-cn_image_0000002658555525.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=620EBB27E81CA4220DEEA73E507127DD3CDD47F52CFAFBA559AA4B972F425BE7 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/XXn3OkiNTBiyY7yaWqsnRQ/zh-cn_image_0000002658555525.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B58022A076113F5610284B0DB08E8525CE257823AD06E537B60ACA6146BF424 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QEKu6IM9RNKF2DZlRkPJkw/zh-cn_image_0000002628476144.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C23FA05BEA3C017732CF5444EE2D4517D40A5BB59DEB30B2A2D708623A54A41 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QEKu6IM9RNKF2DZlRkPJkw/zh-cn_image_0000002628476144.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=896955B7171E3A73DDF892ECD25FEC39D538EBFDD40DA7F3096B21A0A0DB27D6 "点击放大")
 
 ## 分析结论
 

@@ -8,7 +8,7 @@ setProperty方法在hvigorfile.ts中校验失败。
 
 在hvigorfile.ts中使用setProperty方法时，传入的参数未通过 Schema 校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0j6oyN_1QFKkaWctVPyYVA/zh-cn_image_0000002624478622.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=432B4BF635D93D6C80F103D32B9B7AC475D660F1078937AE6EDFB5F90DE5CB79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0j6oyN_1QFKkaWctVPyYVA/zh-cn_image_0000002624478622.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AFCBC279665D6D0D1C7705299970956ADB2B49F81C38A73E5D352DC4BC40892)
 
 **解决措施**
 

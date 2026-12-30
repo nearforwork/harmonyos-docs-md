@@ -8,11 +8,11 @@ CPU测试结果如下图：
 
 硬解码：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/AFefFfgRStyL3ACBWQdYxA/zh-cn_image_0000002658792067.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=961076412EC9218D764A261D4ACE5F085D94CD0A7F4143CE32D783F10A52554E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/AFefFfgRStyL3ACBWQdYxA/zh-cn_image_0000002658792067.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F21FD8895925F15D67591EA2F60DF8795B096AF2975DB9A9E7B45CA6FF48781 "点击放大")
 
 ffmpeg软解码：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/z0TEOgHbTbmRZOMgnH0-GA/zh-cn_image_0000002628552690.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74933AD23FA616265385AACB9D812EC913013AD6C0622ADAA6B6EC58D1F1F86 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/z0TEOgHbTbmRZOMgnH0-GA/zh-cn_image_0000002628552690.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4200B38726632F26B14932E11F3069789C1DA9E3EB0C73CC1BAD3CF2B19A91A "点击放大")
 
 从CPU测试结果图来看硬件视频解码CPU使用率维持在7%到8%左右，使用ffmpeg软件解码播放时平均维持在3%左右。这与硬解码和软解码的CPU占用不符合。硬解码调用设备相关硬件进行解码，软解码调用软件（调用CPU）进行解码，预期结果应当为硬解码占用更少的CPU。
 
@@ -88,13 +88,13 @@ void OHOSVDecoder::OnNeedInputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVBuf
 
 在视频Buffer和音频Buffer都为nullptr时，在视频源有数据不断传入时，解码器会保持空载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/0-dwsVA0SkSSmLwyJ1Y2Kw/zh-cn_image_0000002658912009.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=903C38F4BB7110A7F819D543D5A76E7FC186FDE52CC8D56B9CF14647AC5368FE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/0-dwsVA0SkSSmLwyJ1Y2Kw/zh-cn_image_0000002658912009.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C5751E23DF492C82178F135943AE8D6373C22EC4880B81D3B5D31FE3C5D982 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/irdtyqb-RoOWms4xlkx6ig/zh-cn_image_0000002628392810.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F7AD7BCB74FB67D2BCCE0E8B86CA687D69FC127D9C7E4702EBF275CBF4B302 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/irdtyqb-RoOWms4xlkx6ig/zh-cn_image_0000002628392810.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6F8BB820678ECF57D0D1E072C0C400C00E3130D6EA1E1386E724DAB348D398 "点击放大")
 
 当传入解码队列的音频Buffer不为空，视频Buffer为nullptr时，解码器运行，只有音频输出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0l_foAxCSymzIaSmcc5ImA/zh-cn_image_0000002658792093.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=42560CDC3F6F75794654B3A5C010A2D6D28C1339B503CC228BA5CD212BF7CD8E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0l_foAxCSymzIaSmcc5ImA/zh-cn_image_0000002658792093.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=37459FE536E7C6504109361692F1756633B4B555F68A7CB65BA8E00617EF1F40 "点击放大")
 
 ## 修改建议
 

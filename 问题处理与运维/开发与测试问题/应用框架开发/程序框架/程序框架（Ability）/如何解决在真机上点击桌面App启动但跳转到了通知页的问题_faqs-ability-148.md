@@ -6,7 +6,7 @@
 
 同时可以看到后台的APP是白屏状态（深色模式下为黑屏），并且点击后仍会继续跳转到设置页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/OwsMqWnuRROQ9cH_wJJfuA/zh-cn_image_0000002628629348.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0117EE2B484764328431B8DCCFE6B321F6855232706882B5582A2BE71EED55 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/OwsMqWnuRROQ9cH_wJJfuA/zh-cn_image_0000002628629348.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2320DFDCC22AB1EEE5B3A34B16AF90D3569D43C286A0BD19CA7D5E004E5BE5E "点击放大")
 
 ## 背景知识
 

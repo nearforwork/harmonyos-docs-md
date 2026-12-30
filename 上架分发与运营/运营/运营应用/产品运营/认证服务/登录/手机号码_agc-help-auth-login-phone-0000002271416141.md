@@ -9,7 +9,7 @@
 
 ## 注册
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_a0YMcn6RW2K-Zu9fptBAA/zh-cn_image_0000002718929636.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F61F24570B2124DE6537E7D1E2CAD6AC3A7D768F1D069E7777C68385AB299E83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_a0YMcn6RW2K-Zu9fptBAA/zh-cn_image_0000002718929636.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=865556FA282D4B03A5D26C9ED5E824190B711AD4FD7334F9832E5144C619897B "点击放大")
 
 1. 申请手机号码注册的验证码。 说明
    > * 在使用手机号码注册之前，需要先验证您的手机，确保该手机归您所有。
@@ -71,7 +71,7 @@
 
 ## 密码登录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ThWz4m0HQGOIp7W5AG9yIQ/zh-cn_image_0000002748529459.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0911FA6AD5FF1AE5E5FFF4B3CCD372D94B87A18F7E9504834FCD4AC8FF474430 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ThWz4m0HQGOIp7W5AG9yIQ/zh-cn_image_0000002748529459.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0F80DE57EA1079F4FD7F0489529CF628FCFE2B9AB2505528A6490CB0967F7F "点击放大")
 
 1. 在应用的登录界面，初始化[Auth](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-auth-0000002273777093)实例，获取HarmonyOS 开发者中心的用户信息，检查是否有已经登录的用户。如果有，则可以直接进入用户界面，否则显示登录界面。
 
@@ -107,7 +107,7 @@
 
 ## 验证码登录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Z0G3BpzgSIiKbx9N5Jzh_A/zh-cn_image_0000002748529461.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B58764C777BA6C51EBC3D0BD1FE73F3619D375E93DD998F6759BB1C966A40D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Z0G3BpzgSIiKbx9N5Jzh_A/zh-cn_image_0000002748529461.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=20ACD3B34366ECA11917F6E5DF8A64B0A4AE49EAC3E9E42490104758839238AF "点击放大")
 
 1. 在应用的登录界面，初始化[Auth](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-auth-0000002273777093)实例，获取HarmonyOS 开发者中心的用户信息，检查是否有已经登录的用户。如果有，则可以直接进入用户界面，否则显示登录界面。
 

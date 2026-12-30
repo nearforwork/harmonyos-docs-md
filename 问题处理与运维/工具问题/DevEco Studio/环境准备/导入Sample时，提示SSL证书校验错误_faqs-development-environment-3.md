@@ -4,7 +4,7 @@
 
 导入Sample时，导入失败，提示"SSL certificate problem: unable to get local issuer certificate"证书校验错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/dG5gkepOQ2uu03u4qRrl6g/zh-cn_image_0000002624478400.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7B30DD82AFD86641A281912F5B4D27C68474E21BE7AE694BC2668ED7A78A6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/dG5gkepOQ2uu03u4qRrl6g/zh-cn_image_0000002624478400.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=320B893461ED90ADAD41DFE215B86E7D2AA162D01DD648F5AA5C82AAE077DB65)
 
 **解决措施**
 

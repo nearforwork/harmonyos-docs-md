@@ -113,7 +113,7 @@ Q：确认应用已授权，使用checkAccessToken接口返回结果也是已授
 
 A：检查设备位置服务是否开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/AuzKxE9yTS-lMT6FdnWM-Q/zh-cn_image_0000002658913757.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1A5FE0838BA70490D3A5CEBED249F5001C287447A5DC968D597C25AB4F39D3 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/HsAkZOZiQYyo3WNFrZrCfg/zh-cn_image_0000002658793811.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=5215B25B570D5ADFAE6AE27562CB34F7E70EBC5F175C6E9E9B22EF4A8A183098 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/AuzKxE9yTS-lMT6FdnWM-Q/zh-cn_image_0000002658913757.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2205647D43E1D621E30D6AB3FD8E8C874AAD97CBB398320D6ADDCC67D3018D "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/HsAkZOZiQYyo3WNFrZrCfg/zh-cn_image_0000002658793811.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=680F5F72E0E29C8502E59C17F941D5615072A2ACE3188280C4E02F356ED4CEB5 "点击放大")
 
 Q：如何判断位置服务是否处于关闭状态？
 

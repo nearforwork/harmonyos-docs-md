@@ -86,7 +86,7 @@ class MenuEntity {
 
 问题现象：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/trGeuCmeSw-9PPq_twsBTw/zh-cn_image_0000002628599750.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A7737EBA58E005BD1D3972DC56A40136B9A62E716D36AAF40484139A707D419 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/trGeuCmeSw-9PPq_twsBTw/zh-cn_image_0000002628599750.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC90BFEAAEB2F03682A6DC413FCE4FB03646FD760DE9C8901ED50E97A313552E "点击放大")
 
 ## 背景知识
 
@@ -132,7 +132,7 @@ Tabs的TabBar和Navigation工具栏点击效果区分：
 
    验证效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3NSYLXT7T_KMjLEdYxlV_w/zh-cn_image_0000002628759654.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0C748CFC04A4685208E944C2732178B30FF8F449AE0B6235219728C9748CCD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3NSYLXT7T_KMjLEdYxlV_w/zh-cn_image_0000002628759654.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AF1308F89C784C72D9DE897E9BA4CA52A9017BC5D8F568E6E01B3F97FF9B9B "点击放大")
 
 ## 分析结论
 

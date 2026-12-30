@@ -16,7 +16,7 @@
   卸载应用，然后重新启动调试。如果问题仍然存在，请重启设备并启动调试。
 * 应用没拉起来 首先，执行hdc track-jpid命令检查应用是否已启动。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vC3JjMdGQZuvg4UdUNuDnQ/zh-cn_image_0000002654838099.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB497222D266FEFD3C532FC0B0F896CE27A0510CB1BE5B89BD4939B2EFE29630)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vC3JjMdGQZuvg4UdUNuDnQ/zh-cn_image_0000002654838099.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C179CB439E5D27FF23D812230CC2733443DEADCE4D8AB4F84EC10D8D4C0250D1)
 
   如果列表中没有对应的应用进程，开发者可以通过以下步骤检查应用是否存在：首先，使用hdc shell连接到设备，然后执行ps -ef | grep bundleName命令。
 
@@ -24,7 +24,7 @@
 
   应用可能为release版本。使用hdc shell bm dump -n bundleName > aa.txt查看debug值是否为true。如果debug值为false，则设备上的应用为release版本。建议清理工程并重新进行debug打包。如果问题仍然存在，说明应用未成功覆盖安装。请首先判断当前需要调试的应用是否为预置应用。如果是预置应用，建议进行OTA升级。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EjnXwzp1S7ehHtD1dGvG3g/zh-cn_image_0000002624478782.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=6287A85CA3528C7F4D59B9372BC3C7182F88E20C0FCBD0D1D57C7026DA5FF081 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EjnXwzp1S7ehHtD1dGvG3g/zh-cn_image_0000002624478782.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EC0CD9D87467A3FEAD20A0440979C59BF1131449318E980017C63A1B079AE8 "点击放大")
 
   **build mode：**None/debug打出的包均为debug包
 * hvigor 版本不配套 如果不配套，请使用配套版本。新建一个模板工程，检查hvigor目录下的hvigor-config.json5文件中的版本号，确保与当前版本配套。

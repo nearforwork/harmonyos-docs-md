@@ -23,7 +23,7 @@
 
 1. **场景一** ：中间图标超出标签栏显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/coUAX2ieTju28ZngxXj5Ag/zh-cn_image_0000002658798905.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00D07715E938708ED44C3692C31C68C93425C6E545373D7C9A98377FA7BE480 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/coUAX2ieTju28ZngxXj5Ag/zh-cn_image_0000002658798905.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=65384A4452D27C3D9AFA7385EB11D78D7638A8178DD197C89BD868E5A4D63988 "单击放大")
 
    实现方案：导航条通过Flex布局实现，替代tabBar属性设置，并通过offset控制中心图标与两侧图标的位置。详细说明请参考舵式底部导航。实现代码见[基于Tabs组件实现常见导航样式](https://gitcode.com/HarmonyOS_Samples/multi-tab-navigation)。
 2. **场景二** ：页签栏实现凸起/凹陷视觉效果，页签点击切换时具有切换动画。
@@ -34,7 +34,7 @@
    实现方案：基于tabBar属性实现页签栏，通过使用[TabsOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#tabsoptions15)中的barModifier设置TabBar的clip属性为true，再设置页签的offset属性实现页签超出tabBar区域显示效果。实现代码见[页签超出TabBar区域显示](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#示例15页签超出tabbar区域显示)。
 4. **场景四** ：中间页签凸起显示，并伴有弧形背景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WjNnAjFWSfiU5dYGCz2cvQ/zh-cn_image_0000002628559544.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=132298849A43AACCC7A135DDE70CF5D327B47C770E38BB16121FA7CDB554542F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WjNnAjFWSfiU5dYGCz2cvQ/zh-cn_image_0000002628559544.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FBF1AD63D0277C7B3EBA5B354F98306A155E738FD48E02A4F63938935E0BB23 "单击放大")
 
    实现方案：未使用tabBar属性，通过自定义组件实现页签栏。通过Stack堆叠组件实现弧形背景，通过offset属性超出页签栏显示。
 

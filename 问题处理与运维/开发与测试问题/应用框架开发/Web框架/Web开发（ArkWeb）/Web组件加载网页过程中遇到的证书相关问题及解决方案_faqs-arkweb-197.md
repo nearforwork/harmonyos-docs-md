@@ -121,9 +121,9 @@ Web组件加载网页过程中，会遇到证书相关问题，如：
 * 现象：
 
   双向认证是指客户端和服务器端都需要验证对方的身份，在建立HTTPS连接的过程中，握手的过程比单向认证多了几步。
-  * 单向认证的流程是：客户端（浏览器）请求服务端，服务端返回证书，客户端验证证书合法性后，开始通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hyXIwCjCReeAd3R6IrbIHg/zh-cn_image_0000002639521234.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF37494F70362AF4C34CE1F0F02D1409432221028D1843FE314CE4A7C9DC5128 "点击放大")
+  * 单向认证的流程是：客户端（浏览器）请求服务端，服务端返回证书，客户端验证证书合法性后，开始通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hyXIwCjCReeAd3R6IrbIHg/zh-cn_image_0000002639521234.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=341FE6EBD8FD2014879365503E42DBCA32EFA3EE766F659DDD8458F0BA28EDD3 "点击放大")
 
-  * 双向认证的流程是：除单向认证步骤外，服务端还会验证客户端提供证书，验证通过后，开始通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dgveh0vLSNGBrpgpcQPIHw/zh-cn_image_0000002669681273.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A960612E88EECDAB876BE746FEB95D1CB5786A77940D88CB77E21DCAD00ED0E6 "点击放大")
+  * 双向认证的流程是：除单向认证步骤外，服务端还会验证客户端提供证书，验证通过后，开始通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dgveh0vLSNGBrpgpcQPIHw/zh-cn_image_0000002669681273.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9599FC4E44F87496B48B379CC88DD649A502F6F4946BF971503856867E88A59 "点击放大")
 
 * 解决方案： 双向认证，客户端发送请求时，需要携带客户端证书，此时依赖客户端设备证书库中已经安装了客户端证书，若是未安装，需要在发送请求前，完成证书安装，再发送请求。实现方式有两种：
 

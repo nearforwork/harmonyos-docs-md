@@ -4,7 +4,7 @@
 
 用户在输入框打字时，每打一个字输入法软键盘都会收回。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/YDrG3MghRuGjekMT9ZGQRA/zh-cn_image_0000002628595452.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C4916E96C35A16A7490F4C03D55DBD7F384A9DC09AEB7F827A15F82962ACD6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/YDrG3MghRuGjekMT9ZGQRA/zh-cn_image_0000002628595452.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E76B92D64F3FFC9A04ACF65A44F8C18DF533F48C0DDE2AC9808B7D85DFBFB5D "点击放大")
 
 ## 背景知识
 

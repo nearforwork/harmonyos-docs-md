@@ -5,7 +5,7 @@
 >
 > 您默认配置的安全配置是默认数据处理位置的配置，当您的应用需要支持多数据处理位置时，请在"数据处理位置"选择其余存储地后再分别进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RzsERu59Sw6C6NAulHLs_w/zh-cn_image_0000002748609653.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=350624B12EF613F413815EA85418C53492C51885A7B9E374F46894CE34BA469C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RzsERu59Sw6C6NAulHLs_w/zh-cn_image_0000002748609653.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAEB534B05599073093B7D36CC3B81B7E7367D2AA0F9801E287E443247CD2D7)
 
 |配置项|说明|
 |:---------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------|

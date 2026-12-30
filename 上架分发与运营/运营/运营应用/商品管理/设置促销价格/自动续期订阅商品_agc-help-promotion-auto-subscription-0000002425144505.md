@@ -75,21 +75,21 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
 6. 在商品价格页面，点击"设置订阅优惠"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JCI2ofuGQwOGGe00IfWuYw/zh-cn_image_0000002735804516.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DCEC3200A6B7669A1B8596AEC7B3BB6280412411F6B790846D71EA429B253E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JCI2ofuGQwOGGe00IfWuYw/zh-cn_image_0000002735804516.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F24B1AA6F189DC3A96717091AAA1DB6E16AAE940746F3D8D2D9BCFB90579EE6A)
 7. 当弹出"设置订阅优惠"下拉框时，您可以根据业务场景需求，选择"新用户促销"或"自定义人群促销"产品能力。
 
    * 当您选择"新用户促销"时，请继续点击"设置订阅优惠"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/C2J5TZvPRnm8IRLhvmBxEQ/zh-cn_image_0000002735964388.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90C685406171A8204FCE2E9AB7684335D96CAD076E33FEE7C2ECF10460E19CD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/C2J5TZvPRnm8IRLhvmBxEQ/zh-cn_image_0000002735964388.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=55667416AD830A464A2B98FCEB7F1700E76B66B2495105E6E7F7CAF752360CDA)
 
      继续设置促销活动、名称和开始/结束时间，完成后请点击"下一步"即可。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/62AirvwsSHOjbxusXnZkzg/zh-cn_image_0000002412706745.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=803CC16401CF7AA2B33FB6AC42935C04A0774026DCC1652C349EC36D00335758 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/62AirvwsSHOjbxusXnZkzg/zh-cn_image_0000002412706745.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B13F4EE46F94C4C9DC455B3AEBEEFD5196928B935951EDC10A31CD7F0B4C70F "点击放大")
 
 
    * 当您选择"自定义人群促销"时，请点击"设置订阅优惠"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OpUY50QrSImily5XBLDPOA/zh-cn_image_0000002765483861.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9573ABA99FAFE4B2F0D2E6EDA373C7B5AF131890704EB53E559A3A1EB92BAC94)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OpUY50QrSImily5XBLDPOA/zh-cn_image_0000002765483861.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=244A90B71377902CF766BF9E8A327BA43890D9E4C181816C98F6AE528435FDD9)
      > 说明
      > * 面向新的、现有的或之前的订阅者设置优惠标识，每个订阅可以最多设置10个有效优惠标识符，由您决定每一位顾客可兑换的优惠数量。
      > * 优惠标识符的有效期取决于您设置的活动结束日期。
@@ -99,24 +99,24 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
      继续设置促销活动名称、促销优惠标识符以及开始/结束时间，完成后请点击"下一步"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/W5ycA-wkSQa3vOJdoBOflA/zh-cn_image_0000002412587457.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6482F73177B1AE0CB67E1F5BA6F6F53D825E87E2B0C149EF1FBA27D846B66E44 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/W5ycA-wkSQa3vOJdoBOflA/zh-cn_image_0000002412587457.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6130A97905FDF9EE9B10497E1B1E506E8A89ABACEC318A68B97C59ED241AE0 "点击放大")
      > 说明
      > * 优惠促销标识符用于区分不同优惠促销，当前商品下唯一，最大长度64个字符，需满足[0-9a-zA-Z]。
      > * 除了通过在HarmonyOS 开发者中心创建自定义人群促销活动，您还可以通过接口[创建商品促销信息](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-addpromotion-harmonyosnext-0000002131508856)。
-8. 设置参与促销活动的国家/地区，设置完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oYHA9tpvRkyUtYRofe6NJQ/zh-cn_image_0000002379028200.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A330BF6E7B65C59DB5408D295D558F175B4F87AA42B3E8EC7D03CBBF36CEF96A "点击放大")
+8. 设置参与促销活动的国家/地区，设置完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oYHA9tpvRkyUtYRofe6NJQ/zh-cn_image_0000002379028200.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F6291F399A3B6C8B3A07CE349ECD0B8CB252B3E582E1610CB7FD598191242C1 "点击放大")
 
 9. 设置活动类型：
    * 免费试用：需设置试用的期限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/uO8UHb62TWO05emD5dnIOw/zh-cn_image_0000002412707653.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B78031A5FD9CA249CD24422D2C9B85FA24AB30E50ACCD27D95F36B572A1D1E "点击放大")
-   * 按周期扣费：需设置优惠续费周期以及促销优惠价，且促销优惠价必须低于原价。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dPFxmsJ3SGqEEpGyMHJnfQ/zh-cn_image_0000002187114412.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D45F38E8983259CF24CB70AA32343E8684FFD60B0BF88258A745A5CE573C86 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/uO8UHb62TWO05emD5dnIOw/zh-cn_image_0000002412707653.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=69056C1E7F4BC2F55614602A039455E2BE8F37B8D9FD7B2A212BA5CB10E06833 "点击放大")
+   * 按周期扣费：需设置优惠续费周期以及促销优惠价，且促销优惠价必须低于原价。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dPFxmsJ3SGqEEpGyMHJnfQ/zh-cn_image_0000002187114412.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=014E6B4BE18AB671685EB969EF1347D2F25DF315594F28AD78DBEE91452B2E5D "点击放大")
 
    * 提前支付：需设置优惠持续时间以及促销优惠价，且促销优惠价必须低于原价。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MooRe9sxQke2IOaztKhxFA/zh-cn_image_0000002222635493.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C1CED399895864234909994FA028D8B7085339E849FB80E145C42B2F2F1A3D8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MooRe9sxQke2IOaztKhxFA/zh-cn_image_0000002222635493.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A44D2C9AD0D5A6EAC2DAB9DA3CDBDF2BB18E295B3FD38EEC2B6ABB05BFE0874 "点击放大")
 10. 若选择"免费试用"，设置完成后点击"完成"即可。若选择"按周期扣费"或"提前支付"，设置完成后点击"下一步"，可对所有区域的价格进行确认或修改，确认后点击"完成"。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iLtJwG_jQQWXGrIj6wydDg/zh-cn_image_0000002164188513.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4FEF184BFA0F70CD79BDD5B5E9810B75507E45CF69D4877E7508DD3910D907 "点击放大") 说明
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iLtJwG_jQQWXGrIj6wydDg/zh-cn_image_0000002164188513.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0E3E475CFD5B81D17E57D16CDE828A0C0691F2A79341B8E95AC167D1EFEDC3 "点击放大") 说明
     >
     > 如果您需要调整某个国家/地区商品的用户支付促销价，可单独进行修改。
     >
@@ -147,11 +147,11 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
 7、当弹出"设置订阅优惠"下拉框时，您可以根据业务场景需求，选择"新用户促销"、"自定义人群促销"或"退订挽留促销"产品能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PF2rI0r8R0qQrj45c-42xg/zh-cn_image_0000002321379665.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FE9D516C37B5440959377E72DAA8DE0F3DCDF9D66DCD080E7F9883BC40EBB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PF2rI0r8R0qQrj45c-42xg/zh-cn_image_0000002321379665.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=10E3FC0928381E982CFB53E92FB943F2BFB4208C2968033B5428927040FBEE69)
 
 8、如果您选择"退订挽留促销"的时候，则会进入以下弹窗，请点击"设置订阅优惠"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/EgumRr7_RE2bSlTJXd2QYQ/zh-cn_image_0000002286820198.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5253CBB112BD8C6D0BD1FABF501E319EF020C5101771EB791BAC70D643E632F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/EgumRr7_RE2bSlTJXd2QYQ/zh-cn_image_0000002286820198.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26CC307BFA058E5301A0AC7F75CC49733627B771C46B4A3771C40BB09039ECA)
 > 注意
 >
 > 退订用户需满足如下条件：
@@ -168,7 +168,7 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
 9、点击"设置订阅优惠"按钮，设置促销活动名称、两次优惠价的间隔时间、促销价活动开始/结束时间、参与促销活动的国家/地区、促销活动类型、促销价格，完成后请点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DXYLE4i6RVqukZyKfVL-QQ/zh-cn_image_0000002286763478.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4FA32010E0B2A179E0FE6F4A645561F632BC906849D3DD1E824FDB588007B52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DXYLE4i6RVqukZyKfVL-QQ/zh-cn_image_0000002286763478.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D2A3F537D3AB197BC98A49CA57D7E7F4891A3310998E8F979D65230CF1D1718)
 > 说明
 >
 > 两次优惠价的间隔时间：退订挽留优惠价的间隔时间从用户优惠价结束时间起算，以查询返回的到期时间为准。可以选择0-12个月的任意值。如选择0，表示无间隔周期，用户退订时即展示该优惠；时间选项支持选择0-12个月的任意值，不受商品续期周期影响。
@@ -180,7 +180,7 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
 10、设置完成后，如您需要管理退订挽留，在活动列表页，可以查看和编辑"退订挽留间隔时间"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6IaRm6fTQTuhTLdx_hh8aA/zh-cn_image_0000002321252745.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED56D277DFAE872018DC832E6874D7C6E3C87ABA377147E1835E512AE66291B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6IaRm6fTQTuhTLdx_hh8aA/zh-cn_image_0000002321252745.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=52CCFC52563F6F62F961522805F9018FFFAEC523DD8309A470AAA946424EA8D0)
 
 ## 配置挽留消息
 
@@ -191,15 +191,15 @@ D. 用户选择享受优惠功能，是在原有的同一订阅关系、同一�
 
 1、选择"商品管理>订阅功能设置"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vw4jIXs_RquCIt01wMrVvg/zh-cn_image_0000002623665467.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE431267B4CC480EBF0E6E77E911672055C0F8E0D032AEF04BD8A6311C77C608)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vw4jIXs_RquCIt01wMrVvg/zh-cn_image_0000002623665467.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AA91147A27421AD185FA9D288B73FB319272A591750CDC8CD150EF3D657082D)
 
 2、点击"添加挽留消息"填写您的挽留消息详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QsmnP6U9Sy6oOw4MDVx5dg/zh-cn_image_0000002623505625.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3633F17D6735D8D124E14B81385F1BE2070FEC0336C362F77556040EE1EA6F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QsmnP6U9Sy6oOw4MDVx5dg/zh-cn_image_0000002623505625.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E306AAC98EB8E23CB563A62DE3B15CCDAAD4E16DA49C437F3078DC4F715D8D2E)
 
 3、返回"商品管理"，选择您要配置挽留消息的商品，选择"编辑"，在页面底部选择退订挽留消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/nEB0UukjQKeodxgr801ReA/zh-cn_image_0000002593066102.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=13A0521090173F404F269779AC908B35F04DE0B2F34315A448DFD13123B0D27E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/nEB0UukjQKeodxgr801ReA/zh-cn_image_0000002593066102.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E79E523D0877F4FDEEB2FB1EBDA28ABDC2276794C795DE279F31AC77A9C1C0)
 
 4、提交审核。
 

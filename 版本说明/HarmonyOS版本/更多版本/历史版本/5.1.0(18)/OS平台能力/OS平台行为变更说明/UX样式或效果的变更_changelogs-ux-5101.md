@@ -17,7 +17,7 @@
 
 变更后：ButtonOptions中type的默认值为ButtonType.ROUNDED_RECTANGLE。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RvFNrOa7RruDd_fNHcfluQ/zh-cn_image_0000002295507629.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=646551B63B3148B5031494C2A3E04E7B029F8960242A172595B2AD4D072A7885 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RvFNrOa7RruDd_fNHcfluQ/zh-cn_image_0000002295507629.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7755B7B6B1A503EE600F0C54245C86BE0F9FE2250EA3C6A5A47D2879ED58F9 "点击放大")
 
 **起始API Level**
 
@@ -76,7 +76,7 @@ struct ButtonExample {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SO9k6wcpQquiojDsgHsMeg/zh-cn_image_0000002295394577.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF925E8F37CBABCABFEFBF19470611D2EE1B2B629B4028C2FE2C33473478001)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W3gUUpJITHisvU3ikqs_ug/zh-cn_image_0000002260714472.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B0ED09037A966DEFCF6E7F65B29B40CF2A5C8A91A780AC56FFEA38BC675782)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SO9k6wcpQquiojDsgHsMeg/zh-cn_image_0000002295394577.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B6F63ADB97941322AA543A338D321E7597AAB2D78EA526FCF08E81225E3F2B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W3gUUpJITHisvU3ikqs_ug/zh-cn_image_0000002260714472.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AD84C7AC0460F1406629CE89A28426228C245EED84C95FBBAD1F59BC6348FDC)|
 
 **起始API Level**
 
@@ -112,7 +112,7 @@ UX规格变更。
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/JRL9hIR6QpixdZkWMEWGbA/zh-cn_image_0000002260714476.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=98ADD384479FF7B08FAC1CE773713DCA70FA22FF41326143F07B99E3704D7BA9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dLxXsP9hTZS99Y92vrYErg/zh-cn_image_0000002260817554.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=66E6A633545F1A61913DD5D3DF8AAB4E48BCED7254D62EBAD826F823123F83E8)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/JRL9hIR6QpixdZkWMEWGbA/zh-cn_image_0000002260714476.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D9E036D1856D452FEF43C7E96F6B80739C3F3356E0EC6C0D41B808618ECA6D8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dLxXsP9hTZS99Y92vrYErg/zh-cn_image_0000002260817554.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C35CF400D34B9D1D36E5B91A33A49A8AD7408C182170CDCE4210B2790974C3)|
 
 场景2：横屏下，状态栏不隐藏时，半模态底部样式最大高度也需要避让状态栏安全区。
 
@@ -121,7 +121,7 @@ UX规格变更。
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OyFPHbgOQwWbWepnwhypEA/zh-cn_image_0000002295507637.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87595417E8346905D67746629FBA144560A1B89AC6CC242A32AFA41C2C0DDF8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/1M1Q2wuiR_qN2M8nyMloYw/zh-cn_image_0000002295394585.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7566C29F3C1AF781BA6476F7470A01DEE9433823B42457BF9E05A030D6EDCDB8)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OyFPHbgOQwWbWepnwhypEA/zh-cn_image_0000002295507637.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A9312E929483CE189BD3CFC924BF7F87D612E56ABC412A249CDDDDA7280E0E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/1M1Q2wuiR_qN2M8nyMloYw/zh-cn_image_0000002295394585.jpg?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7199F6FA2B2F4E511048DD826AF683F4B7A720E8B443D94C8B1844DD9488CC4)|
 
 **起始API Level**
 

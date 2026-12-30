@@ -8,7 +8,7 @@
 
 修改 ets_checker.js 文件（文件路径：SDK路径\default\base\ets\build-tools\ets-loader\lib\ets_checker.js），编辑 processBuildHap 函数。
 
-1. 生成 sourceFile，在遍历文件时生成声明文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EwYHpcZ6QRCUKBbLKdyO3Q/zh-cn_image_0000002654797893.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=83FDAE606D0DEA22A7DBFE328C77DB2695AE1027ABFCB5F7BDE4A90AC5BB750F "点击放大")
+1. 生成 sourceFile，在遍历文件时生成声明文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EwYHpcZ6QRCUKBbLKdyO3Q/zh-cn_image_0000002654797893.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC47F127F6D62995176F136D6DB412B133AEA973E86ADAF207BF5F31622AEFEA "点击放大")
 
-2. 修改 getEmitOutput 函数，将其改为 getFileEmitOutput 函数，以获取声明文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ArX8QtT5SPCrxEBh04s0Kw/zh-cn_image_0000002624638440.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB56BBA00297641348949B3E3958E25391A55E9701CCED37B8EB160F95E997D5 "点击放大")
+2. 修改 getEmitOutput 函数，将其改为 getFileEmitOutput 函数，以获取声明文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ArX8QtT5SPCrxEBh04s0Kw/zh-cn_image_0000002624638440.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=44769E4D4E6034CC18DA10A926D778A32F9B4C1C1D74011D904573D695D84DD5 "点击放大")
 

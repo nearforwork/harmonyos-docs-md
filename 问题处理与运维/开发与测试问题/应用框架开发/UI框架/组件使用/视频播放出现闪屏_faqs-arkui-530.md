@@ -4,7 +4,7 @@
 
 当视频播放组件的生命周期开始时，界面短暂闪烁，出现其他视频中不期望出现的颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C111CD9C8C42779527E600B389A9FC98FBDAAAC4F2DBE5B698C3E03C6F25A77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F5599CE3A26392DD5202587778F7918334E2D46AE47FCC973E2F434B64356C "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAD1DF48EF519FE410AE35A922EAD9427421DAED30022149C101D3C943F0BC4 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=61C661404B7B8DB1457BC2A001697EC6814E3FA87B9CEC36471F2C873978E0DF "点击放大")
 
 2. 查看该Video组件的设置，该Video组件未设置previewUri参数显示预览图。
 
@@ -219,5 +219,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDE20BCCA2B130CAF4960CD78DDB08A9273FE94AA9F9B73381971F8E60BB0DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC83C7DC0C9FCDBA2DED13357028C5481DADDC109096B31DC8AA8D5D5E772F0 "点击放大")
 

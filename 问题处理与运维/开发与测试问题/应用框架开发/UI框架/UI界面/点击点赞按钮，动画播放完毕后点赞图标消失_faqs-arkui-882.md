@@ -11,9 +11,9 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing的UIViewer工具分别检查点赞按钮正常显示时和消失时的UI结构。确认点赞图标是Image组件，在点赞动画播放完毕后页面上没有Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xQS6x9rcRHiZKuDTKsBjeA/zh-cn_image_0000002628559542.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD99399CF15FD73908A4B2E82FABCC6FBA14429EEF258BE98867DE21D03091D "点击放大")
+1. 使用DevEco Testing的UIViewer工具分别检查点赞按钮正常显示时和消失时的UI结构。确认点赞图标是Image组件，在点赞动画播放完毕后页面上没有Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xQS6x9rcRHiZKuDTKsBjeA/zh-cn_image_0000002628559542.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=456F74D13897508C8CBB5842F3E10CC60308551B349801840773D829A6597F4F "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/czbMNIMITqGK9HS8QeYrdQ/zh-cn_image_0000002658918853.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB6AF1272744768999CCCBB7D530CE906BF7455561163DB1A6CAC5CE4196458D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/czbMNIMITqGK9HS8QeYrdQ/zh-cn_image_0000002658918853.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF65136DF6A4E287505AC31C9ED50B67BD63AB1D60BF1702906F321948B4E94 "点击放大")
 2. 排查代码中点赞图片的显隐逻辑。点赞图片使用的Image组件通过if/else条件渲染，当变量满足条件时才会正常显示，点赞/取消点赞动画播放完毕后并未修改变量的值，Image组件没有正常渲染。
 
    ```ts

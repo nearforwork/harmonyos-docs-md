@@ -4,13 +4,13 @@
 
 使用远程配置的国家地区条件和设备语言条件，设定在不同的国家地区分配不同的参数值，从而呈现不同的促销内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/c85PK_oCTx2WRbuf0ZdFaA/zh-cn_image_0000002718929980.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F889E63D33B2BE617FF9FCAB5E3D97639C89B30204BEC1947A3F028582B182FB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/c85PK_oCTx2WRbuf0ZdFaA/zh-cn_image_0000002718929980.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BDFA131D47E5705B57E044FCDE4CBE74A8E6E6F7D15B9C5C1238FF674869A8 "点击放大")
 
 ## 特定主题特定时间配置
 
 使用远程配置的时间条件，设定应用不同的颜色、图片素材，配合经常变化的特定主题。比如下图中毕业季这个特殊的时间段，配置一些相关的内容以吸引用户购买。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7lzwZ-2STNS4Eze1nVMnuQ/zh-cn_image_0000002748529807.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=55483A46F8DE3F02E1D6BBCF6242E357F3620DBDC20964309F60D8A26AC274CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7lzwZ-2STNS4Eze1nVMnuQ/zh-cn_image_0000002748529807.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F920B27D905FE3DECB7CD3B577F67BF57340404A98D04577A4B7A6F48FE9A48E "点击放大")
 
 ## 按百分比发布新功能
 

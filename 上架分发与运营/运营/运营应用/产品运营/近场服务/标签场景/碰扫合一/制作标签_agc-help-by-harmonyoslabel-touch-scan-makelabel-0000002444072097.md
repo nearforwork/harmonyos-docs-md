@@ -8,11 +8,11 @@
 
 ### 获取NFC标签数据
 
-1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰扫合一标签点击 "查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/XWgAKZysTlOSSMVl4g9P0w/zh-cn_image_0000002748609173.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59E8FDA5C8B5AA0B4219119DFBBCAB119B5EF20660628A82FB0400228D5A2C6)
+1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰扫合一标签点击 "查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/XWgAKZysTlOSSMVl4g9P0w/zh-cn_image_0000002748609173.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B8F64B15C656215E29039A6242C718FD11E49ED633E59532E71E28D8D19BEB)
 
-2. 进入"标签详情"页面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/1qx3-J4SQVS5rPMmf2WLQg/zh-cn_image_0000002748529093.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=06DCCEAF4B02AC07970D8B3CF1072276D03E5298591904FD3C03D729081C7C64)，获取NFC标签数据。
+2. 进入"标签详情"页面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/1qx3-J4SQVS5rPMmf2WLQg/zh-cn_image_0000002748529093.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E4950BB0A0E5E42B6961D52373DBB1DEA4E05C470D7AC49A3A81C07FE82ABB)，获取NFC标签数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WE-Y3mqIR7q2_QI8faaq-A/zh-cn_image_0000002719089194.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CCB0F3E006D05F754ACC334D57C6A50F822EE9D95EAF82747E39AF55ED80FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WE-Y3mqIR7q2_QI8faaq-A/zh-cn_image_0000002719089194.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=24159EB0B05A28A4CD3C966AE41B57C17FC9F00415EF502652C1D7164388FBE4)
 
 ### 烧录NFC标签
 
@@ -38,18 +38,18 @@
       * 标签内容：填入NFC标签数据。
       * 自定义Uri、额外包名：若需兼容其他自定义软件包，可配置自定义Uri及额外包名。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bHNgYNjMT6qE3oKANKZDww/zh-cn_image_0000002719089192.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B21E1921387227363B69DA08183AACFCCA944C0F46A244DF7D73417D279BF3)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bHNgYNjMT6qE3oKANKZDww/zh-cn_image_0000002719089192.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=71278137C7B07DF6325D1FC34123F6AC0583A29EA3E2C8B572E63FDF45D34A0F)
    2. 将标签物料贴近手机NFC感应区域，点击"写入标签"，等待提示"已成功写入标签"即可使用HarmonyOS 5设备验证碰一碰体验。
 
 ## HarmonyOS标签数据下载及设计
 
 下载"HarmonyOS标签"，并结合使用场景将HarmonyOS标签图案与碰一碰物料进行结合设计。
 
-1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰扫合一标签点击"查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/u3SQiHmWQtmZybDEORoukw/zh-cn_image_0000002748529095.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=71CDECF05B023EF11A996E83701FA31434A5387AF19AA34895CB1A279197E16A)
+1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰扫合一标签点击"查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/u3SQiHmWQtmZybDEORoukw/zh-cn_image_0000002748529095.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB518AE196B06A4B3100FC1B77D0B727629E911B62BF63506E3EEEAA579CF27B)
 
 2. 进入"标签详情"页面，点击"下载"按钮，可获取HarmonyOS标签的高清图案，并将HarmonyOS标签图案与碰一碰物料进行结合设计。 说明
    >
    > 请确保图案直径不小于37mm，以获得良好的扫一扫体验。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/364iYWaCSHikmIjJ5nMPFQ/zh-cn_image_0000002718929272.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B0A81E1BA8A7C1009C5726E6278DD2D9D64C23AEB906120731980E0D758862)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/364iYWaCSHikmIjJ5nMPFQ/zh-cn_image_0000002718929272.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7184B05722D5A76BD49B3A7072C9697A3BF66DD82D5ADE0DAF3DD3CBEE2AC02)
 

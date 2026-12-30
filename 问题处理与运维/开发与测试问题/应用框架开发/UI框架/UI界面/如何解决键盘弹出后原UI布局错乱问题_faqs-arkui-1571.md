@@ -6,7 +6,7 @@
 
 左图为初始状态，右图为错乱的场景：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/k5wNadYGSEy3ZO4GGz5cTw/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4421DC6DF23E7B49D1274043A5A0CDCB3EAA1057E3840FF6AE7A929AF66485B "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hXVqWxXGSC6pt2hIQ_MipQ/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B44B234D5F9327BB4FF4617B8D643ABD016F7BE8A7C2B8F3A68A217AB5DDF53 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/k5wNadYGSEy3ZO4GGz5cTw/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07F1DB0930880E3F2FD1A373472D9DD28DA7A197BC7B8E486F506E5F9CF36B7 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hXVqWxXGSC6pt2hIQ_MipQ/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9A50E10736C68A88D3FB43D32EC94FBC088F13ABA7B65F3899D066E6FC1760 "单击放大")
 
 ## 背景知识
 
@@ -23,7 +23,7 @@
 
   效果如下：顶部自定义组件未被顶出屏幕，底部TextArea和其他组件被键盘顶起，List组件高度被压缩。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/e3Kq5WWYQsaz0Qnv9u8bxA/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=6365B1AE2E8A881510CCB62C437E7D06F2F2FCC22F31ED87563DC4136BB9C160 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/e3Kq5WWYQsaz0Qnv9u8bxA/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6BC1B4C7B093BF7AC0A1937F0217C19D324F3E14FA8444E7C3FC30FEDADC56 "单击放大")
 * 场景二：键盘弹出时控制组件是否避让。 当不需要被顶起的组件被键盘顶起时，可通过expandSafeArea使该组件不避让键盘。需要注意，在KeyboardAvoidMode.RESIZE模式下，expandSafeArea属性不生效。
 
   expandSafeArea意为扩大安全区域，type为SafeAreaType.KEYBOARD时，扩展TOP、BOTTOM区域，即该组件可以渲染到键盘的上下区域，此时该组件不避让键盘。
@@ -34,10 +34,10 @@
 
   右图中，List设置了键盘避让，此时最下方的TextInput组件输入时，该输入组件被键盘遮挡。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UhDQVMKdT3G-X31LKkkxqw/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD177652323163A103DB6D8C5F25FB3124B4610B79EC820F9A1993CAC9CB377 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/c2pR61ANTnWuscrk_06vWQ/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D869E5F584AB472803AC335EBC960EEC94FA649893141FB7A773AEC23DD75892 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UhDQVMKdT3G-X31LKkkxqw/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=499C19FC8F77B744388357A86D711BC9A6C45F63425A4F91BF6CEBA26817B233 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/c2pR61ANTnWuscrk_06vWQ/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B68592A7EFC3E06A184871729BC731FC9E886DF1339E2FD7118E151A7823F13 "单击放大")
 * 场景三：通过监听键盘高度或安全区域高度变化，自定义处理UI布局。 自定义处理UI布局时，注意容器组件的高度是否为固定高度，推荐使用layoutWeight属性自适应容器或组件高度。当页面释放时，注意关闭键盘事件监听。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qnAWXteNQJK_z4f6w_8APg/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99298780B46D1193878CF895827D5237DC026BD06D7BC1A7BCD7931CE12BF03 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qnAWXteNQJK_z4f6w_8APg/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=E872942B1D72F692A5CEF1567E8AA04F2F4BBA2A8655118B0E7151FED21534A2 "单击放大")
 
 完整示例代码如下：
 

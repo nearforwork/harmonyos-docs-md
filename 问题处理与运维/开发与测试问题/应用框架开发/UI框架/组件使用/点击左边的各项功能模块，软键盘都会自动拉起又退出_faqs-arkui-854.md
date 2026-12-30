@@ -4,7 +4,7 @@
 
 应用内某tab页面，点击左边的各项功能模块tab，右边会跳转对应的页面，软键盘都会自动拉起又退出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mosx7Tr8SgC-3gBzNEeAEA/zh-cn_image_0000002628398644.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B101E4A2724B0169BA4EEBC75B2812AD19E71F6F4E847F3E84109525C8231A15 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mosx7Tr8SgC-3gBzNEeAEA/zh-cn_image_0000002628398644.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF18EF0413D9472FE2EBE77687AE392D2F0254917E4380E5FEA6E839D85C646 "点击放大")
 
 ## 背景知识
 

@@ -10,11 +10,11 @@ DevEco Testing的[实用工具](https://developer.huawei.com/consumer/cn/doc/har
 
 ## 问题定位
 
-1. 连接设备，执行"hdc shell param set persist.ace.testmode.enabled 1"命令是否success。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/wCiNBpx6SL-MqNN5nxhfFg/zh-cn_image_0000002658803453.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D37ACF9C0C78F8922EE497B79DEE1740FC7D88CD2508B5552E18366D91A28E4)
+1. 连接设备，执行"hdc shell param set persist.ace.testmode.enabled 1"命令是否success。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/wCiNBpx6SL-MqNN5nxhfFg/zh-cn_image_0000002658803453.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=199558CCE3B4D6AD65D8EEE69FE380351393110EA2D36DB7DF5D7221856FD5D9)
 
-2. 执行"hdc shell pidof uitest"命令，查看是否存在被占用的线程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/wvfSpwOSTqqZPqPazBz_fg/zh-cn_image_0000002628404190.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FF9E549F1BC4A175BACBA026736B0EC9C310B78A032830E9F27684DA528A49)
+2. 执行"hdc shell pidof uitest"命令，查看是否存在被占用的线程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/wvfSpwOSTqqZPqPazBz_fg/zh-cn_image_0000002628404190.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=369BC7F5D9E60AF7802AB7A3AE6EDA403289EB54C31C1237621ED8C640A6A152)
 
-3. 执行"hdc shell uitest start-daemon singleness"命令，检查是否有信息打印。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oEwGTrZ5R_29BvoKT2z2gQ/zh-cn_image_0000002628564092.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=679504D04CB568E0EE47DC4DFD5CC6223241BBF7A7A9CA499389EA9AA431D4BE)
+3. 执行"hdc shell uitest start-daemon singleness"命令，检查是否有信息打印。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oEwGTrZ5R_29BvoKT2z2gQ/zh-cn_image_0000002628564092.png?HW-CC-KV=V1&HW-CC-Date=20261230T011926Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E76AD0C4F607DDED251F76039E8FFAF28B44A117DEC625779A58EB7EA1D30C5)
 
 ## 分析结论
 

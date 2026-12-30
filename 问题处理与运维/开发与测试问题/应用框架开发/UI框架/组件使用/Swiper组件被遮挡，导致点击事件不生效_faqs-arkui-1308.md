@@ -69,7 +69,7 @@ struct Index {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/4W-hubUsQ2WDPCpV3uZyVA/zh-cn_image_0000002658958241.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81E54F80CCB128F303B72C4C237AE82DB950614E42983FC53402807225C98C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/4W-hubUsQ2WDPCpV3uZyVA/zh-cn_image_0000002658958241.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F9783262BF50F5C65DC4B179AF47B51C8A29487A8E601085FB6A3EDFF5C067 "点击放大")
 
 ## 背景知识
 
@@ -168,7 +168,7 @@ Column组件遮挡Swiper组件，导致Swiper组件无法响应点击事件。
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/I42dIuU7Q3qemPOLWTEYHw/zh-cn_image_0000002658838293.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=5910A68D7130236E5A4ED65788D9EE19D9CD9FED6E0D03EA53C237EA27BE5267 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/I42dIuU7Q3qemPOLWTEYHw/zh-cn_image_0000002658838293.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2785EE5E782CA979D01F48F7C62390E3A8CD47F9E4F59C3347260877BF6FF8AB "点击放大")
 * **方案二** ：调整页面UI布局，使得Swiper组件上方无任何组件遮挡。
 
   ```ts
@@ -252,5 +252,5 @@ Column组件遮挡Swiper组件，导致Swiper组件无法响应点击事件。
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KwKy4nR4Q4yDPlNLIJ6AhA/zh-cn_image_0000002628599024.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=349B083496BDD25A6A25FBFCF8537D77BF136C9CF04960FA248BAFDB29602405 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KwKy4nR4Q4yDPlNLIJ6AhA/zh-cn_image_0000002628599024.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC904DEC99CF9673DB2DB712DFA74B09C80C4F899ED9D23E904BE0305731529 "点击放大")
 

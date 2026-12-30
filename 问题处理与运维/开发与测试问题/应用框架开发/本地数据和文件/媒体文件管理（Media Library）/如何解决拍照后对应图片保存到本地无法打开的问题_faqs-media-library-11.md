@@ -4,7 +4,7 @@
 
 拍照后，获取到图片uri，保存到本地后再去读取该文件，无法打开。用Device File Browser导出保存的文件，提示已损坏，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vq0rkgZlQ3-m-PaxZ4oUdA/zh-cn_image_0000002659138383.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBDCAB14DBC315DD752EC95CB99049F5309FA88DDAC91D6C6E9FCEA5023404A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vq0rkgZlQ3-m-PaxZ4oUdA/zh-cn_image_0000002659138383.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6804A874933FE1277A1ED12D4D33BCC500A02A44C2FD85AF1041B05DF4B8ABAB "点击放大")
 
 ```screen
 @Entry
@@ -175,5 +175,5 @@ struct ImagePickerPage {
 
 用Device File Browser导出保存的文件，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/QRmcmI0iQJW6ppj0_G6_TA/zh-cn_image_0000002629059032.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F757A15748666099EC8AD6EB5289D2EC8425455AB988305A2FA3C4132620E6CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/QRmcmI0iQJW6ppj0_G6_TA/zh-cn_image_0000002629059032.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EEB30BB89EE95194A715AAB30FE7C78DA104B2EAB16EF1248268D175A48F552 "点击放大")
 

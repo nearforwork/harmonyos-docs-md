@@ -10,7 +10,7 @@
 
 5. 您也可以点击"编辑"，进入要提交的数字商品详情页，点按右上方的"提交审核"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/tBnc5bECSNiUQXFukUtT9w/zh-cn_image_0000002765483647.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C25F81EED1B3AACCC54BCA10E178AF0995AF0DE2E573C30AEE6069124B4F07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/tBnc5bECSNiUQXFukUtT9w/zh-cn_image_0000002765483647.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCAE58E022A7DACE091064027A8EF20FDC17AF15B477E0FEC812FCC7F24F00B4)
 
 > 说明
 >
@@ -25,5 +25,5 @@
 
 4. 在右侧商品列表页，找到要提交的数字商品，勾选要提交审核的数字商品，点击"批量操作>提交审核"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/abFN2xnTQNm1GE8AUzdXQw/zh-cn_image_0000002735964204.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=231BF4BFC0A910FB505B10DC5A06196546D65D07E4758E497AC6B01AAE362DDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/abFN2xnTQNm1GE8AUzdXQw/zh-cn_image_0000002735964204.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E221458E0034C6E30439F188126870FDA1025E41091843B1493BBEE0B651F407)
 

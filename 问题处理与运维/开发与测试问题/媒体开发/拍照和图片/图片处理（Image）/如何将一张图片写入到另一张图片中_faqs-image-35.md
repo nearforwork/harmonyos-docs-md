@@ -6,7 +6,7 @@
 
 需要写入的图片：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ex7DKFkmTLe9MxTKBzGOEw/zh-cn_image_0000002658791871.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3A27EC1283E7A78DB01C2928538D67C4726EB5C8401A7AA7A9B941F21768EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ex7DKFkmTLe9MxTKBzGOEw/zh-cn_image_0000002658791871.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBBB711D785724D7E46719CD540D9D335C8CFCB29188235B559E16EFBF8A1C8E "点击放大")
 
 ## 背景知识
 

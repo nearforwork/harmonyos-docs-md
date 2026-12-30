@@ -191,7 +191,7 @@ Text里面的某个Span想设置一个渐变背景色，发现不生效，实现
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3tPt7A6tTnKK9qoq3fWI5g/zh-cn_image_0000002658962961.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C571321503FA75C1C07C2FDACBCE4F96770D1280B14D0DCDF499D28664DCEC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3tPt7A6tTnKK9qoq3fWI5g/zh-cn_image_0000002658962961.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D48787B1053CB98BD2F6D19121237DE6516AFC052F269F35FCFEEE8D07FE2B4 "点击放大")
 * **方案二** ：可直接采用Text组件代替Span组件，实现渐变背景色设置。
 
   ```ts
@@ -230,7 +230,7 @@ Text里面的某个Span想设置一个渐变背景色，发现不生效，实现
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/blwqRjukSwGcMhLNWOqurQ/zh-cn_image_0000002628603746.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C1C97BE35EA4535F24260B9EBF5B7926B90A4469E9442F86F94C2D53F33D9C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/blwqRjukSwGcMhLNWOqurQ/zh-cn_image_0000002628603746.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAACED97D3DEDD83E85AA3043C10BB2D32837DA8D050B3BE3861C34D61C7159 "点击放大")
 * **方案三** ：将文本绘制成图片显示。
 
   通过drawing绘制出一张包含文字的渐变背景的图片，使用[ImageSpan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-imagespan)或者属性字符串的[ImageAttachment](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-styled-string#imageattachment)显示文字图片。
@@ -331,7 +331,7 @@ Text里面的某个Span想设置一个渐变背景色，发现不生效，实现
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/nqQc_TBLQ3aaf5TgZ1bQ2A/zh-cn_image_0000002658843013.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=63CBA048AC753DA13662C1FD0970794C530AFB1CD9B178B6F5D8F4B17FCAFA99 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/nqQc_TBLQ3aaf5TgZ1bQ2A/zh-cn_image_0000002658843013.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC8967397A73E2C6830B692EC3E5A777BC2A3A1E25F2B5DF6FDC9E9E559DA17 "点击放大")
 
 ## 总结
 

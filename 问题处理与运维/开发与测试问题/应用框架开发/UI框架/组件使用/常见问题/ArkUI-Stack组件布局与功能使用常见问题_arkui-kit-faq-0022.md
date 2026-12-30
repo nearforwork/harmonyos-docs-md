@@ -55,7 +55,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iHuhTY0SRAa_Al_jneIfiQ/zh-cn_image_0000002772420276.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=7535B024EF39863AE091D48040CA57C34EF771080A89041E9810A2011C4D13A3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iHuhTY0SRAa_Al_jneIfiQ/zh-cn_image_0000002772420276.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6253908777D47AF0EBEE1DF6FF3CA2E4083721AF172E128E046F908985B9D869 "点击放大")
 * 方案二：需要精确地控制单个子组件的位置，可以使用[offset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-shape#offset)和[position](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#position)去做具体的调整。其中，offset控制子组件相对于自身原始位置的偏移，position控制子组件在父组件中的绝对位置。
 
   例如，通过position调整单个子组件至垂直方向底部，水平方向居中（alignContent参数可以使所有子组件在此处进行重叠，但无法指定单个子组件的位置）。
@@ -88,7 +88,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qcdq9Yb4SweJv0o9z6RwKg/zh-cn_image_0000002801660881.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=7729E16B872BD01D7985BFB9A10FD7DC8E5A7AEA63E34498A15301D4F4491157 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qcdq9Yb4SweJv0o9z6RwKg/zh-cn_image_0000002801660881.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA76A780012114B354335AEE83E0A1D1568A1D04F9B0D07638B9580C7CAFCBE5 "点击放大")
 
   **Q：在Stack中，如果有两个兄弟组件，组件A被组件B覆盖，用户点击组件B时，是否可以将点击事件透传给组件A，触发组件A的onClick回调，而不触发组件B的onClick回调？**
 
@@ -257,7 +257,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/GRgQWtW4S96tKGnpF62YjQ/zh-cn_image_0000002772422834.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=125523A84573D3574EDBC41463786198ABC512DEA4A83ABC95120B72E09345BD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/GRgQWtW4S96tKGnpF62YjQ/zh-cn_image_0000002772422834.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E730533B05C782F31A2238477B886CA354DE14EE1878CF996887E37B5B90737 "点击放大")
 * 左右堆叠实现。 和上下堆叠实现类似，只需微调SwiperStackComponent代码即可。
 
   1. 将内层Stack在Y方向上的偏移改为X方向上的偏移：
@@ -294,7 +294,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ZsC9w8GISka5Dn6jLD8CLg/zh-cn_image_0000002801664601.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=20555EA9C71DD90B62C36ABF08E46EF3E8913E4FF5B91DB3A0333CF403917399 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ZsC9w8GISka5Dn6jLD8CLg/zh-cn_image_0000002801664601.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=316ED4AB5FE66F91D079C8CD3C4F07204ECAD12FB3993AF5B3BBC6105B4C04D4 "点击放大")
      > 说明
      >
      > 堆叠方向的偏移量可根据需求，通过修改自定义组件SwiperStackComponent的getImgCoefficients函数和getOffSet函数来调整。

@@ -107,7 +107,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Glu-ozLlRpSwf0rxokiNcA/zh-cn_image_0000002628399754.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DBFCEFDB755454AFB14FD85A24BD8CF2240A94EEBCA55FE8C2324BBF15325EB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Glu-ozLlRpSwf0rxokiNcA/zh-cn_image_0000002628399754.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A242625673EF84386A58F50ED5D151BEBB170E09FE788604174BF8E812085B "点击放大")
 2. 当存在两个或两个以上的参数时，按值传递UI不会刷新。即使通过对象字面量形式传递，值的改变也不会触发UI刷新。所以通常将多个需要传递的参数封装成一个对象，同时保证只传递这一个对象，UI可正常刷新。 Builder代码示例如下：
 
    ```screen
@@ -212,5 +212,5 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ewhlqDjURdWTZo-HWlJIqg/zh-cn_image_0000002658799023.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4467115717E942F625C7222479AD4BAED9CFA65D993D2E6F54718CB814F41CEC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ewhlqDjURdWTZo-HWlJIqg/zh-cn_image_0000002658799023.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9996382F228DE5B3CE8E3B44A057C9B0BB5E259F6BCC226B5CA7A3B2A090C73B "点击放大")
 

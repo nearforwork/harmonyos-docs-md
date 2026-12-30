@@ -64,7 +64,7 @@ struct Index {
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/YYCo0rW7QXeSLTrVtJ4JgQ/zh-cn_image_0000002802039471.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E81A2A578DEF3D85D56B0CCBD1CF74C6553BC12FE04E414DCC00BAE6923D37E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/YYCo0rW7QXeSLTrVtJ4JgQ/zh-cn_image_0000002802039471.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13A10472E968D2341922C2218DE839FA17518CF61A9C89257DA97F817B9096D "点击放大")
 
 ## 定位过程
 
@@ -159,5 +159,5 @@ struct HitTestModeTouchIDemo {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XoRR1r5RQIeiri_eHnUFsQ/zh-cn_image_0000002772839716.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=03271E551A7379953D978951E717F7DCADFBF3C28A23AC9FDB0A86030C2CC978 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XoRR1r5RQIeiri_eHnUFsQ/zh-cn_image_0000002772839716.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC08A6C08A45597BA7C1AF795026147FE57D72E0F4327779DDEF7BE63768CED "点击放大")
 

@@ -62,11 +62,11 @@ class AcquireModel {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/lrSgaD7LRiyvJNj1uT02dA/zh-cn_image_0000002658917111.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DBBC241A5C94F918173930AAAF5B5960196AF2ABE31349A93F019ECC8136140 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/lrSgaD7LRiyvJNj1uT02dA/zh-cn_image_0000002658917111.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DD324D1B52357A1BF81786221E6497514040ED8878737CF9ABA76BF1B3CDCE "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yvU7Dbc-QzGHo8OX09jtxA/zh-cn_image_0000002628397890.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=657F6462742A78B1BA2CFE28FFFCF81C551B8506EEC18528C0F25F989B261EB5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yvU7Dbc-QzGHo8OX09jtxA/zh-cn_image_0000002628397890.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D86574463AD03EDD552FB6757B77FBB8AE37EA2658AED86D9D2368D581AA5E4 "点击放大")
 
 ## 背景知识
 

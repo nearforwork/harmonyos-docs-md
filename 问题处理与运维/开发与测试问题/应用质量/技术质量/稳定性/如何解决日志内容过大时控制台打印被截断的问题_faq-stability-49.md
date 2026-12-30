@@ -4,7 +4,7 @@
 
 控制台日志输出内容被截断，后半部分无法打印。以下文日志为例（单个文本16个字符，一共拼接500次，累计8000字符），使用hilog进行打印时截断（只打印到第233次）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0hS4vdh_RCS_ldDluHVq5A/zh-cn_image_0000002689423443.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEBF1A052FDB7DA94B897E650BF070F1BF1BE11299C4D401698E86646A1DA461 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0hS4vdh_RCS_ldDluHVq5A/zh-cn_image_0000002689423443.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0302DCBF7BA2C7FAF61ECFE6249DB1281CBEEB2965C5044555CB5B383E7AC5AB "点击放大")
 
 ## 背景知识
 
@@ -89,5 +89,5 @@ struct LongLogPrint {
 
 修改后日志能打印完整：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/FFAPgResQAqAvIHyVBMhaQ/zh-cn_image_0000002659467164.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3313205D2041FE0D38AFF7A2523356BD480D0F5591D76965CF1CE359923DC4E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/FFAPgResQAqAvIHyVBMhaQ/zh-cn_image_0000002659467164.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66EF1E77E58BB5CBBCE0D73225B4A026BD7BE16E5E10CA76F22FF3C320A5F79 "点击放大")
 

@@ -11,17 +11,17 @@
 
 ## 问题定位
 
-1. 使用ArkUI Inspector抓取图片验证码页面，发现该页面为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/abLPh564ROij5uJ5ONc9lw/zh-cn_image_0000002658794565.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC809986AF3027CA509C719BFD7FC8BB85FEF29FEAF2B4E86A75C3FBE3A5CD49 "点击放大")
+1. 使用ArkUI Inspector抓取图片验证码页面，发现该页面为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/abLPh564ROij5uJ5ONc9lw/zh-cn_image_0000002658794565.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F66A28F922AA5198DE1EECD21356376FD114E5688032068B5B8DE74EEDBB13C "点击放大")
 
-2. 使用DevTools录制图片验证码验证过程，在搜索框中输入touchend找到手指从屏幕移开的时间点为03.270左右，查看该时间点后未发现有较长耗时的网络请求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lX4YRU22SuO9QaNiPbFkuA/zh-cn_image_0000002628555200.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDA53171734ADA5AF4D30B44BE254BAD0B3D49100BDB86D36A53C71F420BF2C "点击放大")
+2. 使用DevTools录制图片验证码验证过程，在搜索框中输入touchend找到手指从屏幕移开的时间点为03.270左右，查看该时间点后未发现有较长耗时的网络请求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lX4YRU22SuO9QaNiPbFkuA/zh-cn_image_0000002628555200.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB054A860B25F4A5FF89CE55DBD4C5DEAEDFD3D038963F582D4980B278B68A1 "点击放大")
 
-3. 排查图片验证码开始消失之前网页执行的任务，发现在05.049时间点有触发计时器，推测是在执行安全验证时有延迟操作，同时在该时间点附近有进行query（查询）网络请求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/znzyv86QSlSaIHFm6nzdrA/zh-cn_image_0000002658914521.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA688AD59B8D8C59C49E36F90735C830BBC50E1961FB45BD7E5699221DADEC6 "点击放大")
+3. 排查图片验证码开始消失之前网页执行的任务，发现在05.049时间点有触发计时器，推测是在执行安全验证时有延迟操作，同时在该时间点附近有进行query（查询）网络请求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/znzyv86QSlSaIHFm6nzdrA/zh-cn_image_0000002658914521.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6BE1267D3C88BD02373D7DD4A7B8C8C41D5C9E42A94B74BD28430F8C13560E "点击放大")
 
-4. 在搜索框中输入setTimeout，发现在03.548时间有设置超时1.5s的计时器，与上述触发计时器的时间点吻合。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/P9js3XboQN68tlFyOFYcWA/zh-cn_image_0000002628395290.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F9F1C1FBB242D7A510CF43C5A1DDDA87BD3BE09FF8233DA679ED046F8C24FF "点击放大")
+4. 在搜索框中输入setTimeout，发现在03.548时间有设置超时1.5s的计时器，与上述触发计时器的时间点吻合。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/P9js3XboQN68tlFyOFYcWA/zh-cn_image_0000002628395290.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC619CFD77492781D5A2C7E086A6C05294E6A479AA6FCBC793600E0F1A574AF "点击放大")
 
    查看手指离开屏幕到设置计时器的过程，发现有进行网络请求，耗时257ms左右。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/TEZVaO_6SIGMFpy5SpLTpw/zh-cn_image_0000002658794567.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8146783779B8AA6B6BDB72E242F50CB4E41BC22778135CFF6891EF8B7B1DAE0E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/TEZVaO_6SIGMFpy5SpLTpw/zh-cn_image_0000002658794567.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F722173AF7FBA801F1BB208214380C5B9425FFF9E0B48B7F8C37C2414D3268 "点击放大")
 
    综上可知在手指离开屏幕后，应用网页有触发网络请求进行验证，然后延迟1.5s后才隐藏图片验证码，导致验证慢的问题。
 

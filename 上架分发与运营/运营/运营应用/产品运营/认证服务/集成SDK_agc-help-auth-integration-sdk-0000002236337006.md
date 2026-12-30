@@ -30,7 +30,7 @@ md5值：53d14451f0cb3d97a049a6ebc8e84297
    >
    > "AppScope/resources"目录下默认不存在"rawfile"文件夹，需要您手动创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LCvo_c0dR3GBOdEWvt0O9Q/zh-cn_image_0000002748610437.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52FFA1C6E6095C18A4FEC3816FC3541B2111723D175BC221B695196440BD945)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LCvo_c0dR3GBOdEWvt0O9Q/zh-cn_image_0000002748610437.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62E4DDA582B7EEF9D7D6A0AA9B50CA6FC8DD581961D87B7BA2B8C46183122D2)
 
 ## 配置SDK依赖
 
@@ -38,7 +38,7 @@ md5值：53d14451f0cb3d97a049a6ebc8e84297
 
 ### 方式一
 
-1. 打开DevEco Studio应用级（一般为entry）下的"oh-package.json5"文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/uqLbpO8PQW6l1AxGgFIULg/zh-cn_image_0000002748530359.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E8FE6E18F7CEEB2CDD46C57677A35E4C0D899B4CB7978FBCB4A5E06DC3266BB)
+1. 打开DevEco Studio应用级（一般为entry）下的"oh-package.json5"文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/uqLbpO8PQW6l1AxGgFIULg/zh-cn_image_0000002748530359.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FBD3B0291C175D97C49CD972693673C38DEC9E0BB8692F8498C4E11C53D873D)
 
 2. 在"oh-package.json5"文件里面添加认证服务的编译依赖和SDK依赖。
 
@@ -49,13 +49,13 @@ md5值：53d14451f0cb3d97a049a6ebc8e84297
    ```
 
 
-3. 打开修改完的"oh-package.json5"文件，右上方出现"Sync Now"链接，点击"Sync Now"等待同步完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/w2MWWpYqRF2CcaP1n3C-bA/zh-cn_image_0000002718930538.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=13CCF55D5549EF2230043EC08546F943681432DCA9E3D5237BD2D881893F2B75)
+3. 打开修改完的"oh-package.json5"文件，右上方出现"Sync Now"链接，点击"Sync Now"等待同步完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/w2MWWpYqRF2CcaP1n3C-bA/zh-cn_image_0000002718930538.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=09EBAB49600594EEA9D905895B2E540B9B5AD4C0F1B3DF1A6DA547698956BD69)
 
 ### 方式二
 
 1. 打开您的工程，在命令行窗口执行**cd** **entry** 命令，切换到工程的"entry"目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Vt31degOSWihG6PHI2bXwQ/zh-cn_image_0000002748530357.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2C271EBA63A7FEC6F36DC61E9A1E220FDFDF621FE4E4BB706490D45121D0A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Vt31degOSWihG6PHI2bXwQ/zh-cn_image_0000002748530357.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B58D730BF7F08988724866C8AF49D5EF00CCFF9CA8363BF30241EC52EA8C767)
 2. 安装SDK到您的项目中。
 
    ```screen
@@ -101,7 +101,7 @@ md5值：53d14451f0cb3d97a049a6ebc8e84297
 
 如果您在下载配置文件时选择了"不包含密钥"，配置信息中将不包含Client ID和Client Secret，您还需调用HarmonyOS 开发者中心SDK的接口手动将Client ID和Client Secret传给HarmonyOS 开发者中心使用。
 
-1. 在"开发者管理 > ID、证书和Profile > APP ID > 项目管理"页面的"项目"区域获取Client ID和Client Secret。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/qOhkDKuMQVOtWAsC_MOHjg/zh-cn_image_0000002735640818.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B253FB8EF22367AEA9B26194CC433401BBAA6387ED4C2EA023A96C0ACBC74045)
+1. 在"开发者管理 > ID、证书和Profile > APP ID > 项目管理"页面的"项目"区域获取Client ID和Client Secret。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/qOhkDKuMQVOtWAsC_MOHjg/zh-cn_image_0000002735640818.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=94497E3818F241C0311EC99C58AF203475EC121ED4CA86B242D1D2F8E2653CD2)
 
 
 2. 在应用启动调用初始化方法完成后将参数设置给HarmonyOS 开发者中心SDK。
@@ -130,5 +130,5 @@ md5值：53d14451f0cb3d97a049a6ebc8e84297
 
    其中，"XXX"表示认证服务SDK在"oh_modules"文件夹下的路径，例如下图中"oh_modules"和"obfuscation-rules.txt"同在"entry"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/srBJdYLuROm4rKCQfBs7ZQ/zh-cn_image_0000002719090452.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD371E31FDBCA7725430131404A05A2C03A4F881A91595354185E3AD94D0EC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/srBJdYLuROm4rKCQfBs7ZQ/zh-cn_image_0000002719090452.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E886B942D0A96422CA2CF5C564FE5083BD7400926F56B56F6C03D3E6426D057C)
 

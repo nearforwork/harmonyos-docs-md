@@ -34,20 +34,20 @@
 
 以某应用页面切换卡顿为例，相关定位过程如下：
 
-1. 使用DevEco Profiler Frame模板抓取应用页面切换的Trace信息，根据Trace关键字H:ABILITY_OR_PAGE_SWITCH确定页面切换的过程，查看该过程应用主线程Trace信息，发现主线程在该过程并没有多次触发绘制送显，因此推测不是应用主线程卡顿导致的页面切换卡顿，而是Render Service卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rfnIb9rWS1Gsn_8r25A3pA/zh-cn_image_0000002628554944.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A923D1FC8B449778587D256A85D0CD87354E4C5047018D987BD0C1BDDCAE8B "单击放大")
+1. 使用DevEco Profiler Frame模板抓取应用页面切换的Trace信息，根据Trace关键字H:ABILITY_OR_PAGE_SWITCH确定页面切换的过程，查看该过程应用主线程Trace信息，发现主线程在该过程并没有多次触发绘制送显，因此推测不是应用主线程卡顿导致的页面切换卡顿，而是Render Service卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rfnIb9rWS1Gsn_8r25A3pA/zh-cn_image_0000002628554944.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A939D7A4B22AD1A15A7D89BDB893BA13DF725342F634B531B623FE84A13A6934 "单击放大")
 
-2. 查看render_service线程，发现渲染服务线程在接收Vsync信号处理时，长时间处于PostAndWait阶段（175ms左右），在等待RsUniRenderThread子线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1l9pPPQtQ4ecrxEvbAQOUw/zh-cn_image_0000002628395044.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=82935E147347ACFC5C4599B7BE9D2721891F089D835122D9388450450C00DA31 "单击放大")
+2. 查看render_service线程，发现渲染服务线程在接收Vsync信号处理时，长时间处于PostAndWait阶段（175ms左右），在等待RsUniRenderThread子线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1l9pPPQtQ4ecrxEvbAQOUw/zh-cn_image_0000002628395044.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1A3F45A2A81A700F705BBAE17A8F5F0DB686A5343A3FC03126516086E1D2BCE "单击放大")
 
    而RsUniRenderThread子线程在执行绘制时，应用窗口的绘制时长时间处于Running状态，时长达到了179ms，同时有创建8191x7176大小的纹理，推测是页面负载过高，并且与图片有关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YlC1C1AjTMSL4hVMyJ3HMQ/zh-cn_image_0000002658914263.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09827E388D4AA6E6E51A22FD8EC3B9F1AEBE3E28D461F12B7593B0C3996A722 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YlC1C1AjTMSL4hVMyJ3HMQ/zh-cn_image_0000002658914263.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62E2CEA101EF95A67BBD286F98229ED7C9068259C131A00238EFA8D9A92D799 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ii0FfEW9SViboTNo0w9hiA/zh-cn_image_0000002658794311.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3A701FA84068BE55E241B12A88496577A599A352D54BA52A1EDBA6EDACE288 "单击放大")
-3. 使用ArkUI Inspector抓取页面的布局，发现页面层级不深、布局不复杂，Image组件的图片为http图片资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/B5otLW3mSxqK9yptGMX50w/zh-cn_image_0000002628554946.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F98616366676C609222FACB82C76AE1E66E6A8BCE7C8AEA0102C8B05B990404 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ii0FfEW9SViboTNo0w9hiA/zh-cn_image_0000002658794311.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=85AFA10B460B5219F71750AB29579ADB006FBA363693F098FCD053F21E720B4E "单击放大")
+3. 使用ArkUI Inspector抓取页面的布局，发现页面层级不深、布局不复杂，Image组件的图片为http图片资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/B5otLW3mSxqK9yptGMX50w/zh-cn_image_0000002628554946.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B497995D07BF6C182DB1CF8C2F2346EFD9E246CFCAD951C475E7B08B361DAD41 "单击放大")
 
    将图片下载后查看得知该图片的分辨率达到了10800*7176，图片分辨率较大，超出了Image组件DMA策略生效的图片大小范围，在绘制时会出现纹理上传，导致渲染服务绘制耗时，出现卡顿。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3rRYOGUPSJajOy3JWRuC9g/zh-cn_image_0000002628395046.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A928370EBC56F2DE5940982380EC2419DA4A7E3442A2DEE037E53991C969890 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3rRYOGUPSJajOy3JWRuC9g/zh-cn_image_0000002628395046.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1B472EE282183C26858D257966B2DDEF8A327A174E3CA19FB27C5D00C4FED1 "单击放大")
 
 ## 分析结论
 

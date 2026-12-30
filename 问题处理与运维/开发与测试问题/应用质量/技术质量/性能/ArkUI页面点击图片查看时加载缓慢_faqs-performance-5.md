@@ -53,7 +53,7 @@
 
   具体如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kI1STJ0bTgK_PJJTC9dt8g/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB12B6E09C08E62F94D6784C4018C3D88A22BA419B8E75A7F038CC43E8DF316E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kI1STJ0bTgK_PJJTC9dt8g/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=382A21B98A0F66F9BC506D43D69B72C337F78E8DDB0F71B02DB3BC1339873D38)
 
 ## 问题定位
 
@@ -70,20 +70,20 @@
    04-22 15:40:41.757  2443 32558 I C01560/wifi_manager_service/StaStateMachine: SignalPoll,bssid:48:b2:**:**:**:22,ssid:Hua******est,networkId:44,band:2,freq:5805,rssi:-56,noise:-88,chload:866, ...
    ```
 
-2. 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ZfkxH38RTtqp9IZTg6CMwg/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCDE841AB5192E749828BB71382234E464F63741D5C400BEC541C4E9AB9EDC7 "单击放大")
+2. 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ZfkxH38RTtqp9IZTg6CMwg/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E336FF07E2AD8842848B56F3D1B82117070B0BC7AD67E742E08FEBC68180EF05 "单击放大")
 
    由于无法确认何时图片全屏显示完成，使用Ark Inspector查看全屏显示完成后的Image组件，发现该组件Id为5505，在右侧Attributes中的输入框输入src确认图片数据源为网络图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IYpwQBjrRDavufvx_sL1jQ/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1524C67C262A949257D581F8E47208889BD0CF6F9E4E0F3D1BA5B4F452F3CBA5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IYpwQBjrRDavufvx_sL1jQ/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6F683BAD3AC83B77C7FDF9D8A5B6EC427AD32A2ADD26D6D3856033F4494A4F "单击放大")
 
    在Profiler上方搜索框中分别输入type=1和H:OnImageLoadSuccess[self:5505]找到点击图片、图片全屏显示完成的位置，如下图所示，两者时间间隔3.6s，页面切换过程400ms左右，可知点击图片后400ms切换到新页面，过了3.2s后图片才全屏显示完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tJgEaj5zSHuEaZLRPP-vGA/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A25E7E1E97EAC386FE373403AFD6945FC04B31FFBA6D77A8B907F8D3AED761 "单击放大")
-3. 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS_NET_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DumwXURJS2q4fDdueANkqw/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE311EAE6D8E2073A95F2B063F979E7539FBBF0923CFEE18A455ED0F8186BDE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tJgEaj5zSHuEaZLRPP-vGA/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7587F0112CA953F338B6DACD0FF641C41B81A579825C7B47D3F3A534ECA0E2F "单击放大")
+3. 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS_NET_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DumwXURJS2q4fDdueANkqw/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB27FC6507AB164580F18482644CDA59BF2F87D223B7BB6D78F20138AFB4D62 "单击放大")
 
    查看http请求Trace点信息，可知该图片下载耗时达到3.2s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VRVzFzVtQ1uJREYGnQdVlg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F30FCDE31526969A6ACB6D70EE5AAA5E01031561FE90F39D97A7B87C1EB16D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VRVzFzVtQ1uJREYGnQdVlg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A705E548B1CABD970ACEBA1B08AEC13EDA3854767036724EE146C7C09B5E065B "单击放大")
 
    排查日志中NETSTACK、Download image关键日志，发现该图片大小为6.95M，图片资源较大导致查看图片时图片加载慢的问题。
 

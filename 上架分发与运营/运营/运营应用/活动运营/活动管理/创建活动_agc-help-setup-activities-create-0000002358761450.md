@@ -39,8 +39,8 @@
 
 通过各类运营活动，为用户提供活动奖励，以直接发奖形式向用户发放奖品，需先配置可添加至运营活动的活动奖品，配置活动奖品操作步骤如下。文中具体参数说明请参见[参数说明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-setup-activities-param-0000002392401425#ZH-CN_TOPIC_0000002718928914)。
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理 > 推广运营 > 活动运营 > 奖品管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/SHOBor7kQuidAiCDWXq8yg/zh-cn_image_0000002725076584.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=572E3CE4089EE105FAF27BC1AE867A97C707611B677173BE81CF114E0A18FA45)，在弹出的筛选弹窗中选择需要新增奖品的应用。
-2. 新增奖品。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/llHJy2mIQ9Gj93RUmcOAaQ/zh-cn_image_0000002763337815.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B1995FE78F532252B637C310BC7C0DD052404BC235C72555BEB3E192CFE95D)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理 > 推广运营 > 活动运营 > 奖品管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/SHOBor7kQuidAiCDWXq8yg/zh-cn_image_0000002725076584.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=050610605D95D27C048BC70D1B09AA9293722B51F2DD388705C06F5ECE01DBA9)，在弹出的筛选弹窗中选择需要新增奖品的应用。
+2. 新增奖品。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/llHJy2mIQ9Gj93RUmcOAaQ/zh-cn_image_0000002763337815.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50CD7CE1745509EEADB8D6ADBC5697DE4A95AF4A50D4AC3BF81BB2ED8AB682C)
 
 3. 填写奖品信息，完成后点击右上角"提交"提交审核。
 
@@ -48,19 +48,19 @@
 
 配置活动奖品并提交审核后，您可按如下步骤创建活动。文中具体参数说明请参见[参数说明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-setup-activities-param-0000002392401425#ZH-CN_TOPIC_0000002718928914)。
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理 > 推广运营 > 活动运营 > 活动管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/zfzp8N9oSnGxZkMgi0vyMA/zh-cn_image_0000002754525585.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E561FEA39BB95FB687A389B66E2D61A14F6287CA7D586CDE5F3624449206E56E)，在弹出的筛选弹窗中选择需要新增奖品的应用。
-2. 新建活动。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qD164UuZSe2T_kYWYxvwhg/zh-cn_image_0000002724792178.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD7210D2D063F2729E72CB9F7939FA1A5A094AA6F07418CDB8A05297BED51EF)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理 > 推广运营 > 活动运营 > 活动管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/zfzp8N9oSnGxZkMgi0vyMA/zh-cn_image_0000002754525585.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A19646AD8CE9CB80D97811D59792B7B8C5FB1F0DB72C5F3175F05B946BBDD08)，在弹出的筛选弹窗中选择需要新增奖品的应用。
+2. 新建活动。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qD164UuZSe2T_kYWYxvwhg/zh-cn_image_0000002724792178.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF776921E6DC2B8CEA440EDA71CB44994A973F85C4D4F8DE25E41E128DA9B79)
 
-3. 配置活动规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pkyj4f-gTTawlV_FhjorKg/zh-cn_image_0000002754352023.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8624685CB9F292EDB8C15F3836929FFAAD6D8ADA3D6F565A226871AE038237D7)
+3. 配置活动规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pkyj4f-gTTawlV_FhjorKg/zh-cn_image_0000002754352023.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D64B88F442E51B8C6B95379DE6172F6BBCB4B0F8462CBDFAF4433F2333966F0A)
 
-4. 下滑页面至"活动奖品配置"区域配置活动奖品（若"活动形式"选择"无奖品H5"无需配置，不展示该内容）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hHxrncaXQOiVZnk8mZo6IA/zh-cn_image_0000002724632274.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E572C107BFF527C9294AC058206E6125E432D27026FE9C29400B2A6CCDF1E8)
+4. 下滑页面至"活动奖品配置"区域配置活动奖品（若"活动形式"选择"无奖品H5"无需配置，不展示该内容）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hHxrncaXQOiVZnk8mZo6IA/zh-cn_image_0000002724632274.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=027C92C14B9D2B0635DDCC3DA59A431C14D0A29F6D52D2628FB1606F8AE0AF11)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8rsF_uSXTbS0IvL74KANmg/zh-cn_image_0000002754231937.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=85874AD350C7870BFA5C24A3950A525C4759081D39F5726A90CD35D3C4ABC445 "点击放大")
-5. 配置活动落地页及其它信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/QoDWi9cwRgqkQ8NtV_uMhw/zh-cn_image_0000002754621307.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=58261DD5F52EAA961CB26E2C43AB9F825EA6147E97C4CD9F12163D56F81FC93B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8rsF_uSXTbS0IvL74KANmg/zh-cn_image_0000002754231937.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE354FC79BF168823D80638E9169D86F27040F8F8023DBD9B460C012BB998E08 "点击放大")
+5. 配置活动落地页及其它信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/QoDWi9cwRgqkQ8NtV_uMhw/zh-cn_image_0000002754621307.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFEB421C5DD998111F189DC7002EA5532EA2CD5A3C3E5EBD0501E3F321D6ED3)
 
 6. 审核与上架。 点击页面右上角"提交审核"提交审核后，华为工作人员审核活动申请预计需要1~3个工作日，请耐心等待。审核结果可在状态栏查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uBSRzm8nS0yplIaoEFa7tQ/zh-cn_image_0000002218220921.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A15C6A55BCAB0981467B5492CDA505D379CBE283019E36BD93FB9EF47B79F327)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uBSRzm8nS0yplIaoEFa7tQ/zh-cn_image_0000002218220921.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=719A0CC376BBC79CA0370A77187E9150B4CEBC597C61331A46A455609B7A8CA9)
    > 说明
    >
    > 若想修改审核中的活动，请先撤销运营活动的申请，重新编辑活动后再提交审核。

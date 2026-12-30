@@ -103,7 +103,7 @@
 
     效果图如下所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/u4v-07lLRXyYS4SJ6eL3XQ/zh-cn_image_0000002680323059.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B2B0870BC6F5EFFCFCBFC0F58147D8C50D128B754BCD51BF50DEB6E0C31A9A "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/u4v-07lLRXyYS4SJ6eL3XQ/zh-cn_image_0000002680323059.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6C83E42EF79B2474C5A0E280BFF7809A661A0E37B0029E64D770156760A20A "点击放大")
   * 方案二：使用自定义页签实现。 设置单个页签的宽度在(页签宽度/页签数-padding值*页签数，页签宽度/页签数)之间。参考代码如下所示：
 
     ```ts
@@ -167,7 +167,7 @@
 
     效果图如下所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ZOmD22cUTOOIyWkUdqzOXg/zh-cn_image_0000002650243726.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B34269847F9E652FE62E474299A2FFECAB0DFA700C5EFE433D804968DC0EBE "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ZOmD22cUTOOIyWkUdqzOXg/zh-cn_image_0000002650243726.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF8202999CCBEEDCD42D18C76638A20FDD965358A1D4E164CA867EE95AD6D373 "点击放大")
 * **场景四：实现页签栏和内容区重叠，并启用毛玻璃效果。**
 
   通过设置Tabs的barOverlap为true，并设置barBackgroundBlurStyle为BlurStyle.Thin，实现页签栏和内容区的重叠及毛玻璃效果。设置底部组件的padding值大于TabBar的高度防止遮挡。参考代码如下所示：
@@ -225,7 +225,7 @@
 
   效果图如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Figrmxh6T5G_AfXhEF-GBA/zh-cn_image_0000002680163711.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=03A8106B89404A065A797F0AA155EE9C9174E52DD550AB662B3EA7A2C716FE33 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Figrmxh6T5G_AfXhEF-GBA/zh-cn_image_0000002680163711.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E14573C085D9CEC86EF3DFEF7E4291D48A137FE5F916243F71409919EEA1622 "点击放大")
 * **场景五：实现悬浮式、两端留空的Tab栏样式。**
   * 方案一：使用自定义组件实现。 通过自定义组件实现，使用Stack容器将Tabs与自定义页签堆叠，实现悬浮式、两端留空的Tab栏样式，参考代码如下所示：
 
@@ -319,7 +319,7 @@
 
     效果图如下所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/azEBAWNBTOypGssvlORwrQ/zh-cn_image_0000002680163987.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE95916C147AD2DE7D785F0F6E55622BEF86B7C7F6D08E5ECA882F70E500BA4B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/azEBAWNBTOypGssvlORwrQ/zh-cn_image_0000002680163987.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86CD26C87BC2F73051D451EDEC2BDF30AC1B07B68225FA000B0838956069B4A "点击放大")
 * **场景六：处理页签数较多时的TabBar的样式。**
 
   通过设置barMode为BarMode.Scrollable，当标签数量较多或内容超出屏幕宽度时，用户可以通过滑动来切换标签。解决方案：参考[示例2（设置Scrollable模式下的TabBar的布局样式）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#示例2设置scrollable模式下的tabbar的布局样式)。

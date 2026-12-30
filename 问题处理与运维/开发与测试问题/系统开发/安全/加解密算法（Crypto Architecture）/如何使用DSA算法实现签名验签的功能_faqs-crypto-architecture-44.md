@@ -21,7 +21,7 @@
 
 流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Tq413ltYRr6bD9NdMaxLKw/zh-cn_image_0000002658968429.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADE25ADB2F8F3D21B77435F5179C50A6F4DD77BD949974F96B91A4DF7DEFB7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Tq413ltYRr6bD9NdMaxLKw/zh-cn_image_0000002658968429.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EC6859C9B07FC34704BDC685D0D5C2A6BDB00A0C51167674DE41AADE850F842 "点击放大")
 
 完整示例参考如下：
 

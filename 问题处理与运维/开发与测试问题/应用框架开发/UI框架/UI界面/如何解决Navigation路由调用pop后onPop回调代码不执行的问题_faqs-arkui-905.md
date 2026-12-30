@@ -77,7 +77,7 @@ struct PageTwo {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/f3q0JOkZQ-GUpRov99hjoA/zh-cn_image_0000002628559672.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=33509FD5FEA8CCA87B9C97925ADC0490336B5E2C09285B07B044A5A2F44815C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/f3q0JOkZQ-GUpRov99hjoA/zh-cn_image_0000002628559672.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFE24D230E458B6CB88C3C93676AC32818EC6E90D0BB27FCEF8A9F6D7337598 "点击放大")
 
 ## 背景知识
 
@@ -88,7 +88,7 @@ struct PageTwo {
 
 ## 问题定位
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/J0D7phYJRO6v0NMDR42SKg/zh-cn_image_0000002658918979.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7129567E6FDC3B37209689A3BED0D5524D2F0AE581961C17FFF6700C773C71B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/J0D7phYJRO6v0NMDR42SKg/zh-cn_image_0000002658918979.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=4879A5C7567613ABC73B169BE87F5B6FA14BECB3FD2E21345811207BC67D4D23 "点击放大")
 
 查阅官方文档关于pushPath方法的[NavPathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navpathinfo10)入参说明，其中的onPop回调函数仅pop、[popToName](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#poptoname11)、[popToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#poptoindex11)中设置result参数后触发。
 

@@ -4,7 +4,7 @@
 
 地图添加折线后，折线显示在了地点名称和图标（底图POI）的下层，对折线有遮挡，如何让折线显示在上层。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/wzwFanjnQj6cpe3RdvJ7KQ/zh-cn_image_0000002658913579.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9B07EF2A8A6DC096AE8E868B058E8099A21C2D104D755FD6E312F5DE66C8F2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/wzwFanjnQj6cpe3RdvJ7KQ/zh-cn_image_0000002658913579.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E38AA7A181E37255D57910882B3D88D5DB622BAD00219F45215AB733401E72E "点击放大")
 
 ## 背景知识
 

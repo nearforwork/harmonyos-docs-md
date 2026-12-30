@@ -44,7 +44,7 @@ borderImage中的边框外延距离（outset属性）在无需绘制的区域不
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/w5tmjaC8QISBIlosDGDXdQ/zh-cn_image_0000002300332856.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAEBD29E4C0E8718D07D0C4340EF5D9176F058D507A293FDBD291460862486A2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Ynse65oVTz-sR3Xxkzp2Dw/zh-cn_image_0000002334332005.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28EEEDB211A03689047C4B0A720EFB02FF2C8D2C9B8D3665EF3D0ADC5D9EACA)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/w5tmjaC8QISBIlosDGDXdQ/zh-cn_image_0000002300332856.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A252EDA6FEF4090BDF64464759253BE815A320639A2169D152B303CCDB6FAC3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Ynse65oVTz-sR3Xxkzp2Dw/zh-cn_image_0000002334332005.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB716801B786677344E86E8BA17AF50535CCF2F6DCE9C7402191BDBCE02E3DE6)|
 
 **起始API Level**
 
@@ -75,11 +75,11 @@ API version 14及以后，设备宽度在600-840vp间时，默认显示居中弹
 
 变更前：设备宽度在600-840vp间时，SheetOptions中的preferType设置为SheetType.POPUP，实际显示居中弹窗样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yDxhLu0qQPaz5ZO1KW4gUw/zh-cn_image_0000002334372189.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F94807AF7D2D7925EE61AF9E540AB549C734AE17D7568ECC775BE0AD48091D83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yDxhLu0qQPaz5ZO1KW4gUw/zh-cn_image_0000002334372189.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=6423F2A09496041B2FA80E9F30BE3981885BD348EA3180F2F35092F1CBCF8353)
 
 变更后：设备宽度在600-840vp间时，SheetOptions中的preferType设置为SheetType.POPUP，实际显示跟手弹窗样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/hcEBNlUCRZWQis8hSFaKpw/zh-cn_image_0000002334332009.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0346E552C741DC3DD75DFC4D48F7F5C5D0BE69F0023A7E358884CC2F30E5066D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/hcEBNlUCRZWQis8hSFaKpw/zh-cn_image_0000002334332009.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5CDD95BDD54C32416730136418B188B02498EB5349D00268CC07EB2DD202A2)
 
 **起始API Level**
 
@@ -112,7 +112,7 @@ API version 14及以后，关闭按钮不显示时，关闭按钮区域放开限
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QKV7nma0QaKf_aXp3yuNAA/zh-cn_image_0000002300332860.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FA9636D4332327763F883C274FFB8F485C035BD11076F37F397B6ED155666F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/T4LG3hWhT4-wBdiAQ-ItEQ/zh-cn_image_0000002300492540.png?HW-CC-KV=V1&HW-CC-Date=20261225T082437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0A428BC904127976364956DD510F2C26CE7DCFAE509BBBE08BDA092845C5C8)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QKV7nma0QaKf_aXp3yuNAA/zh-cn_image_0000002300332860.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E19FEAE5DA528E2052A34F121D88C0D95FDB1D76183659B6697991CA6BE06C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/T4LG3hWhT4-wBdiAQ-ItEQ/zh-cn_image_0000002300492540.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D958721B91B7F2A148AA08270AB0F0D96860EC53C2140DF26698DCE00404D7D)|
 
 **起始API Level**
 

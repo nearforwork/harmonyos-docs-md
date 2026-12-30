@@ -159,7 +159,7 @@ RichEditor组件通过实时文本监听机制捕获用户输入的文本流，�
 
    运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/adXxREFkShqkEILNNZypqg/zh-cn_image_0000002630967766.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6711AAA1C0124D67FDB02B80110935F8A74A09F8F0D279DB67786C1D8CF490 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/adXxREFkShqkEILNNZypqg/zh-cn_image_0000002630967766.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=F031D8660E3268270ED99C89D390DD13959F90540F818ACDC65F96A68D29DDD8 "点击放大")
 
 ## 常见FAQ
 

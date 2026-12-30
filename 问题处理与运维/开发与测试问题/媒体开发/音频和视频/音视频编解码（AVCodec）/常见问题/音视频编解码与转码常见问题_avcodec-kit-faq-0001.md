@@ -4,7 +4,7 @@
 
 **A**：根据需要转换的目标音频格式不同，可以将转码需求分为两种场景：第一种场景是目标音频格式为封装格式；第二种场景是目标音频格式为编码格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MxEv1S_XQMaJd6A_07Eu9Q/zh-cn_image_0000002767826964.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=93473A929D7506E5AD50BA91D002C00AD7AC7A75F33418786FD94B6B26B035FB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MxEv1S_XQMaJd6A_07Eu9Q/zh-cn_image_0000002767826964.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=50D2C3278BC6015833F573EA5CA5832051517F06C96ACD67BB963F70F980306D "点击放大")
 
 场景一，需要转为特定的封装格式：
 

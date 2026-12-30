@@ -2,11 +2,11 @@
 
 > 说明
 >
-> 关于认证服务停止新开发者接入的公告：
+> 关于认证服务停止服务的公告：
 >
-> 尊敬的开发者，您好！感谢您一直以来对认证服务的信任与支持。
+> 尊敬的开发者，您好！因业务调整，认证服务将于2027年6月30日停止服务。
 >
-> **由于认证服务接入政策的调整，自2026年10月28日起，我们将不再支持新的开发者接入服务，当前已接入使用的开发者暂不受影响。**
+> 为避免业务受到影响，请您在2027年6月30日23:59:59前完成认证服务相关数据的导出和迁移。>>>[公告详情](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-serverless-announcement-0000002822115893)
 
 认证服务能为您的应用迅速搭建起安全可靠的用户认证系统，您只需在应用中调用认证服务的相关功能，无需担心云侧的设施和实现细节。认证服务提供了SDK和后端支持，内置多种认证方式，配备强大的管理平台，让您可以轻松完成用户认证的开发与管理工作。
 
@@ -40,7 +40,7 @@
 * 认证服务提供了控制台，您的开发和运营人员可以在控制台上配置认证服务和管理用户。
 * 如果您向用户提供华为账号认证方式，那么认证服务会帮助您的应用完成在云侧与第三方认证系统的交互。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x1y5LgmMROSItmh8EcMGIg/zh-cn_image_0000002763975528.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=407A234B809CC946EF4CB2EB00281B6F34466593333CB55B92B6E5CD0358974C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bhjVnJBKRDOXAnbMn0sRug/zh-cn_image_0000002818836011.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=92179280BC4F2B9A25573F32D9B42853D379A018008D13641A29721626744EDE "单击放大")
 
 ### 登录流程
 
@@ -67,7 +67,7 @@
 
    * 应用可以访问和操作其他Serverless服务中的受安全规则保护的数据，参见[认证服务与Serverless](#section11147103935719)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5NvQ6l8BSbWFlaE0MSXGow/zh-cn_image_0000002793374065.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85E969E5B069342ECF827F371F8CFC7410FF6FDCB6D1C0C090CAECB8702984C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/CrkugAcATO-PlsItz8fUSw/zh-cn_image_0000002818955929.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=94C884294FAB499DF187E5406EC660EBDA430588DAE853708F6A49BBF036B489)
 
 ### 认证服务与云开发服务
 
@@ -78,7 +78,7 @@
 * 您可以直接从云函数的参数中获取用户信息并在您的函数逻辑中使用它。
 * 您也可以在云数据库和云存储中直接基于用户信息来编辑安全规则，实现基于用户和用户属性的数据和文件访问安全控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qUeY3qhdQgGT24JVhfbxjw/zh-cn_image_0000002793374063.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=061076BCAEC2F53EE2E636E7514FDA3DD4C71711202ECC1AA089A7FD1C67685D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wOZgNTv-RtWNgGMmnR9qYA/zh-cn_image_0000002789636612.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2BB0AAB261F347DEEF98D611EEEB93FF983E15B0D6AC04D6C4E5F2D45A4A32 "单击放大")
 
 ## 实现流程
 

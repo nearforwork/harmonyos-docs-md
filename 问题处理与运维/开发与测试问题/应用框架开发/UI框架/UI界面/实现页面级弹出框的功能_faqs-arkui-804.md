@@ -4,7 +4,7 @@
 
 使用自定义弹窗功能时，在特殊场景下，需要弹窗开启状态下进行页面跳转。用Navigation导航或者router导航在弹窗内跳转到新页面时，会遇到弹窗显示在所有的新入栈的页面上的问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/P1YlQycVRzeMPjRvJMFD2g/zh-cn_image_0000002665416043.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A33018E655DEC1089F21613FEED4F2D5B946B2F66D3F8472A8F877B6C909CF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/P1YlQycVRzeMPjRvJMFD2g/zh-cn_image_0000002665416043.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4249AADB7E671E222190062F36FA3B3CBF1921EB1C5B0B55E9678DE1CB196BD "点击放大")
 
 ## 背景知识
 
@@ -158,7 +158,7 @@
 
      方案一实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Mg-xcjIkTOa-w8nAcnjLqQ/zh-cn_image_0000002658917109.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B7D586CB0381324C01D96DC510E8C40681AB705830C589C238B56DC1704BD4 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Mg-xcjIkTOa-w8nAcnjLqQ/zh-cn_image_0000002658917109.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA0EB50FA47EFC92C7B863ACF9C3918EF4E23016A23B041A4357E43F1BB03C1 "点击放大")
 * **方案二** ：适用于Navigation导航方式。
 
   当采用@ohos.router（页面路由）方式跳转NavDestinationMode.DIALOG页面时不适用，会导致弹窗蒙层不透明。
@@ -296,7 +296,7 @@
 
      方案二实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/v13LiKBiS9-xnWaRaQznGw/zh-cn_image_0000002635181782.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=459FA60259356C8F954CD8A0316F9CCA841640F4A47422FA831700E06D30A0F0 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/v13LiKBiS9-xnWaRaQznGw/zh-cn_image_0000002635181782.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7709DD345B92A81ED2377D6CF811FD8D6E0B8EA73AD7252163FA3D65FBD746 "点击放大")
      > 说明
      >
      > 以上方案均省略了路由配置，Navigation路由表配置方法详见[系统路由表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-cross-package#系统路由表)。
@@ -425,7 +425,7 @@
 
      方案三Navigation导航实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/cJOrJ5dbR0yBKyrzFuOj3w/zh-cn_image_0000002658797157.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAECA902678AF8CE51C17A981168D1FC9A022648DE97387A3518DB06406D9757 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/cJOrJ5dbR0yBKyrzFuOj3w/zh-cn_image_0000002658797157.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC2B35F2D6F871FFA2C6C44B7339288AF40DD66524E0EB5A23AA755370CC5F7 "点击放大")
 * **方案四** ：适用于@ohos.router（页面路由）导航方式。
 
   通过@ohos.window（窗口）创建子窗口的形式创建弹窗：
@@ -579,7 +579,7 @@
 
      方案四实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/lOFku9wlT--4gw5jyMQYGQ/zh-cn_image_0000002665306201.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B821808491A80453C4FE9782A8F07755DD0C767A841A4233D91F67233488A924 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/lOFku9wlT--4gw5jyMQYGQ/zh-cn_image_0000002665306201.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9A8710E84D48B0FC8F9559EAE4D1BAFA83E6E020527CCD0A94B2B2F8C658C25 "点击放大")
 
 ## 常见FAQ
 

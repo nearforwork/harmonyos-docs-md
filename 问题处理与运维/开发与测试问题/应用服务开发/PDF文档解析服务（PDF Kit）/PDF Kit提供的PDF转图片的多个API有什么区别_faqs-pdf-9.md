@@ -6,7 +6,7 @@ PDF Kit中的pdfService和pdfViewManager都提供了PDF转图片的API，它们�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=861545DFA5F4432F9630465109D53A5D3A863D3ED5D43CD677B8BDCBF1DFC568 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=70BF2115F4D76D26AB7F64606FF13A9450E6C0619D6B1BF44ECB50EA6FDE81E3 "点击放大")
 
 ## 背景知识
 
@@ -261,9 +261,9 @@ struct Index {
 
 效果预览图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7EE897C9F007CACAC005314E11546AE6BBC1D659CA08A839BE125393A432D7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=1600355A93B53CAC6A8690F6F55F01B9109FA2686A498E8E492E1E44D3CB3AB1 "点击放大")
 
 参考Device File Browser[操作步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer#section165192211111)查看生成的图片：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9C4433CA22E172C3998ADD57FEE3FFFA0E5DC3970CE9875B341F6980D3AFCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CDB29D0F1EB7D0C44FA75C6EF95362F2DC231A0E760E1E4C316F018053DA11F "点击放大")
 

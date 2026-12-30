@@ -126,7 +126,7 @@ A：控件树中类型为空串的结点代表当前的屏幕信息，类型为r
 
 Q：UiTest中Component提供控件属性获取，但是只能获取id、文本信息、类型等少数属性，无法获取对齐方式AlignType、输入类型InputType等更多属性，如何获取这些属性？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jVY9MNFCToaAoSOcYb2Z7g/zh-cn_image_0000002658808909.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4F0DA593203E0F6E3F243E2975232C07A48FDC933BDD62AA8F427DAAB0417A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jVY9MNFCToaAoSOcYb2Z7g/zh-cn_image_0000002658808909.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D4910A40ED75EE90523B31058B8D50840B38213DA0F183CEE4DA12AEE8330C)
 
 A：使用[getInspectorInfo](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkui/js-apis-arkui-frameNode.md#getinspectorinfo12)获取节点的结构信息，获取的信息和DevEco Studio内置ArkUI Inspector工具里面的一致（getInspectorInfo接口用于获取所有节点的信息，作为调试接口使用，频繁调用会导致性能下降）。
 

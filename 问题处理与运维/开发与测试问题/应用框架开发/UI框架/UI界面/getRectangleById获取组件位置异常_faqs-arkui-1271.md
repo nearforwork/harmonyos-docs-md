@@ -59,7 +59,7 @@ struct Index {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Kz5A86aLQlKjf35twUtuBA/zh-cn_image_0000002658955331.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A35293AFB7008B946221EE324574BAE63E560375C2CD605BF4E7C34EB2F5B645 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Kz5A86aLQlKjf35twUtuBA/zh-cn_image_0000002658955331.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=12309F3CBF1FA12F69ABC460461A82698462B15B7C7CA9DF8543283B6F129C92 "点击放大")
 
 日志信息如下：
 
@@ -140,7 +140,7 @@ struct CoordinateDisplay {
 
 返回信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/uvF5zGglSUOPpPPFnxyoEA/zh-cn_image_0000002628596114.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5CCDA9CE80A0558FEB7CB888C6F925E7BD03C65BE92F63D79F26D3EBC4F798 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/uvF5zGglSUOPpPPFnxyoEA/zh-cn_image_0000002628596114.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=284100B4799D59F724CE7E2CE5E5DA112A0B07BFE5EBB0F2F12F7432346C9C57 "点击放大")
 
 可以看到，组件1和组件2的screenOffset不再相同。
 

@@ -118,7 +118,7 @@
 
   实现效果如下：
   :
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rvvHwrQuQ6mitE53q1MvXg/zh-cn_image_0000002628554750.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C033C33223A038BAAB94EAE4574AB792552DD2E8CD8CE7F834D2F8835C7551 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rvvHwrQuQ6mitE53q1MvXg/zh-cn_image_0000002628554750.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=93072C3D3533581D64976E24CFD486233F5D025D635143AADA6E114C5031028C "点击放大")
 * 方案二：固定Canvas宽度，通过手势来移动整个画布。
   1. 定义状态变量isMoving，当isMoving=true时为移动模式，当isMoving=false时为绘画模式。
   2. 为画布绑定滑动手势，根据状态变量isMoving值不同做不同逻辑。
@@ -295,7 +295,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vcHHJjg8RM-V48YrcDPD0w/zh-cn_image_0000002628394856.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F955E54155A8E1B85F00C6600FD813EFC01D87C45C2BB0891CAB1C41DBDD40 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vcHHJjg8RM-V48YrcDPD0w/zh-cn_image_0000002628394856.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BEF08DB396AA6B05A40AB3FBC1E9CDB3EDAE15C15454350127F9787258C6DE "点击放大")
 
   两种实现方案对比如下：
 

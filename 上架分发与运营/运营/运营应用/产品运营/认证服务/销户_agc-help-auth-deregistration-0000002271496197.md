@@ -7,7 +7,7 @@
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/g_qpGUTORg2kKRrIBeQMBg/zh-cn_image_0000002718929328.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BF5EF8E2B2F2D47711D237A03601320670A023777913432C18912B0544F6B35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/g_qpGUTORg2kKRrIBeQMBg/zh-cn_image_0000002718929328.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8770F0FDFE02246D35DC081BD83B4BE09AC8CEE5148942E311626E216F81ED "点击放大")
 
 当用户不再使用应用，可以注销当前用户。您需要调用[Auth.deleteUser](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-auth-0000002273777093#section197703751114)实现该功能，用户一旦被注销，将会在删除服务端侧用户信息的同时，清空客户端侧用户信息和Token。
 

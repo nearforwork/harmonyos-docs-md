@@ -156,5 +156,5 @@
 
    效果图为：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RU6jm0bKTfK9ANj-g3wgfQ/zh-cn_image_0000002628394516.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4793821504FA509ECCE183FB0C395679271A8BB041B996A515115EC3AADA64B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RU6jm0bKTfK9ANj-g3wgfQ/zh-cn_image_0000002628394516.png?HW-CC-KV=V1&HW-CC-Date=20261230T011913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E455F88008680DE4423AAAEDBC94C65BFBCF006B1F8D1C2BE69BB12AB153EE49 "点击放大")
 

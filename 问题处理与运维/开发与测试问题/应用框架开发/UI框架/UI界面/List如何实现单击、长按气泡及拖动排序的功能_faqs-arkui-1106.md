@@ -274,5 +274,5 @@ List组件下使用ForEach，通过设置onMove事件可以实现列表拖拽排
 
 以下为效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/h05LA9WfSsyqi9HPEnxwDA/zh-cn_image_0000002628407488.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D40A0416842FBEFBE2CC7A23B25261BE3ED09843D6090C650608CD73A92E89C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/h05LA9WfSsyqi9HPEnxwDA/zh-cn_image_0000002628407488.png?HW-CC-KV=V1&HW-CC-Date=20261230T011915Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F5C6A40902C5FD45CE7610E7B162CF2E0CBF9CE94AA47B70501DEC8A37131D "点击放大")
 

@@ -4,7 +4,7 @@
 
 点击缩略图显示完整图片时，图片显示变形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LrrdBukHR-aCODZ2oqiq8A/zh-cn_image_0000002628398446.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E756D243DD094F9BAF92077ECC1F1723212429B04427550EFAA8BB0B2B75C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LrrdBukHR-aCODZ2oqiq8A/zh-cn_image_0000002628398446.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=0253045369287F86C516585D061C984D46FAAED1FC57E05049043647D0B9C1D4 "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/RyQdUuLdS-q4VaxYN5Cquw/zh-cn_image_0000002658797725.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=331E5F8CB0F80F872D30D60CA769244253960EF281A1BEF41E77A0412DECFE96 "点击放大")
+1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/RyQdUuLdS-q4VaxYN5Cquw/zh-cn_image_0000002658797725.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6383F587319C783069ADBBE82EBBC58B808E7B914BD1643D775D049E5B9765 "点击放大")
 
 2. 查看该Image组件的设置，显示完整图片时的组件尺寸设置不合理，高度为屏幕的高度而不是等比例缩放下完整图片的高度。
 
@@ -246,5 +246,5 @@ src/main/module.json5：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hvbMWYFnSLeuA_hNNnQcmg/zh-cn_image_0000002628558360.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=F033DD1DFBE74DD186797C3DDA4FF49CEECA11E99668D617C51BED07B46BBA4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hvbMWYFnSLeuA_hNNnQcmg/zh-cn_image_0000002628558360.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A7723D7CD33EC37E1896B4092FD26FF64A0A63F286C577DB7445C3A8C63992 "点击放大")
 

@@ -8,7 +8,7 @@ oh-package.json5文件中的version字段不能包含tag标签。
 
 使用parameterFile参数化配置版本号时，oh-package.json5文件中的version字段不能包含tag标签。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/NhWineJXRqeQct7bOBR50g/zh-cn_image_0000002654797991.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAB1E3A5DA04077BF275494BFA00807EDD340067C074668B602C98DFEBFB23E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/NhWineJXRqeQct7bOBR50g/zh-cn_image_0000002654797991.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=2959C28748C10F96CE4CB0CB3436338A33C013B4EC1A01E5EA338378F8D298E0)
 
 **解决措施**
 

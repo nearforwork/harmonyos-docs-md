@@ -4,7 +4,7 @@
 
 应用内视频点击下载按钮后，默认跳转系统的文件预览，无法查看下载后的视频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/5gPL6jDcQpGhLTtYN9BD9g/zh-cn_image_0000002659138381.png?HW-CC-KV=V1&HW-CC-Date=20261225T062433Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3021405F7ACC93BF8CBF88FB888FE9A86BBBAE09711563E398FFC176EDBF6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/5gPL6jDcQpGhLTtYN9BD9g/zh-cn_image_0000002659138381.png?HW-CC-KV=V1&HW-CC-Date=20261230T011907Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F0BEF67EF14AD6278E06AB7452FCB01859C7D99035827EBE4596C559A3D861 "点击放大")
 
 ## 背景知识
 

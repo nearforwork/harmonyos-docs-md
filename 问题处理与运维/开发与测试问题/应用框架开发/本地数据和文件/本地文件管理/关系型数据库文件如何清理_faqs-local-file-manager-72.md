@@ -6,13 +6,13 @@
 
 调用deleteRdbStore删除后的文件夹结构如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/a08L3JtgRgamyKxwOJg03A/zh-cn_image_0000002628899110.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD45E0FBF1AB215CF1BD037932ADFBE9259967CF53C161343CE80F61BD26D3A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/a08L3JtgRgamyKxwOJg03A/zh-cn_image_0000002628899110.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87356558D12125D904E160063E65A27DB07F84D309FC5F708AEA8DD44F5B720)
 
 ## 背景知识
 
 * [relationalStore.getRdbStore](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-data-relationalstore-f#relationalstoregetrdbstore)：创建或打开已有的关系型数据库，开发者可以根据自己的需求配置config参数，然后通过RdbStore调用相关接口执行数据操作。使用Promise异步回调。系统会根据配置创建关系型数据库文件目录，如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/QKybuvYDS1ilh2MdUiNkcg/zh-cn_image_0000002659138379.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E3C4E7673470ECAE0470DC113BEF3B8D3970F749319FBD04D08CF8CF52B9C29)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/QKybuvYDS1ilh2MdUiNkcg/zh-cn_image_0000002659138379.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF35FD044DCD0EF8B3245107B02030E7D0E2A007A0B98B2E4F8FBF2206F393E)
 * [relationalStore.deleteRdbStore](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-data-relationalstore-f#relationalstoredeleterdbstore10-1)：使用指定的数据库文件配置删除数据库，使用Promise异步回调。
 * 关系型数据库目录："/data/app/el2/100/database/(bundleName)/entry/rdb/"，参考：[获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取应用文件路径)。
 

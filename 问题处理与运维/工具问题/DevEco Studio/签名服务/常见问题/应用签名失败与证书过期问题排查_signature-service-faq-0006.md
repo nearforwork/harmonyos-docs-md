@@ -2,7 +2,7 @@
 
 **Q：应用在进行自动签名时，签名失败，提示"The signature does not take effect or has expired. The current system time may be inaccurate. Please calibrate the system time and sign again."。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8bPN-Gh5T6uYRO_Ve8epRg/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=9943231D810FEE04A3324E5CE2A10EDCF173231E569DCCF5ABCC73A4095F83CB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8bPN-Gh5T6uYRO_Ve8epRg/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=336699BCD3C27946D4CB419D2EF7EF3889E4DA892065B6089C78CEF96B93121F "单击放大")
 
 **A**：出现报错是因为电脑的系统时间与北京时间不一致。请在系统设置中将时间设置为北京时间。
 

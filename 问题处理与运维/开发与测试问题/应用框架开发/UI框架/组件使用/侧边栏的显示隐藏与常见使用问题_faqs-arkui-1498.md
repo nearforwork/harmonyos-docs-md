@@ -111,7 +111,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/xYnd_FSfSPG1WMc8jRC6-w/zh-cn_image_0000002658845793.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=540677FAC40DE7CED70A3F33E68C4C71B391A782A39508F741EEA995E02B440E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/xYnd_FSfSPG1WMc8jRC6-w/zh-cn_image_0000002658845793.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB2C9C3CBA956797FE405E752260AEA79FA29DE655C694CC88052ED1F983CC8 "点击放大")
 * 场景二：使用Stack布局将底层主界面、灰色半透明蒙层、侧边栏界面依次堆叠，然后通过组件内转场中的TransitionEffect.move实现底层主界面的平移，通过PanGesture手势实现滑动效果，示例代码如下：
 
   ```ts
@@ -275,7 +275,7 @@
 
   |左侧弹出|右侧弹出|
   |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/TPDRla2TTI-xgUq1i6X12A/zh-cn_image_0000002628766422.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6EC7D44BBA0B442FB13C8F64EB54258891D4D85D55E144C76B5D1ED89F7836 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0ZcjLlqtTuOBOs6ugbk9Vw/zh-cn_image_0000002658965757.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDA547C98E4AB0151A6C1FD2FA85EC9E4C743448C7D314C25BC2B55B67A3A2B "点击放大")|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/TPDRla2TTI-xgUq1i6X12A/zh-cn_image_0000002628766422.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F32554B370DBE9BA0AF6B4A3DC64D146542488C24AA4967B0A48F721284DD5 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0ZcjLlqtTuOBOs6ugbk9Vw/zh-cn_image_0000002658965757.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2783D6EB928550567107C60CD42FDEF6B419F662191F14D7D60C0F5C1C27788A "点击放大")|
 
 ## 常见FAQ
 

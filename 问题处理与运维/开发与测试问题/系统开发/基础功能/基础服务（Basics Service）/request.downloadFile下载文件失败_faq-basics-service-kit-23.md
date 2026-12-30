@@ -54,13 +54,13 @@
   3. [request.agent.create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestagentcreate10)接口涵盖了uploadFile、downloadFile所有支持的能力，其支持断点续传、重定向（redirect）、代理（proxy）、覆盖已存在的文件（overwrite）等。
 * 在普通应用（也称三方应用）视角下，不仅可见的目录与文件数量限制了范围，并且可见的目录与文件路径也与系统进程等其他进程看到的不同。我们将普通应用视角下看到的"[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory#应用沙箱目录与应用沙箱路径)"下某个文件或某个具体目录的路径，称为"[应用沙箱路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory#应用沙箱目录与应用沙箱路径)"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/C6KLP1XrSCmKCxTXj8-rkQ/zh-cn_image_0000002628773308.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B2771365310F90B31050066DB4B304C05AA13B032DBA8EA1B680EF2BA8A6B8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/C6KLP1XrSCmKCxTXj8-rkQ/zh-cn_image_0000002628773308.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1F988097CD16991A24A3396CBCB2EF5DB697834BF67428120BFD7AF49F1A55 "点击放大")
 
 ## 解决方案
 
 * 问题一：[13400001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-request#section13400001-文件操作异常)操作文件异常。
   * 场景一：filePath参数必须指向已存在的文件夹或具体文件路径，若文件夹不存在，接口不会自动创建。可以通过[fs.mkdir](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs#fileiomkdir)接口在沙箱路径下创建新文件，使用[fs.access](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs#fileioaccess)接口判断文件、目录存在后再执行下载任务。
-  * 场景二：request接口中的filePath参数配置只支持沙箱路径，不支持用户uri地址。将用户uri地址修改为通过filesDir、cacheDir获取应用的文件路径即可，下载完成后IDE中查看下载文件位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-zgQbNx2TxKh_7mfZJFE2A/zh-cn_image_0000002658972625.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=071C2F5431F5DFF3F9449E6F141C443B93C73BCBF2D43E2B61F328F3184A5B34 "点击放大")
+  * 场景二：request接口中的filePath参数配置只支持沙箱路径，不支持用户uri地址。将用户uri地址修改为通过filesDir、cacheDir获取应用的文件路径即可，下载完成后IDE中查看下载文件位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-zgQbNx2TxKh_7mfZJFE2A/zh-cn_image_0000002658972625.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7CD10C00F483F41532A0C19EA9B0636A684C86ACAD6685325DE60F67D7562F7 "点击放大")
 
   * 场景三：系统默认以url里最后一个'/'后面的字符串作为文件名，当文件名过长（最大支持255字节）时会导致报错，可通过配置filePath自定义文件名解决。
 

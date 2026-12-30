@@ -29,7 +29,7 @@ struct DisplayTest1 {
 
 预览效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0IfvQVgUSYihxl1dYz1xFQ/zh-cn_image_0000002628569614.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CAD0C64647B2CEC7D2CA38A39A6174E2BC875E7C29EB31C77B61ECC2EE9B6BB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0IfvQVgUSYihxl1dYz1xFQ/zh-cn_image_0000002628569614.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF77F4E2DAC4F60D9E475139F4FE6EF0B64D588CAAFF65A5A19559CE42996EC8 "点击放大")
 
 ## 背景知识
 
@@ -42,7 +42,7 @@ struct DisplayTest1 {
 
 1. 首先将Image填充加载，把objectFit属性改为.objectFit(ImageFit.Cover)。 此时预览效果图如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/VYAGN2zbRg-9erk_TYOVDw/zh-cn_image_0000002628409714.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=38BA3F49AE431EFB15E2AC64F4FD029B47770A187088F2C18C6C607F432093DB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/VYAGN2zbRg-9erk_TYOVDw/zh-cn_image_0000002628409714.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B70C8A1FB42ECFF84BD110720E7BDC40A745D058E58AD862AA8F301B7365A1 "点击放大")
 
 
 2. 然后对超出Row容器的部分进行裁剪，满足图片从上到下展示。此时可以使用Scroll容器替代Row容器，因为Scroll容器默认是对元素进行从上往下滚动，再将Scroll的滚动条隐藏，并设置不可滚动就能实现效果。
@@ -74,7 +74,7 @@ struct DisplayTest1 {
 
    预览效果图如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vdaoDpiBS_24lM8p_Aivgg/zh-cn_image_0000002658928935.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FA87694FCFF12C13B03C03F9E91DABFAA1D91CBBC9C6B359A2A1964A0CA82A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vdaoDpiBS_24lM8p_Aivgg/zh-cn_image_0000002658928935.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95D5A5E5281B74B0EFD9B8D16A359EFC96A7B3F5DAE4FED461F68DE1BB6A38A "点击放大")
 
    此时的效果已满足该场景要求。
 

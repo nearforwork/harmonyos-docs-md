@@ -216,15 +216,15 @@ struct ChatBubbleStretchDemo {
 
 正常大小
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/VDPFkJSEToiRTkwtFSVF8Q/zh-cn_image_0000002827728547.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4DBAD4D270C7B5F24C3B13B5DB2C9BB099784103DCFCA5206086337EE3EA5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/VDPFkJSEToiRTkwtFSVF8Q/zh-cn_image_0000002827728547.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F38A21E7260E51F6B7717003A4362D2C8EAC5FA45E71A57E7ACAEC1D808404B)
 
 左右拉伸操作
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/uB-BGJS3ReeODqe9i5Qb7g/zh-cn_image_0000002827768491.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D8FFD8BEBB111BB308A3051A9CD7E068611DFDB781ACB22F889E98D2A9D9414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/uB-BGJS3ReeODqe9i5Qb7g/zh-cn_image_0000002827768491.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D7C364F8D3BA8EE8B06F45755B544E254AA6E6B12044E371EBD5D784142E314)
 
 支持多行上下左右拉伸
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Uy4CveOyT_-_rRqXQwEKsg/zh-cn_image_0000002799208628.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D2CAE87201D1E5FA29333A3379757B0DBB5BDEA79F510452F289EA34F821BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Uy4CveOyT_-_rRqXQwEKsg/zh-cn_image_0000002799208628.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D5C5622C82EA6ABD1BBA399B801B9F055822D02CF66E8C0BD3203B1C853BD4)
 
 上述示例实现的是图片拉伸中间，四周保持不变。还有另一种拉伸方式，实现图片拉伸四周，中间保持不变，示例如下。
 

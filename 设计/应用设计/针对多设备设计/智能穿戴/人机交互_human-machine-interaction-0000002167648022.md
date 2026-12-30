@@ -4,7 +4,7 @@
 
 表冠作为智能穿戴设备特有的一种交互方式，又区分旋转、短按、双击和长按，建议规范操作方式以满足智能手表通用的、功能响应及时的使用场景。
 
-![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20260303161202.36804499875144626144928320146812:50001231000000:2800:C63D46CD84EFB80432E7F7EBBEF9CDCE7A3B22F180D6FEF5E3CF04BB5C554D8D.png "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/bbsCjNLtSuubRUXl9HI_Ig/zh-cn_image_0000002195217306.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=0638014A46639749634585D5CC7473FC5A58470708FAB8F88447CD4B44A83207 "单击放大")
 
 ### 原则
 
@@ -48,8 +48,7 @@
 
 **短按**
 
-1. 在表盘界面下，短按下表冠默认调起锻炼 App；用户可在设置中更改为其他的应用或不设置任何应用。
-2. 在应用内，短按下表冠可以执行对应的设定功能，开放给三方应用自行定义，比如秒表暂停/启动等用户明确的快捷操作。
+在表盘界面下，短按下表冠默认调起锻炼 App；用户可在设置中更改为其他的应用或不设置任何应用。
 
 **双击**
 
@@ -75,11 +74,11 @@
 
 * **主手势-确认：**用户通过拇指和食指指尖快速触碰2下以完成焦点确认交互
 
-![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20260303161202.57789891950004863889727332072258:50001231000000:2800:D087282C98178971E062A306247F0280785CB509D14D1DD7F34D9E0E45274367.png "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/P0S2oVffQOqr1pOt1NNo2Q/zh-cn_image_0000002230577153.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEC9B159E0A59DBD4F342B4361067F87BC45525A53C3925218E109201A981BB "单击放大")
 
 * **辅助手势-切换焦点：**用户通过拇指沿食指第二关节向指尖快划2下以完成切换焦点交互
 
-![](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20260303161202.82313650179377556369716239128057:50001231000000:2800:979C2D33BE24DF480491F5368A98A71A3B0686121E4962425ED9F1C7B0C266BA.png "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oSC8IeBtR82r2rgXWWSYXw/zh-cn_image_0000002230577113.png?HW-CC-KV=V1&HW-CC-Date=20261229T065100Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C8D7818937EE50D0972E8CF377738AEC25DA7B3ED170D7E2917C680B33E3AD "单击放大")
 
 ### 如何使用
 

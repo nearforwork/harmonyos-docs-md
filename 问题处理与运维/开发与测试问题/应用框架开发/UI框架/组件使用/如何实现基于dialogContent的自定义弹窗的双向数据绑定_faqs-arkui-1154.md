@@ -259,7 +259,7 @@
 
   场景一实现效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hoocFl4XSKSrD6RbDvdHKg/zh-cn_image_0000002683244604.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=3066CDE2CA65C326DCEF84B22939630C3F808F6C4FAB276BDE5FCFEF335B3C7C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hoocFl4XSKSrD6RbDvdHKg/zh-cn_image_0000002683244604.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AEEDDDE7918883170C126E241396EA10C1314E33F8C1542965503CFDAE9359A "点击放大")
 * 场景二：使用bindSheet时，如何实现弹窗和页面间的双向数据绑定？ 该场景与场景一中的方案二基本一致，只需要注意builder的使用传递规则即可，完整示例代码如下：
 
   ```ts
@@ -325,7 +325,7 @@
 
   场景二实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/QWYc8pdjRqChK35FwUiaCA/zh-cn_image_0000002683246076.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=757EA5583C4072C735C017DF1387B1F4A4090E4BAC627059C1C077F3624ADC25 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/QWYc8pdjRqChK35FwUiaCA/zh-cn_image_0000002683246076.png?HW-CC-KV=V1&HW-CC-Date=20261230T011916Z&HW-CC-Expire=31536000000&HW-CC-Sign=802A6296BA4AC53027EAD34F20B73D720B69E1B364833031CDB3100E74D940F3 "点击放大")
 * 场景三：使用@CustomDialog时，如何实现弹窗和页面间的双向数据绑定？ 详情可参考官方文档：[示例6（使用@Link和@Consume监听数据变化）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box#示例6使用link和consume监听数据变化)。
 
 ## 总结

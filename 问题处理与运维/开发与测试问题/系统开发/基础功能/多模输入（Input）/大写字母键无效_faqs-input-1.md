@@ -8,7 +8,7 @@
 
 * [多设备交互](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction)：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/c2AVMaF0QoWUxhCbxKXnfQ/zh-cn_image_0000002628614390.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=71DB256EB8DB7AF502447B2B5E459D5D66E21E5329A906561819F7916E1B83B2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/c2AVMaF0QoWUxhCbxKXnfQ/zh-cn_image_0000002628614390.png?HW-CC-KV=V1&HW-CC-Date=20261230T011919Z&HW-CC-Expire=31536000000&HW-CC-Sign=011AE748421AE41AB2498CC734B6BE399C5D9128282D9949A0EDE5E64826527B "单击放大")
   * [inputDevice.setFunctionKeyEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputdevice#inputdevicesetfunctionkeyenabled15)：设置功能键（如：CapsLock键）使能状态。使用Promise异步回调。
 
 ## 问题定位

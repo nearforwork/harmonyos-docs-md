@@ -6,7 +6,7 @@
 
 ## 定位过程
 
-1. 检查是否有相机权限ohos.permission.CAMERA。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aH2ceCNaTLKdiZkPvqyFdw/zh-cn_image_0000002773902926.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=B632ACFB24AE6FA4E85C58B720876120B78051B92395BBD4860A373CEE88E9BB "单击放大")
+1. 检查是否有相机权限ohos.permission.CAMERA。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aH2ceCNaTLKdiZkPvqyFdw/zh-cn_image_0000002773902926.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDD85ECD4BA63BCFB883E8EDE6F2E862DBEA7609A8448618E27CB31C88614DE5 "单击放大")
 
    检查日志，如果出现以下日志，则代表调用[customScan.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscaninit)方法时已获得相机权限：
 
@@ -97,11 +97,11 @@
 
      排查流程图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/F4MHPikrT_aU71ja0T79Fw/zh-cn_image_0000002803228499.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=556F57607EC8ACC75561944689B411E8F1C46F86FC7AC5A77BC0E0F69C469F9A "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/F4MHPikrT_aU71ja0T79Fw/zh-cn_image_0000002803228499.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=212750CB6CAF1DF6D3EE892F7FBE41CB1B01415C58CD1E192EDA7CF598F36F2E "单击放大")
      > 说明
      >
      > 流程图中置绿色背景部分是较新版本中宽高比不匹配时也能正常扫码，不会黑屏。在2025年5月之前的版本中，宽高比不匹配会有报错日志Internal error. The width and height of viewControl do not match the width and height supported by the camera.，并且扫码区域显示黑屏。后续版本已移除相关报错，可以正常显示画面，但会出现画面拉伸问题影响预览流体验，建议宽高比保持在16:9、4:3、1:1范围内。
-4. 排查在应用退至后台/手机设备锁屏/退出页面等场景下，是否释放扫码相机流。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/sk5ElYl2R1anOEVVbA2J9g/zh-cn_image_0000002773909858.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=932304D15B6DE5CCFB06CD7068886489DBE2DDF26C4452FF65D9D6119B80F1ED "单击放大")
+4. 排查在应用退至后台/手机设备锁屏/退出页面等场景下，是否释放扫码相机流。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/sk5ElYl2R1anOEVVbA2J9g/zh-cn_image_0000002773909858.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A577FA6177047612178589F6971616161A50C3A8A9A8925EC094070D829D8A2 "单击放大")
 
    如果在返回扫码页面时出现以下日志，则代表相机重启失败，执行start方法前没有调用[customScan.stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanstop)、[customScan.release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanrelease)接口释放扫码相机流：
 

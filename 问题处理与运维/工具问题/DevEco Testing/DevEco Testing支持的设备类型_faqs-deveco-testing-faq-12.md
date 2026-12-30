@@ -10,9 +10,9 @@ DevEco Testing从5.0版本开始不支持除OpenHarmony和HarmonyOS Next外的�
 
 [DevEco Testing](https://developer.huawei.com/consumer/cn/download/deveco-testing?ha_source=sousuo&ha_sourceId=89000251)下载中心可查看版本号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5d6mLHuKQuu5WMA8VO7jPQ/zh-cn_image_0000002628404184.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6496615133C90008C6CDF35CFA300192BD42946B16EC577DC863708246D9BBEE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5d6mLHuKQuu5WMA8VO7jPQ/zh-cn_image_0000002628404184.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16E0B2F17D2B61FAD647DAEF290EF97E7A14E4D45F7ED2A2462187353A13C7D "点击放大")
 
 已安装DevEco Testing，可以在设置-关于查看版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OrJbZ_d-T8W2D-Ag2g2Neg/zh-cn_image_0000002628564088.png?HW-CC-KV=V1&HW-CC-Date=20261119T014904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C11401746BD0D566AFA2ED65996087BF6BFB21792A37AC04F6353D841D206E9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OrJbZ_d-T8W2D-Ag2g2Neg/zh-cn_image_0000002628564088.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB970334E46C4341293961F0796DB45704C72A5968F806A019381D2F7C1836DF "点击放大")
 

@@ -6,14 +6,14 @@
 
 3. 在"运营"页签下的左侧导航栏中，选择"产品运营 > 商品管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/jM_MWt-oQpiDlaDMk6EGrg/zh-cn_image_0000002733733998.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=723C45F1C20A60D1A60CAE9EE4B07FA359289CF4336FEAA0C55CF60FBB9D0876)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/jM_MWt-oQpiDlaDMk6EGrg/zh-cn_image_0000002733733998.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BD44478350C0042CA37C15610B9AC1F3D449AB71CE5E5660C2FCCF13525D5D)
 
 4. 选择"商品列表"页签，并点击"添加商品"。 说明
    >
    > 如果应用还未设置分发国家/地区，则会弹出"请先设置应用分发国家/地区"的警告提示，请先设置应用分发国家/地区后再创建商品。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/VbrTShHxS1WKctgMxOWUDw/zh-cn_image_0000002733574120.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE97EBDCC7C383B884078736A86A476961646FD037BF0FF66F6D50F7790506F)
-5. 配置商品信息，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tw6FL_GTTd6WO8VZE2rQXg/zh-cn_image_0000002452578101.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4959989EE6B2B0AEB142B69710C818F177B23878797D57B2A44B29C1CF70A8F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/VbrTShHxS1WKctgMxOWUDw/zh-cn_image_0000002733574120.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=833B356F93A50880E3403AAB4C7C9D5ED8C57A0B4FD965D514822A1C565E6559)
+5. 配置商品信息，完成后点击"保存"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tw6FL_GTTd6WO8VZE2rQXg/zh-cn_image_0000002452578101.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE2990F98405CCD4638BA6F855FEAB2DB0EF3B3F04AE633CA80816E4215E40A1)
 
    相关参数如下表所示：
 
@@ -31,7 +31,7 @@
    * 商品销售范围：决定商品可供用户购买的国家/地区，销售范围至少选择1个销售国家/地区。
    * 新国家或地区：鸿蒙应用市场会对未来新增的国家或地区自动提供您的商品，届时以您设置的全球商品定价为准，您可以选择是否在新国家或地区销售。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TQaSZOiOQV2i-CpoJg6Qvg/zh-cn_image_0000002733574124.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE5F8BFD480C852ABDC56FD5FD4C973FDE469DB8575BF713B874DE426E42C7D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TQaSZOiOQV2i-CpoJg6Qvg/zh-cn_image_0000002733574124.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=348F46683C8AAEFFC4B829586731398305D9442982C00A0AAF5E9DBA7E7B2AF4)
 
    > 说明
    >
@@ -45,7 +45,7 @@
    > * 华为汇率每日刷新，但是不会更改您已经保存的商品价格，如果您需要刷新商品价格，可以手动根据当前最新汇率刷新。
    > * 税率只与不同国家/地区相关，如果某国家/地区没有税率，则表示税率为0，不含税价即等同于含税价，页面展示为横线"-"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Sh69E1aHQ2auwunBjrvS5Q/zh-cn_image_0000002410823986.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE1D83FD4EAD1B11751308B1E74EADCFDCEA59F21C8701132A38D9D7EDDDE572)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Sh69E1aHQ2auwunBjrvS5Q/zh-cn_image_0000002410823986.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=032C6BFFC9FA72705F176E77017B179FFC9B06D1A8F2A594CB90183BF04384A5)
 
    相关参数如下表所示：
 
@@ -58,7 +58,7 @@
    特殊币种要求国家/地区详见[商品管理国家/地区、语言、币种表](https://developer.huawei.com/consumer/cn/doc/app/agc-help-countries-overview-0000002425262573#ZH-CN_TOPIC_0000002719088650)。
 8. 添加审核信息。 审核信息包括应用内截图、应用内路径与备注信息，有助于审核人员审核数字商品。此信息仅用于审核，不会在 AppGallery 中显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/XWUQEvQ0SXe-G4KCORuclA/zh-cn_image_0000002419139422.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE0F950CDE257B00A097219EFE0F5C75F84B809FFFF9D4969E030006EC89803)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/XWUQEvQ0SXe-G4KCORuclA/zh-cn_image_0000002419139422.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D76EC9B298235B5DCE5B81E372DA7AEFA8CA71F6F1A2323B735FB07E0F939265)
 
    |**参数**|**说明**|
    |:-----|:---------------------------------------------------------------------------|

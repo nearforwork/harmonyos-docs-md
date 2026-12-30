@@ -6,11 +6,11 @@
 
 通过Text组件定义一个名为"这是一个全屏按钮"的视频控制器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zdbn9LLyQyODMamiNwPfug/zh-cn_image_0000002658791779.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBCE0D8113D42D4DFD7592D9B31CDFD4080E2D6F68CF8341990BB0F42C25A43A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zdbn9LLyQyODMamiNwPfug/zh-cn_image_0000002658791779.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=08607548DE06E257BB6EB626BE4F8F6538192D91AA8DF02747F6C95848B75318 "点击放大")
 
 点击"这是一个全屏按钮"视频控制器，将视频进行横屏全屏播放。横屏后"这是一个全屏按钮"控制器会消失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7JdSPpTiQZSGtZHM4JVMcQ/zh-cn_image_0000002628552402.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1215A093A59892CF43A701F906FDFB2A23931325CC7A8259601D42E10F510CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7JdSPpTiQZSGtZHM4JVMcQ/zh-cn_image_0000002628552402.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=99521807AC23191F65888DE2A812323FE45E6B515B2E9D95666B68CAF553B4D5 "点击放大")
 
 问题代码示例参考如下：
 
@@ -79,11 +79,11 @@ struct Index {
 
 修改完成后，竖屏播放效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/QZpLfzB-Swe9HAjoo1muhQ/zh-cn_image_0000002628392512.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E049BFB1C6B2DFDE67EA73EED67868FDF21FA1207672AECA2AAF1B9C9EBBDA0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/QZpLfzB-Swe9HAjoo1muhQ/zh-cn_image_0000002628392512.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=0951C3A8B02007E0857E515DFF579D07DCD379DD3C8FF10B219B61F4EDBE2A87 "点击放大")
 
 点击"全屏"按钮进入横屏播放效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BDVoSJYARSKyV9a_ZBYVlA/zh-cn_image_0000002658911729.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADCCB35C84B9438B1FD248D25A46FB7FBCAB1D4A691A56D83EC23A7DFE3E88C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BDVoSJYARSKyV9a_ZBYVlA/zh-cn_image_0000002658911729.png?HW-CC-KV=V1&HW-CC-Date=20261230T011912Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEDF5C34947E6676FC1084844CE8AEF050F6F0E0095BA6CEBD0563183008DDE5 "点击放大")
 
 视频横屏后，控制器依旧存在。
 

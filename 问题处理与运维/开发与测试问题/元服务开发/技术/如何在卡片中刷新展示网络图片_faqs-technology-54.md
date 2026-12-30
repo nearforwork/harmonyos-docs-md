@@ -19,7 +19,7 @@
 
 ## 解决方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1c2leZxERhamPTdilJYfHA/zh-cn_image_0000002658917687.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0B6CAE718E87EEC66661D06530074579A102D94172BA7CEC426EC0D1CC0383 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1c2leZxERhamPTdilJYfHA/zh-cn_image_0000002658917687.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBBAC572974FD2D8240180DEFC28DF28A1048A12A94E025C6D336EA166E3321D "点击放大")
 
 由于ArkTS卡片不支持直接使用网络相关路径，如果需要在卡片上展示网络图片，则需要先将网络图片下载至本地沙箱，然后Image组件通过入参(memory://fileName)中的(memory://)标识来进行远端内存图片显示。
 
@@ -126,7 +126,7 @@ struct WidgetCard {
 
 * **场景一** ：创建卡片时直接展示网络图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9tFW9IqTRs6VoiiM40nzvA/zh-cn_image_0000002658797741.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8055DBA56140142B6FEA5FD5DDBD6E97077D2FE4E9BE6712EC7988A230F10A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9tFW9IqTRs6VoiiM40nzvA/zh-cn_image_0000002658797741.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=446990FA8DB541BF138D9405FED39CA0672700171443F88DDF3BB9A8C6E7C886 "点击放大")
 
   创建卡片时，[onAddForm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability#formextensionabilityonaddform)是卡片提供方接收创建卡片的通知接口。网络图片下载涉及异步场景，在onAddForm回调返回的卡片数据中暂时无法立即拿到图片资源的信息，需要在图片下载完成的回调中调用updateForm接口，主动刷新网络图片信息。
 
@@ -142,10 +142,10 @@ struct WidgetCard {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z2tvo_18Qp-0Wmg80iR18w/zh-cn_image_0000002628398464.gif?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F51A3A08708A2F62E74730735E40FE40EEDDC27F576E4A06B63D3E5F98233A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z2tvo_18Qp-0Wmg80iR18w/zh-cn_image_0000002628398464.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBBB22177C591FF6DC963FD07A1D432F3F406CDFAADE5239B40DACD98DCD07D5 "点击放大")
 * **场景二** ：主应用内主动刷新卡片中网络图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-QNJWRrBRJeZdmXcRGaIwQ/zh-cn_image_0000002628558378.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=C26B58B61FD0A54669CC3C5783E2B790D13E6C4F014AEE4511E1690C6BA5EF91 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-QNJWRrBRJeZdmXcRGaIwQ/zh-cn_image_0000002628558378.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B390E5787D47AA7AE38ADF3C60AA2E24A143CCC7BF26BEE530CCCD1FEAEC34 "点击放大")
 
   已上桌的卡片，在主应用内可通过[formProvider.getPublishedRunningFormInfos](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formprovider#formprovidergetpublishedrunningforminfos20)接口获取所有已加桌的卡片信息。接着，通过卡片名称可以过滤出需要更新的目标卡片信息。最后下载网络图片到本地，通过updateForm接口更新卡片的图片。
 
@@ -174,10 +174,10 @@ struct WidgetCard {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/V70VKuzpTWWmZWIYXqjw0Q/zh-cn_image_0000002658917689.gif?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D517D711329C4A057E6A061979ACD6343410EFA80A510FC6F8FF2A1C4EC5450 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/V70VKuzpTWWmZWIYXqjw0Q/zh-cn_image_0000002658917689.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BC0EC016193E45D7962A10D36C6E5EF6CCE44F76ECC734E6711D69ABFC1F54 "点击放大")
 * **场景三** ：卡片主动刷新网络图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/5DdDRpCcShOmTewQUpnoKA/zh-cn_image_0000002658797743.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DF21DEE3FFE58DD68DC57ADFA070D92CB1524C63A607AE384DD0B89A1A9F40 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/5DdDRpCcShOmTewQUpnoKA/zh-cn_image_0000002658797743.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF517AC0A862097C446CD66D7613F2BCAE5F14A7EAD4B0031617E4CB93B2907 "点击放大")
 
   已上桌的卡片，在卡片可以通过[postCardAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-postcardaction#postcardaction-1)接口触发message事件拉起FormExtensionAbility，通过[onFormEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability#formextensionabilityonformevent)接口回调通知，以完成点击卡片控件后刷新卡片中图片的功能。步骤参考如下：
   1. 在卡片页面通过注册Button的onClick点击事件回调，并在回调中调用postCardAction接口触发message事件。
@@ -201,10 +201,10 @@ struct WidgetCard {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/W_mQ49UARfWaVz26tSWAbQ/zh-cn_image_0000002628398466.gif?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C889381A13A59633B1BA97A4B04FAFAABBCA458DC1E9D82C9336B4673617CF4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/W_mQ49UARfWaVz26tSWAbQ/zh-cn_image_0000002628398466.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=72AD8FABBF6CF2446C546DC9FA425FE8BAE4B90C02CA1D690950623B2C267B07 "点击放大")
 * **场景四** ：定时/定点被动刷新网络图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/H5JY3zZWR1m7LxOu5oFqaQ/zh-cn_image_0000002628558386.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6BDD68B40BEC3451FF9CF2084BC48A6E625675B5B409375FE542795DDCE181 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/H5JY3zZWR1m7LxOu5oFqaQ/zh-cn_image_0000002628558386.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=27637974364640672982D313A8D2FA891F1EA52099332BB44ABE57B3D32ECBE0 "点击放大")
 
   已上桌的卡片，可以在form_config.json配置文件的updateDuration字段中配置定时刷新间隔，也可以配置scheduledUpdateTime字段设置卡片定点刷新时间。在触发定点刷新后，系统会调用FormExtensionAbility的[onUpdateForm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability#formextensionabilityonupdateform)生命周期回调，在回调中，通过updateForm接口更新卡片的图片。以卡片定点刷新为例，步骤参考如下：
   1. 在form_config.json配置文件设置scheduledUpdateTime卡片定点刷新时间。
@@ -225,7 +225,7 @@ struct WidgetCard {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/9xVbCn6uRyWVbK0nP3Cs0g/zh-cn_image_0000002658917697.gif?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E7B3E2824B4F5E2DC1C76C90782D65BF615EC0490C87F783884D135F8EFD6C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/9xVbCn6uRyWVbK0nP3Cs0g/zh-cn_image_0000002658917697.gif?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CC8940EE66DAF96CF2D2DC63941816184BADE46D3E67F4F42407398E4718C6 "点击放大")
 
 ## 常见FAQ
 

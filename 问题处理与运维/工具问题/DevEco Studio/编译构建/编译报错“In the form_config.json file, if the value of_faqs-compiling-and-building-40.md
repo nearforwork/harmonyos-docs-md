@@ -4,7 +4,7 @@
 
 在form_config.json文件中，如果updateEnabled字段的值为true，则updateDuration和scheduleUpdateTime字段不能同时为空。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qwRrIrRTT7m6CG-BPxnH5w/zh-cn_image_0000002654837819.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=42533FFD1C2F79090CB95E37FAF4900601F4DA7B403E67AB359F8CFD9CCDB58C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qwRrIrRTT7m6CG-BPxnH5w/zh-cn_image_0000002654837819.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2F081EF23199AC0622A97EB861095295B21FD191DDB8682CA9B31C65BC9E84 "点击放大")
 
 **问题原因**
 

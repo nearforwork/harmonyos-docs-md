@@ -23,5 +23,5 @@ napi开发中，在Index.d.ts接口定义文件中报错Declared function 'xxx' 
 ## 修改建议
 
 * 正确绑定ArkTS接口与C++接口，导出的接口名与Index.d.ts声明的接口名一致。
-* 修改IDE的设置，可以通过settings-editor-inspections-JavaScript typescript ArkTS中取消unregister function in native declaration file设置。示例如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/s1nv0OwZTJqyGKsncEbNlg/zh-cn_image_0000002628569176.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C51F9B7E9B2857B83EEF09789E1F80D841CB8A375D367B39A4AABE868056D10 "点击放大")
+* 修改IDE的设置，可以通过settings-editor-inspections-JavaScript typescript ArkTS中取消unregister function in native declaration file设置。示例如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/s1nv0OwZTJqyGKsncEbNlg/zh-cn_image_0000002628569176.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB931938F20D65BF2B2F7975F7278B0375D44AC8BD96197B60D1449DAF671481 "点击放大")
 

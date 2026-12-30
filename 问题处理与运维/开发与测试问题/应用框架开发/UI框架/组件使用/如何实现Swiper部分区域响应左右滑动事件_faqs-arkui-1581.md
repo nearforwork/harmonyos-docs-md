@@ -116,5 +116,5 @@ struct SwiperDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/vHm_Oh6vQoWLNvGBqqk8Tw/zh-cn_image_0000002712946877.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF772CE3353234EF7B05B0DABF39DED8A21C7F106335E012D35F1807A20B65B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/vHm_Oh6vQoWLNvGBqqk8Tw/zh-cn_image_0000002712946877.png?HW-CC-KV=V1&HW-CC-Date=20261230T011917Z&HW-CC-Expire=31536000000&HW-CC-Sign=894B908C2A66CE1BF27054741E8EBCF9F8006525179205D789F11FACCB53E9E9 "点击放大")
 

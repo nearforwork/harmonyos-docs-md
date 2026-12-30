@@ -6,7 +6,7 @@
 
 在这个白竖线附近时，代码就会自动折行显示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UZJtMgTWQCyC_-Ga4kJIHg/zh-cn_image_0000002710337997.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB046CB9E4C65F806193BF4FD6A1A82E83A7D06959BC0254F12EE3EC3AAE4755 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UZJtMgTWQCyC_-Ga4kJIHg/zh-cn_image_0000002710337997.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=1200332DCBCD07BB7A3235FA9DBDFD6900146BA04BDD465B72C9AAB931CEDC51 "点击放大")
 
 场景二：DevEco Studio中，代码编辑界面的灯泡图标如何关闭？
 
@@ -22,10 +22,10 @@
 
 * 完全取消分割线： 在开发工具File->Settings->Editor->General->Appearance取消勾选show hard wrap and visual guides。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fv9oPp1gT2GTP4UArkqOgg/zh-cn_image_0000002710178153.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB03E8A80F8D80F0CC737D1A5FC8292552989A2AC17AFCAA69734F986DD28E4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fv9oPp1gT2GTP4UArkqOgg/zh-cn_image_0000002710178153.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6214AB5A166B3AD80581108E1D5562B233C8829FBC96E3A8682997A796F3BF1 "点击放大")
 * 增大代码的宽度限制： 在开发工具File->Settings->Editor->Code Style中增大Hard wrap值，如将其值改为1000。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zKsFhjq4TnqStYzET8MfeA/zh-cn_image_0000002680498362.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F52CD33E42DE704AA2CDEE57BFD505C1182B23CE7A2191F7225B243988F5D28 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zKsFhjq4TnqStYzET8MfeA/zh-cn_image_0000002680498362.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BEF5A84EF58F81BA18D07F138EB33D7C2757765F85D4185AC7FB5E6C33E52CF "点击放大")
 
 场景二：
 
@@ -37,13 +37,13 @@ Q：过长的三元表达式会直接换行但不带缩进，是否有办法可�
 
 A：在IDE的setting中，Editor-Code Style-ArkTS下，找到Ternary operation，勾选下面的两个选项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/s-gb5e-IT1qld2eySAtvnw/zh-cn_image_0000002680658264.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E74541E2A3B5A0B051D715C60784F8DF14DA3BF4AA483A1DAD52F28009FF99A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/s-gb5e-IT1qld2eySAtvnw/zh-cn_image_0000002680658264.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F7401C5D86F82CCDD55EC9690751A970BE67C2049D84824FAC8E9EA6D64243B "点击放大")
 
 Q：粘贴代码时，如何关闭编辑器自动格式化？
 
 A：在IDE的setting中，Editor-General-Smart Keys下，找到Reformat on paste选项，下拉选择None。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/mte7rR5cRpaiTvrqm1fNMA/zh-cn_image_0000002710178187.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B7741681AC7015F5F1263B9E0F7FAA22E3A0AA03F9806CD3FEE3BA8AA901A3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/mte7rR5cRpaiTvrqm1fNMA/zh-cn_image_0000002710178187.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E64DB34034F636A407A663AC47A10AD249CB2E01213096D0E4D727B3B49B2A "点击放大")
 
 Q：在File -> Settings -> Appearance -> Editor -> Font设置字体大小大于14（比如设置为16），在File -> Settings -> Editor -> Color Scheme修改任意类型代码颜色，预览器颜色错乱。
 
@@ -53,5 +53,5 @@ Q：如何使用快捷键批量注释代码？
 
 A：选中需要注释的代码，按住ctrl + /键方可批量注释。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/mskleZwkQ52exQxCOG-ROA/zh-cn_image_0000002680498394.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0B698F9CA3D7A9B566E9CF0B94E32ABF1FB7FC043E5A17E49F4657D97F29B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/mskleZwkQ52exQxCOG-ROA/zh-cn_image_0000002680498394.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C5C780E357E03946C3CC83DEE749D027FA382D82C1035EE931E30DE4A874297 "点击放大")
 

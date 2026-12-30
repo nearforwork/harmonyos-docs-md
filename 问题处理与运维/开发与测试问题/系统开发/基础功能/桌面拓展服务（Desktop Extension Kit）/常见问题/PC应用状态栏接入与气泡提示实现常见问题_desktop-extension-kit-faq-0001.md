@@ -2,7 +2,7 @@
 
 **Q：** **HarmonyOS PC应用接入状态栏后应该如何配置才能实现在鼠标悬停时弹出气泡提示？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/enAYdlZ8SuiSEK6844WZxQ/zh-cn_image_0000002794565045.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB976A3C2AAEFFD2F797534E685C0EFE6780EF402D8B892572BB56C9F0C0A946 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/enAYdlZ8SuiSEK6844WZxQ/zh-cn_image_0000002794565045.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD15E2BE7CD0C3E2B347347DC38C15CEC741793C6FF355E5CA98CABC59870342 "点击放大")
 
 **A**：配置步骤如下：
 
@@ -21,8 +21,8 @@
    完整接入示例可参考官方教程：[接入状态栏开发](https://developer.huawei.com/consumer/cn/codelabsPortal/carddetails/tutorials_StatusBarExtensionKit)。
 2. 将上述[statusBarManager.QuickOperation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/statusbar-extension-manager#quickoperation)的moduleName参数设置为所在模块对应module.json5中module-name字段。要实现鼠标悬停于状态栏时弹出气泡提示，则当前moduleName不可缺省，若未配置moduleName参数，该参数默认为''，则鼠标悬停时不会显示气泡提示，如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/PAm_oJtUS7ymhlWaLOZ0hw/zh-cn_image_0000002794645267.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C7D7475C9C5F595FD366E62DB7B753A697019308C383B993F66B1B514F28B4)
-3. 设置状态栏悬停气泡展示内容：需在接入状态栏提供的模块名对应/moduleName/src/main目录下的module.json5文件中，找到对应的abilities-label字段，修改该关键字对应的value值。注意：状态栏label和应用窗口对应的名称是相同字段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U24JGaagT32XlOueOgs7zg/zh-cn_image_0000002765046558.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B38D4176A27184350657A9EE1AFC3E59952B04CE0CA24459BB73CD56CBFCE5C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/PAm_oJtUS7ymhlWaLOZ0hw/zh-cn_image_0000002794645267.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=15363B5A0E87D7FDA998A425FE53D0598C97A164E43821D9F2020D3927BE97B6)
+3. 设置状态栏悬停气泡展示内容：需在接入状态栏提供的模块名对应/moduleName/src/main目录下的module.json5文件中，找到对应的abilities-label字段，修改该关键字对应的value值。注意：状态栏label和应用窗口对应的名称是相同字段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U24JGaagT32XlOueOgs7zg/zh-cn_image_0000002765046558.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B69125B4EB966D6CA7D7C4E7F33672F03E04EBE22A1D8D068F66247A6643D8B "点击放大")
 
 **Q：PC端应用的系统托盘图标，是否支持根据鼠标左键或右键点击，分别弹出不同的快捷菜单？**
 

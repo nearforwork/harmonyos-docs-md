@@ -45,7 +45,7 @@
        }
        ```
 
-    5. 工程关键部分结构。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/kbOjPNxiSheuoVN9-uda0Q/zh-cn_image_0000002659138349.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=80CA85BFE67404E75281291113C91FF7D42CDE767E3CB37B04AC7AFFA5A980B8)
+    5. 工程关键部分结构。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/kbOjPNxiSheuoVN9-uda0Q/zh-cn_image_0000002659138349.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE7AD6AF9E0DCFA79411E48C1303E3F6A80855FCBDB2CDEBC19DE899E69B3B9)
 
   * 注意事项： 在引用过程中除了将已经适配HarmonyOS的libxxx.so库文件置于entry/libs对应的架构目录下外，还需要将编译三方so库时配套产生的libc++_shared.so库文件置于该目录下。
 
@@ -69,7 +69,7 @@
 
     4. 工程关键部分结构。 假设xxx代表的是三方库名称，xxx文件夹下包含了arm64架构生成的二进制文件，架构目录下包含了该库的头文件(include)以及二进制文件(lib)。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/kLjJt3jOSHW25sQRvxN4tg/zh-cn_image_0000002629058998.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B3151D7E8DDB125BE2B3DC8C82A7353C9DAD04C6607D482F292C76A05CCA844 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/kLjJt3jOSHW25sQRvxN4tg/zh-cn_image_0000002629058998.png?HW-CC-KV=V1&HW-CC-Date=20261230T011910Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C60BAEE1E534AFD84D49D7B4DC9ED6F5B89D1F2B6FF5F47A7F3ED080DCCE025 "点击放大")
   * 注意事项。
     1. 应用在引用动态库的时候是通过soname来查找的，所以我们需要将名字为soname的库文件拷贝到entry/libs/${OHOS_ARCH}/目录下。 soname查看方法：llvm-readelf -d libxxx.so。
 

@@ -13,7 +13,7 @@
 
 真机拉起元服务后，标题会被元服务的胶囊（Menubar）遮挡，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/PCraxoYBTVWQ-GS5eEX-mw/zh-cn_image_0000002628558404.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4659F6E1195D2AFB803450154B8132A84117F779CD55A07EFF150F53F5E3C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/PCraxoYBTVWQ-GS5eEX-mw/zh-cn_image_0000002628558404.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4FFD2C846030FD293C06D64511510E40F60CF71408D09BDA52D79DD31DE810 "点击放大")
 
 ## 背景知识
 
@@ -154,5 +154,5 @@
 
    添加顶部占位区后的效果图如下所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tVaEBJhFQIy3--A-9vqj7A/zh-cn_image_0000002658917713.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F6F388BA5F5D8A08A29DC7949F481A8102A3C29553E8396EDAC13BA59B6649 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tVaEBJhFQIy3--A-9vqj7A/zh-cn_image_0000002658917713.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=85666CA0FE72A11B0E388C51B72CF609966499CCB96FABEB6C087DACAA217781 "点击放大")
 

@@ -37,7 +37,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-ifd03PMSaGFgUhGxFwQQQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2B32CEDC234BC784EFFCAABE2225C7306652FFB3A8A6E5BDB67587A496DE28 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-ifd03PMSaGFgUhGxFwQQQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A200087D27E46D82F6DCD31316C6057C05B8C0676753E995CF666A3A72B15A2A "单击放大")
 
 可以观察到，当第二个子组件为长文本时，后面的其他子组件都无法显示出来。
 

@@ -5,14 +5,14 @@ Build Analyzer工具显示编译构建的重要信息，帮助开发者分析和
 构建完成后，通过以下方式打开Build Analyzer窗口：
 
 * 在底部的工具栏区域，单击Build Analyzer窗口进行查看。
-* 在左侧边栏单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Xd10NvTdTDav9RAwxY-h_A/zh-cn_image_0000002624638434.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F7A1B86ACB695CBFA33664433A46A27C3012F9F12560D3E2CE80D957E5A836)，打开Build Analyzer窗口。
+* 在左侧边栏单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Xd10NvTdTDav9RAwxY-h_A/zh-cn_image_0000002624638434.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D70685316EFDEFBD9AB49AF2B0348DEF16559B9C5EA0671ACF1E515A110B88)，打开Build Analyzer窗口。
 * 完成构建后首次打开Build Analyzer时，窗口显示构建分析概览，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Z5X318GaQcGm6pJq7Tc-Ig/zh-cn_image_0000002654837845.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89AFA8CEDE37A3F3B7EB258CE4BBBA630F9363678BCD3400B2FD03EFBB56D2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Z5X318GaQcGm6pJq7Tc-Ig/zh-cn_image_0000002654837845.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=7549A4C1AA4152C3D8428F784BDED3EB4DA687ACBD87917829222D5D3948C387 "点击放大")
 
 如需查看构建任务时间图谱，从下拉菜单中点击Tasks，默认进入时间图谱界面。该界面分块显示构建历史记录、构建任务时长图谱、构建日志及日志详情信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3WbCJyy8Tlqt-lJvcdnHTA/zh-cn_image_0000002624478534.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C32EB926938D050665BCAD2E985BD263144BAD0C2F4A417B76BA899CBC43ED2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3WbCJyy8Tlqt-lJvcdnHTA/zh-cn_image_0000002624478534.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE81174811D4B9E99D455A79990F599E9F6B152C6966877E3C5DFF8880AC5400 "点击放大")
 
 事件信息：
 

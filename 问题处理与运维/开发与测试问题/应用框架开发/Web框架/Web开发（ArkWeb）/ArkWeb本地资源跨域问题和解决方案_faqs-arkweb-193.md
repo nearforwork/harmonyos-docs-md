@@ -37,7 +37,7 @@
 * 针对问题一加载本地资源跨域的问题，解决方案如下： 方案一：通过[setPathAllowingUniversalAccess()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setpathallowinguniversalaccess12)设置一个路径列表，当file协议访问该路径列表中的资源时，允许跨域访问本地文件。
 
   设置路径列表时，有以下注意点：
-  1. 如果设置跨域的路径为resourceDir，对应静态资源目录为应用resources目录下的resfile目录（与rawfile目录同级）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IXuXt_u6SBaH5_2zrhp-qA/zh-cn_image_0000002659138445.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA8D83EC5ED960205544768CB3B6831BBED78CF16702D3F975CC004FA19A8CD)
+  1. 如果设置跨域的路径为resourceDir，对应静态资源目录为应用resources目录下的resfile目录（与rawfile目录同级）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IXuXt_u6SBaH5_2zrhp-qA/zh-cn_image_0000002659138445.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=6319A213C58297787E262AF1E739AEFCDE79601B77F4EBC27ED0370D5B34BE0D)
 
   2. 如果设置跨域路径为应用文件目录的子目录，不能直接指定应用沙箱目录，需要指定应用沙箱目录的子目录。例如不能直接指定沙箱文件目录/data/storage/el2/base/haps/entry/files，需要指定文件目录下的子目录，如：/data/storage/el2/base/haps/entry/files/example。
 

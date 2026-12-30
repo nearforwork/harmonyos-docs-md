@@ -4,7 +4,7 @@
 
 在使用TextInput、TextArea等文本输入类组件时，系统会默认生成编辑选项，如拍照输入、全选等气泡内容，如果希望隐藏该内容，如何实现？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/EBei_k-cTEyJxu95SazVZQ/zh-cn_image_0000002654835249.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA5F2B343BAA98583FB2DC4C30A062933B07D6B583A094A25A783CCA3D0F417)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/EBei_k-cTEyJxu95SazVZQ/zh-cn_image_0000002654835249.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=79759DDA08D80E66FCDA3B22BEFE757FE1C91D254BEA34563932F6161A872CDC)
 
 **解决措施**
 
@@ -47,7 +47,7 @@ struct TextAreaExample {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TMwX72GtSJeXKwx6XJjv_A/zh-cn_image_0000002654795311.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9E241E0DAB64F667878D5A577230B8C29A7107DBE72DDE7F37BE3755B83443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TMwX72GtSJeXKwx6XJjv_A/zh-cn_image_0000002654795311.png?HW-CC-KV=V1&HW-CC-Date=20261230T011911Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B41F27374C4A1D674C2D9D4539A4F5403EB5DAE3A6C66BFB420E11C9BF7DA8)
 
 方案二：如果想隐藏该组件上所有的弹出气泡，包括复制、粘贴、全选、拍摄输入等，可以利用selectionMenuHidden属性隐藏系统文本选择菜单，示例代码如下：
 

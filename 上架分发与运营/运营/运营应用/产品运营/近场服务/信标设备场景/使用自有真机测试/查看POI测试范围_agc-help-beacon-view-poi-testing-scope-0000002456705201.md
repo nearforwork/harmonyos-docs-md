@@ -4,13 +4,13 @@
 
 当您在"测试位置"下拉框选择需要测试的POI位置后，红色虚线即表示POI的测试范围，距离POI点位大约200米范围内。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/APFwQQ0eTHGMhJXB_rslzA/zh-cn_image_0000002718930422.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6CADDA451867AAC96A6A82C44E266BE5BE2D53C65E67F7460A355F4A2099C7F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/APFwQQ0eTHGMhJXB_rslzA/zh-cn_image_0000002718930422.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AE4FB89AB68E7EBCA0E29692D8BE936EBB3B81D48897E63F8360B1B4D4820B "点击放大")
 
 如果您确定测试手机已进入POI的200米感应范围内，即可[开始测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-beacon-starting-test-0000002456745309)。否则，请"手机位置"输入框中输入测试手机当前的经纬度信息，须精确到小数点后6位，以查看测试手机是否在POI的测试范围内。
 
 其中，手机经纬度信息的获取方法，可打开https://lbs.amap.com/tools/picker链接，登录后输入关键词名称后点击"搜索"获取。"坐标获取结果"中逗号前的部分即为经度信息，逗号后的部分即为纬度信息 。
 
-* 蓝色图标表示手机位置。如果测试手机进入POI 测试范围内，则蓝色图标在红色虚线圆圈内。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ysJwE2mdT4OmQ_I75TzAmQ/zh-cn_image_0000002748530241.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=27181F5AB4B01B0D67C9BCB2CB3B1DD31980F07225AF2C54127C4352F27324FF)
+* 蓝色图标表示手机位置。如果测试手机进入POI 测试范围内，则蓝色图标在红色虚线圆圈内。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ysJwE2mdT4OmQ_I75TzAmQ/zh-cn_image_0000002748530241.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1CAF3E451697872D33D7240C95A0BED1CB07AC05398CD22CCE6CA7EF9ACC0DD)
 
-* 如果测试手机不在POI测试范围内，蓝色图标将在红色虚线圆圈外。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dcNnPq8xSdGznES5RRqnCQ/zh-cn_image_0000002719090338.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E312B7336C49FA3D3BF77C8708CA30FD2E688FB0E8228CD9A465E73AEF031D0F)
+* 如果测试手机不在POI测试范围内，蓝色图标将在红色虚线圆圈外。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dcNnPq8xSdGznES5RRqnCQ/zh-cn_image_0000002719090338.png?HW-CC-KV=V1&HW-CC-Date=20261230T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=01112C599AC01AD910A3467F2215F9BEEAE5BDF81068D11587401C710886ED50)
 

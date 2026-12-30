@@ -7,11 +7,11 @@
 >
 > 如果需要查看元服务的源声分析，左侧导航栏要选择"数据分析 > 应用源声分析"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/luQiP7aKS7yJB6fBfO6UQQ/zh-cn_image_0000002732249604.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66A67563BB00587766123ADD69134F6D76F00F802D4269B202C963AD0097598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/luQiP7aKS7yJB6fBfO6UQQ/zh-cn_image_0000002732249604.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE7CED64F4BF160753EE31D04E1B98D97189480932225F2E4D5F9D31D4A5739B)
 
-* 点击"添加过滤器"，可以选择"来源渠道"、"应用版本"、"系统版本"或"设备型号"，并设置过滤条件，页面下方会展示对应维度的详细数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/43_Ni9vcSmWGsZDdWZouCA/zh-cn_image_0000002732089726.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=519A9E6BBAF4E372EE84D7C7C08044DC8DE2972CF80BDF75F8022206A43AEB3C)
+* 点击"添加过滤器"，可以选择"来源渠道"、"应用版本"、"系统版本"或"设备型号"，并设置过滤条件，页面下方会展示对应维度的详细数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/43_Ni9vcSmWGsZDdWZouCA/zh-cn_image_0000002732089726.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=429463B36EE1B4768B752E5921F13BD491B2208FE4B8EF1CC9373F864F21EFAE)
 
-* 点击"存储的视图"，可以保存过滤条件。下次登录时，会展示上次保存的效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/xsRqit-_T8WJ-fvRUgmWGQ/zh-cn_image_0000002761849147.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADB5DCB70ED630FFEEE612BED23CAE88D47B29668EAEF69A95B3403D45ABDF5)
+* 点击"存储的视图"，可以保存过滤条件。下次登录时，会展示上次保存的效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/xsRqit-_T8WJ-fvRUgmWGQ/zh-cn_image_0000002761849147.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FECC41F977BC9C054671A1C0045663B3F88790C9940BC67C84EE3015DAA24E)
 
 * 过滤指标说明。
 
@@ -30,7 +30,7 @@
 
 核心指标展示"声音总量"和"影响设备量"的总数据、较上周期的环比值及数据变化趋势。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/giQ14tAsSESrTiFELrxwhQ/zh-cn_image_0000002718930268.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7940B7A5BFFF6C986339F85D6099B6A824FDD24C412C780A43343EDC0257D7F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/giQ14tAsSESrTiFELrxwhQ/zh-cn_image_0000002718930268.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F6A252150A96A4C404115699854128B4AD1A29013A056DF2FE64C23147318D)
 
 数据指标说明。
 
@@ -43,13 +43,13 @@
 
 TOP5问题展示用户反馈的TOP5问题名称、问题声量占比（问题的声量次数/所有问题的声量次数）、问题声量次数。问题趋势展示用户反馈的TOP5问题数在所选时间范围内的变化曲线图。具体指标说明可参见[问题分类](#ZH-CN_TOPIC_0000002718929020__li24541927864)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8IXQJFnoRs216ybGKoMiyA/zh-cn_image_0000002718930264.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B0CF2545AC681F49E1ED58C6CB18B9BEB41D0BEC4C2155A4412D8B7B676B54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8IXQJFnoRs216ybGKoMiyA/zh-cn_image_0000002718930264.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C5A09B867B9B90BE55E4FA9CFD85B2C31D76E499183981629037E371F38868)
 
 ### 声音总量按各维度分类情况
 
 该模块展示声音总量指标按照四个维度（应用版本、系统版本、设备型号、来源渠道）降序排列的情况，页面默认显示TOP5数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/CorwajWJQsKAtJ04rPYidw/zh-cn_image_0000002718930272.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=76349E1A193E2355B0F0FD0802DB29C6DF8C95A684E751AD5731851B073046EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/CorwajWJQsKAtJ04rPYidw/zh-cn_image_0000002718930272.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB59316554DC3DFA7DD369F70DAB757DBB6D1F4C198995E6607028EF8D9B6257)
 
 数据指标说明。
 
@@ -68,7 +68,7 @@ TOP5问题展示用户反馈的TOP5问题名称、问题声量占比（问题的
 
 问题分类报表展示用户反馈的问题分类和问题场景情况，包括问题声量次数、占比和变化值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VcLfhF_xT8yFcIJoZgHfCg/zh-cn_image_0000002761729645.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CF2CF7E8BFD31D3BF3DEF1D847E30D21AD2187C702AB46E1AC48CCF6FBF8E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VcLfhF_xT8yFcIJoZgHfCg/zh-cn_image_0000002761729645.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9AC09953F9E833E7A67E0C6EA853CF161419582B24D4152C0D56639368A626B)
 
 * 在文本框输入内容后，按回车键即可对所有数据进行模糊查询。
 * 点击表格列的倒三角按钮，可以按该指标进行升序、降序排列。点击"..."，可以输入内容对指标数据进行模糊查询，或勾选指标分类进行筛选。
@@ -87,7 +87,7 @@ TOP5问题展示用户反馈的TOP5问题名称、问题声量占比（问题的
 
 问题明细报表默认按日期降序展示问题源声内容详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/FBjHwheESkKzibUP8bzlXg/zh-cn_image_0000002761849533.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=83373F849705287C8C13DBE9C3BCFB0C483210EFA4EDD4F76F641512A955C75E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/FBjHwheESkKzibUP8bzlXg/zh-cn_image_0000002761849533.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=84788A7174325C2D8733C19FED2A827186AFAE95AFE55352F20E25577D1D305B)
 
 * 在文本框输入内容后，按回车键即可对所有数据进行模糊查询。
 * 点击表格列的倒三角按钮，可以按该指标进行升序、降序排列。点击"..."，可以输入内容对指标数据进行模糊查询，或勾选指标分类进行筛选。

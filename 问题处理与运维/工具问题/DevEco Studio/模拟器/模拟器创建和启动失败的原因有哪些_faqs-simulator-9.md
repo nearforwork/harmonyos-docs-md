@@ -26,16 +26,16 @@
   |SDK路径变化导致模拟器启动失败。|SDK路径变化。|
 
 * **场景一** ：模拟器因中文路径问题导致启动崩溃。
-  * 现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/fsCp_p2ATQGnAgaUdrfhsA/zh-cn_image_0000002628569678.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A29B790E721A54A791F25DF85EBEBB955D4BB54B1E4D69B936420736F143B6 "点击放大")
+  * 现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/fsCp_p2ATQGnAgaUdrfhsA/zh-cn_image_0000002628569678.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29C4206EA078DF73808007FEDF60BD6C3E1EFEF4E97DB987B20512CD8A56B31 "点击放大")
 
-  * 定位：点击上图报错弹窗的发送报告按钮，将报错日志下载到本地进行分析。如果日志中出现如下报错，是因为AppData路径中带有中文名称，导致模拟器某些文件无法找到，最终导致模拟器启动失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l_W80zshSdysS1GiSgVaHQ/zh-cn_image_0000002658928991.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1ABCCA6F2EFEA1773E6B48197963C09AEE8759BB09E6C28FBF4E25D4762D09 "点击放大")
+  * 定位：点击上图报错弹窗的发送报告按钮，将报错日志下载到本地进行分析。如果日志中出现如下报错，是因为AppData路径中带有中文名称，导致模拟器某些文件无法找到，最终导致模拟器启动失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l_W80zshSdysS1GiSgVaHQ/zh-cn_image_0000002658928991.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D91D121443CE51F86810DFEE7BDDC4065B849D019AA9D420EEDD74BE31A387A "点击放大")
 
 * **场景二** ：API14版本模拟器在RTX 3060系列上启动崩溃。
 
   定位：排查IDE版本是否是API14的DevEco Studio 5.0.2 Release（5.0.7.210）版本，并且排查用户的GPU是否是RTX 3060系列，因系统问题该版本在RTX 3060系列上运行会导致模拟器崩溃。
 * **场景三** ：电脑内存不足导致模拟器启动失败。
   * 现象：启动报错弹窗提示"当前系统可申请的内存不足XXGB"。
-  * 定位：通过报错弹窗信息或在日志中搜索memory is low，如果有如下对应日志，说明是电脑内存不足导致模拟器闪退： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WBX8o2eiQuSRwuCZWa7dYQ/zh-cn_image_0000002628409778.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=660226839360CB293B2550D9B3FFCF02821EC6A9D9F07F8D75352C182BDC21E3 "点击放大")
+  * 定位：通过报错弹窗信息或在日志中搜索memory is low，如果有如下对应日志，说明是电脑内存不足导致模拟器闪退： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WBX8o2eiQuSRwuCZWa7dYQ/zh-cn_image_0000002628409778.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B393282463837D2F62A49B0D355A73A027D07488BDE1390A8733A74EE26026 "点击放大")
 
 * **场景四** ：电脑GPU版本过低导致模拟器启动失败。
   * 现象：启动模拟器失败报错：The graphics card in use does not support OpenGL 4.1 or later. Update the graphics card driver or use another graphics card.
@@ -44,13 +44,13 @@
 
   定位：如果有如下对应日志，说明是Windows句柄占用过多导致模拟器启动崩溃。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PfeSt_-UQl2tH_qEVWo78w/zh-cn_image_0000002658809045.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=058224131680FB087C7FE0B9DE812797C6696606E3905327658B53DB7209FEA6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PfeSt_-UQl2tH_qEVWo78w/zh-cn_image_0000002658809045.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E18D8F012BE3E949BEDFD8F9F2B4D53D1FF15BE06080DF10414C894D765BC00 "点击放大")
 * **场景六** ：Mac x86 PC模拟器启动黑屏或提示：模拟器不支持Mac x86 PC。
-  * 现象：Mac x86 PC模拟器启动黑屏，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ERbiUqWSSD6ruT2IkwdKGQ/zh-cn_image_0000002628569680.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=F522418C02875F338E1AA003A6C9F0A7EFF90C30FB5E9406A65C2D5BF6DE8FB0 "点击放大")
+  * 现象：Mac x86 PC模拟器启动黑屏，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ERbiUqWSSD6ruT2IkwdKGQ/zh-cn_image_0000002628569680.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DE0EBECB73DA4ACB6BAB5D8B28EF278C54A310FD0BD8BF3C39577159C09C25 "点击放大")
 
     或者在创建模拟器时提示：The local emulator does not support Mac x86 PCs. Please use the emulator on Mac ARM and Windows PCs，如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3al3i3X0TNGMHgk5-HEQtQ/zh-cn_image_0000002658928993.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=17579A6F9E2B888F581787BB5E53F4741B48B771A68A9E9F2FFCAC603FFB19A2 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3al3i3X0TNGMHgk5-HEQtQ/zh-cn_image_0000002658928993.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D687637C3793D635C9FA8B275285570FB382FD6B97724D95EA70B090B00BC37 "点击放大")
   * 定位：参考[设备支持类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-devicetype)，明确指出模拟器支持系统类型为Windows(X86)和macOS(ARM)，HarmonyOS新版本模拟器已不再支持对x86架构Mac电脑的支持，无法直接创建新模拟器。
 * **场景七** ：当前CPU不支持AES指令导致模拟器启动失败。
   * 现象：启动报错弹窗提示"模拟器启动失败，当前CPU不支持AES指令"。
@@ -59,7 +59,7 @@
   * 现象：使用命令行方式启动模拟器报错：模拟器启动失败。请在DevEco Studio中登录华为账号，并从设备管理中启动模拟器。
   * 定位：根据[启动模拟器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-command-line#section1986131715236)章节的说明可知，该版本的模拟器无法通过命令行启动。
 * **场景九** ：SDK路径变化导致模拟器启动失败。
-  * 现象：启动模拟器失败，提示"SDK Path has been changed to xxx"，如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7nGklRacTT62G0Enk330CA/zh-cn_image_0000002628409780.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62F222B2EBD5663621A7E07455CB3A9FDC61323B23B3A651920D9A923299950 "点击放大")
+  * 现象：启动模拟器失败，提示"SDK Path has been changed to xxx"，如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7nGklRacTT62G0Enk330CA/zh-cn_image_0000002628409780.png?HW-CC-KV=V1&HW-CC-Date=20261230T011925Z&HW-CC-Expire=31536000000&HW-CC-Sign=891AFD887886BBB0F623E047D79E85001A805F2C4EADEF2D80F9F2C5479E6480 "点击放大")
 
   * 定位：参考[00801014 SDK路径更改](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-faqs#section19375152318218)可知，SDK路径更改导致模拟器启动失败。
 

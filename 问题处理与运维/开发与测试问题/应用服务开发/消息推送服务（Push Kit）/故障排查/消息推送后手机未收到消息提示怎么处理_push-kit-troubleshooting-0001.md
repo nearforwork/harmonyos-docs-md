@@ -45,9 +45,9 @@
 
 ## 修改建议
 
-* 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-p-TdS4GTlq73qjgkCUNzA/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2150CCB7F72159C34C3D556352A043543A74147E01C04ABEC5E8F43D8DDBDF "单击放大")
+* 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-p-TdS4GTlq73qjgkCUNzA/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=319070BAA468F32C49B4D8C4387C2353AC6974E15721BD9963EE24C9DEA145A0 "单击放大")
 
-* 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WW3387G6TLyIFYv7p-fRLg/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=40B997C3D32B8659DFC6B93D3E48CAC282B7CE6CD46ADE69699644872CA0A6F1 "单击放大")
+* 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WW3387G6TLyIFYv7p-fRLg/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01D78375ED67E66FB3169156DDAD0E1B50DA78CF53F143F77C63D1369943BF2 "单击放大")
 
 * 消息横幅不显示时，需引导用户开启横幅通知开关。横幅通知开关系统默认关闭，且不支持应用代码配置开启，只能由用户在设备的设置中手动开启。
 * 检查应用的"通知渠道（通知类别）开关"是否被关闭。进入设置>通知和状态栏>找到该应用，除确认顶部"允许通知"总开关外，展开下方"通知类别"列表，逐一确认各类别（尤其服务与通讯/Push相关渠道）开关均处于开启状态。"通知类别"属于独立的子开关，此前确认的应用级总开关不包含子开关。

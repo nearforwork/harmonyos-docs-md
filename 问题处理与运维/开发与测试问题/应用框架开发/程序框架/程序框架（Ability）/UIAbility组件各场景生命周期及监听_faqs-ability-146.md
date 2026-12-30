@@ -8,7 +8,7 @@
 
 [UIAbility组件的核心生命周期回调](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-lifecycle)包括onCreate、onForeground、onBackground、onDestroy。UIAbility的生命周期示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/fHRIXEa2Rf6hSSh4GDttOw/zh-cn_image_0000002658868621.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DFA3DD6B17CDEC3ECABBEBF917C3FF64B2ACCE6690940A19B334F9F47003B8F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/fHRIXEa2Rf6hSSh4GDttOw/zh-cn_image_0000002658868621.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=109D331E6B1AB6340241F2B530FE4E8E136B8ADE12BD9FB57EF6C86B1E7E1DAC "点击放大")
 
 ## 解决方案
 

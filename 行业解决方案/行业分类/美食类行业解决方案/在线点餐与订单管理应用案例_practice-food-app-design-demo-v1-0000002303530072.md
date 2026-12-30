@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |--------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/64KrinuURcm4wH6nUkq87g/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD322CDFA71CD8528EEAF691BF4E3DDDDA5EBEE982B51128B528BD9013183601 "单击放大")|
+|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/baVp9zVARuiqRMfb-gpAgA/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD60DE5C06F44C18E5B081AF76314E695B8D7511A3A5A873D0C5826D31FECB3 "单击放大")|
 
 ## 应用框架设计
 
@@ -44,7 +44,7 @@
 
 **图1 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/6iPxl2VjQT-L1K5d8wPtFw/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B6B106A45573BAAEF481D01C9B8F2666D7688EF6B0F24A0CF8D5815554ABFD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/u65tnvhAQtenUvDBep6xCA/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23B390D23698B6FE41659A502167E4130C783C3A9BF794A048BB241A5D93E27 "单击放大")
 
 ### 逻辑视图设计
 
@@ -52,7 +52,7 @@
 
 **图2 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WQY0gCdASp6O_oM0xKpYZA/zh-cn_image_0000002810305126.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32C5E6DCBCE69823A4C0EFDF377BF4A950C25B8B551E3D15C78E3CA1AC4A9AA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5GKt5ruKRDmKt07taipWIg/zh-cn_image_0000002810305126.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B05B93E11177D01949DEAFD5B0FAA844EF5234486D2D061A9D4C42CC3F6C51A "单击放大")
 
 ## 公共关键技术方案
 
@@ -69,7 +69,7 @@
 
 **图3 点餐功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lNCyGG6XSn-H_waL_btKVw/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEBDC67459A26A6D374A2FA6AA12033C042938E5540934B79C30FE542131283 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Aehunm8pQYOQFG9UvcOtXw/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80AE0A14E873D3E2E689B324A75259F85D77E3F160BE4DB1EB0D8B296033E12 "单击放大")
 
 **方案设计**
 
@@ -89,7 +89,7 @@
 
 **图4 餐饮店地址选择功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/4O8ad9a8R7yVPHrNF0EsOg/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF6515406ECD9937152AC719B2E115B98F3B1C86F2FABF94B6F1078B8C51F55 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Mc85_h6eR42pxeW3KBlm4g/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7DEC64AD2A2FFD94E4B9253B17F8A5D21AA260C0BE9B89E43F5BBD7E0F8C19F "单击放大")
 
 **方案设计**
 
@@ -98,7 +98,7 @@
 
 **代码参考**
 
-代码详情参见[餐饮店地址选择](#section1525095181015)。
+代码详情参见[餐饮店地址选择代码实现](#section1525095181015)。
 
 ## 行业创新设计
 
@@ -157,7 +157,7 @@
 
 **图5 features层集成的HAR列表**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JyuJQAQQQbOBj4iGjUTk3w/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=F662E1B29E9C8ECF67FAAF2569B69B9FD27F40B88166367F9A19A703AF369D97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Lx0u7A0zSOKExtA_e3zyGw/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC613AB9213E1C81FE61CF3E82F8638FAF961FE934A1F1BCB6739EEEBEBDB91E)
 
 ```txt
 ├── common
@@ -335,7 +335,7 @@ buyNumBuilder(foodDetail: FoodDetail) {
 });
 ```
 
-### 餐饮店地址选择
+### 餐饮店地址选择代码实现
 
 使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)和[Location Kit（位置服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/location-kit)，加载地图，初始化请求附近的地点，匹配当前位置与最近的门店，核心代码位于feature/feature_map/src/main/ets/pages/PageShopList.ets：
 

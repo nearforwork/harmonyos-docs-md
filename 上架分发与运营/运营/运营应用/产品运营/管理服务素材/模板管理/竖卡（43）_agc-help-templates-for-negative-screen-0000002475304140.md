@@ -13,9 +13,9 @@
    >
    > 系统会使用您上传的素材，自动创建一个4*3类型的草稿态模板卡片，并命名为"4*3模板"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/PA2hZa6MQ-mvm5m0J9AP8Q/zh-cn_image_0000002748529943.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5562DB9163C0F4187A931BAB6790280494A6D632F15A259FE1F8C29EA19C9252 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/PA2hZa6MQ-mvm5m0J9AP8Q/zh-cn_image_0000002748529943.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9212AE07C674A62A65AD231A1E404C2BA65E8B6347B49DC1365A9DA53BF17E6 "点击放大")
 5. 页面右侧滑出"新建4*3卡片模板"窗口，选择"模板样式"，并配置其他模板信息。
-   * 沉浸版（包含文案、按钮、App、Logo、主题图片信息） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IPUwha5xThmF514-Csv-JA/zh-cn_image_0000002719090036.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE279C57BE5513E9DA5725604FE3F3473EC5315758C041A92368704F2341B6E9)
+   * 沉浸版（包含文案、按钮、App、Logo、主题图片信息） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IPUwha5xThmF514-Csv-JA/zh-cn_image_0000002719090036.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1DA1A3CD55F4E5D55DD89E67F52C086D8587A8266789E8F6D6B8AA4278E7FD9)
 
      |配置项|说明|
      |:----|:-------------------------------------------------------|
@@ -27,7 +27,7 @@
      |跳转页面|点击按钮后跳转的目标页面地址。下拉框中选择您已在"素材管理"页面添加的跳转页面。|
      |模板名称|在"模板管理"页面模板列表区域展示的模板名称。可根据模板使用场景定义，不超过20个字符。|
 
-   * 内容版（包含图片、文案、App、Logo信息） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wTvVx7EsSH-3tF_rzMD0yQ/zh-cn_image_0000002748529947.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=907DC9AD04525DE17729EB81220BBA183194D40E55D41DCA33BC9A111AC9F8C7)
+   * 内容版（包含图片、文案、App、Logo信息） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wTvVx7EsSH-3tF_rzMD0yQ/zh-cn_image_0000002748529947.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E4D49B999658E1E1304AB11C367E0CDC0F5E62E54D31DBE255883AD7191CE4)
 
      |配置项|说明|
      |:----|:-------------------------------------------------------|
@@ -38,16 +38,16 @@
      |跳转页面|点击按钮后跳转的目标页面地址。下拉框中选择您已在"素材管理"页面添加的跳转页面。|
      |模板名称|在"模板管理"页面模板列表区域展示的模板名称。可根据模板使用场景定义，不超过20个字符。|
 
-6. 完成模板配置后，如果点击"保存"，则暂不提交审核，模板为"草稿"状态；如果点击"提交"，则提交模板上线，模板为"审核中"状态。华为运营人员会及时处理审核，审核通过后，模板将变更为"已上线"状态并高亮显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yOgLmXJTSai3mCyl-CKfuA/zh-cn_image_0000002748610025.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAF858470554DB201E4183DF29B0161CC2551A0C1A3731C61F91C84A0EF2653F "点击放大")
+6. 完成模板配置后，如果点击"保存"，则暂不提交审核，模板为"草稿"状态；如果点击"提交"，则提交模板上线，模板为"审核中"状态。华为运营人员会及时处理审核，审核通过后，模板将变更为"已上线"状态并高亮显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yOgLmXJTSai3mCyl-CKfuA/zh-cn_image_0000002748610025.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC2FDF5A685F30BFDD512C30CA1342CAC121AC32627DB566DF15F484E3848B1 "点击放大")
 
 ## 编辑模板
 
 "审核中"和"已上线"状态的模板不支持编辑。"草稿"状态的模板，点击后可在右侧滑出的"编辑4*3卡片模板"窗口直接进行修改。其他处于"审核驳回"或"已下线"状态的模板，编辑方法类似。下文以编辑"审核驳回"状态的模板为例进行介绍。
 
 1. 在"模板管理"页面的"4*3类型"模板卡片区域，点击需要编辑的模板。
-2. 页面右侧滑出模板详情窗口，点击页面底部的"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/szAg3WnERm2rl8tI0qWBEA/zh-cn_image_0000002718930126.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16AAABC20E8C0D3AF499D4A7834F7B4628D55F7443233FF050BE8AE2B0428DF)
+2. 页面右侧滑出模板详情窗口，点击页面底部的"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/szAg3WnERm2rl8tI0qWBEA/zh-cn_image_0000002718930126.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=018EFB3AF70DFBFF0539A4DEE9F03996298BC9963A8E00912AAF2D390E959B08)
 
-3. 在"编辑4*3卡片模板"窗口，重新选择需要修改的模板信息，然后点击"保存"保存修改，或点击"提交"提交模板上线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/TQU8jUrgSBSlcnx1QlfVJw/zh-cn_image_0000002718930118.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6621C7B4B3BC8B338B4461C5B98BCBB84DF696B18251EBE21BE5AF202ECF85E6)
+3. 在"编辑4*3卡片模板"窗口，重新选择需要修改的模板信息，然后点击"保存"保存修改，或点击"提交"提交模板上线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/TQU8jUrgSBSlcnx1QlfVJw/zh-cn_image_0000002718930118.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F8A0F12E26704D2866FE806AEDC1B83D8A2E01C5DF95E1BBB43CFCE36D1AD8)
 
 ## 下线模板
 
@@ -56,17 +56,17 @@
 ### 下线单个模板
 
 1. 在"模板管理"页面的"4*3类型"模板卡片区域，点击需要下线的模板。
-2. 页面右侧滑出模板详情窗口，点击页面底部的"下线模板"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/R2dQ0QJjSkOaAheaT3dPHg/zh-cn_image_0000002748529953.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0320ACC5B15AF981D17518576C07A504F074B5C5EEE5A16CAEC51F2CB1D635)
+2. 页面右侧滑出模板详情窗口，点击页面底部的"下线模板"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/R2dQ0QJjSkOaAheaT3dPHg/zh-cn_image_0000002748529953.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=184510279CACA67ACC3288AAD0350479EA8D2FDDEE023645D4B9B501BCDBFC30)
 
-3. 在弹出的提示框中，确认无误后点击"下线"，即完成模板下线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/vy6fbPvEQfSkr5hl6iJ-bQ/zh-cn_image_0000002718930120.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9D6A6D7C0C85361DF65795E787C9BA0B0DEA0661B4E0F89E5A66FF642650B4)
+3. 在弹出的提示框中，确认无误后点击"下线"，即完成模板下线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/vy6fbPvEQfSkr5hl6iJ-bQ/zh-cn_image_0000002718930120.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D847C8481F16992DA728141DE9472263FE2966F31B56404E9CAEE19529F5F0)
 
 ### 批量下线模板
 
-1. 选择"模板管理"页签，点击页面右上角的"批量下线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NJFISSiHS8WZ-1IQDNtXrQ/zh-cn_image_0000002718930122.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9068CFA680CC044CE425502FCB76409E9B1957CF5ADCA4EB80F1B4FB035D004A "点击放大")
+1. 选择"模板管理"页签，点击页面右上角的"批量下线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NJFISSiHS8WZ-1IQDNtXrQ/zh-cn_image_0000002718930122.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E256694030F5F3CAEBFEC738FB424BB852023E529585A13C15B4AA556CFCCB24 "点击放大")
 
-2. 每个已上线模板卡片的左上角将出现选框，勾选需要下线的4*3类型模板。模板数量比较多时，可以点击页面右侧的"展开"。如需全部下线，可勾选"全选"前的选框。勾选完成后，点击页面右上角的"下线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tlSaVjmeQLyD7YUG-nIlEA/zh-cn_image_0000002718930130.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C9367D85C7ADC92EEFC742770A4C795B463485FE4C34766588D6DB6888C100 "点击放大")
+2. 每个已上线模板卡片的左上角将出现选框，勾选需要下线的4*3类型模板。模板数量比较多时，可以点击页面右侧的"展开"。如需全部下线，可勾选"全选"前的选框。勾选完成后，点击页面右上角的"下线"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tlSaVjmeQLyD7YUG-nIlEA/zh-cn_image_0000002718930130.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8468D0A897111925C3B1B24D6D20E9F71D6DF9B6855E3C1FD0BD5B3D1D19F1F "点击放大")
 
-3. 在弹出的提示框中，确认无误后点击"下线"，即完成模板下线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vEKjHGQvQZeCd_eJocvMCQ/zh-cn_image_0000002719090046.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4444245C0D29E4C30BB0B1E00F46956052F86C34A714FDAD7034EF916EE354)
+3. 在弹出的提示框中，确认无误后点击"下线"，即完成模板下线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vEKjHGQvQZeCd_eJocvMCQ/zh-cn_image_0000002719090046.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=761D0C6283428CA7634D4D72BA9B331BE776E588F3A7D5966858F3FA159F12AC)
 
 ## 删除模板
 
@@ -75,15 +75,15 @@
 ### 删除单个模板
 
 1. 在"模板管理"页面的"4*3类型"模板卡片区域，点击需要删除的模板。
-2. 页面右侧滑出模板编辑或详情窗口，点击页面底部的"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0Gn5k3yiR4iuPW_dkyKqUA/zh-cn_image_0000002748529945.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A1219CD7D587374C7830BD09C9B8E571C7AC3100E4C062DD4954A94860E09D)
+2. 页面右侧滑出模板编辑或详情窗口，点击页面底部的"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0Gn5k3yiR4iuPW_dkyKqUA/zh-cn_image_0000002748529945.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=79CA97B6C93D3D2BD788B6544E47A52DFA993DD4E4D8502276AE56AC85C43D7B)
 
-3. 在弹出的提示框中，确认无误后点击"删除"即删除完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/o9GBJAd6SPiyBiAD52ejOw/zh-cn_image_0000002748529955.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B6059B0C1727B7471E27675BC7E3A7D082B8547D6C75A4E4C8FCD150D74721)
+3. 在弹出的提示框中，确认无误后点击"删除"即删除完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/o9GBJAd6SPiyBiAD52ejOw/zh-cn_image_0000002748529955.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20E606EA2BD899D0EB006BE8CF556BCBDE13C3F572614257E65AA48EA0BF392)
 
 ### 批量删除模板
 
-1. 选择"模板管理"页签，点击页面右上角的"批量删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/oyipPvM1RCK4IOoY9tpG0g/zh-cn_image_0000002719090054.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D9F8875CB415FFFCE7048CB33D5619601D36701F01631CCB4BBA4B45A7F512 "点击放大")
+1. 选择"模板管理"页签，点击页面右上角的"批量删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/oyipPvM1RCK4IOoY9tpG0g/zh-cn_image_0000002719090054.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=49166AF84C14DF7927964FD3384206AE7D5FFF13F4765E7E58149842FAF23CC3 "点击放大")
 
-2. 每个已创建模板卡片的左上角将出现选框，勾选需要删除的4*3类型模板。如需全部删除，可勾选"全选"前的选框。勾选完成后，点击页面右上角的"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/54gBNkMKQSKZhA5IEomIeA/zh-cn_image_0000002718930134.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9B8C49F5EE5AFF92E30AC6F5371019955636D83F8E07B240E9026E5528324D "点击放大")
+2. 每个已创建模板卡片的左上角将出现选框，勾选需要删除的4*3类型模板。如需全部删除，可勾选"全选"前的选框。勾选完成后，点击页面右上角的"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/54gBNkMKQSKZhA5IEomIeA/zh-cn_image_0000002718930134.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F189E2CF1CC23FFF7725501CDE3F48856B76A3C6D4A96695BDB7E307A4D93119 "点击放大")
 
-3. 在弹出的提示框中，确认无误后点击"删除"即删除完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/id-LZXl-Rn6RSp3WFRyBAQ/zh-cn_image_0000002748610033.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57B543E6E33C4C2C2759AD7A1683F4E786F14A1861725C25DC983C1CDD9CDA9)
+3. 在弹出的提示框中，确认无误后点击"删除"即删除完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/id-LZXl-Rn6RSp3WFRyBAQ/zh-cn_image_0000002748610033.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=06050CB58B805089C62E93F40B0DE7AB157BD58D5C396706A8AB9426D5BE4BB1)
 

@@ -7,9 +7,9 @@
 ## 开通认证服务
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
-2. 在左上角的应用列表中点击"切换至项目"，选择需要开通认证服务的项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AS8Gc4OMQ9OcldHfwYz3nw/zh-cn_image_0000002724024428.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F548F2306E3073854B2877349C082986B29BA46849FCF03DD84C1B8297549E76)
+2. 在左上角的应用列表中点击"切换至项目"，选择需要开通认证服务的项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AS8Gc4OMQ9OcldHfwYz3nw/zh-cn_image_0000002724024428.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD86BD79372F336897D71CECE4BC3D658C6BA92FE0B4F722E7DF7411D43B6A9)
 
-3. 在左侧菜单栏选择"开放能力配置 > 认证服务"，进入认证服务主界面。如果首次使用认证服务，请点击"立即开通"开通服务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/7-NTOEk2TXGgWlcW4uAkuQ/zh-cn_image_0000002719090088.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=01C6EFAD910B792844D4A2CB526EF7321EFA46057EF97F792E4806EE4D9092E8 "点击放大")
+3. 在左侧菜单栏选择"开放能力配置 > 认证服务"，进入认证服务主界面。如果首次使用认证服务，请点击"立即开通"开通服务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/7-NTOEk2TXGgWlcW4uAkuQ/zh-cn_image_0000002719090088.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BEF2441BD814C018C833A1B7532E7A2268929C25DA7BFFA7096F9301AA3D664 "点击放大")
 
 4. 在弹出的提示框内启用数据处理位置和设置默认数据处理位置，点击"确定"。 说明
    >

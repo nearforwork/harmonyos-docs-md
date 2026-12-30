@@ -108,7 +108,7 @@ DevEco Studio 6.0.0 Beta1版本适配IntelliJ 2024.3.3底座升级后，语言�
 
 如果ArkUI-X工程是使用DevEco Studio 6.0.0 Beta1以下版本创建的，升级到Beta1及以上版本，编译会失败，并提示Could not open settings generic class cache for settings file。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wAX_iGphRxSWjEWZvvRUCA/zh-cn_image_0000002391137566.png?HW-CC-KV=V1&HW-CC-Date=20261225T082431Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23AC109A44E03BC0A3EEF19B76CAB60C04837A4117F05A9EC5EBF77B92D8AF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wAX_iGphRxSWjEWZvvRUCA/zh-cn_image_0000002391137566.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACB84C51FAD7466A6847087A0C0846603B2A3856E388C090C29016D18F3C794)
 
 **适配指导**
 
@@ -125,5 +125,5 @@ DevEco Studio 6.0.0 Beta1版本适配IntelliJ 2024.3.3底座升级后，语言�
 
   如果本地有jdk17，可以在gradle.properties中通过org.gradle.java.home变量指定使用jdk17。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EFKM3RbaR6qg8Atgq8HCmQ/zh-cn_image_0000002457140953.png?HW-CC-KV=V1&HW-CC-Date=20261225T082431Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8007531CBEF1463F4FDAFE4C69C9C3237341B932A216F460BDAD45C7941128)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EFKM3RbaR6qg8Atgq8HCmQ/zh-cn_image_0000002457140953.png?HW-CC-KV=V1&HW-CC-Date=20261230T065432Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD85AEAF843EF24AF596EE057393DAFBD030A4D56DD9C01156F2186851EEAB14)
 

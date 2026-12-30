@@ -10,9 +10,9 @@
 
 参考：[APP常见个人信息保护问题FAQ-权限索取行为-未同步告知权限申请的目的](https://developer.huawei.com/consumer/cn/doc/app/faq-05#section14527552182911)。
 
-* 修改前，向用户索取位置权限时，没有说明权限申请的使用目的，仅说明"获取地理位置信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/y1aPqMOrTP2veiS9xjjPbw/zh-cn_image_0000002628394580.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F28AFC7C180AE05374C61D2FCB44B45B5256BA4977F478AE1926A12E05F68E5 "点击放大")
+* 修改前，向用户索取位置权限时，没有说明权限申请的使用目的，仅说明"获取地理位置信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/y1aPqMOrTP2veiS9xjjPbw/zh-cn_image_0000002628394580.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4B9F286FBD7BD597B9F26DFF610FF4EA06D389BB1715CE22E42281651CFC65 "点击放大")
 
-* 修改后，向用户索取位置权限时，说明"查询附近网点，显示当前位置等功能需要访问您的定位权限，请允许授权后体验更多功能"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/WvhzdliQSxmKoKoIvnZYHg/zh-cn_image_0000002628554470.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=9142DFF8F1BE5EC58A045D49AC4BC90ECB81D94AA6C4CFFB7017DB9E843B521D "点击放大")
+* 修改后，向用户索取位置权限时，说明"查询附近网点，显示当前位置等功能需要访问您的定位权限，请允许授权后体验更多功能"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/WvhzdliQSxmKoKoIvnZYHg/zh-cn_image_0000002628554470.png?HW-CC-KV=V1&HW-CC-Date=20261230T011922Z&HW-CC-Expire=31536000000&HW-CC-Sign=C90468A9007DD18086D206D90755C107084C46E257165135C275C3E6BB1C668A "点击放大")
 
 应用需要在module.json5配置文件的requestPermissions标签中声明reason属性，对应上图权限申请的使用目的：
 

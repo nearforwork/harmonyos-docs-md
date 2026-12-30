@@ -45,9 +45,9 @@ struct ListDisplay {
 1. 首先观察到List组件未设置高度，根据height属性说明：**height缺省时使用元素自身内容需要的高度**。所以List组件高度为子组件之和200vp*7。
 2. 之后根据官网List指南的[约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-list#约束)得知，当子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸，而200vp*7>父组件高度100%，所以List组件高度为屏幕高度，示意图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UoNlilzrSQCYJPISzudlpw/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC82C1A12BB6D701519D71B9BCDBB7FE16712A8D0F963497A10A9DCA7D4C13DC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UoNlilzrSQCYJPISzudlpw/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=790041C05B03EB9F11039FD744BB01919FA815E7E0F49572408755329FEBA1B3 "单击放大")
 3. 再然后根据layoutWeight布局说明：**不设置layoutWeight属性或者layoutWeight属性生效值为0的元素优先占位**。所以List组件会在剩余空间内占位，导致List组件被下压，下压后List组件就有部分区域会超过当前屏幕高度，所以造成List展示不全现象。
-4. 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vd4Om3KOS_GTXLSwe-v-mQ/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDAFE4E80D7C02E5F00FFBDDF7FE7826B0804EF96DD19739E2ED0C2677A291DE "单击放大")
+4. 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vd4Om3KOS_GTXLSwe-v-mQ/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD59FC0CE18756FB1E267FF23E03289A572E6AB6D9BBAD13C8BFFE9846EAF168 "单击放大")
 
 ### 分析结论
 
@@ -304,11 +304,11 @@ struct ListDisplay {
 
 在滑动组件中，会出现不规则分隔线的情况，例如Grid组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qGrtcyQURmGSv368fFx36Q/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=9871E9A575D23213700680F90F3E326C84451BE2128F86761B85E89A5DACAF3E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qGrtcyQURmGSv368fFx36Q/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E9A3214A70711DC20BA120ABD50B12C9D73B529FAB2552EC0DF59DEE45E99B "单击放大")
 
 或者List组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4D4e3iWR6WkTSth1DtWhQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=1677C2769643AE5809B99C79F0CB178BDBC2B31F6EBB11264D94A35D7D72BAA1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4D4e3iWR6WkTSth1DtWhQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1607C5F65A4EF8360B6BC8042E3B579603C097CF39E55831491161C6289E4EA0 "单击放大")
 
 以List列表为例，其中ListItem的height属性交替设置成162lpx以及163lpx，滚动时会出现闪烁的分隔线。问题代码如下：
 
@@ -374,7 +374,7 @@ export struct TestList {
 
   修正效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JuNdDs_6QVmdLZZTgePXNw/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D72A9EC51D049CC32CC84FFCADFF05E10B989EF1642253899A7E8BF386F415 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JuNdDs_6QVmdLZZTgePXNw/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A5616F5DB5FB76AFB386D2B008CC77FC789AA3D536E25385493176C3163D4D "单击放大")
 
 
 * **方案二：设置相同的背景颜色。**
@@ -426,7 +426,7 @@ export struct TestList {
 
   修复效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C3_RhFziS4GGHuSBOwFIUQ/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB6E349A154974D63B5ECFC1FF05DF1ADEB0B09D5F8768ED9F906B1AFC50A138 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C3_RhFziS4GGHuSBOwFIUQ/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C73D1EA6E78433A95BD47248BD5BAA6AB0B4A09FE7E0977A7623F7CC96F8AD1F "单击放大")
 * **方案三：更换lpx单位。**
 
   在使用lpx单位时，由于单位lpx是逻辑像素单位，主要用来确保界面元素在不同屏幕尺寸的设备上保持一致的视觉比例，会导致lpx单位与屏幕的实际物理像素不完全对应，从而无法将渲染组件精确映射到物理像素上。因此当height属性交替设置为162lpx和163lpx时，由于lpx的精度问题，可能导致某些像素被重复渲染或遗漏，从而在滚动时出现闪烁的分隔线。可以采用vp单位替换lpx单位，px、fp单位也可以起到同样的作用。示例代码如下：

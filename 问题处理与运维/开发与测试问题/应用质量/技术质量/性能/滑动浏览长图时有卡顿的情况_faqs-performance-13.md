@@ -14,11 +14,11 @@
 
 1. 查看帧率信息。 首先查看屏幕刷新率，Frame泳道下的Display Vsync子泳道会显示对应时间段的屏幕刷新率，支持对框选的时间段内的vsync进行分布统计，如下图中，屏幕刷新率为119Hz。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4R2JNmclTFS1hjt88gwN0A/zh-cn_image_0000002658914329.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8867533F465741C7AF89D43A9A10737105E07117A5C7880EA9ABA44E12100C4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4R2JNmclTFS1hjt88gwN0A/zh-cn_image_0000002658914329.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F70D09AF4C998B0976660A31442AAB135A3364E813B2ACD763D6929D79D6879 "点击放大")
 
    然后查看应用主线程请求绘制渲染的周期，Trace中找到应用包名的泳道，通过H:SendCommands关键字查看应用发送的渲染请求，其中相邻的两个transactionFlag的时间间距，就是主线程请求绘制渲染的周期。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/WDDN9CWYRAKVNevs6vC3fQ/zh-cn_image_0000002658794375.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD2B1D31E35080E65252DD80BB6B2EEC0DE237BF54F831EBAA314C286879F8E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/WDDN9CWYRAKVNevs6vC3fQ/zh-cn_image_0000002658794375.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C38D5B542366D8CA6C6980611C99823B9C48CFA82122FB11F013657EFDB063 "点击放大")
 
    正常情况下主线程请求绘制渲染周期（如8.3ms）会与屏幕刷新率（如120Hz）对应，但如果主线程在执行耗时操作时，会导致两次请求绘制渲染的时间间隔变长，在120Hz屏幕刷新率下应用绘制的帧率少于120，出现卡顿、丢帧的情况。
 2. 查看滑动手势事件是否使用animateTo。 抓取日志发现使用了PanGesture滑动手势事件：
@@ -29,9 +29,9 @@
 
    通过Trace发现只能看到多次状态变量刷新，在应用收到手指离开屏幕的事件处，仅更新页面偏移状态，没有调用animateTo启动动画：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/N8UW6OWuQSWlfUyy60Z-zA/zh-cn_image_0000002628555010.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=873DE2EF2C83ED4F3CD163FB5303F770383F4DEF13A95520B3867259B990E82B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/N8UW6OWuQSWlfUyy60Z-zA/zh-cn_image_0000002628555010.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E0B921B53ECEE4A661865889DA38A8524239AAC645D0FBCC5E610F5ECA6E2D "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/M7ISiAlBTOWs_z_gx5m61Q/zh-cn_image_0000002628395110.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=11705DE2A69D851404704C56D6F910551D15E32EA8C2F0F39F9166860D09ADA1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/M7ISiAlBTOWs_z_gx5m61Q/zh-cn_image_0000002628395110.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E004A6D7A6608AC5AAAF4533F7B594A52FCD2DBEACD1620FC9ECED0B503C79 "点击放大")
 
 ## 分析结论
 

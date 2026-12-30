@@ -5,9 +5,9 @@
 3. 在"运营"页签下的左侧导航栏中，选择"产品运营 > 商品管理"。
 4. 在商品列表中，点击待编辑的非订阅类商品对应"操作"列的"编辑"。
 
-5. 可修改商品基本信息和审核信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0v1FcVLCSXi64WZUP-2woA/zh-cn_image_0000002447117105.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0967597ECDCA5A22C2505C1DE6BF5F4C89CC7C0466CECC474A59EC0B9FBF0914)
+5. 可修改商品基本信息和审核信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0v1FcVLCSXi64WZUP-2woA/zh-cn_image_0000002447117105.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5710E45AA9CFCD709C51B8614234292925A944452C6F2DD5CBFC1B3D6B16DCE4)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PDY7dTI0QGqaGvI9wMzT1Q/zh-cn_image_0000002447237093.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D7B32CE94DCE4C2995564BA2CDA089FC1EC9E937FC211E5AE076D5544A64ED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PDY7dTI0QGqaGvI9wMzT1Q/zh-cn_image_0000002447237093.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7474B17ED57317D432AAEC105F497DED55A95A13F33E10A431CC4835566BD611)
 6. 如需修改商品销售范围。在商品编辑页面上点击 "修改销售范围"。
    * 商品销售范围：决定商品可供用户购买的国家/地区，修改销售范围至少选择1个销售国家/地区。
    * 新国家或地区：鸿蒙应用市场会对未来新增的国家或地区自动提供您的商品，届时以您设置的全球商品定价为准，您可以选择是否在新国家或地区销售。
@@ -30,15 +30,15 @@
 
 a）在"商品价格"页面，点击右上角"设置价格调整"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xuVJo5_cSrqGksof1QHG4A/zh-cn_image_0000002735964302.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A7907AB28BAD8ABE7BE89F0B1C8D9C5FB587B670E3B57ECFB6B597E5DD1DCD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xuVJo5_cSrqGksof1QHG4A/zh-cn_image_0000002735964302.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA01C0C1A19CADB21A37093D0B66A0F4AC7FA3FFF65EC0A9409CE1A8175801C3)
 
 b）选择"全球自定价格调整"，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XNY3xYjESliGFAV4fQTGHw/zh-cn_image_0000002447117705.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C1B4A21647D7B1635E571011F81D65FA9884C75249020942C2984A098B5654F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XNY3xYjESliGFAV4fQTGHw/zh-cn_image_0000002447117705.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5F8EDEAEE0227A66321FAAC19144D9D38149A10B159BF0FF77B580210CE1D8)
 
 c）设置价格调整计划标识和生效起始日期，完成后，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Ch3iDIYQSsiopV5XNQQTTw/zh-cn_image_0000002447117749.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5201E66F3C5BA0E23B5563C12C4A7723B2ACAB6B2A9E0AD365408390D753CBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Ch3iDIYQSsiopV5XNQQTTw/zh-cn_image_0000002447117749.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=832A14464EFC90E6680B96181F0B84C792D1EA023830EC7B4ECCA41C7F350310)
 
 > 说明
 >
@@ -48,11 +48,11 @@ c）设置价格调整计划标识和生效起始日期，完成后，点击"下
 
 d）修改"汇率换算基准价格"，点击"刷新"同步更新商品价格。如果您需要对指定国家/地区的商品价格进行调整，还可以手动填写来修改该国家/地区对应的商品的用户支付价格（含税）。完成后，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LXu-k1y0RziAX0SKABEHpw/zh-cn_image_0000002447118021.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA7E5BB20E2EBF3E5A81A7F24E19FC7408D91C3B151C414CB921EDD03E163CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LXu-k1y0RziAX0SKABEHpw/zh-cn_image_0000002447118021.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB7AC9B0604498865F14C2CE580CB62509F2386415DDE18C1BFBF99E0D3F1706)
 
 e）查看价格调整冲突，如有问题，您可以返回上一步进行修改；如您确认价格调整冲突无影响，则点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BpBQTCS4S06UgBvo18J_vQ/zh-cn_image_0000002413559322.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B1353F34E432F3A9BD063F37CA5E81316A6BE13C3D006A5358A0E361D801FD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BpBQTCS4S06UgBvo18J_vQ/zh-cn_image_0000002413559322.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CF94BB93EE8665D353F4E5DF670A613975BB8A58198B6075025E19B9A5A889)
 
 f）确认价格调整，完成全球自定价格调整设置。
 
@@ -62,11 +62,11 @@ a）在"商品价格"页面，点击右上角"设置价格调整"。
 
 b）选择"临时价格调整"，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/p6lvCYntSIWplvK4ypLuRQ/zh-cn_image_0000002415978712.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C30DC95AE473A258A0A90E428612459EAF436082E0035F28C53CA42563B4870)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/p6lvCYntSIWplvK4ypLuRQ/zh-cn_image_0000002415978712.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=36256027AE70BAFB6CF2C4ACEE39FAA16EB31228FCD8EB8EB7CAE1E2771A0001)
 
 c）设置价格调整计划标识和价格调整的开始/结束日期，完成后，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kiXPxAS0SKGtVfsQG9gktw/zh-cn_image_0000002415978804.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6D04615D0C691F35F75419EBCCCF575009F8ACA1477F9D75E5BDA0F156AB5B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kiXPxAS0SKGtVfsQG9gktw/zh-cn_image_0000002415978804.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=348463A08EB2DA9A2E3009732FDF3CF868AD57032CA4355A7B7CEED1B31430F6)
 
 > 说明
 >
@@ -76,25 +76,25 @@ c）设置价格调整计划标识和价格调整的开始/结束日期，完成
 
 d）选择价格调整生效的国家/地区，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ogyr3W1aSfK0xJHGVAZ16A/zh-cn_image_0000002449457953.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AC0B8FB7E812228E45D5FCDA55B8862329D3EC4A9F0A629EC86F0B5B5D07D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ogyr3W1aSfK0xJHGVAZ16A/zh-cn_image_0000002449457953.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=56DECE9987441F0301C39C1D24A4D6615EEF330613FBDAA45C5C9E56EA310800)
 
 e）修改"汇率换算基准价格"，点击"刷新"同步更新商品价格。如果您需要对指定国家/地区的商品价格进行调整，还可以手动填写来修改该国家/地区对应的商品的用户支付价格（含税）。完成后，点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jtqIj7-JTrK1vdTSnBzspA/zh-cn_image_0000002415818964.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0873E728168482C7C6804BC00E03B04DE9D70BF47F1EECDAB424D6C437E81D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jtqIj7-JTrK1vdTSnBzspA/zh-cn_image_0000002415818964.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D8939C640395BC5C5DAFF4B02B80775E802F461C01A402DFD7994B7DB8ED4D)
 
 f）查看价格调整冲突，如有问题，您可以返回上一步进行修改；如您确认价格调整冲突无影响，则点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/rEqHuWDNRUe-YCq6z-8sww/zh-cn_image_0000002449417925.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78F199DD8FAF188CC5BCFBF019F015465A1D9BA941C759CD3AD861034013010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/rEqHuWDNRUe-YCq6z-8sww/zh-cn_image_0000002449417925.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0287049E01D9E050DFEAE83CD70D6AAD83AC9853DB95D993454296CD01C471F6)
 
 g）确认价格调整，完成临时价格调整设置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/X7LNpdBKRSG2xQjMDyc-kA/zh-cn_image_0000002449458017.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB716230FD2E640A12FEBE3A6937422BDD9E829ACB9371EABE9DE6E16A3B10DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/X7LNpdBKRSG2xQjMDyc-kA/zh-cn_image_0000002449458017.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3BAF0AEEB950C02645C0CF3EC2EB4E167E08D29791B7BE38B984681A4D86B97)
 
 ## **修改数字商品当前生效价格**
 
 a）在"商品价格"页面，点击右上角"编辑"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/IWvd3XG2S0ygJ4pLYfBKEg/zh-cn_image_0000002415819048.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDB5B1CE2338DC3D936DEF8B02D567ECB6D411510E0545408B250141D92D469C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/IWvd3XG2S0ygJ4pLYfBKEg/zh-cn_image_0000002415819048.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=14688EE88AC4F266097B177589B7B3448BFE337BC0B4FCD53702B48FCA6ADFF4)
 
 b）修改"汇率换算基准价格"，勾选排序规则，在列表中选择使用汇率刷新价格的国家/地区，点击"刷新"同步更新商品价格。如果您需要对指定国家/地区的商品价格进行调整，还可以手动填写来修改该国家/地区对应的商品的用户支付价格（含税）。
 > 说明
@@ -102,7 +102,7 @@ b）修改"汇率换算基准价格"，勾选排序规则，在列表中选择�
 > * 当进行切换"汇率换算基准价格"选项（含税或不含税）时，如果此商品存在已设置的价格调整计划，修改数字商品当前生效价格将自动清空所有未来的价格调整计划，保存后此商品定价将立即生效。
 > * 当华为数字商品服务新增上线国家后，如果开发者未重新确认保存商品价格，新上线国家的价格会受到汇率变动而变动（已上线国家价格不受影响）。只有当您重新确认保存商品价格后，新上线国家的价格才会固定下来，不再受汇率变动影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/pMhov1YpTwKc0gtgOzveww/zh-cn_image_0000002415978904.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=880AB994A9AB13D3C53D80A0557C5256677C137146A124E9E0FAEBBFA94138DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/pMhov1YpTwKc0gtgOzveww/zh-cn_image_0000002415978904.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B716C57CCCFE0E28AE32C9F0B0F6CB7E51B2C276ED06F68D0190A8261C0A1F28)
 
 ## **查看或编辑国家/地区未来价格调整**
 
@@ -110,7 +110,7 @@ a）商品当前价格页面，选择想要查看的国家/地区，点击"查�
 
 b）如需删除已设置的价格调整，可点击"删除"并确认。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/8-Th5uoARd6jsZvrUN5QEw/zh-cn_image_0000002449458125.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=498D745F3A7E9921D1735B1372D44FB81211ACBBD51538D95F4D1116E5220008)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/8-Th5uoARd6jsZvrUN5QEw/zh-cn_image_0000002449458125.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3D81CACE566FF30AB72A6520FD1AA6352741CF8AA503B50288AC0372906838)
 
 c）完成修改后，点击"保存"或"提交审核"。
 > 说明

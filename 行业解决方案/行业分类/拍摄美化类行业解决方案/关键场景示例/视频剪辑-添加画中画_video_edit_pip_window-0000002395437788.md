@@ -1,16 +1,28 @@
 # 视频剪辑-添加画中画
 
-## 场景介绍
+## 概述
 
-在视频剪辑时，将一个视频以画中画形式嵌入到另一个视频中，示例覆盖了从选片、预览、调整到导出、保存的完整编辑链路。
+在视频剪辑时，将一个视频以画中画形式嵌入到另一个视频中。本示例基于[PhotoViewPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)获取图库视频，使用[滑动](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)和[捏合](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)手势调整画中画视频的位置与大小，结合[AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)与[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)预览当前视频，通过第三方库[mp4parser](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fmp4parser)合成新视频并使用[photoAccessHelper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper)将新视频保存至图库。覆盖了从选片、预览、调整到导出、保存的完整编辑链路。
 
-本示例基于[PhotoViewPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)获取图库视频，使用[滑动](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)和[捏合](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)手势调整画中画视频的位置与大小，结合[AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)与[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)预览当前视频，通过第三方库[mp4parser](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fmp4parser)合成新视频并使用[photoAccessHelper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper)将新视频保存至图库。
+* **添加画中画**：从图库选取基础视频并拷贝到应用缓存目录，通过滑动和捏合手势调整画中画窗口的位置与大小并进行实时预览，最后将两路视频合成为一路新视频并保存至图库。
 
-## 效果预览
+## 添加画中画
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_BFDJdthQ0GCdUtUEuUcPg/zh-cn_image_0000002781682688.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=54644D0BC3F0928DB953ADF6C899C31F2884E49805908F5A07C6969E904C2835 "点击放大")
+### 场景描述
 
-## 实现思路
+在视频剪辑页中，先从图库选取基础视频，通过滑动和捏合手势调整画中画窗口的位置与大小并进行实时预览，最后将两路视频合成为一路新视频并保存至图库，覆盖了从选片、预览、调整到导出、保存的完整编辑链路。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/OgdTEB8MQCKoJI3ZrGILdw/zh-cn_image_0000002846467623.png?HW-CC-KV=V1&HW-CC-Date=20261230T090700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A661CE88C768497D61ABE02049B4317F027CADB25E36345A9E816D2DABE598B "单击放大")
+
+### 实现原理
+
+* 通过[PhotoViewPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)选择图库中的视频，选择器返回的URI不能直接用于播放与合成，将其以时间戳重命名后拷贝到应用缓存目录，后续的播放、抽帧与合成均基于该沙箱副本进行。
+* 通过滑动和捏合手势调整画中画视频播放组件的位置与大小，拖动时更新偏移量并通过translate属性应用到组件上，捏合时按累积缩放比例更新缩放值并通过scale属性应用到组件上，拖动过程中会对坐标做边界检查，防止画中画窗口被拖出预览区域。
+* 结合[AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)与[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)播放视频，XComponent在加载完成时获取SurfaceId并交给AVPlayer渲染画面，两路播放器实例协同工作实现基础视频与画中画视频的同步播放。
+* 使用第三方库[mp4parser](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fmp4parser)合成视频，先根据画中画窗口当前的缩放比例与偏移量换算出FFmpeg命令中所需的缩放高度与叠加位置参数，再拼接出完整的FFmpeg命令并执行，将两路视频合成为一路新视频。
+* 通过[photoAccessHelper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper)将合成后的视频保存至图库，基于系统的安全访问机制，不需要申请媒体库读写权限即可完成保存。
+
+### 开发步骤
 
 1. 通过[PhotoViewPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)选择图库中的视频。选择器返回的是图库中的URI，不能直接用于播放与合成，因此将其拷贝到应用缓存目录下，后续的播放、抽帧与合成均基于该沙箱副本进行。每次仅允许选择一段视频，视频文件以时间戳重命名后写入缓存目录，避免与历史文件产生冲突。
 
@@ -116,9 +128,9 @@
      });
    ```
 
+   根据播放通道选取对应的沙箱路径，打开文件获得fd并以fd://的形式设置为播放地址，随后按通道保存播放器实例，供同步播放、暂停与导出控制使用。
+
    ```ts
-   // The following demo uses the resource management interface to play a media resource packaged
-   // in the HAP via the fdSrc attribute.
    async avPlayerFdSrc(selection: string) {
      // Create an avPlayer instance
      let avPlayer: media.AVPlayer = await media.createAVPlayer();
@@ -128,10 +140,10 @@
      } else if (selection === Constants.AVPLAYER_NAME_PIP) {
        this.setAVPlayerCallback(avPlayer, false);
      }
-     // Obtain the media resource playback address through the getRawFd interface
-     // of the resourceManager member of UIAbilityContext.
-     // The return type is {fd, offset, length}; fd is the HAP package fd address,
-     // offset is the media resource offset, and length is the playback length.
+     /* Obtain the media resource playback address through the getRawFd interface
+      * of the resourceManager member of UIAbilityContext. The return type is
+      * {fd, offset, length}; fd is the HAP package fd address, offset is the media
+      * resource offset, and length is the playback length. */
      let filePath: string = '';
      if (selection === Constants.AVPLAYER_NAME_BASIC) {
        filePath = AppStorage.get(Constants.BASIC_FILE_PATH) as string;
@@ -166,11 +178,9 @@
        callBackResult: async (code: number) => {
          PromptActionUtil.closeDialog();
          if (code === 0) {
-           hilog.info(DOMAIN, 'testTag', '%{public}s', '导出成功');
            this.uiContext.getPromptAction().showToast({ message: $r('app.string.export_success') });
            await this.saveVideoToGallery(this.outputPath);
          } else {
-           hilog.error(DOMAIN, 'testTag', '%{public}s', '导出失败');
            this.uiContext.getPromptAction().showToast({ message: $r('app.string.export_failed') });
          }
        }
@@ -240,52 +250,9 @@
 
 ## 环境准备
 
-* 本示例基于DevEco Studio 6.1.1 Release版本进行编译运行。
-* 本示例基于API Version 24 Release版本进行开发与验证。
-
-## 工程目录
-
-```ts
-├──entry/src/main/ets
-│  ├──common
-│  │  └──Constants.ets            //全局常量定义
-│  ├──components
-│  │  └──Home.ets                 // 首页组件
-│  ├──entryability
-│  │  └──EntryAbility.ets         // 应用入口，初始化窗口与断点监听
-│  ├──entrybackupability
-│  │  └──EntryBackupAbility.ets
-│  ├──model
-│  │  ├──BottomTabModel.ets       // 底部导航栏按钮模型
-│  │  └──CoverMockModel.ets       // 封面模拟数据
-│  ├──pages
-│  │  ├──EditPage.ets             //视频编辑页，预览、手势调整与导出
-│  │  └──HomePage.ets             // 应用首页
-│  └──utils
-│     ├──AdaptiveSize.ets         // 断点尺寸适配工具
-│     ├──AppRouter.ets            //页面路由工具
-│     ├──AVPlayer.ets             // 双路播放器封装
-│     ├──BreakpointManager.ets    // 窗口断点管理
-│     ├──DisplayUtil.ets          //屏幕信息获取工具
-│     └──PromptActionUtil.ets     //弹窗与提示工具
-└──entry/src/main/resources       // 应用资源目录
-```
-
-## 参考文档
-
-[Class(PhotoViewPicker)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)
-
-[Interface(AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)
-
-[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)
-
-[@ohos/mp4parser](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fmp4parser)
-
-[Interface(PhotoAccessHelper)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper)
-
-[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)
-
-[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)
+* 本方案基于DevEco Studio 6.1.1 Release版本进行编译运行。
+* 本方案基于API Version 24 Release版本进行开发与验证。
+* 支持设备类型：手机/平板/折叠屏。
 
 ## 示例代码
 

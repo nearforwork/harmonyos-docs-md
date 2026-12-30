@@ -75,7 +75,7 @@ TabBar可以帮助用户快速切换核心功能页面，比如"首页、购物�
 
   设置效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cD_4MNVdQKiA4q9vgD39yA/zh-cn_image_0000002628405536.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7CF59DFE2F94DA64ABF1B85B15923F69571AC726C185DFB4DE278A3EA7C7D48 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cD_4MNVdQKiA4q9vgD39yA/zh-cn_image_0000002628405536.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=7979E2F61F9228582995C249E8EC926A1FB0C7880B69E5711E8ED062D896A7A8 "点击放大")
 * **场景二：TabBar设置背景色透明样式。**
   1. TabBar透明背景：在上述代码的基础上，利用barBackgroundColor设置透明度，并使用[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#baroverlap10)设置TabBar背景变模糊并叠加在TabContent之上，展示出透明效果。
 
@@ -122,7 +122,7 @@ TabBar可以帮助用户快速切换核心功能页面，比如"首页、购物�
 
      设置效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/s5HTIgwPTXWF5c3HogkY7A/zh-cn_image_0000002658804809.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=55DCEB37C0CB2BB837E9F08092C0E5DD6220AA7D324F31C802FBD80B3B915C91 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/s5HTIgwPTXWF5c3HogkY7A/zh-cn_image_0000002658804809.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8D11A32BCB2D7B1C53903149297A1ACEE2339A807EEDC3675F0C6E7075A38C "点击放大")
   2. TabBar所有内容全透明：可以使用[setTabBarOpacity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#settabbaropacity13)设置TabBar的不透明度，包括背景、图标、文字。为了使透明样式更明显，此处依旧使用barOverlap设置叠加效果。与方案一不同点在于该方式不仅修改了背景的透明度，还修改了TabBar的文字透明度。
 
      使用代码如下：
@@ -169,7 +169,7 @@ TabBar可以帮助用户快速切换核心功能页面，比如"首页、购物�
 
      设置效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0-AyXH2aRrahi4hKN4Mu_g/zh-cn_image_0000002628565444.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=487672369AF580CE32A43F1B1F2239830C5D76AAA454AA382628AB8D14CAAE0E "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0-AyXH2aRrahi4hKN4Mu_g/zh-cn_image_0000002628565444.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A0C94CF1391126141D5C6F55FBC8CD0DE66D827628D95D3DE7D0C7E7B4F892 "点击放大")
 * **场景三：TabBar设置背景色渐变。**
 
   可以通过[linearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-gradient-color#lineargradient)方法实现Tabs组件整体的背景色渐变，当然，因为是对整个Tabs组件做了背景渐变色，导致该方式的弊端是只有在固定的角度才能呈现出渐变效果。所以推荐利用Stack堆叠容器，其子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件的特性，叠加Column或其他容器组件于TabBar下方，对其他容器组件进行渐变背景色的设置。
@@ -225,7 +225,7 @@ TabBar可以帮助用户快速切换核心功能页面，比如"首页、购物�
 
   设置效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5oBwHPL4TMOdQODf7WHEzg/zh-cn_image_0000002658924751.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=3276D24C4C691B27DFC0C362AD76DDFEDB9631C0847120DAAB49D2EBD681850A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5oBwHPL4TMOdQODf7WHEzg/zh-cn_image_0000002658924751.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE549DAE8C4E200612C3AC22545FFDA2AF1AAA6A574AE4564F35F12A339D490 "点击放大")
 * **场景四：TabBar设置背景图片。**
 
   设置背景图效果与上文中提到的设置渐变背景色原理相同，需要利用Stack组件，在TabBar下方设置Image组件，达到设置背景图效果。
@@ -308,7 +308,7 @@ TabBar可以帮助用户快速切换核心功能页面，比如"首页、购物�
 
   设置效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/c1K1xcyCRqiLRmH9ST3Y_w/zh-cn_image_0000002628405544.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B40B022ADC537373947C08120BDF8790F4A77180E07F16430E46E22DF620D8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/c1K1xcyCRqiLRmH9ST3Y_w/zh-cn_image_0000002628405544.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C3D5DA8DFA96CAC52A981818BFF3F539B3C834F797044686B5A9148D4F4EC0 "点击放大")
 
 
 * **场景五：TabBar设置背景模糊效果。**

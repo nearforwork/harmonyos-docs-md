@@ -12,15 +12,15 @@
 
 在Windows上，可以打开事件管理器，找到Windows日志中的应用程序日志，查看对应的时间。如果找到es2abc.exe的崩溃日志，并且异常代码为0xc00000fd，表示该程序因栈溢出而崩溃。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GhyX5UpiQqWIzg2U6xMMFA/zh-cn_image_0000002654795255.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F7D65095587E4925F07B4E0DA3C1D1334F80846803B0736B359C773560D451 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GhyX5UpiQqWIzg2U6xMMFA/zh-cn_image_0000002654795255.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD26F49A3E1EDF75F3910B6C4843B149F4C2156EF4EF17C3A65AA491C49192A9 "点击放大")
 
 在mac上，可以进入控制台，点击崩溃报告，找到es2abc,双击查看崩溃日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/8BkYDQsCSSmSKd5cwQjn9w/zh-cn_image_0000002624635788.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=06ECAC6C2FEADF416CF563B34399D3706F4BA3578112753E3D34A519A9B80CBC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/8BkYDQsCSSmSKd5cwQjn9w/zh-cn_image_0000002624635788.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=6754CDC4D06F1ABDC640FAD7A118D3260C9B4FD3D119A24FCD67EADB2706108A "点击放大")
 
 如果出现下图中所示，调用栈出现大量反复的调用相同的函数，那么极有可能是出现了大量递归导致栈溢出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nDeiHB7FQyWQsGtE1IuL3g/zh-cn_image_0000002624475886.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA45E0203C2DAFA58B41515644FA63AD2DBEDEF3A9341D9C3CF6272F23F6F3B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nDeiHB7FQyWQsGtE1IuL3g/zh-cn_image_0000002624475886.png?HW-CC-KV=V1&HW-CC-Date=20261230T011909Z&HW-CC-Expire=31536000000&HW-CC-Sign=55DC59D93744A7D902CA785F0702D6E3D78EEE05DF5612C17A5EFDA5660AAF65 "点击放大")
 
 **解决措施**
 

@@ -13,12 +13,12 @@ HarmonyOS 开发者中心支持您为应用服务相关的消费设置提醒，�
 ## 操作步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"财务结算 > 费用 > 账单"，进入"消费明细账单"页签，点击右上角"消费提醒"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/DV4wew38TLmu4QA6CqqPSw/zh-cn_image_0000002759425515.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4C72285DA7C42483F8D92D881C554F28EF8739A763889878C506D0600F1E39 "点击放大")
+2. 左侧导航栏选择"财务结算 > 费用 > 账单"，进入"消费明细账单"页签，点击右上角"消费提醒"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/DV4wew38TLmu4QA6CqqPSw/zh-cn_image_0000002759425515.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D015AD8EC5A04CD0C11DC555602A653AADF2D88B00918D87507CB387B59D161 "点击放大")
 
 
-3. 进入"消费提醒"页面，点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t7AAooxYQVWhnoqOJ39HLQ/zh-cn_image_0000002729784188.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DE861DFAC64A64018FA19D57CA3D4B908C34F62090F9770ABEDCA97933B4A6)
+3. 进入"消费提醒"页面，点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t7AAooxYQVWhnoqOJ39HLQ/zh-cn_image_0000002729784188.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F71F97A582124542DDA681C32713AE647FF595D559748E57AD8F86155997E8)
 
-4. 设置消费提醒参数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/MnwJtlykSRSrV1pFuqLzvg/zh-cn_image_0000002759463793.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97BA020186ABCE386D29F81D90920C4ECC790B903A8560D7FA1D6991210EC11)
+4. 设置消费提醒参数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/MnwJtlykSRSrV1pFuqLzvg/zh-cn_image_0000002759463793.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6D7471D611397F648684F81AD010515E35D00A4BDE1C602912CE12D155B82C)
 
    |参数|说明|
    |:------|:------------------------------------------------------------------------------------------------------------------------|
@@ -29,5 +29,5 @@ HarmonyOS 开发者中心支持您为应用服务相关的消费设置提醒，�
    |应用服务|可选项。 * 如果"应用产品"选择"全选"，则此选项不可选。 * 如果"应用产品"选择某指定产品： * 在此处选择该产品下指定的服务，系统将针对该服务发送提醒。 * 在此处选择"全选"，系统将针对该产品的所有服务消费发送提醒。|
    |是否包含优惠券|可选项。 设置的提醒阈值是否包含优惠券消费金额。|
 
-5. 点击"确认"，消费提醒创建成功，并展示在列表页。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Ne-LituVTnuUFhbGm03Khg/zh-cn_image_0000002759423709.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1905FE31F77AB52084E10DB522C632CD01248659F0459A5C8D83315A5EFA4F24)
+5. 点击"确认"，消费提醒创建成功，并展示在列表页。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Ne-LituVTnuUFhbGm03Khg/zh-cn_image_0000002759423709.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7735A70CED3CF7C38B5E1631B6CC22808E1A9040F4296410D32CE81614B5666D)
 

@@ -4,7 +4,7 @@
 
 上拉页面时，上方组件收缩，下方组件上移，组件下方显示大量空白。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/374S9NnTSVWDXVUk5Inj7g/zh-cn_image_0000002658913483.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=481A17D63FB465B0BB17BF7BA6D13AE8EED98480616C635FBC0C1E34993D85F7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/374S9NnTSVWDXVUk5Inj7g/zh-cn_image_0000002658913483.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3478A8DD988BE7F572259C85D394E36235E2EC9BEEA0EE64BD9C81C45F21BC40 "点击放大")
 
 ## 背景知识
 
@@ -325,5 +325,5 @@ export interface TimeTable {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/7W13uUVdRg-WA_eQtfNTuA/zh-cn_image_0000002658793531.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C879CBEDD7324AB41E6B5211162E1153C0F4E4F51F895DDA4CBC4742ECAB9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/7W13uUVdRg-WA_eQtfNTuA/zh-cn_image_0000002658793531.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=7645ADBD7F41C2714ABF1268B31B8E15071F3C67DDEB1801981F24F58AAB9105 "点击放大")
 

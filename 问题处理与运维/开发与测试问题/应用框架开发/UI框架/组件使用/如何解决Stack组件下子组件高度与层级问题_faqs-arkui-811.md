@@ -59,7 +59,7 @@
 
   运行效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hdxZDOk0S-y0wZOpDR7Afw/zh-cn_image_0000002658917115.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A69EC20D444F29B1EC5B7705151BDF51B0D2FE50191DA7A207681DF9B692F35 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hdxZDOk0S-y0wZOpDR7Afw/zh-cn_image_0000002658917115.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=074B320E1FCE23D474425E5BF3F5397EBF640DAB07DB23F2154A7BAFA0FCE153 "点击放大")
 * 针对问题二：可以使用onAreaChange获取组件A和组件B的高度，并且通过组件的高度对比设置对应的zIndex来实现，示例代码如下。
 
   ```ts
@@ -111,5 +111,5 @@
 
   运行效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MdwT5QzMQ-SEmb3lFbEiNQ/zh-cn_image_0000002628397894.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF512E3E83F8454980236AC0E2FA65FE6F0381740441544EDC8339D5905A08C1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MdwT5QzMQ-SEmb3lFbEiNQ/zh-cn_image_0000002628397894.png?HW-CC-KV=V1&HW-CC-Date=20261230T011914Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE16BE4AB68EE7551162BCE6E2D3973199BBF2DD91209FA1A30040058F79CE50 "点击放大")
 

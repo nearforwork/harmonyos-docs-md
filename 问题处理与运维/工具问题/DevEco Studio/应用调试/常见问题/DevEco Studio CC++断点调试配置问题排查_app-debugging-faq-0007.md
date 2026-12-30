@@ -4,5 +4,5 @@
 
 **A**：DevEco Studio进行ArkTS/JS + Native混合调试时需要配置DevEco Studio的调试模式。选择配置项：Run/Debug Configurations > Debugger > Dual(ArkTS/JS + Native)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7sXQ38ZlQfqz0lNfxkpvZA/zh-cn_image_0000002800299111.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=561FECAF2CC4E1E8E2EBE7D885727AF2A374D270EC92FFFE1993DBE01E12967E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7sXQ38ZlQfqz0lNfxkpvZA/zh-cn_image_0000002800299111.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8B1CC1F834085BDC74D586334CC819E8ADA81CE39DAC818416C55FEDBFBA56 "点击放大")
 

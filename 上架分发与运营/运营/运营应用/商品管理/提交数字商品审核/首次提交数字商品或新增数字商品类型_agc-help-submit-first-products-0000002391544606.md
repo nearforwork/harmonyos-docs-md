@@ -6,9 +6,9 @@
 3. 在"分发"页签下的左侧导航栏中，选择"应用上架 > 版本信息"。
 4. 下滑至"应用内商品"部分，点击"添加商品"，选择要提交的数字商品并确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/8tXrHfzBRNCMvrEc6vhbeA/zh-cn_image_0000002735963986.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDC10CCD09CB39DB065DFBC9A8CD00A31522AB7FF528C5FC07785F6A320DA53)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/8tXrHfzBRNCMvrEc6vhbeA/zh-cn_image_0000002735963986.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C637502D4E0832FB26D9BB5E6A4AE2EECDDCE8A24CC9D5BDF0DF24D1B8AA8C7)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7e4UXx50QCi1gRZfdM8vwQ/zh-cn_image_0000002510371919.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=673D8F377D76636D6CF8160274BA0A30F5D12AADE611EDB37BDDFC1BDDD72E6B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7e4UXx50QCi1gRZfdM8vwQ/zh-cn_image_0000002510371919.png?HW-CC-KV=V1&HW-CC-Date=20261230T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D316377BDF5312CB04307D8F107FE588C797528883B5B65B28D6C5E0A6722F8E)
 
    > 说明
    >

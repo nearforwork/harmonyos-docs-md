@@ -4,7 +4,7 @@
 
 自定义相机，使用createPixelMapFromSurface创建XComponent的截图和自定义扫码预览流XComponent中显示的不一致，createPixelMapFromSurface创建的截图不完整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z_G-EaFRTwuiYrzSumEdyQ/zh-cn_image_0000002658791851.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA18EEDD94076B9F4DAF73E94276B612D5DDB9DF2158C0296B480F789FC6ACF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z_G-EaFRTwuiYrzSumEdyQ/zh-cn_image_0000002658791851.png?HW-CC-KV=V1&HW-CC-Date=20261230T011921Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B117558B24B89BCF0D6C01C7BE294848C14F4F2B09648B25854CB9302929B82 "点击放大")
 
 ## 背景知识
 

@@ -63,13 +63,13 @@ SDK项目中对功能做模块化拆分，如library、har1、har2，library依�
 
 * 开发工程结构：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/cCn2UyrTQK-tweuvR_WB5w/zh-cn_image_0000002825487299.png?HW-CC-KV=V1&HW-CC-Date=20261225T062449Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0E510BB9A006297B65B891161C8B6720C178337474E4C87B7F36F4EE727936 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/cCn2UyrTQK-tweuvR_WB5w/zh-cn_image_0000002825487299.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=32CD9F7F77E2F261B1D96831AD648324AF4D07C70B97C232F9907113E72BA1CA "单击放大")
 
 * library模块的oh-package.json5： 在devDependencies中额外加入"har1": "./libs/har1.har"和"har2": "./libs/har2.har"。
 
 * 编译工程结构：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LbcHEBe5QmCe6oJmEYF8aw/zh-cn_image_0000002825487307.png?HW-CC-KV=V1&HW-CC-Date=20261225T062449Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB49FFBD20440C0908CC0131ECB78014E455EA9C7AAB1F11F3977106406A58AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LbcHEBe5QmCe6oJmEYF8aw/zh-cn_image_0000002825487307.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7342F62581A23E7E8151A8628C031B08EE3588855B8FC12BEFAFEF53C14F37 "单击放大")
 
 发布HAR包到[ohpm](https://ohpm.openharmony.cn/#/cn/home)仓库，ohpm添加仓库，在oh-package.json5文件中配置依赖的har包，可以直接从仓库中下载安装。发布HAR包[参考指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-publish)。
 
@@ -378,13 +378,13 @@ IDE设置页面缺少HarmonyOS SDK配置，仅有OpenHarmony SDK，SDK管理模�
 
 场景示例：HAP+20个HSP混合打包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/vSCx0VGHTxuul6NEU-UtwA/zh-cn_image_0000002825491067.png?HW-CC-KV=V1&HW-CC-Date=20261225T062449Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89CBB1265F57D099971165D426458B5A65D38BCD54F50FF81C1ED75462BB06C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/vSCx0VGHTxuul6NEU-UtwA/zh-cn_image_0000002825491067.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E3715645C11F36E2F9BCD8DA0F56C5F0630624575EDEBF2CCC6C94BF2C0C38 "单击放大")
 
 ### 定位过程
 
 分析代码，发现应用使用了过多的HSP包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sDcuX3YITz-mw9xC3SLU3A/zh-cn_image_0000002797131092.png?HW-CC-KV=V1&HW-CC-Date=20261225T062449Z&HW-CC-Expire=31536000000&HW-CC-Sign=86ADEA1B6D145DC4418427BEBDF702EE031142BDAE07E5FCBD8B89B809F13931 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sDcuX3YITz-mw9xC3SLU3A/zh-cn_image_0000002797131092.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ECDF58B71CF2303DBE3DB51E786E10E0057CD82927F39A40A8B626AB3A4ED57 "单击放大")
 
 ### 分析结论
 

@@ -4,7 +4,7 @@
 
 应用在悬浮窗模式下，页面是沉浸式布局，但是未注意悬浮窗模式时，顶部存在的窗口控制条，页面顶部内容与悬浮窗的顶部窗口控制条重叠，可能导致Header区域点击事件被窗口控制条拦截而无法正常点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UmATAHGNRbaHI_DXEs0zeA/zh-cn_image_0000002679982924.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79504C2C33CB79E0131D92F39DC0DA5A99DB5954C54EDC264244FDA5A5C34FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UmATAHGNRbaHI_DXEs0zeA/zh-cn_image_0000002679982924.png?HW-CC-KV=V1&HW-CC-Date=20261230T011908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8004AA2E05F44D98919ACDEDE9ADEDDFFA07A2E2C17CEF93998B4DFCEB9208B "点击放大")
 
 ## 背景知识
 

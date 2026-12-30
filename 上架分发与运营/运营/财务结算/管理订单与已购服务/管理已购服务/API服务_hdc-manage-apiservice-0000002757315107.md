@@ -8,7 +8,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"财务结算 > 费用 > 订单管理"，进入"已购服务"页签。
-3. 选择"交付方式"为"API服务"进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LOx0p0M3QoKx5tCFJPSLQw/zh-cn_image_0000002759459561.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=142CEB425C370C394A388A22D872C0BB6A47846C9D5F8C3C667C9028F5D21FA3)
+3. 选择"交付方式"为"API服务"进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LOx0p0M3QoKx5tCFJPSLQw/zh-cn_image_0000002759459561.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=135013FFEB4B26F6CD65BA7D1C0C4CA51DB89DF33EB923912E303F7E7CAFEA64)
 
    已购服务列表中的API服务订单的各状态含义如下。
 
@@ -19,16 +19,16 @@
    |已开通|已购买并开通成功的服务订单，您可以通过查看API文档使用服务，同时您还可以选择[变更规格](#section72710185512)和[续费](#section1996341183412)等操作。 > 说明 > 当您执行变更规格或续费等操作失败后，订单状态会分别变为"已开通（变更规格失败）"和"已开通（续费失败）"等。|
    |已过期|已购买开通但已过期的服务订单，您可以根据套餐类型选择[续费](#section1996341183412)或[再次购买](#section193682034763)服务。 > 说明 > 当您再次购买或续费等失败后，订单状态会分别变为"已过期（再次购买失败）"和"已过期（续费失败）"。|
 
-4. 点击API服务订单右侧"详情"，可查看服务基本信息、资源配额及相关订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/KXinBXAzSsWUavsYR05cZQ/zh-cn_image_0000002757235265.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=06928642BCC1493EAA4E941172E4D083172BBC6A4C0304E4BE8CC48247ACE310 "点击放大")
+4. 点击API服务订单右侧"详情"，可查看服务基本信息、资源配额及相关订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/KXinBXAzSsWUavsYR05cZQ/zh-cn_image_0000002757235265.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE0DBB1F0D394F9EDEB58128C7FFA144777F138C53F1FE2E9CF29F584AC4BD7 "点击放大")
 
 ## 使用API服务
 
 您可以通过调用API或集成SDK的方式使用API服务，从而获取API服务商提供的数据或资源。
 
 1. 进入已购服务列表，点击"已开通"服务订单右侧"详情"。
-2. 进入服务详情页，点击右上角"查看API文档"，进入API文档。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DpP5cpf4SIeJ4MNmg0UpOA/zh-cn_image_0000002757315169.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7DBD2916613E8A181D069E1F47C0CB78307C518D74156F79E9533E96AF5FA4)
+2. 进入服务详情页，点击右上角"查看API文档"，进入API文档。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DpP5cpf4SIeJ4MNmg0UpOA/zh-cn_image_0000002757315169.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6D93EC9CC5056796F42C5A763C149B3159A347C4CA1543B98685A95C2454A5)
 
-3. 查看API文档，并使用获取的访问Token调用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NdHSAr6tTYG-E73aEqQZwQ/zh-cn_image_0000002727755438.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F19D8F78A70D431425037C52D2EC058002D85B24546F070FA6ECC090EADA5694)
+3. 查看API文档，并使用获取的访问Token调用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NdHSAr6tTYG-E73aEqQZwQ/zh-cn_image_0000002727755438.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6A1907EF58BB3A95E654EC068E2AEDC4054748BC7678AEDB5EA0346F5CCC67)
 
    > 说明
    > * 通过集成SDK方式使用API服务前需要下载SDK后配合指导文档使用。
@@ -56,7 +56,7 @@
    >
    > 如再次购买失败，您可以点击右侧"详情"，在详情页点击"重试通知"；若重试仍不成功，您可以点击"反馈问题"反馈。
 
-2. 进入服务详情页，点击右上角"购买资源包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/cWMLnxcBSYW6BfQTqRk5XA/zh-cn_image_0000002727595584.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=476AEDDB4AF143BA6952B7C0D02301C25099F075F4E044CC31CE95347BCA0DAF)
+2. 进入服务详情页，点击右上角"购买资源包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/cWMLnxcBSYW6BfQTqRk5XA/zh-cn_image_0000002727595584.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7B8C4894E88012023A7FC0FF2DE6B33B88B0CCD3CE4A01F52CBBAA92C389337)
 
 3. 在服务商品详情页，选择合适的套餐及规格等后进行再次购买。 注意
    >
@@ -80,7 +80,7 @@
 
 当您购买服务成功但服务却开通失败时，您可以进入已购服务列表，点击状态为"开通失败"服务订单右侧的"详情"，点击顶部提示中的"重试开通"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rFWrEGwHT8iilTO17RfgiA/zh-cn_image_0000002757235271.png?HW-CC-KV=V1&HW-CC-Date=20261126T022830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2F9AC0F149AA5ECE0AB2888C8F238C649546F9A855BD5A697E15B1D049BA08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rFWrEGwHT8iilTO17RfgiA/zh-cn_image_0000002757235271.png?HW-CC-KV=V1&HW-CC-Date=20261230T112030Z&HW-CC-Expire=31536000000&HW-CC-Sign=216820DD7BBA7B3071D0A4448EAC9AD98EE6EDC2BDA3563E3AFF6144B7D3A5D6)
 
 点击后订单状态将会变为"开通中"，直到HarmonyOS 开发者中心返回并刷新重试开通结果。如若您多次重试开通后仍失败，您也可以点击订单状态右侧"问题反馈"，填写问题详情并提交后等待运维人员处理。 说明
 >
