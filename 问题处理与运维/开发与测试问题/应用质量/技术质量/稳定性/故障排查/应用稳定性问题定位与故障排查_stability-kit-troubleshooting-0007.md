@@ -243,7 +243,7 @@
            return sum;
        }
 
-4. 也可使用[GWP-ASan](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gwpasan-detection#section1343933313819)检测内存错误。GWP-ASan是一种内存分配器功能，支持在性能影响较小的情况下检测内存释放后使用和堆缓冲区溢出问题，适合在正式环境中部署。开启GWP-ASan后，可抓取到use after free错误日志，日志中包含内存块的分配、释放及违规访问的调用栈信息，从而定位到释放后使用的具体调用链。
+4. 也可使用[GWP-ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection)检测内存错误。GWP-ASan是一种内存分配器功能，支持在性能影响较小的情况下检测内存释放后使用和堆缓冲区溢出问题，适合在正式环境中部署。开启GWP-ASan后，可抓取到use after free错误日志，日志中包含内存块的分配、释放及违规访问的调用栈信息，从而定位到释放后使用的具体调用链。
 5. 定位到具体so库后，使用llvm-addr2line工具反解so库偏移地址，定位到具体函数与源码行。使用llvm-addr2line需要确保so文件携带符号表。
 
 ### 分析结论

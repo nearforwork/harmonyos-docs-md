@@ -94,5 +94,5 @@ struct Index {
 }
 ```
 
-webPageSnapshot要求Web页面完全加载和初始化完成才能确保截图内容完整且准确，适合结构简单、静态元素的页面截图。如果网页中有动态资源或者结构相对复杂，推荐使用[滚动截图](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-long-snapshot-practice#section1620635153411)方案。
+webPageSnapshot要求Web页面完全加载和初始化完成才能确保截图内容完整且准确，适合结构简单、静态元素的页面截图。如果网页中有动态资源或者结构相对复杂，推荐使用[滚动截图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-long-screenshot#滚动截图)方案。
 

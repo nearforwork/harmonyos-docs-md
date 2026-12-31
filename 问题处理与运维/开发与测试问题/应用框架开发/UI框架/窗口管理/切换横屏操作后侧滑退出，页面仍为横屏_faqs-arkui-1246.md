@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-[屏幕侧的rotation](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#section737072712182)：显示设备的屏幕顺时针旋转角度。
+[屏幕侧的rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction#displayrotation的定义)：显示设备的屏幕顺时针旋转角度。
 
 ## 问题定位
 

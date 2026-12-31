@@ -12,15 +12,15 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 
 先排查服务端是否正常广播数据，以下日志表示服务端广播日志正常打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/UENzDqZ1TXq4_eeWTEs2tg/zh-cn_image_0000002795167129.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8AA08DFB4758FFDAF16A99F33754070E0D158308484696624325BE1E635A67 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/7QQDrvfTQDSCo7VYgQYJSw/zh-cn_image_0000002846311581.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC62830658DE07B66A3DB05E8286C37D9DECF16B2E06330D2F0B7844136F8692 "单击放大")
 
 再排查客户端是否正常接收数据，发现客户端BLECharacteristicChanges事件回调日志打印到第30次后结束打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/KlFcaEIWSs-7x8F1kd0yUQ/zh-cn_image_0000002795167133.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6D77261EDAAD5C61355F8320EAF2903B37AE6D36E989ED5AAAC4A280AC0ED0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/X_PLQMU_SkG1IbEWdy2z6g/zh-cn_image_0000002818112002.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=C83218CC1FAFA8EDF53DEA5C55A0566C151459817DAFED8D07C41CA4022E2A5E "单击放大")
 
 蓝牙中的Hilog日志显示客户端NotifyCallback同样只执行30次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/er4M-L1JSninU9cBSP-NmQ/zh-cn_image_0000002765608640.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4C7ABA01BC20EFFDC9D82FE8D4BABB62F77A84EFB9367C504FD3439AC6094C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5-LJfnb5QhasssZ7B_lr7A/zh-cn_image_0000002818112142.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F310BBF22F7DC40207849789C399AC18613AE98FE4DA6CD81311596F0CEC47 "单击放大")
 
 翻看BLE蓝牙服务端文档发现，当服务端收到写入描述符请求时，根据写入请求[DescriptorWriteRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#descriptorwriterequest)的needRsp判断是否需要调用[sendResponse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#sendresponse)进行回复。
 
@@ -36,7 +36,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 
 验证结果可以看出客户端的BLECharacteristicChange回调函数已经持续执行超过30次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w1AYjimQTpqbxeYceaGInA/zh-cn_image_0000002765769036.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77D7073282C1DE0BECB5159F87D42DF82603F0331C164A1A5254C57F893D3EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/472yTyw0TTmWcqv5vtkWTw/zh-cn_image_0000002818112844.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4907F3295C0B628645B14C46FD3A6E7D6D5736A4009B7B524BB04789BE9BC77 "单击放大")
 
 ## BLE蓝牙调用setCharacteristicChangeNotification接口报错2900007或2900099
 
@@ -47,8 +47,9 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 ### 定位过程
 
 * 排查server端（server端以HarmonyOS NEXT设备为例）是否创建了[on('descriptorWrite')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#ondescriptorwrite)监听。若server端没有创建此监听，将无法接收到client端发来的描述符请求，client端setCharacteristicChangeNotification接口将会处于持续请求的阻塞状态。
-* 排查server端接收到client端发来的描述符请求后，是否及时应答（检查日志是否返回OnSetNotifyCharacteristic关键字）。若server端在接收到client端发来的描述符请求后没有及时调用sendResponse接口应答，client端setCharacteristicChangeNotification接口同样会处于持续请求的阻塞状态。参考错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sGBJ_iEBRT-2NFDddK_Mww/zh-cn_image_0000002795048421.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6EC83F6BB92832CAD62F59504E6A5F71A2EB6A003FA6B4593EBD3300C14025 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/4t3jBDahS9ujb-qNZamw2g/zh-cn_image_0000002795048477.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8FB8C6F6F8A5AEC54DF559547B929A1C8FC067ECA3592C12162BE63C44AF72E "点击放大")
+* 排查server端接收到client端发来的描述符请求后，是否及时应答（检查日志是否返回OnSetNotifyCharacteristic关键字）。若server端在接收到client端发来的描述符请求后没有及时调用sendResponse接口应答，client端setCharacteristicChangeNotification接口同样会处于持续请求的阻塞状态。参考错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/-1eLTNS7TR-IEJx0Pn8lOg/zh-cn_image_0000002818273054.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C6030FF9B518E9BEE48222021864A83E59458C77DF4E00ADA05025CF1D4FB5 "单击放大")
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WnRkzLzcS8C_VsP41AzNpw/zh-cn_image_0000002818273062.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4869F688D29AB5695B04F8F4B7E2B31B028136D415980383AFB50A9B7EC5AB1D "单击放大")
 * 检查client端调用setCharacteristicChangeNotification接口时，是否有其它异步接口调用未完成，导致setCharacteristicChangeNotification接口调用被阻塞。排查方式如下：
   * 通过在接口回调中设置日志打印，查看接口调用的完整顺序流程。从创建对象实例到数据传输，BLE蓝牙client端接口调用顺序参考如下：
     1. 调用[createGattClientDevice](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#blecreategattclientdevice)接口创建client实例。
@@ -60,7 +61,9 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
     7. 调用[writeCharacteristicValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#writecharacteristicvalue)接口向server端写入特征值数据。
   * 排查系统日志输出。可在问题复现后[生成hilog日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog#hilog日志生成)，查看日志中各接口调用开始/完成时，系统日志输出的时间点，从而判断是否出现了接口调用阻塞情况。
 
-    如：setCharacteristicChangeNotification接口调用开始时，系统日志中会打印出关键字setCharacteristicChangeNotification。接口调用完成时，可通过setCharacteristicChangeNotification接口Callback回调中自定义的日志进行判断。参考问题日志如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2bxd_5EfS8GRQDEdysohEw/zh-cn_image_0000002765769698.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E5F867C3AF20BBC95F922618CFEB8F3605616FCA42512364D93E11EAC35AED "点击放大")
+    如：setCharacteristicChangeNotification接口调用开始时，系统日志中会打印出关键字setCharacteristicChangeNotification。接口调用完成时，可通过setCharacteristicChangeNotification接口Callback回调中自定义的日志进行判断。参考问题日志如下：
+
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/T07oxtvlTay9nWxa4-COww/zh-cn_image_0000002818113586.png?HW-CC-KV=V1&HW-CC-Date=20261230T011920Z&HW-CC-Expire=31536000000&HW-CC-Sign=960862A901E0525DF17D5FC78B4F44D3B99D0DAFFCFA386715B90F43D0C5BA40 "单击放大")
 
 ### 分析结论
 
@@ -95,7 +98,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
     }
 
     connect() {
-    // 创建client端实例，server端虚拟mac地址,使用时,需要根据实际进行修改
+     // 创建client端实例，server端虚拟mac地址,使用时,需要根据实际进行修改
       try {
         this.gattClient = ble.createGattClientDevice('deviceMAC');
       } catch (error) {
@@ -105,7 +108,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
       this.onBLEConnectionStateChange();
      // 订阅MTU监听事件
       this.BLEMtuChange();
-     // 连接server端ble蓝牙
+   // 连接server端ble蓝牙
       try {
         this.gattClient?.connect();
       } catch (error) {
@@ -117,7 +120,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
       try {
         this.gattClient?.on('BLEConnectionStateChange', (state: ble.BLEConnectionChangeState) => {
           if (state.state === constant.ProfileConnectionState.STATE_CONNECTED) {
-          // 连接成功，先与server协商MTU，参数范围23~517
+        // 连接成功，先与server协商MTU，参数范围23~517
             try {
               this.gattClient?.setBLEMtuSize(128);
             } catch (error) {
@@ -153,7 +156,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
             let descV = new Uint8Array(arrayBuffer);
             descV[0] = 11;
             let arrayBufferC = new ArrayBuffer(8);
-         // 通过一一赋值的方式创建characteristic对象
+     // 通过一一赋值的方式创建characteristic对象
             let characteristic: ble.BLECharacteristic = {
               serviceUuid: item.serviceUuid,
               characteristicUuid: item.characteristics[0].characteristicUuid,
@@ -178,7 +181,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
       Column() {
         Button('连接BLE蓝牙，并发起请求')
           .onClick(() => {
-       // 连接BLE蓝牙，并发起setCharacteristicChangeNotification请求
+        // 连接BLE蓝牙，并发起setCharacteristicChangeNotification请求
             this.connect();
           });
       }.height('100%')
@@ -227,7 +230,7 @@ export class BleAdvertiser {
           manufactureValue: BleAdvertiser.prepareManufacturerData(sendByte)
         }
       ],
- // 使用数组而非Map
+   // 使用数组而非Map
       serviceData: [],
       serviceUuids: []
     };
@@ -237,11 +240,11 @@ export class BleAdvertiser {
   static prepareManufacturerData(input: Uint8Array): Uint8Array {
     const bufferSize = 24;
     const result = new Uint8Array(bufferSize);
-  // 填充默认数据（示例：i+1）
+ // 填充默认数据（示例：i+1）
     for (let i = 0; i < bufferSize; i++) {
       result[i] = i + 1;
     }
-    // 复制输入数据到缓冲区开头
+   // 复制输入数据到缓冲区开头
     const copyLength = Math.min(input.length, bufferSize);
     for (let i = 0; i < copyLength; i++) {
       result[i] = input[i];
@@ -269,11 +272,11 @@ manufactureValue: BleAdvertiser.prepareManufacturerData(sendByte)
 static prepareManufacturerData(input: Uint8Array): Uint8Array {
   const bufferSize = 24;
   const result = new Uint8Array(bufferSize);
-// 填充默认数据（示例：i+1）
+ // 填充默认数据（示例：i+1）
   for (let i = 0; i < bufferSize; i++) {
     result[i] = i + 1;
   }
-// 复制输入数据到缓冲区开头
+  // 复制输入数据到缓冲区开头
   const copyLength = Math.min(input.length, bufferSize);
   for (let i = 0; i < copyLength; i++) {
     result[i] = input[i];
@@ -296,7 +299,7 @@ let advData: ble.AdvertiseData = {
         }
       ],
       serviceData: [],
-      includeDeviceName: false // 表示是否携带设备名，可选参数。注意：带上设备名时，容易导致广播报文长度超出31个字节，使得广播启动失败
+      includeDeviceName: false// 表示是否携带设备名，可选参数。注意：带上设备名时，容易导致广播报文长度超出31个字节，使得广播启动失败
     };
 ```
 
@@ -316,15 +319,15 @@ const permissions: Array<Permissions> = ['ohos.permission.ACCESS_BLUETOOTH'];
 // 使用UIExtensionAbility：将common.UIAbilityContext替换为common.UIExtensionContext
 function reqPermissionsFromUser(permissions: Array<Permissions>, context: common.UIAbilityContext): void {
   let atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
- // requestPermissionsFromUser会判断权限的授权状态来决定是否唤起弹窗。
+  // requestPermissionsFromUser会判断权限的授权状态来决定是否唤起弹窗。
   atManager.requestPermissionsFromUser(context, permissions).then((data) => {
     let grantStatus: Array<number> = data.authResults;
     let length: number = grantStatus.length;
     for (let i = 0; i < length; i++) {
       if (grantStatus[i] === 0) {
-        // 用户授权，可以继续访问目标操作。
+       // 用户授权，可以继续访问目标操作。
       } else {
-        // 当用户拒绝授权时，系统应提示用户必须授予相应权限才能使用当前页面的功能，并指导用户前往系统设置开启所需权限。
+      // 当用户拒绝授权时，系统应提示用户必须授予相应权限才能使用当前页面的功能，并指导用户前往系统设置开启所需权限。
         return;
       }
     }
@@ -338,7 +341,7 @@ function reqPermissionsFromUser(permissions: Array<Permissions>, context: common
 @Component
 struct Index {
   private message: string = '开启广播';
-  private advHandle: number = 0xFF; // 初始的无效值
+  private advHandle: number = 0xFF;// 初始的无效值
 
  // 1.定义广播状态上报事件
   onReceiveEvent = (data: ble.AdvertisingStateChangeInfo) => {
@@ -353,7 +356,7 @@ struct Index {
       interval: 160,
       txPower: 0,
     };
-   // 2.2构造广播数据
+// 2.2构造广播数据
     let manufactureValueBuffer = new Uint8Array(4);
     manufactureValueBuffer[0] = 1;
     manufactureValueBuffer[1] = 2;
@@ -389,7 +392,7 @@ struct Index {
       manufactureData: [],
       serviceData: [serviceDataUnit1, serviceDataUnit2]
     };
- // 2.3构造广播启动完整参数AdvertisingParams
+  // 2.3构造广播启动完整参数AdvertisingParams
     let advertisingParams: ble.AdvertisingParams = {
       advertisingSettings: setting,
       advertisingData: advData, // 注意:广播报文长度不能超过31个字节
@@ -397,7 +400,7 @@ struct Index {
       duration: 0 // 可选参数，若参数大于0，则广播发送一段时间后会停止，但分配的广播资源还在，可重新启动发送
     };
 
-  // 2.4首次启动广播，蓝牙子系统会分配相关资源，包括应用获取到的广播标识ID
+    // 2.4首次启动广播，蓝牙子系统会分配相关资源，包括应用获取到的广播标识ID
     try {
       ble.on('advertisingStateChange', this.onReceiveEvent);
       this.advHandle = await ble.startAdvertising(advertisingParams);
@@ -407,7 +410,7 @@ struct Index {
   }
 
   aboutToAppear() {
-  // 使用UIExtensionAbility：将common.UIAbilityContext替换为common.UIExtensionContext
+   // 使用UIExtensionAbility：将common.UIAbilityContext替换为common.UIExtensionContext
     const context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
     reqPermissionsFromUser(permissions, context);
   }

@@ -22,7 +22,7 @@
    * 当用户为角色A购买自动续期订阅商品后，再为角色B购买自动续期订阅商品时，开发者可以自行设计将角色A的剩余权益转移给角色B。
    * 开发者可以配置多个自动续期订阅商品。如游戏不同区服对应不同角色，每个区服创建独立的自动续期订阅商品。
 3. 订阅组切换订阅的最近生效的历史订阅状态，目前预期的规格是按照时间戳升序排列的，A切换B，B切换C，C订阅也就是最新的订阅，应该在最后面，最终排序是A-B-C。
-4. 可以在创建订单或订阅订单时通过传入的[PurchaseParameter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameplayer#purchaseparameter)使用developerPayload字段设置用户标识。developerPayload一般用于识别已支付的购买订单是由哪个应用帐号发起的购买，并将此购买订单的相关权益正确发放给对应的应用帐号。
+4. 可以在创建订单或订阅订单时通过传入的[PurchaseParameter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameplayer#purchaseparameter)使用developerPayload字段设置用户标识。developerPayload一般用于识别已支付的购买订单是由哪个应用账号发起的购买，并将此购买订单的相关权益正确发放给对应的应用账号。
 5. 取消订阅或者退款是用户的行为，交易双方是用户和华为，从交易的合规性来说，付款方想退订需要交易付款方主动发起。 开发者不能主动把app内支付用户的订阅取消，应用可以通过[iap.showManagedSubscriptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过"设置-华为账号-付款与账单-订阅"路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
 
 ## 常见FAQ

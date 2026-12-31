@@ -437,10 +437,6 @@ struct Index {
 
 手机端应用在PC上仍显示为手机样式UI，无法打开全屏。
 
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8ZO1FEbmS7OEF2-YfoVY7g/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=825F8E3BA301F46356A2BD9AD5B99DADB9226DAEF4F2A2DE496AE0D4BC6F44B7 "单击放大")
-
 ### 定位过程
 
 1. 排查项目代码中所有module.json5配置文件中的deviceTypes配置项，是否包含了'2in1'选项。
@@ -523,11 +519,5 @@ struct Index {
    ```
 
 
-4. 对页面其他元素或组件，采用相应的自适应布局或响应式布局进行相应的改造。 效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/68mevmsfQtiQeB_EAqDMzA/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5C55C1A039D97DCA452247CBC51F56000D0D0FFBE0D19E78578D5CABC22E04 "单击放大")
-
-PC上进行全屏展示：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bMjKEuadSQe_12V02CL6IA/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE29FE1B7D174DB425F92EF23D76E6C98E39C84B3E9F3F9AD068207D8A0637EB "单击放大")
+4. 对页面其他元素或组件，采用相应的自适应布局或响应式布局进行相应的改造。
 

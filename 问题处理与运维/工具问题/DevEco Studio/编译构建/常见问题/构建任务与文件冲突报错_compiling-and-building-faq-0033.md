@@ -41,13 +41,13 @@
   2. 确认DevEco Studio是否有使用安全加固等三方插件。如果有，可以先禁用三方插件，看是否会复现问题，还能复现就参考下面的最终方案。
 * 场景四： 问题现象：执行hap覆盖率测试时，出现报错："Error Message: Cannot read properties of undefined (reading 'module')"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/407-MTJyQ22SfFb8xDlFLA/zh-cn_image_0000002774299982.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=861836C85953B10B814E6C4C9AA3DA774ED302CBE6595037FE239FD3E539EF4A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/UHRNH3kbT32D4jrrRbSc-g/zh-cn_image_0000002774299982.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB509F90769874D2206E58C980AC91E3DEC898B642886880F1349A838FE3E32A "单击放大")
 
   可能原因：工程下hap和hsp模块的build-profile.json5中targets包含ohosTest，但是ohosTest目录不存在，导致构建过程获取模块的ohosTest信息失败。
 
   解决措施：检查工程所有模块，如果build-profile.json5下targets里配置了ohosTest，模块内确保有src/ohosTest目录及目录对应结构；如不需要ohosTest，则在targets内删除ohosTest。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/n3Gv6S9aQ7CU-VMgeQVqZQ/zh-cn_image_0000002774459966.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3B4AD2E475531CFED2A97D4D110C8CAC5C16D08D411AD863152173872ED1D4C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/3UUkoLhlQLSBSHarnWN0gg/zh-cn_image_0000002774459966.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=5713FC81DFC3D243CFC48F748E481827B989C714F6C362EC6845D4D762B7DE11 "单击放大")
 
 最终方案：
 
@@ -70,8 +70,6 @@
 
 请按照如下步骤进行操作：[提单链接](https://developer.huawei.com/consumer/cn/support/)，在线提单 -> 问题分类选择"HarmonyOS NEXT / 开发工具 / DevEco Studio"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C07biiJ0SyaHj6nhVZTOTA/zh-cn_image_0000002803779695.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=678B25C393B966E923FC6F7AED0D4608B60DCFE956B67C46418F3348E373B49F "点击放大")
-
 **Q：命令行手动执行构建命令时，如果构建失败并提示"ERROR: Task xxx was not found in the project xxx"，应该如何处理？**
 
 **A**：请检查以下内容：
@@ -80,7 +78,7 @@
 * 确认项目中是否包含该任务。
 * 确认项目路径是否正确。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/mX7YPlkLQLiq575peNm6vg/zh-cn_image_0000002803619777.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=789BFF634C4F8BD92F8E5434574A9C0545227A21360222B4A85875AB35452538 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/-aAOkBijRhSh-GQcDP2iaw/zh-cn_image_0000002803619777.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=D258DC2C72E6B82EB7A914148D18C1BA3C4CB76E24BD2EB32B4CDF73DD1D92E9 "单击放大")
 
 问题确认：
 
@@ -96,7 +94,7 @@
 
 **A**：构建时存在不同版本的同名SO文件会导致问题。例如，将har模块产物中的SO文件拷贝到entry模块的libs目录下，此时har模块和entry模块中都有一个名为libhar.so的文件。如果再配置entry依赖har，构建entry时就会出现错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-PFcxDnMSaWqyah44VALXg/zh-cn_image_0000002774299996.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=262712D6FFD0160DCF7A25262EEEE29FD2947BA7082AF52BCB92C0007F5AD16F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/1mW9VgCYSbK7pRUqy6B2yg/zh-cn_image_0000002774299996.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=75943C9DC877C0E9A96E33E4720E10081307FA9E35CE6632BA1FE55354083640 "单击放大")
 
 使用select、pickFirsts、pickLasts等配置项选择要使用的.so文件。select提供对 native 产物的精准选择，优先级高于excludes、pickFirsts等配置项。pickFirsts和pickLasts按照.so文件的优先级顺序打包，优先级顺序基于依赖收集的顺序，越晚被收集的优先级越高。
 
@@ -104,5 +102,27 @@
 
 在entry/build-profile.json5中，配置select选中har模块中的so文件，package选中包名为har的模块，include选中libhar.so文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BxzPlPfvS2W0x1F-xq8kew/zh-cn_image_0000002774300002.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F0C7F425F6C1982FC3E80310C664E9191A01610CEDBFCDD802B15ABB3D568E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5w6aryXPS1ar9ztht4Qufw/zh-cn_image_0000002774300002.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=423AEC5E078A1BA98C01B7397750C7E6AD576F176568FBCF4F9C4AB31B868B5A "单击放大")
+
+**Q：Hvigor编译构建时报错"Error Code: 11204004，Error: File Resource Error"如何解决？**
+
+**A**：执行Hvigor编译时提示"Tools execution failed"，报错"Error Code: 11204004，Error: File Resource Error"，报错信息形如"Failed to copy the file from '.../xxx/src/main/resources/rawfile/xxx.png' to '.../entry/build/.../intermediates/res/default/resources/rawfile/xxx.png', No error"。该问题多见于clean后首次全量构建，且为间歇性出现。
+
+问题原因：[restool](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restool)工具多线程并行编译资源时，所有依赖模块的[rawfile](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-categories-and-access)文件会统一拷贝到entry模块构建产物目录下的rawfile目录。Windows下多线程并发写入同一目录时存在文件系统竞态条件，文件拷贝API返回失败但GetLastError()为0，因此报错信息末尾显示"No error"。clean后首次全量构建时，资源编译任务检测到resConfig.json不存在，触发全量资源编译，多个线程同时向同一目标目录拷贝rawfile文件，线程调度时序的不确定性导致间歇性竞态失败；增量编译时构建中间产物已存在，restool无需全量重新拷贝rawfile文件，因此不会触发该竞态。跨模块rawfile重名文件会加剧并发写入冲突的概率。
+
+解决措施：
+
+方案一（快速规避）：遇到报错时，手动删除entry模块的资源中间产物目录（entry/build/product/intermediates/res/default/resources/rawfile）后重新编译。此操作会清除残留的半成品目录，使下次拷贝从干净状态开始。
+
+方案二：消除跨模块rawfile重名文件，对重名文件添加模块前缀重命名（如my_end.png）。
+
+方案三（降低竞态概率）：在工程根目录的[hvigor-config.json5文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-set-options)中关闭Hvigor并行执行，关闭后编译时间会有所增加，配置如下：
+
+```json
+{
+  "execution": {
+    "parallel": false
+  }
+}
+```
 

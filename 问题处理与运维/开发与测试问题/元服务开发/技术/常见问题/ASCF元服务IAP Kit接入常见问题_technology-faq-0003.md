@@ -4,7 +4,7 @@
 
 **A：** 接入IAP Kit分为平台配置与代码实现两个阶段。请先参考IAP Kit的[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-preparations)完成基本准备工作、配置商品信息、配置签名以及配置应用身份信息。以此为基础，开发者可进一步遵循以下核心逻辑，在ASCF元服务中实现包含防掉单机制的完整支付闭环：
 
-1. 初始化支付环境与异常掉单恢复： 在拉起支付前，必须先调用has.queryIapEnvStatus确认当前帐号与系统环境是否支持支付。
+1. 初始化支付环境与异常掉单恢复： 在拉起支付前，必须先调用has.queryIapEnvStatus确认当前账号与系统环境是否支持支付。
 
    紧接着，为了防止用户此前付款后因断网、杀进程等原因未能完成商品消耗（即产生"掉单"），必须调用has.queryIap查询历史未完结订单。传入productType: 0（代表消耗型商品），若返回的purchaseDataList数组不为空，则需要遍历该数组，将每一笔坏账重新送入后续的"解码与消耗"流程中，这是避免60051错误的核心机制。
 

@@ -64,13 +64,13 @@
 
 ### 分析结论
 
-HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者帐号，在最近30天使用自动化签名功能使用次数不能超过3000次。
+HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者账号，在最近30天使用自动化签名功能使用次数不能超过3000次。
 
 ### 修改建议
 
 * 方案一：建议相同BundleName的应用，如果设备无变化，请使用同一套签名文件信息，不要反复进行重签名操作。
-* 方案二：更换其它开发者帐号进行登录，然后进行签名。
-* 方案三：HarmonyOS开发者中心平台限制同一个帐号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该帐号进行签名。
+* 方案二：更换其它开发者账号进行登录，然后进行签名。
+* 方案三：HarmonyOS开发者中心平台限制同一个账号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该账号进行签名。
 
 ## material文件损坏导致签名失败
 
@@ -78,7 +78,7 @@ HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一�
 
 签名时在DevEco Studio的build-profile.json5文件中无法生成签名信息或出现如下报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VBt3zRiBSaGARcrHbwbCqQ/zh-cn_image_0000002837980761.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F84C32579254ABF059F5B5A266D1B6F658E8FA3F81ED267694CC3848195D85 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/f5ZeNTk0SLC0Kcc-CjoWoQ/zh-cn_image_0000002837980761.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA2FD4347039A5B0654770AF2016E3A74919DC9C0803EFA4877F2441220134F "单击放大")
 
 ### 定位过程
 
@@ -141,11 +141,11 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 出现该报错是由于pc的系统时间与北京时间不一致。请将pc的系统时间与北京时间调整为一致，然后重新签名。步骤如下：
 
 1. 关闭自动签名弹窗；
-2. 右键点击电脑右下角时间，选择（调整日期、时间）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/o4c5cq8VTZauqpNC7lRXmw/zh-cn_image_0000002837980815.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C5236073E8A280F56226C6C76C2ED5E8D1E77365202C218CDFF90DA6BFE180 "单击放大")
+2. 右键点击电脑右下角时间，选择（调整日期、时间）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/tSODb79cRgazHrx_0I5lMw/zh-cn_image_0000002837980815.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=644635C74D53F76985D486C54A24730E033BE382BB36A341C0708307EB0D54C9 "单击放大")
 
-3. 点击立即同步； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/97b_oV8iR06WKMN3JbGtog/zh-cn_image_0000002837900827.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=3725CAE34D88A8D7AAA2278786EEEFCA7BD9B658C2AB77C467A773A0F0B9019A "单击放大")
+3. 点击立即同步； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pz-OdX0HTzWlqjHdG40JfA/zh-cn_image_0000002837900827.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C56CA3D71C706320236FF2BA75DA46C8BDD1BE3E7336A7C4843822A95F95C2 "单击放大")
 
-4. 同步完成后会有√。此操作需要电脑联网。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/YbotqnvaTXaPrhoqR7IBpw/zh-cn_image_0000002837980825.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11B0ADA9EF548F7A7B7D6EB4E79A3FB800C0D45596ED0BDA89C5AC210AF7A27)
+4. 同步完成后会有√。此操作需要电脑联网。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xRkgq8-_TeaupV4H2pT2og/zh-cn_image_0000002837980825.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=341691E49DBFCC9A1D75221B1B69693E63B7D2EF5852D3EDCDE6A30874C900CB)
 
 5. 重新自动签名即可。
 6. 使用Mac电脑开发时，如果以上方法仍未解决问题，需关闭自动同步时间，手动修改系统时间与北京时间一致，精确到秒。
@@ -179,7 +179,7 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 自动签名失败，无法生成密钥：Error occurred while generating the key. Unable to generate the key.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/msYEIr2IQy-kmLkKz5Q28w/zh-cn_image_0000002809740960.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=58FB1F9DF0117629430AF702BA0034F5BD61D9ABB6181FF5B4CBF1875D44A746 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/McUOF5j-QUef1u5PYqfYgA/zh-cn_image_0000002809740960.png?HW-CC-KV=V1&HW-CC-Date=20261230T011924Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEA5B5BBB58935450979411DD728C09D79FB13606F70B45012D5F554D9C527E "单击放大")
 
 ### 定位过程
 

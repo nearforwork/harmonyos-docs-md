@@ -16,13 +16,13 @@
 
 * **场景一：内网环境，项目构建失败：**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4gxz1Q3BRwCl3QRbr912rQ/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2D9F10CF03D0171ACF1F93F4D812789ECF7008FB0785358E6D3BAE9E621DA6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JVeez-DZQ-izYUxDdhiktw/zh-cn_image_0000002692927757.png?HW-CC-KV=V1&HW-CC-Date=20261230T011923Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C89701D4C54844D2D15DAC8BEDDB067D05DDD871554DC2A7C70BDBA560CA274 "单击放大")
 * **场景二：内网开发中模拟器不能下载：**
 
   在内网开发发现模拟器不能下载，需要提供模拟器下载使用相关的域名。
 * **场景三：内网开发无法使用signing configs自动签名：**
 
-  signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为帐号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
+  signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为账号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
 
 ## 分析结论
 

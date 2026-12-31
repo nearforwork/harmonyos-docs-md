@@ -25,11 +25,9 @@
 * **[元服务WebView组件是否需要校验业务域名？](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-23)**   
 * **[元服务基于系统时制显示时间](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-24)**   
 * **[元服务隐私协议弹框同意后展示业务页面](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-25)**   
-* **[元服务卡片添加至桌面或负一屏](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-26)**   
 * **[元服务打包大小限制](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-27)**   
 * **[元服务能否拉起系统分享](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-28)**   
 * **[元服务是否支持通过扫码直接进行功能验证](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-29)**   
-* **[小程序如何转换元服务](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-30)**   
 * **[元服务中Navigation替换AtomicServiceNavigation](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-31)**   
 * **[元服务是否支持使用三方库](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-32)**   
 * **[元服务发布新版本后用户如何更新](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-33)**   

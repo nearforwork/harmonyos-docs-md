@@ -1,4 +1,4 @@
-# 使用手机验证码登录帐号后，应用闪退
+# 使用手机验证码登录账号后，应用闪退
 
 ## 问题现象
 
@@ -57,7 +57,7 @@
 
 4. 在平板横屏时，最后一个验证码输入框失去焦点后，触发了组件区域变化，导致应用重新将焦点设置到第一个输入框上，发生闪退。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K2oEPYZlTeOO1L6h7D7yXQ/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2E763F31B791581428F217453E927BEF2BB23E8649F87FCDE1004B28136DC0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yP2PqXwkQvK8fgX085gvWg/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20261230T011906Z&HW-CC-Expire=31536000000&HW-CC-Sign=22595CC56CFE242648EA8FFE08F8023BDCFC9C8DCFCA6317839114C64D61E3DE "单击放大")
 
    ```screen
    07-14 18:07:48.228   25150-25150   com.hx.example  I  [(100000:100000:scope)] TextField 653 OnBlur

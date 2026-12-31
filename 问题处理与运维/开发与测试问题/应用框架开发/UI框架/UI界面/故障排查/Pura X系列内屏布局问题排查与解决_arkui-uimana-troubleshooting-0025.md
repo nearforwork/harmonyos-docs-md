@@ -18,7 +18,7 @@
 ### 修改建议
 
 * 阔折叠与其他折叠屏屏幕尺寸差异较大，页面布局是不同的，如果使用display.isFoldable()等折叠机设备硬件相关接口做UX布局判断条件，将无法区分Pura X内屏与大折叠（或其他折叠设备）展开态。若以此为依据，使用相同的布局，可能导致页面留白、重叠等显示异常。
-* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)。
+* 因此推荐采用响应式断点布局方案，确保在不同尺寸下都能提供完整的UI展示，具体可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)。
 
 ## Pura X Max内屏布局缩窄
 
@@ -36,5 +36,5 @@
 
 ### 修改建议
 
-参考[折叠屏应用适配指南](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-foldable-guide#section241814335915)进行页面布局适配，确保应用在Pura X Max内屏上能够正确铺满屏幕区域。
+参考[折叠屏应用适配指南](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide)进行页面布局适配，确保应用在Pura X Max内屏上能够正确铺满屏幕区域。
 

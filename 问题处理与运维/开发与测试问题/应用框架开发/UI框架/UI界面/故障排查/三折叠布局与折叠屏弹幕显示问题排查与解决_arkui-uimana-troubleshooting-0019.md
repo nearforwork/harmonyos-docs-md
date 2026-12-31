@@ -20,7 +20,7 @@
 
 ### 修改建议
 
-建议参照官方示例实现[断点触发的UI刷新](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，具体步骤如下：
+建议参照官方示例实现[断点触发的UI刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，具体步骤如下：
 
 1. 通过窗口属性获取当前窗口宽度，并根据宽度值计算当前所处的断点区间（如sm、md、lg）。
 2. 将断点信息及对应的布局模式保存在状态变量中，当断点变化时触发UI布局的同步刷新。

@@ -9,12 +9,12 @@
 ## 截屏
 
 1. 调试设备申请成功后，进入调试页面，点击"截屏"页签进入截屏页面。
-2. 当您的调试设备处于想要截屏的调试场景时，点击页面右侧的"截屏"，即可截取场景图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/nBP6PMiqQr2-0mCsJYmAkg/zh-cn_image_0000002719089966.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E38CF184CBF80660C1D8350A549A4CF7B257860C523E9CC29452631B52BAE69 "点击放大")
+2. 当您的调试设备处于想要截屏的调试场景时，点击页面右侧的"截屏"，即可截取场景图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/nBP6PMiqQr2-0mCsJYmAkg/zh-cn_image_0000002719089966.png?HW-CC-KV=V1&HW-CC-Date=20261231T040030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E10BF700C5197CFF9AFF7F3DE7EEF5A19669ED95E4EA9F48D95B717251D6BEF "点击放大")
 
    截屏图片按时间先后排序，您可点击图片右上角的红色"×"号，删除无用截图。
    > 说明
    >
    > 截屏图片会同步保存至测试报告中，您可以在测试报告页面打开对应设备的报告详情，查看历史截屏图片，详见[查看测试报告](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-viewreport-0000002255019576)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/s_AGGYZjSnmPV9elz_iuPw/zh-cn_image_0000002748529869.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=60733A0B7B51D3B1E54C34ED7B085C008FCCF62395344E2DF7F957FFB4EB9162 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/s_AGGYZjSnmPV9elz_iuPw/zh-cn_image_0000002748529869.png?HW-CC-KV=V1&HW-CC-Date=20261231T040030Z&HW-CC-Expire=31536000000&HW-CC-Sign=446B15DB45409B5AC8469D2B3DDBC942A78B06EE593E50C2F5C9B600A03C17CF "点击放大")
 

@@ -23,5 +23,5 @@ struct ClickBlankHideKeyboard {
 
 参考链接：
 
-[代码控制收起软键盘](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt#section19809195110316)
+[代码控制收起软键盘](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#代码控制收起软键盘)
 

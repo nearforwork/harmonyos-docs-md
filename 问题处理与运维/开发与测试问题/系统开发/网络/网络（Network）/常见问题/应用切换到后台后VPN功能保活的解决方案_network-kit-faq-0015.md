@@ -20,7 +20,7 @@
    ],
    ```
 
-2. 声明后台任务类型，[backgroundModes字段设置为dataTransfer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task#stage模型)。配置如下：
+2. 声明后台任务类型，[backgroundModes字段设置为dataTransfer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task#开发步骤)。配置如下：
 
    ```json
    "backgroundModes": ["dataTransfer"],

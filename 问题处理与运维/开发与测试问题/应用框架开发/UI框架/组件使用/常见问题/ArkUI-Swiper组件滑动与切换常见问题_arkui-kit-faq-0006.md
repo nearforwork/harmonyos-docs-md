@@ -231,7 +231,7 @@ struct demoExample {
 
 **Q：使用Swiper组件的DotIndicator构建导航指示器，并将导航点底部相对于Swiper的位置属性bottom设置为0，该指示器无法完全贴底，具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-Br-Az1RL-c8LO1-wNeIw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4CB0AFADDAB5B3568F058F82BFCC29362907857BEAAFA6E5D395D72926D9DE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Mx6DoA91QlWpibuNfsuUeg/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=39414DBF48F65681CB5D71D9464ADBC4E82919167452B8858BFAA458120ED279 "单击放大")
 
 **上下左右存在留白，如何实现可以去除内边距的导航指示器效果？**
 
@@ -294,7 +294,7 @@ struct demoExample {
 
   方案二运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/p6x5Lf2ZQeWgrDxXkrBI1g/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC101FA50803F6F9E37AE96A25652D7CCD912988649E64E0B6AD471B931D5C6 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WRSeH-PVT-WzjAGj9PF89Q/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EAFCF940BC69BF443810ABEC91AF6D3385930F36C23D0BC789A7715EDAAECD9 "单击放大")
 
 
 * 方案三：采用API15中Indicator组件。Indicator组件采用的依旧是Swiper中的默认指示器样式，一样有32vp的交互高度限制，不过该组件将Swiper与指示器单独分割，可以通过Column组件单独封装指示器，再通过clip属性裁剪，控制Indicator组件高度，其它的与方案二类似采用Stack组件封装。 具体参考代码如下所示：
@@ -345,7 +345,7 @@ struct demoExample {
 
   方案三运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFvLn0eNTT6jiWuF9O0s0w/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6800E3E63FEFA76FFD3367DF6B655180DB799689C50C72A32C657FBC0CF4AA "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0daB3ZI5TNKQOc2qwCIK6g/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261230T011918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6812221096DCBFA7E02F2614C4E34C0831BE63A5FBC9B166B4DC64914A4770F9 "单击放大")
   > 注意
   >
   > 若方案三指示器背景为透明，不使用clip裁剪也可。同时若背景颜色为透明，也可采用margin属性，设置底部为负值达成类似消除内边距的效果。
